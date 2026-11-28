@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 290" width="960" height="290" role="img" aria-label="實體商品與數位產品邊際成本對照">
+  <defs><style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/></marker></defs>
+  <rect width="960" height="290" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="28" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="48" class="font" fill="#18181B" font-size="18" font-weight="800">為什麼軟體和內容敢免費？關鍵在「多服務一個人的成本」</text>
+
+  <rect x="36" y="88" width="430" height="168" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2.2"/>
+  <text x="58" y="122" class="font" fill="#EA580C" font-size="15.5" font-weight="800">實體世界：多賣一份就多一份成本</text>
+  <text x="58" y="154" class="font" fill="#52525B" font-size="13">• 咖啡、衣服、紙本書每多做一個都要原料與運費</text>
+  <text x="58" y="180" class="font" fill="#52525B" font-size="13">• 免費贈品只能當短期促銷，送太多公司會直接虧錢</text>
+  <text x="58" y="206" class="font" fill="#52525B" font-size="13">• 規模越大，倉儲、物流與人力成本會同步膨脹</text>
+  <text x="58" y="236" class="font" fill="#EA580C" font-size="13" font-weight="800">結論：實體業的「免費」通常是昂貴的行銷費用</text>
+
+  <rect x="494" y="88" width="430" height="168" rx="12" fill="#18181B"/>
+  <text x="516" y="122" class="font" fill="#FBBF24" font-size="15.5" font-weight="800">數位世界：複製第一萬份的成本趨近於零</text>
+  <text x="516" y="154" class="font" fill="#D4D4D8" font-size="13">• 文章、Podcast、SaaS 軟體做出第一份後可無限複製</text>
+  <text x="516" y="180" class="font" fill="#D4D4D8" font-size="13">• 讓 95% 免費用戶進場，幾乎不會增加額外邊際成本</text>
+  <text x="516" y="206" class="font" fill="#D4D4D8" font-size="13">• 免費用戶反而帶來流量、口碑與資料，幫你放大網路效應</text>
+  <text x="516" y="236" class="font" fill="#FBBF24" font-size="13" font-weight="800">結論：數位業的「免費」是最強的獲客引擎</text>
+</svg>

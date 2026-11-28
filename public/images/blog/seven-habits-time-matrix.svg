@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320" role="img" aria-label="時間管理四象限圖">
+  <defs><style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/></marker></defs>
+  <rect width="960" height="320" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="26" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="46" class="font" fill="#18181B" font-size="18" font-weight="800">時間管理四象限：真正拉開差距的，永遠是「重要但不緊急」的第二象限</text>
+  
+  <rect x="36" y="86" width="430" height="96" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2"/>
+  <text x="56" y="116" class="font" fill="#EA580C" font-size="12" font-weight="800">第一象限｜重要且緊急</text>
+  <text x="56" y="142" class="font" fill="#18181B" font-size="15.5" font-weight="800">救火與壓線任務（立刻處理）</text>
+  <text x="56" y="166" class="font" fill="#52525B" font-size="12.5">客訴危機、明天要交的簡報；不處理會出事，但整天待這會過勞</text>
+
+  <rect x="494" y="86" width="430" height="96" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2"/>
+  <text x="514" y="116" class="font" fill="#EA580C" font-size="12" font-weight="800">第二象限｜重要但不緊急（核心）</text>
+  <text x="514" y="142" class="font" fill="#18181B" font-size="15.5" font-weight="800">長期複利資產（主動排進日程）</text>
+  <text x="514" y="166" class="font" fill="#52525B" font-size="12.5">深度學習、寫長文、建工作流、關係經營與運動；沒人催但決定未來</text>
+
+  <rect x="36" y="200" width="430" height="96" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2"/>
+  <text x="56" y="230" class="font" fill="#52525B" font-size="12" font-weight="800">第三象限｜緊急但不重要</text>
+  <text x="56" y="256" class="font" fill="#18181B" font-size="15.5" font-weight="800">假性忙碌陷阱（果斷委派或拒絕）</text>
+  <text x="56" y="280" class="font" fill="#52525B" font-size="12.5">無意義的臨時會議、別人的急事、即時跳出的雜訊通知</text>
+
+  <rect x="494" y="200" width="430" height="96" rx="12" fill="#18181B" stroke="#18181B" stroke-width="2"/>
+  <text x="514" y="230" class="font" fill="#FBBF24" font-size="12" font-weight="800">第四象限｜不重要也不緊急</text>
+  <text x="514" y="256" class="font" fill="#FFFFFF" font-size="15.5" font-weight="800">純粹消耗時間（直接減少）</text>
+  <text x="514" y="280" class="font" fill="#D4D4D8" font-size="12.5">無意識滑短影音、逃避正事的碎片娛樂，刷完只剩空虛</text>
+</svg>

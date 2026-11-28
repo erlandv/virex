@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 290" width="960" height="290" role="img" aria-label="GSC 已檢索目前未建立索引五步排查順序">
+  <defs><style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/></marker></defs>
+  <rect width="960" height="290" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="28" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="48" class="font" fill="#18181B" font-size="18" font-weight="800">遇到「已檢索，目前未建立索引」別盲按重新提交：照這 5 步排錯</text>
+  
+  <rect x="36" y="92" width="158" height="156" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2"/>
+  <text x="50" y="122" class="font" fill="#EA580C" font-size="12" font-weight="800">第 1 步</text>
+  <text x="50" y="152" class="font" fill="#18181B" font-size="14.5" font-weight="800">查網址審查</text>
+  <text x="50" y="184" class="font" fill="#52525B" font-size="12">確認沒被 noindex</text>
+  <text x="50" y="206" class="font" fill="#52525B" font-size="12">或 robots.txt 擋住</text>
+  <line x1="194" y1="168" x2="214" y2="168" stroke="#18181B" stroke-width="1.8" marker-end="url(#a)"/>
+
+  <rect x="218" y="92" width="158" height="156" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2"/>
+  <text x="232" y="122" class="font" fill="#EA580C" font-size="12" font-weight="800">第 2 步</text>
+  <text x="232" y="152" class="font" fill="#18181B" font-size="14.5" font-weight="800">排重複網址</text>
+  <text x="232" y="184" class="font" fill="#52525B" font-size="12">檢查標準網址與</text>
+  <text x="232" y="206" class="font" fill="#52525B" font-size="12">帶參數重複分頁</text>
+  <line x1="376" y1="168" x2="396" y2="168" stroke="#18181B" stroke-width="1.8" marker-end="url(#a)"/>
+
+  <rect x="400" y="92" width="158" height="156" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2"/>
+  <text x="414" y="122" class="font" fill="#EA580C" font-size="12" font-weight="800">第 3 步</text>
+  <text x="414" y="152" class="font" fill="#18181B" font-size="14.5" font-weight="800">補獨特價值</text>
+  <text x="414" y="184" class="font" fill="#52525B" font-size="12">淘汰空泛改寫文，</text>
+  <text x="414" y="206" class="font" fill="#52525B" font-size="12">補實測與具體案例</text>
+  <line x1="558" y1="168" x2="578" y2="168" stroke="#18181B" stroke-width="1.8" marker-end="url(#a)"/>
+
+  <rect x="582" y="92" width="158" height="156" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2"/>
+  <text x="596" y="122" class="font" fill="#EA580C" font-size="12" font-weight="800">第 4 步</text>
+  <text x="596" y="152" class="font" fill="#18181B" font-size="14.5" font-weight="800">解開孤島頁</text>
+  <text x="596" y="184" class="font" fill="#52525B" font-size="12">從已收錄高權重頁</text>
+  <text x="596" y="206" class="font" fill="#52525B" font-size="12">加上 2–3 條內鏈</text>
+  <line x1="740" y1="168" x2="760" y2="168" stroke="#18181B" stroke-width="1.8" marker-end="url(#a)"/>
+
+  <rect x="764" y="92" width="158" height="156" rx="12" fill="#18181B" stroke="#18181B" stroke-width="2"/>
+  <text x="778" y="122" class="font" fill="#FBBF24" font-size="12" font-weight="800">第 5 步</text>
+  <text x="778" y="152" class="font" fill="#FFFFFF" font-size="14.5" font-weight="800">重送並觀察</text>
+  <text x="778" y="184" class="font" fill="#D4D4D8" font-size="12">改完再要求編入，</text>
+  <text x="778" y="206" class="font" fill="#D4D4D8" font-size="12">等 2–4 週看變化</text>
+  
+</svg>

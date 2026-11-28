@@ -54,6 +54,8 @@ sources:
 
 ## 一、怎麼選最划算？先看 Google 自家方案，再比別家費用
 
+![Google AI 免費版、Pro 與 Ultra 方案定位與適用族群對照圖](/images/blog/google-ai-plan-comparison.svg)
+
 ### 1. Google 自家方案怎麼分？（2027 台灣最新定價）
 
 Google 已將旗下個人 AI 訂閱整併為 **Google AI** 系列方案。先看懂各階差距，才不會為了用不到的功能多花錢：
@@ -178,6 +180,8 @@ NT$ 650 買到的不只是聊天框，而是一整組綁在 Google 帳號裡的�
 3. **第三棒（正式撰寫與精修）→ 回到 Gemini**：先在一般對話框套用你的寫作技能搭配「中」思考深度產出初稿（因目前 Canvas 模式尚未支援直接呼叫技能），架構與語氣到位後再進 Canvas 做局部微調，最後照 [AI 產出怎麼檢查？去 AI 味、避免 AI 幻覺的 4 道交付前檢查關卡](/blog/ai-output-quality-check/) 把關交付。
 
 ## 四、家人帳號的額度共用嗎？3 種福利分級一次看懂
+
+![Google AI Pro 家庭群組三種福利分級：雲端空間共用、AI 額度獨立與對話隱私隔離](/images/blog/google-ai-family-sharing-3-tiers.svg)
 
 很多人訂閱 Google AI Pro 是看中 Google One 可以最多與 5 位家人共享（共 6 人），覺得攤下來很划算。但依 Google One 家庭共享官方說明，並不是每個人都各自拿到一份完整獨立的福利，要分三種狀況看：
 
