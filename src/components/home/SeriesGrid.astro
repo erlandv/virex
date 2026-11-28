@@ -11,7 +11,7 @@ const { series } = Astro.props;
 
 <section id="series" class="bg-surface py-16 md:py-24">
   <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-    <div class="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
+    <div class="flex flex-col gap-3 md:flex-row md:items-end md:justify-between" data-reveal>
       <div class="max-w-xl">
         <h2 class="text-2xl font-extrabold tracking-tight text-text md:text-3xl">
           深入學習
@@ -25,7 +25,11 @@ const { series } = Astro.props;
     <div class="mt-12 grid gap-6 lg:grid-cols-2">
       {
         series.map((item, sIndex) => (
-          <article class="group flex h-full flex-col rounded-2xl border border-border bg-background p-6 transition-all duration-300 hover:border-primary/40 hover:shadow-md">
+          <article
+            data-reveal
+            style={`--reveal-delay: ${sIndex * 80}ms;`}
+            class="editorial-card group flex h-full flex-col rounded-2xl border border-border bg-background p-6"
+          >
             <div class="flex items-center justify-between gap-3">
               <span class="font-mono text-sm font-medium tabular-nums text-primary">
                 {String(sIndex + 1).padStart(2, '0')}

@@ -130,4 +130,60 @@ if (schemaType === 'HowTo' && steps && steps.length > 0) {
     </main>
     <Footer />
   </div>
+
+  <script is:inline>
+    (() => {
+      if (typeof window === 'undefined') return;
+      const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (reduced || !('IntersectionObserver' in window)) return;
+
+      document.documentElement.classList.add('motion-ready');
+
+      const revealEls = document.querySelectorAll('[data-reveal]');
+      if (revealEls.length > 0) {
+        const io = new IntersectionObserver(
+          (entries) => {
+            for (const entry of entries) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                io.unobserve(entry.target);
+              }
+            }
+          },
+          { rootMargin: '0px 0px -48px 0px', threshold: 0.08 }
+        );
+        revealEls.forEach((el) => io.observe(el));
+      }
+
+      const countEls = document.querySelectorAll('[data-count-up]');
+      if (countEls.length > 0) {
+        const countIo = new IntersectionObserver(
+          (entries) => {
+            for (const entry of entries) {
+              if (!entry.isIntersecting) continue;
+              const el = entry.target;
+              const target = parseInt(el.getAttribute('data-count-up') || '0', 10);
+              if (!target || target <= 1) {
+                countIo.unobserve(el);
+                continue;
+              }
+              const duration = 680;
+              const start = performance.now();
+              const tick = (now) => {
+                const p = Math.min(1, (now - start) / duration);
+                const eased = 1 - Math.pow(1 - p, 3);
+                el.textContent = String(Math.round(target * eased));
+                if (p < 1) requestAnimationFrame(tick);
+                else el.textContent = String(target);
+              };
+              requestAnimationFrame(tick);
+              countIo.unobserve(el);
+            }
+          },
+          { threshold: 0.3 }
+        );
+        countEls.forEach((el) => countIo.observe(el));
+      }
+    })();
+  </script>
 </BaseLayout>

@@ -190,6 +190,22 @@ const buttonAlignClass = align === 'left' ? 'justify-start' : 'justify-center';
     )
   }
 
+  {/* Subtle ambient breathing warm glow for solid/gradient heroes */}
+  {
+    (backgroundType === 'solid' || backgroundType === 'gradient') && (
+      <div class="pointer-events-none absolute inset-0 z-0 overflow-hidden" aria-hidden="true">
+        <div
+          class="hero-orb-1 absolute -top-28 right-[8%] h-80 w-80 rounded-full blur-3xl opacity-45 dark:opacity-25"
+          style="background: radial-gradient(circle, color-mix(in oklab, var(--color-primary) 26%, transparent) 0%, transparent 70%);"
+        />
+        <div
+          class="hero-orb-2 absolute -bottom-32 left-[6%] h-96 w-96 rounded-full blur-3xl opacity-40 dark:opacity-20"
+          style="background: radial-gradient(circle, color-mix(in oklab, var(--color-secondary) 38%, transparent) 0%, transparent 72%);"
+        />
+      </div>
+    )
+  }
+
   {/* Content */}
   <div
     class:list={[
@@ -200,26 +216,26 @@ const buttonAlignClass = align === 'left' ? 'justify-start' : 'justify-center';
     <div class:list={[contentWidthClass, alignClass]}>
       <h1
         class:list={[
-          'text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight tracking-tight whitespace-pre-line',
+          'hero-stagger-1 text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight tracking-tight whitespace-pre-line',
           textClasses.heading,
         ]}
       >
         {title}
       </h1>
-      <p class:list={['mt-6 text-lg sm:text-xl leading-relaxed', textClasses.body]}>
+      <p class:list={['hero-stagger-2 mt-6 text-lg sm:text-xl leading-relaxed', textClasses.body]}>
         {subtitle}
       </p>
       {
         trustLine && (
-          <p class:list={['mt-4 text-sm font-semibold leading-relaxed', textClasses.heading]}>
+          <p class:list={['hero-stagger-2 mt-4 text-sm font-semibold leading-relaxed', textClasses.heading]}>
             {trustLine}
           </p>
         )
       }
-      <div class:list={['mt-10 flex flex-col sm:flex-row items-center gap-4', buttonAlignClass]}>
+      <div class:list={['hero-stagger-3 mt-10 flex flex-col sm:flex-row items-center gap-4', buttonAlignClass]}>
         <a
           href={primaryCTA.href}
-          class="inline-flex items-center justify-center px-6 py-3 rounded-full bg-primary text-white font-medium hover:bg-primary-dark transition-colors w-full sm:w-auto"
+          class="inline-flex items-center justify-center px-6 py-3 rounded-full bg-primary text-white font-medium transition-all duration-200 hover:-translate-y-0.5 hover:bg-primary-dark hover:shadow-lg hover:shadow-primary/25 w-full sm:w-auto"
         >
           {primaryCTA.label}
         </a>
@@ -228,7 +244,7 @@ const buttonAlignClass = align === 'left' ? 'justify-start' : 'justify-center';
             <a
               href={secondaryCTA.href}
               class:list={[
-                'inline-flex items-center justify-center px-6 py-3 rounded-full border font-medium transition-colors w-full sm:w-auto',
+                'inline-flex items-center justify-center px-6 py-3 rounded-full border font-medium transition-all duration-200 hover:-translate-y-0.5 w-full sm:w-auto',
                 textClasses.button,
               ]}
             >
