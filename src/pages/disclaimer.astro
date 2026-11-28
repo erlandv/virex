@@ -15,8 +15,8 @@ const structuredData = [
   {
     '@context': 'https://schema.org',
     '@type': 'WebPage',
-    name: '免責聲明',
-    description: '本站內容為個人研究與經驗分享，不構成投資、法律、醫療、稅務或商業專業建議。',
+    name: '免責聲明與編輯原則',
+    description: '本站內容製作標準、AI 協作原則、實測來源查核與免責聲明。',
     url: `${siteConfig.url}/disclaimer/`,
     dateModified: legal.lastUpdated,
     inLanguage: 'zh-Hant-TW',
@@ -26,18 +26,18 @@ const structuredData = [
 ---
 
 <MarketingLayout
-  title={`免責聲明 - ${siteConfig.name}`}
-  description="本站內容為個人研究與經驗分享，不構成投資、法律、醫療、稅務或商業專業建議，並說明 AI 工具實測、第三方連結、合作揭露與著作權範圍。"
+  title={`免責聲明與編輯原則 - ${siteConfig.name}`}
+  description="說明比利陳｜行銷裡的路人甲的內容製作標準、真人與 AI 協作邊界、實測來源查核機制，以及投資、工具與第三方連結免責聲明。"
   structuredData={structuredData}
 >
-  <Breadcrumbs items={[{ label: '首頁', href: '/' }, { label: '免責聲明' }]} />
+  <Breadcrumbs items={[{ label: '首頁', href: '/' }, { label: '免責聲明與編輯原則' }]} />
 
   <section class="page-band">
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
       <div class="max-w-3xl">
-        <h1 class="text-3xl font-extrabold leading-tight tracking-tight text-text md:text-4xl lg:text-5xl">免責聲明</h1>
+        <h1 class="text-3xl font-extrabold leading-tight tracking-tight text-text md:text-4xl lg:text-5xl">免責聲明與編輯原則</h1>
         <p class="mt-5 max-w-2xl text-lg leading-relaxed text-text-muted">
-          這裡分享的是我實際做過、查過、想過的<span class="whitespace-nowrap">主題</span>；但這是我個人的研究與經驗，不是替你做出決定的專業建議。
+          這裡說明我如何製作與查核本站內容、AI 在流程中的角色邊界，以及本站作為個人知識分享的免責範圍。
         </p>
         <p class="mt-4 text-sm text-text-muted">最後更新：{updatedLabel}</p>
       </div>
@@ -100,12 +100,38 @@ const structuredData = [
           我分享的是判斷方式與可操作方法，不是對你公司營收、流量、轉換率、求職結果或個人品牌成長的保證。執行前的資源評估、法規確認與風險控管，仍由你負責。
         </p>
 
-        <h2>五、AI 協助產出的揭露</h2>
+        <h2 id="editorial-policy" class="scroll-mt-24">五、內容製作標準與 AI 協作原則</h2>
         <p>
-          部分內容可能使用 AI 協助蒐集資料、整理架構、校對、翻譯或產生初稿。選題、觀點、案例判斷與最終發布由我負責；但我仍可能犯錯，也可能有資料過時、引用不完整或理解偏差。
+          在 AI 生成內容氾濫的環境下，我希望讀者清楚知道本站每一篇文章與圖表是怎麼做出來的、哪些部分由真人負責、AI 實際扮演什麼角色：
+        </p>
+
+        <div class="not-prose my-6 overflow-hidden rounded-2xl border border-border bg-surface">
+          <div class="grid divide-y divide-border md:grid-cols-2 md:divide-x md:divide-y-0">
+            <div class="p-5">
+              <p class="text-xs font-bold uppercase tracking-[0.14em] text-primary">由比利陳本人負責（100% 真人把關）</p>
+              <ul class="mt-3 list-disc space-y-2 pl-5 text-sm leading-relaxed text-text-muted">
+                <li>選題方向、文章核心主張與台灣實務市場觀點。</li>
+                <li>AI 工具、廣告後台、GA4／GSC 等第一手實測與操作條件紀錄。</li>
+                <li>官方文件來源核對、數據驗證與案例去識別化判斷。</li>
+                <li>成文語氣修訂、圖解邏輯確認與最終發布責任。</li>
+              </ul>
+            </div>
+            <div class="p-5">
+              <p class="text-xs font-bold uppercase tracking-[0.14em] text-text-muted">AI 僅作為輔助工具（不取代判斷）</p>
+              <ul class="mt-3 list-disc space-y-2 pl-5 text-sm leading-relaxed text-text-muted">
+                <li>協助資料初整理、長文大綱對照與盲點反詰檢查。</li>
+                <li>錯別字校對、表格格式化、HTML／SVG 圖解版面排版輔助。</li>
+                <li><strong>不做的事：</strong>不套模板批次量產農場文、不未經查核直接引用 AI 生成的統計數據或法規條文。</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <p>
+          <strong>實測證據與官方來源標註：</strong>凡涉及工具比較、平台規範、廣告投放與 SEO 實務的文章，我會在文末附上「實測條件與參考來源」證據卡，標註測試日期、測試條件與對應官方文件連結，方便你自行複核。
         </p>
         <p>
-          如果你發現錯誤、斷鏈、過時資訊或有疑慮的表述，歡迎來信指正。我會在確認後修正，必要時在文章中加入更新說明。
+          <strong>錯誤更正與更新機制：</strong>即使經過人工審核，內容仍可能因平台改版、規則異動或我的理解疏漏而出現過時或錯誤。如果你發現任何錯漏、斷鏈或有疑慮的數據，歡迎直接來信指正，我會在確認後盡快修訂並更新頁面日期。
         </p>
 
         <h2>六、第三方連結、合作與聯盟揭露</h2>
