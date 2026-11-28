@@ -13,14 +13,14 @@ const topicCount = topics.length;
 ---
 
 <section id="about" class="bg-background py-16 md:py-24">
-  <div class="mx-auto max-w-3xl px-4 text-center sm:px-6 lg:px-8">
+  <div class="mx-auto max-w-3xl px-4 text-center sm:px-6 lg:px-8" data-reveal>
     <img
       src="/avatar.webp"
       alt={name}
-      class="mx-auto h-24 w-24 rounded-full object-cover"
+      class="mx-auto h-24 w-24 rounded-full object-cover ring-2 ring-primary/15 transition-transform duration-300 hover:scale-105"
       loading="lazy"
     />
-    <h2 class="text-2xl font-extrabold tracking-tight text-text md:text-3xl">
+    <h2 class="mt-4 text-2xl font-extrabold tracking-tight text-text md:text-3xl">
       關於比利陳
     </h2>
 
@@ -40,9 +40,9 @@ const topicCount = topics.length;
     </div>
 
     <p class="mt-8 text-center text-sm leading-relaxed text-text-muted">
-      目前累積 <strong class="text-text">{topicCount}</strong> 個主題、
-      <strong class="text-text">2</strong> 套教學、
-      <strong class="text-text">{postCount}</strong> 篇文章。
+      目前累積 <strong class="tabular-nums text-text" data-count-up={topicCount}>{topicCount}</strong> 個主題、
+      <strong class="tabular-nums text-text" data-count-up="2">2</strong> 套教學、
+      <strong class="tabular-nums text-text" data-count-up={postCount}>{postCount}</strong> 篇文章。
     </p>
 
     <div class="mt-5 flex flex-wrap items-center justify-center gap-4 text-xs text-text-muted">

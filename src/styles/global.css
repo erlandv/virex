@@ -465,3 +465,224 @@ select:focus-visible {
     transform: translate(-50%, 0);
   }
 
+  /* ==========================================================================
+   * Editorial Motion & Micro-interactions (CLS = 0, GPU-composited)
+   * ========================================================================== */
+
+  @keyframes hero-orb-drift {
+    0%, 100% {
+      transform: translate3d(0, 0, 0) scale(1);
+    }
+    50% {
+      transform: translate3d(24px, -18px, 0) scale(1.06);
+    }
+  }
+
+  @keyframes hero-orb-drift-alt {
+    0%, 100% {
+      transform: translate3d(0, 0, 0) scale(1);
+    }
+    50% {
+      transform: translate3d(-22px, 16px, 0) scale(1.08);
+    }
+  }
+
+  @keyframes hero-fade-up {
+    from {
+      opacity: 0;
+      transform: translate3d(0, 14px, 0);
+    }
+    to {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+    }
+  }
+
+  .hero-orb-1 {
+    animation: hero-orb-drift 15s ease-in-out infinite;
+    will-change: transform;
+  }
+
+  .hero-orb-2 {
+    animation: hero-orb-drift-alt 18s ease-in-out infinite;
+    will-change: transform;
+  }
+
+  .hero-stagger-1 {
+    animation: hero-fade-up 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  .hero-stagger-2 {
+    animation: hero-fade-up 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.1s both;
+  }
+
+  .hero-stagger-3 {
+    animation: hero-fade-up 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.2s both;
+  }
+
+  /* Scroll Reveal: progressively enhanced only when JS sets .motion-ready */
+  .motion-ready [data-reveal] {
+    opacity: 0;
+    transform: translate3d(0, 16px, 0);
+    transition:
+      opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+      transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    transition-delay: var(--reveal-delay, 0ms);
+  }
+
+  .motion-ready [data-reveal].is-visible {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+
+  /* Tactile Editorial Card Hover */
+  .editorial-card {
+    transition:
+      transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+      border-color 0.25s ease,
+      box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .editorial-card:hover {
+    transform: translate3d(0, -3px, 0);
+    border-color: color-mix(in oklab, var(--color-primary) 42%, transparent);
+    box-shadow: 0 12px 28px -12px color-mix(in oklab, var(--color-primary) 24%, rgb(0 0 0 / 0.12));
+  }
+
+  /* Smooth Reader Feedback Marquee */
+  @keyframes feedback-marquee {
+    from {
+      transform: translate3d(0, 0, 0);
+    }
+    to {
+      transform: translate3d(-50%, 0, 0);
+    }
+  }
+
+  .feedback-marquee-viewport {
+    position: relative;
+    overflow: hidden;
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 5%, #000 95%, transparent 100%);
+    mask-image: linear-gradient(to right, transparent 0%, #000 5%, #000 95%, transparent 100%);
+  }
+
+  .feedback-marquee-track {
+    display: flex;
+    width: max-content;
+    gap: 1rem;
+    animation: feedback-marquee 38s linear infinite;
+    will-change: transform;
+  }
+
+  .feedback-marquee-viewport:hover .feedback-marquee-track,
+  .feedback-marquee-viewport:focus-within .feedback-marquee-track {
+    animation-play-state: paused;
+  }
+
+  /* Article Top Reading Progress Bar */
+  .reading-progress-track {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    z-index: 70;
+    pointer-events: none;
+    background: transparent;
+  }
+
+  .reading-progress-fill {
+    height: 100%;
+    width: 100%;
+    transform-origin: left center;
+    transform: scaleX(0);
+    background: linear-gradient(90deg, var(--color-primary), oklch(0.78 0.18 70));
+    transition: transform 0.08s linear;
+  }
+
+  /* Article Inline SVG Diagram Interactive Polish & Lightbox */
+  .prose img {
+    cursor: zoom-in;
+    transition:
+      transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+      box-shadow 0.25s ease;
+  }
+
+  .prose img:hover {
+    transform: translate3d(0, -2px, 0);
+    box-shadow: 0 10px 24px -10px rgb(0 0 0 / 0.14);
+  }
+
+  .diagram-lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 80;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.25rem;
+    background: rgb(24 24 27 / 0.84);
+    backdrop-filter: blur(6px);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.22s ease;
+  }
+
+  .diagram-lightbox[data-open='true'] {
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .diagram-lightbox-panel {
+    position: relative;
+    max-width: min(1120px, 94vw);
+    max-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+    transform: scale(0.96);
+    transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .diagram-lightbox[data-open='true'] .diagram-lightbox-panel {
+    transform: scale(1);
+  }
+
+  .diagram-lightbox img {
+    max-width: 100%;
+    max-height: calc(90vh - 4rem);
+    width: auto;
+    height: auto;
+    border-radius: 0.875rem;
+    background: #fffbf5;
+    box-shadow: 0 24px 60px -12px rgb(0 0 0 / 0.45);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .hero-orb-1,
+    .hero-orb-2,
+    .hero-stagger-1,
+    .hero-stagger-2,
+    .hero-stagger-3,
+    .feedback-marquee-track {
+      animation: none !important;
+    }
+
+    .motion-ready [data-reveal] {
+      opacity: 1 !important;
+      transform: none !important;
+      transition: none !important;
+    }
+
+    .editorial-card:hover,
+    .prose img:hover {
+      transform: none !important;
+    }
+
+    .feedback-marquee-viewport {
+      overflow-x: auto;
+      -webkit-mask-image: none;
+      mask-image: none;
+    }
+  }
