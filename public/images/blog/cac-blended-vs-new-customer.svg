@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 290" width="960" height="290" role="img" aria-label="混合 CAC 與純新客 CAC 對照">
+  <defs><style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/></marker></defs>
+  <rect width="960" height="290" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="28" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="48" class="font" fill="#18181B" font-size="18" font-weight="800">帳面 CAC 看似還好卻越賣越累？先把「純新客成本」跟「老客回購」拆開算</text>
+  <rect x="36" y="88" width="430" height="168" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2.2"/>
+  <text x="58" y="122" class="font" fill="#EA580C" font-size="15.5" font-weight="800">混在一起算（容易被假象蒙蔽）</text>
+  <text x="58" y="154" class="font" fill="#52525B" font-size="13">• 把廣告花費除以「總訂單數（含熟客回購）」</text>
+  <text x="58" y="180" class="font" fill="#52525B" font-size="13">• 熟客本來就會回購，會把平均獲客成本美化得很漂亮</text>
+  <text x="58" y="206" class="font" fill="#52525B" font-size="13">• 一旦拉高預算拓新客，帳面數字會突然崩盤</text>
+  <text x="58" y="236" class="font" fill="#EA580C" font-size="13" font-weight="800">風險：以為廣告很賺，其實都在替本來就會買的人付過路費</text>
+  <rect x="494" y="88" width="430" height="168" rx="12" fill="#18181B"/>
+  <text x="516" y="122" class="font" fill="#FBBF24" font-size="15.5" font-weight="800">拆開算純新客 CAC（看清真實擴張力）</text>
+  <text x="516" y="154" class="font" fill="#D4D4D8" font-size="13">• 單獨統計「第一次購買的新客數」對應的新客廣告費</text>
+  <text x="516" y="180" class="font" fill="#D4D4D8" font-size="13">• 拿純新客 CAC 對比首單毛利與 90 天回購 LTV</text>
+  <text x="516" y="206" class="font" fill="#D4D4D8" font-size="13">• 清楚知道每多花一萬塊，到底換回幾個真正的新客人</text>
+  <text x="516" y="236" class="font" fill="#FBBF24" font-size="13" font-weight="800">收穫：敢放心加碼預算，也能精準抓出成長天花板</text>
+</svg>

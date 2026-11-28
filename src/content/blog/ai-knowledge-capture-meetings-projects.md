@@ -51,6 +51,8 @@ sources:
 
 ## 三種日常資料，用 AI 沉澱的方式不同
 
+![三種日常工作資料用 AI 沉澱知識的方式：會議逐字稿、專案復盤與零碎筆記](/images/blog/ai-knowledge-3-sources.svg)
+
 1. **會議紀錄**  
    剛開完會時，照[AI 整理會議紀錄的做法](/blog/ai-meeting-notes-workflow-summary/)先把決策跟待辦拉出來，只把「會影響長期做法」的結論轉存進知識庫，日常雜事不用留。
 2. **客戶問答與客訴**  

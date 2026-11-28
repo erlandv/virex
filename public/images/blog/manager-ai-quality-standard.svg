@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-label="團隊 AI 品質標準三環節">
+  <defs><style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/></marker></defs>
+  <rect width="960" height="280" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="28" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="48" class="font" fill="#18181B" font-size="18" font-weight="800">別讓部屬各憑感覺用 AI：主管先定好這 3 樣標準，整隊產出才會穩</text>
+  
+  <rect x="36" y="92" width="264" height="152" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2.2"/>
+  <text x="56" y="124" class="font" fill="#EA580C" font-size="12" font-weight="800">標準 1｜黃金範例</text>
+  <text x="56" y="156" class="font" fill="#18181B" font-size="16" font-weight="800">整理 3 份「好作品標竿」</text>
+  <text x="56" y="188" class="font" fill="#52525B" font-size="12.8">讓大家看懂什麼叫 85 分的提案與報告</text>
+  <text x="56" y="212" class="font" fill="#52525B" font-size="12.8">比口頭說「再寫好一點」有效十倍</text>
+  
+
+  <rect x="348" y="92" width="264" height="152" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2.2"/>
+  <text x="368" y="124" class="font" fill="#EA580C" font-size="12" font-weight="800">標準 2｜必查清單</text>
+  <text x="368" y="156" class="font" fill="#18181B" font-size="16" font-weight="800">交付前必過 4 條共同檢核</text>
+  <text x="368" y="188" class="font" fill="#52525B" font-size="12.8">事實核對、對象語氣、邏輯與資安底線</text>
+  <text x="368" y="212" class="font" fill="#52525B" font-size="12.8">每個人交稿前自己先過一遍</text>
+  
+
+  <rect x="660" y="92" width="264" height="152" rx="12" fill="#18181B" stroke="#18181B" stroke-width="2.2"/>
+  <text x="680" y="124" class="font" fill="#FBBF24" font-size="12" font-weight="800">標準 3｜複盤共用</text>
+  <text x="680" y="156" class="font" fill="#FFFFFF" font-size="16" font-weight="800">把跑得好的 Prompt 留成團隊庫</text>
+  <text x="680" y="188" class="font" fill="#D4D4D8" font-size="12.8">每週分享一個真的省到時間的實戰指令</text>
+  <text x="680" y="212" class="font" fill="#D4D4D8" font-size="12.8">讓團隊經驗複利，不隨個人離職流失</text>
+  
+</svg>

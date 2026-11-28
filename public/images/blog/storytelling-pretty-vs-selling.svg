@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 290" width="960" height="290" role="img" aria-label="好看故事與有效行銷故事對照">
+  <defs><style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/></marker></defs>
+  <rect width="960" height="290" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="28" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="48" class="font" fill="#18181B" font-size="18" font-weight="800">故事行銷最常搞錯的事：讀者看完很感動，卻完全記不得你在賣什麼</text>
+  <rect x="36" y="88" width="430" height="168" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2.2"/>
+  <text x="58" y="122" class="font" fill="#EA580C" font-size="15.5" font-weight="800">只顧著好聽的「脫節故事」</text>
+  <text x="58" y="154" class="font" fill="#52525B" font-size="13">• 情節曲折感人，但跟商品解決的問題毫無關聯</text>
+  <text x="58" y="180" class="font" fill="#52525B" font-size="13">• 主角光環全在品牌自己身上，講完變自誇</text>
+  <text x="58" y="206" class="font" fill="#52525B" font-size="13">• 結尾硬轉折扣碼，讀者瞬間出戲覺得被騙</text>
+  <text x="58" y="236" class="font" fill="#EA580C" font-size="13" font-weight="800">結果：按讚分享很高，但進站轉換率幾乎掛零</text>
+  <rect x="494" y="88" width="430" height="168" rx="12" fill="#18181B"/>
+  <text x="516" y="122" class="font" fill="#FBBF24" font-size="15.5" font-weight="800">能帶動行動的「價值連結故事」</text>
+  <text x="516" y="154" class="font" fill="#D4D4D8" font-size="13">• 故事裡的衝突，正好就是你的產品能化解的痛點</text>
+  <text x="516" y="180" class="font" fill="#D4D4D8" font-size="13">• 讓顧客當主角，品牌是幫他過關的關鍵道具</text>
+  <text x="516" y="206" class="font" fill="#D4D4D8" font-size="13">• 讀完自然產生「我也想要這種改變」的行動動機</text>
+  <text x="516" y="236" class="font" fill="#FBBF24" font-size="13" font-weight="800">結果：記住故事的同時，也牢牢記住了你的品牌定位</text>
+</svg>

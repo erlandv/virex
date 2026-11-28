@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 290" width="960" height="290" role="img" aria-label="資訊蒐集型學習與產出導向學習對照">
+  <defs><style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/></marker></defs>
+  <rect width="960" height="290" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="28" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="48" class="font" fill="#18181B" font-size="18" font-weight="800">30 天學新領域最大的陷阱：以為「收藏很多、問很多」就等於學會了</text>
+  <rect x="36" y="88" width="430" height="168" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2.2"/>
+  <text x="58" y="122" class="font" fill="#EA580C" font-size="15.5" font-weight="800">資訊囤積型假學習（看起來很認真）</text>
+  <text x="58" y="154" class="font" fill="#52525B" font-size="13">• 叫 AI 生出 50 頁知識總整理存進資料夾</text>
+  <text x="58" y="180" class="font" fill="#52525B" font-size="13">• 每天都在看新教學影片，卻從沒親手做過一次</text>
+  <text x="58" y="206" class="font" fill="#52525B" font-size="13">• 30 天後關掉螢幕，完全講不出自己的觀點</text>
+  <text x="58" y="236" class="font" fill="#EA580C" font-size="13" font-weight="800">結果：滿滿的焦慮緩解感，但能力停在原地</text>
+  <rect x="494" y="88" width="430" height="168" rx="12" fill="#18181B"/>
+  <text x="516" y="122" class="font" fill="#FBBF24" font-size="15.5" font-weight="800">產出導向真學習（30 天就有作品）</text>
+  <text x="516" y="154" class="font" fill="#D4D4D8" font-size="13">• 第一週就定好「第 30 天要交出什麼具體成品」</text>
+  <text x="516" y="180" class="font" fill="#D4D4D8" font-size="13">• 學完一個概念立刻試做，卡關再回頭問 AI</text>
+  <text x="516" y="206" class="font" fill="#D4D4D8" font-size="13">• 找行內人或真實市場檢驗成品並修正一輪</text>
+  <text x="516" y="236" class="font" fill="#FBBF24" font-size="13" font-weight="800">結果：真正內化成能上場解決問題的技能</text>
+</svg>

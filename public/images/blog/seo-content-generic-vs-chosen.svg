@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 290" width="960" height="290" role="img" aria-label="平庸 SEO 文與值得被選擇的內容對照">
+  <defs><style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/></marker></defs>
+  <rect width="960" height="290" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="28" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="48" class="font" fill="#18181B" font-size="18" font-weight="800">有被收錄卻排在第 3 頁？對照看看你的文章是不是少了「資訊增量」</text>
+  <rect x="36" y="88" width="430" height="168" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2.2"/>
+  <text x="58" y="122" class="font" fill="#EA580C" font-size="15.5" font-weight="800">Google 不想排上去的「拼裝總結文」</text>
+  <text x="58" y="154" class="font" fill="#52525B" font-size="13">• 把前 3 名文章重新改寫一遍，沒有任何新觀點</text>
+  <text x="58" y="180" class="font" fill="#52525B" font-size="13">• 通篇講抽象原則，沒有實際操作截圖、數字或案例</text>
+  <text x="58" y="206" class="font" fill="#52525B" font-size="13">• 為了湊字數寫一堆跟搜尋問題無關的背景定義</text>
+  <text x="58" y="236" class="font" fill="#EA580C" font-size="13" font-weight="800">結果：既然前面已經有大站寫過，Google 沒理由換你上來</text>
+  <rect x="494" y="88" width="430" height="168" rx="12" fill="#18181B"/>
+  <text x="516" y="122" class="font" fill="#FBBF24" font-size="15.5" font-weight="800">能超車大站的「高資訊增量文章」</text>
+  <text x="516" y="154" class="font" fill="#D4D4D8" font-size="13">• 開頭直接給結論、速查表或可套用的判斷框架</text>
+  <text x="516" y="180" class="font" fill="#D4D4D8" font-size="13">• 補進第一手實測數據、台灣市場情境與踩坑解法</text>
+  <text x="516" y="206" class="font" fill="#D4D4D8" font-size="13">• 配上清楚圖解與內鏈，讓讀者看完這一篇就搞定任務</text>
+  <text x="516" y="236" class="font" fill="#FBBF24" font-size="13" font-weight="800">結果：停留時間長、回訪率高，自然排名穩步往上爬</text>
+</svg>

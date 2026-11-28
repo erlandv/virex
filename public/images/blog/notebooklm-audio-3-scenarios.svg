@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-label="NotebookLM 語音摘要三大場景">
+  <defs><style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/></marker></defs>
+  <rect width="960" height="280" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="28" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="48" class="font" fill="#18181B" font-size="18" font-weight="800">Audio Overview 什麼時候最好用？3 個實測高回報場景</text>
+  
+  <rect x="36" y="92" width="264" height="152" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2.2"/>
+  <text x="56" y="124" class="font" fill="#EA580C" font-size="12" font-weight="800">場景 1｜通勤預習</text>
+  <text x="56" y="156" class="font" fill="#18181B" font-size="16.5" font-weight="800">把長報告變雙人 Podcast</text>
+  <text x="56" y="188" class="font" fill="#52525B" font-size="13">先用 10 分鐘聽懂主軸與術語</text>
+  <text x="56" y="212" class="font" fill="#52525B" font-size="13">坐到電腦前再精讀關鍵段落</text>
+  
+
+  <rect x="348" y="92" width="264" height="152" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2.2"/>
+  <text x="368" y="124" class="font" fill="#EA580C" font-size="12" font-weight="800">場景 2｜會前暖身</text>
+  <text x="368" y="156" class="font" fill="#18181B" font-size="16.5" font-weight="800">快速消化跨部門簡報</text>
+  <text x="368" y="188" class="font" fill="#52525B" font-size="13">把會議資料一次丟進去聽重點</text>
+  <text x="368" y="212" class="font" fill="#52525B" font-size="13">更快抓到對方在意的 KPI 與痛點</text>
+  
+
+  <rect x="660" y="92" width="264" height="152" rx="12" fill="#18181B" stroke="#18181B" stroke-width="2.2"/>
+  <text x="680" y="124" class="font" fill="#FBBF24" font-size="12" font-weight="800">場景 3｜邊界提醒</text>
+  <text x="680" y="156" class="font" fill="#FFFFFF" font-size="16.5" font-weight="800">當作理解入口，別當最終依據</text>
+  <text x="680" y="188" class="font" fill="#D4D4D8" font-size="13">語音為了流暢會省略細節條件</text>
+  <text x="680" y="212" class="font" fill="#D4D4D8" font-size="13">正式引用前務必點回來源編號核對</text>
+  
+</svg>

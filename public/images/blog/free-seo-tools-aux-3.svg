@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-label="輔助型免費 SEO 工具三分類">
+  <defs><style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/></marker></defs>
+  <rect width="960" height="280" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="28" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="48" class="font" fill="#18181B" font-size="18" font-weight="800">把 GSC + GA4 用熟後，這 3 個免費輔助工具偶爾拿出來用就很夠</text>
+  
+  <rect x="36" y="92" width="264" height="152" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2.2"/>
+  <text x="56" y="124" class="font" fill="#EA580C" font-size="12" font-weight="800">速度體檢</text>
+  <text x="56" y="156" class="font" fill="#18181B" font-size="16" font-weight="800">PageSpeed Insights</text>
+  <text x="56" y="188" class="font" fill="#52525B" font-size="12.8">免費測手機版 LCP、INP、CLS 分數</text>
+  <text x="56" y="212" class="font" fill="#52525B" font-size="12.8">直接告訴你哪張圖太大、哪段程式拖慢</text>
+  
+
+  <rect x="348" y="92" width="264" height="152" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2.2"/>
+  <text x="368" y="124" class="font" fill="#EA580C" font-size="12" font-weight="800">關鍵字實景</text>
+  <text x="368" y="156" class="font" fill="#18181B" font-size="16" font-weight="800">Google 無痕搜尋＋自動補全</text>
+  <text x="368" y="188" class="font" fill="#52525B" font-size="12.8">直接看搜尋框下拉建議與「相關搜尋」</text>
+  <text x="368" y="212" class="font" fill="#52525B" font-size="12.8">比付費工具更貼近台灣人真實口語問法</text>
+  
+
+  <rect x="660" y="92" width="264" height="152" rx="12" fill="#18181B" stroke="#18181B" stroke-width="2.2"/>
+  <text x="680" y="124" class="font" fill="#FBBF24" font-size="12" font-weight="800">站內爬蟲</text>
+  <text x="680" y="156" class="font" fill="#FFFFFF" font-size="16" font-weight="800">Screaming Frog（免費 500 頁）</text>
+  <text x="680" y="188" class="font" fill="#D4D4D8" font-size="12.8">中小型網站一次掃完死連結與缺標題頁</text>
+  <text x="680" y="212" class="font" fill="#D4D4D8" font-size="12.8">每季跑一次，守住網站基本技術健康</text>
+  
+</svg>

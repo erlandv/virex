@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-label="迷信 DA/DR 分數的三個錯誤動作">
+  <defs><style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/></marker></defs>
+  <rect width="960" height="280" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="28" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="48" class="font" fill="#18181B" font-size="18" font-weight="800">把 DA／DR 當成績單狂追？這 3 種常見動作不只沒幫助，還可能傷站</text>
+  
+  <rect x="36" y="92" width="264" height="152" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2.2"/>
+  <text x="56" y="124" class="font" fill="#EA580C" font-size="12" font-weight="800">誤動作 1｜買垃圾連結</text>
+  <text x="56" y="156" class="font" fill="#18181B" font-size="16" font-weight="800">花錢買低質外鏈只為衝高分數</text>
+  <text x="56" y="188" class="font" fill="#52525B" font-size="12.8">第三方分數漲了，Google 卻判你作弊</text>
+  <text x="56" y="212" class="font" fill="#52525B" font-size="12.8">輕則無效，重則整站自然排名下滑</text>
+  
+
+  <rect x="348" y="92" width="264" height="152" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2.2"/>
+  <text x="368" y="124" class="font" fill="#EA580C" font-size="12" font-weight="800">誤動作 2｜放棄好題目</text>
+  <text x="368" y="156" class="font" fill="#18181B" font-size="16" font-weight="800">看到前幾名 DA 很高就不敢寫</text>
+  <text x="368" y="188" class="font" fill="#52525B" font-size="12.8">大站常只有敷衍短文，沒真正解題</text>
+  <text x="368" y="212" class="font" fill="#52525B" font-size="12.8">小站寫出深度實測照樣能搶進首頁</text>
+  
+
+  <rect x="660" y="92" width="264" height="152" rx="12" fill="#18181B" stroke="#18181B" stroke-width="2.2"/>
+  <text x="680" y="124" class="font" fill="#FBBF24" font-size="12" font-weight="800">誤動作 3｜忽略本體</text>
+  <text x="680" y="156" class="font" fill="#FFFFFF" font-size="16" font-weight="800">花時間換連結，卻沒修站內內容</text>
+  <text x="680" y="188" class="font" fill="#D4D4D8" font-size="12.8">文章本身抓錯搜尋意圖、內鏈雜亂</text>
+  <text x="680" y="212" class="font" fill="#D4D4D8" font-size="12.8">再高權重也留不住真正會轉換的讀者</text>
+  
+</svg>

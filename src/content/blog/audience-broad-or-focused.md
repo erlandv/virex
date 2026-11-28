@@ -56,6 +56,8 @@ faq:
 
 ## 從廣泛描述收斂到具體情境
 
+![模糊大眾受眾描述與具體情境痛點受眾描述對照圖](/images/blog/audience-broad-vs-specific.svg)
+
 例如：
 
 - 廣泛：我談行銷。

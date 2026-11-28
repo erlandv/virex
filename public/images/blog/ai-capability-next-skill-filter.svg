@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-label="決定下一個學習項目的三個篩選條件">
+  <defs><style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/></marker></defs>
+  <rect width="960" height="280" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="28" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="48" class="font" fill="#18181B" font-size="18" font-weight="800">新工具每週都在出：用這 3 個條件篩出「真的值得你花時間學」的能力</text>
+  
+  <rect x="36" y="92" width="264" height="152" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2.2"/>
+  <text x="56" y="124" class="font" fill="#EA580C" font-size="12" font-weight="800">條件 1｜高頻剛需</text>
+  <text x="56" y="156" class="font" fill="#18181B" font-size="16" font-weight="800">每週至少用得到兩次</text>
+  <text x="56" y="188" class="font" fill="#52525B" font-size="12.8">先挑現在工作裡最耗時的環節</text>
+  <text x="56" y="212" class="font" fill="#52525B" font-size="12.8">別為了「以後可能用到」先囤課</text>
+  
+
+  <rect x="348" y="92" width="264" height="152" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2.2"/>
+  <text x="368" y="124" class="font" fill="#EA580C" font-size="12" font-weight="800">條件 2｜半衰期長</text>
+  <text x="368" y="156" class="font" fill="#18181B" font-size="16" font-weight="800">換了新模型依然有用</text>
+  <text x="368" y="188" class="font" fill="#52525B" font-size="12.8">例如拆解問題、資料結構化、審稿</text>
+  <text x="368" y="212" class="font" fill="#52525B" font-size="12.8">比背某個工具的按鈕位置更保值</text>
+  
+
+  <rect x="660" y="92" width="264" height="152" rx="12" fill="#18181B" stroke="#18181B" stroke-width="2.2"/>
+  <text x="680" y="124" class="font" fill="#FBBF24" font-size="12" font-weight="800">條件 3｜能出作品</text>
+  <text x="680" y="156" class="font" fill="#FFFFFF" font-size="16" font-weight="800">學完 2 週內有具體產出</text>
+  <text x="680" y="188" class="font" fill="#D4D4D8" font-size="12.8">能變成模板、流程或專案實績</text>
+  <text x="680" y="212" class="font" fill="#D4D4D8" font-size="12.8">沒產出的學習很快就會忘光</text>
+  
+</svg>

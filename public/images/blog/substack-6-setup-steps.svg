@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320" role="img" aria-label="Substack 開站必做六個設定步驟">
+  <defs><style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/></marker></defs>
+  <rect width="960" height="320" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="26" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="46" class="font" fill="#18181B" font-size="18" font-weight="800">Substack 開站 30 分鐘上線清單：這 6 個設定先做完再發文</text>
+  
+  <rect x="36" y="86" width="280" height="94" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2.2"/>
+  <text x="52" y="114" class="font" fill="#EA580C" font-size="12" font-weight="800">設定 1</text>
+  <text x="52" y="140" class="font" fill="#18181B" font-size="15" font-weight="800">切換繁體中文介面</text>
+  <text x="52" y="164" class="font" fill="#52525B" font-size="12.5">避免按鈕與退訂頁全英文嚇跑讀者</text>
+
+  <rect x="340" y="86" width="280" height="94" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="1.8"/>
+  <text x="356" y="114" class="font" fill="#EA580C" font-size="12" font-weight="800">設定 2</text>
+  <text x="356" y="140" class="font" fill="#18181B" font-size="15" font-weight="800">寫清楚一句話刊頭定位</text>
+  <text x="356" y="164" class="font" fill="#52525B" font-size="12.5">3 秒講明「你寫什麼、多久寄一次」</text>
+
+  <rect x="644" y="86" width="280" height="94" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="1.8"/>
+  <text x="660" y="114" class="font" fill="#EA580C" font-size="12" font-weight="800">設定 3</text>
+  <text x="660" y="140" class="font" fill="#18181B" font-size="15" font-weight="800">改寫自動歡迎信</text>
+  <text x="660" y="164" class="font" fill="#52525B" font-size="12.5">放上 3 篇代表作，讓新訂戶立刻有感</text>
+
+  <rect x="36" y="198" width="280" height="94" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="1.8"/>
+  <text x="52" y="226" class="font" fill="#EA580C" font-size="12" font-weight="800">設定 4</text>
+  <text x="52" y="252" class="font" fill="#18181B" font-size="15" font-weight="800">補齊「關於我」頁面</text>
+  <text x="52" y="276" class="font" fill="#52525B" font-size="12.5">交代你的背景與為什麼值得信任</text>
+
+  <rect x="340" y="198" width="280" height="94" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="1.8"/>
+  <text x="356" y="226" class="font" fill="#EA580C" font-size="12" font-weight="800">設定 5</text>
+  <text x="356" y="252" class="font" fill="#18181B" font-size="15" font-weight="800">設定分類與推薦清單</text>
+  <text x="356" y="276" class="font" fill="#52525B" font-size="12.5">串聯同領域創作者互相帶來自然流量</text>
+
+  <rect x="644" y="198" width="280" height="94" rx="12" fill="#18181B" stroke="#18181B" stroke-width="2.2"/>
+  <text x="660" y="226" class="font" fill="#FBBF24" font-size="12" font-weight="800">設定 6</text>
+  <text x="660" y="252" class="font" fill="#FFFFFF" font-size="15" font-weight="800">測試寄信與開信預覽</text>
+  <text x="660" y="276" class="font" fill="#D4D4D8" font-size="12.5">用手機實測主旨截斷長度再正式發出</text>
+</svg>

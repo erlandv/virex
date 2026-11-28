@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320" role="img" aria-label="生意賺不到錢四步排查順序">
+  <defs><style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/></marker></defs>
+  <rect width="960" height="320" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="26" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="46" class="font" fill="#18181B" font-size="18" font-weight="800">很忙卻留不住錢？別急著降價促銷，先照這 4 個順序查帳</text>
+  
+  <rect x="36" y="86" width="430" height="96" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2"/>
+  <text x="56" y="116" class="font" fill="#EA580C" font-size="12" font-weight="800">第 1 查｜單筆毛利</text>
+  <text x="56" y="142" class="font" fill="#18181B" font-size="15.5" font-weight="800">是不是賣越多、虧越多？</text>
+  <text x="56" y="166" class="font" fill="#52525B" font-size="12.5">扣掉進貨、包材、運費與平台抽成，先確認每筆訂單本身是正毛利</text>
+
+  <rect x="494" y="86" width="430" height="96" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2"/>
+  <text x="514" y="116" class="font" fill="#EA580C" font-size="12" font-weight="800">第 2 查｜獲客成本</text>
+  <text x="514" y="142" class="font" fill="#18181B" font-size="15.5" font-weight="800">廣告與通路費吃掉多少利潤？</text>
+  <text x="514" y="166" class="font" fill="#52525B" font-size="12.5">如果每單毛利 300 卻花 450 買單，該先修轉換率與客單價而非加預算</text>
+
+  <rect x="36" y="200" width="430" height="96" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2"/>
+  <text x="56" y="230" class="font" fill="#52525B" font-size="12" font-weight="800">第 3 查｜回購結構</text>
+  <text x="56" y="256" class="font" fill="#18181B" font-size="15.5" font-weight="800">是不是每個月都在從零重新買客？</text>
+  <text x="56" y="280" class="font" fill="#52525B" font-size="12.5">缺乏老客回購的生意最累，補上會員經營與延伸品項拉高 LTV</text>
+
+  <rect x="494" y="200" width="430" height="96" rx="12" fill="#18181B" stroke="#18181B" stroke-width="2"/>
+  <text x="514" y="230" class="font" fill="#FBBF24" font-size="12" font-weight="800">第 4 查｜固定開銷</text>
+  <text x="514" y="256" class="font" fill="#FFFFFF" font-size="15.5" font-weight="800">房租、囤貨與沉沒成本是否過重？</text>
+  <text x="514" y="280" class="font" fill="#D4D4D8" font-size="12.5">把不產出價值的固定支出瘦身，拉低損益平衡點，生意才有彈性</text>
+</svg>

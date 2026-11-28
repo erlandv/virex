@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-label="FB 廣告變貴三大原因">
+  <defs><style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/></marker></defs>
+  <rect width="960" height="280" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="28" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="48" class="font" fill="#18181B" font-size="18" font-weight="800">Meta 廣告費回不去了？背後其實是這 3 個結構因素疊加在一起</text>
+  
+  <rect x="36" y="92" width="264" height="152" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2.2"/>
+  <text x="56" y="124" class="font" fill="#EA580C" font-size="12" font-weight="800">原因 1｜競價變擠</text>
+  <text x="56" y="156" class="font" fill="#18181B" font-size="16" font-weight="800">版位有限，進場搶人的品牌更多</text>
+  <text x="56" y="188" class="font" fill="#52525B" font-size="12.8">同一批台灣高消費受眾每天被幾十家搶</text>
+  <text x="56" y="212" class="font" fill="#52525B" font-size="12.8">CPM 曝光成本長期只會緩步墊高</text>
+  
+
+  <rect x="348" y="92" width="264" height="152" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2.2"/>
+  <text x="368" y="124" class="font" fill="#EA580C" font-size="12" font-weight="800">原因 2｜訊號變弱</text>
+  <text x="368" y="156" class="font" fill="#18181B" font-size="16" font-weight="800">隱私政策讓跨站追蹤精準度下降</text>
+  <text x="368" y="188" class="font" fill="#52525B" font-size="12.8">系統需要花更多學習預算才能找對人</text>
+  <text x="368" y="212" class="font" fill="#52525B" font-size="12.8">沒接好 CAPI 的帳戶掉得特別有感</text>
+  
+
+  <rect x="660" y="92" width="264" height="152" rx="12" fill="#18181B" stroke="#18181B" stroke-width="2.2"/>
+  <text x="680" y="124" class="font" fill="#FBBF24" font-size="12" font-weight="800">原因 3｜素材疲勞</text>
+  <text x="680" y="156" class="font" fill="#FFFFFF" font-size="16" font-weight="800">大家都用同一套模板與 AI 話術</text>
+  <text x="680" y="188" class="font" fill="#D4D4D8" font-size="12.8">消費者對促銷廣告越來越免疫</text>
+  <text x="680" y="212" class="font" fill="#D4D4D8" font-size="12.8">點擊率一掉，換算下來單次獲客就變貴</text>
+  
+</svg>

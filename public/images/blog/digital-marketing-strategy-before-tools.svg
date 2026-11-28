@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 290" width="960" height="290" role="img" aria-label="先判斷再選工具 vs 先追工具再找題目對照">
+  <defs><style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/></marker></defs>
+  <rect width="960" height="290" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="28" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="48" class="font" fill="#18181B" font-size="18" font-weight="800">學數位行銷最容易走歪的路：先問「學哪個工具」，卻沒先想清楚生意</text>
+  <rect x="36" y="88" width="430" height="168" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2.2"/>
+  <text x="58" y="122" class="font" fill="#EA580C" font-size="15.5" font-weight="800">工具導向（越學越焦慮、越做越散）</text>
+  <text x="58" y="154" class="font" fill="#52525B" font-size="13">• 聽說 Threads 紅就開帳號、聽說短影音紅就去拍</text>
+  <text x="58" y="180" class="font" fill="#52525B" font-size="13">• GA4、Meta、SEO 按鈕背很熟，但不知道要優化什麼</text>
+  <text x="58" y="206" class="font" fill="#52525B" font-size="13">• 平台演算法一改，整套做法就得重頭焦慮一次</text>
+  <text x="58" y="236" class="font" fill="#EA580C" font-size="13" font-weight="800">盲點：把「放大器」當成了「引擎」</text>
+  <rect x="494" y="88" width="430" height="168" rx="12" fill="#18181B"/>
+  <text x="516" y="122" class="font" fill="#FBBF24" font-size="15.5" font-weight="800">判斷導向（工具只是換殼，底層一直有效）</text>
+  <text x="516" y="154" class="font" fill="#D4D4D8" font-size="13">• 先問清楚：誰有痛點？為什麼要選我們而不是競品？</text>
+  <text x="516" y="180" class="font" fill="#D4D4D8" font-size="13">• 再依受眾習慣挑 1–2 個主力通路深耕累積信任</text>
+  <text x="516" y="206" class="font" fill="#D4D4D8" font-size="13">• 工具只用來驗證假設、放大已經跑通的訊息</text>
+  <text x="516" y="236" class="font" fill="#FBBF24" font-size="13" font-weight="800">優勢：不管明年流行什麼平台，你都能快速接軌</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 290" width="960" height="290" role="img" aria-label="留在 NotebookLM 與切換工具界線對照">
+  <defs><style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/></marker></defs>
+  <rect width="960" height="290" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="28" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="48" class="font" fill="#18181B" font-size="18" font-weight="800">工具卡住別硬撐：分清楚哪些任務該留在 NotebookLM、哪些該立刻換手</text>
+  <rect x="36" y="88" width="430" height="168" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2.2"/>
+  <text x="58" y="122" class="font" fill="#EA580C" font-size="15.5" font-weight="800">留在 NotebookLM 效率最高</text>
+  <text x="58" y="154" class="font" fill="#52525B" font-size="13">• 同時交叉比對 10–50 份 PDF、逐字稿與法規文件</text>
+  <text x="58" y="180" class="font" fill="#52525B" font-size="13">• 每句結論都需要「可點回原文頁碼」的嚴格引用</text>
+  <text x="58" y="206" class="font" fill="#52525B" font-size="13">• 把冗長研究報告轉成雙人語音快速吸收主軸</text>
+  <text x="58" y="236" class="font" fill="#EA580C" font-size="13" font-weight="800">定位：封閉式、高可信度的「資料研究工作台」</text>
+  <rect x="494" y="88" width="430" height="168" rx="12" fill="#18181B"/>
+  <text x="516" y="122" class="font" fill="#FBBF24" font-size="15.5" font-weight="800">直接切換工具會快三倍</text>
+  <text x="516" y="154" class="font" fill="#D4D4D8" font-size="13">• 要查「今天剛發生的新聞」→ 換 Perplexity／ChatGPT</text>
+  <text x="516" y="180" class="font" fill="#D4D4D8" font-size="13">• 要寫有溫度、好讀的長文定稿 → 換 Claude</text>
+  <text x="516" y="206" class="font" fill="#D4D4D8" font-size="13">• 要做複雜數據圖表與試算表公式 → 換 Excel／Python</text>
+  <text x="516" y="236" class="font" fill="#FBBF24" font-size="13" font-weight="800">原則：研究完就把重點帶出來，別用一把錘子敲所有釘子</text>
+</svg>

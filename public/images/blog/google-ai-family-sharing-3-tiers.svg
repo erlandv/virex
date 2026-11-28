@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-label="Google AI Pro 家庭群組三種福利分級圖">
+  <defs><style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/></marker></defs>
+  <rect width="960" height="280" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="28" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="48" class="font" fill="#18181B" font-size="18" font-weight="800">加入 Google 家庭群組後：哪些東西共用？哪些完全分開？</text>
+  
+  <rect x="36" y="92" width="264" height="152" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2.2"/>
+  <text x="56" y="124" class="font" fill="#EA580C" font-size="12" font-weight="800">共同池</text>
+  <text x="56" y="156" class="font" fill="#18181B" font-size="16.5" font-weight="800">2TB 雲端空間大家共用</text>
+  <text x="56" y="188" class="font" fill="#52525B" font-size="13">相簿、雲端硬碟、Gmail 合算</text>
+  <text x="56" y="212" class="font" fill="#52525B" font-size="13">最多 5 位家庭成員一起分擔容量</text>
+  
+
+  <rect x="348" y="92" width="264" height="152" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2.2"/>
+  <text x="368" y="124" class="font" fill="#EA580C" font-size="12" font-weight="800">各自獨立</text>
+  <text x="368" y="156" class="font" fill="#18181B" font-size="16.5" font-weight="800">AI 對話紀錄完全隱私隔離</text>
+  <text x="368" y="188" class="font" fill="#52525B" font-size="13">家人看不到你的提問與上傳檔案</text>
+  <text x="368" y="212" class="font" fill="#52525B" font-size="13">NotebookLM 筆記本預設各自獨立</text>
+  
+
+  <rect x="660" y="92" width="264" height="152" rx="12" fill="#18181B" stroke="#18181B" stroke-width="2.2"/>
+  <text x="680" y="124" class="font" fill="#FBBF24" font-size="12" font-weight="800">先看規則</text>
+  <text x="680" y="156" class="font" fill="#FFFFFF" font-size="16.5" font-weight="800">AI 進階額度依官方分級配發</text>
+  <text x="680" y="188" class="font" fill="#D4D4D8" font-size="13">升級前確認主帳號與成員權限</text>
+  <text x="680" y="212" class="font" fill="#D4D4D8" font-size="13">避免以為全家人都能無上限跑模型</text>
+  
+</svg>

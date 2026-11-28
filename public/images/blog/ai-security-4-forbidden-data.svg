@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320" role="img" aria-label="未授權前禁止貼進 AI 的四類資料">
+  <defs><style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/></marker></defs>
+  <rect width="960" height="320" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="26" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="46" class="font" fill="#18181B" font-size="18" font-weight="800">還沒拿到公司資安核准前，這 4 類資料一律禁止直接貼進公開版 AI</text>
+  
+  <rect x="36" y="86" width="430" height="96" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2"/>
+  <text x="56" y="116" class="font" fill="#EA580C" font-size="12" font-weight="800">紅線 1｜個資</text>
+  <text x="56" y="142" class="font" fill="#18181B" font-size="15.5" font-weight="800">客戶與員工個人識別資料（PII）</text>
+  <text x="56" y="166" class="font" fill="#52525B" font-size="12.5">姓名、電話、Email、身分證字號、住址與薪資明細，務必先遮罩</text>
+
+  <rect x="494" y="86" width="430" height="96" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2"/>
+  <text x="514" y="116" class="font" fill="#EA580C" font-size="12" font-weight="800">紅線 2｜財報</text>
+  <text x="514" y="142" class="font" fill="#18181B" font-size="15.5" font-weight="800">未公開財報、毛利結構與底價表</text>
+  <text x="514" y="166" class="font" fill="#52525B" font-size="12.5">真實營收與供應商報價先做「等比例縮放」再丟進模型分析</text>
+
+  <rect x="36" y="200" width="430" height="96" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2"/>
+  <text x="56" y="230" class="font" fill="#52525B" font-size="12" font-weight="800">紅線 3｜合約</text>
+  <text x="56" y="256" class="font" fill="#18181B" font-size="15.5" font-weight="800">保密協議（NDA）與客戶原始合約</text>
+  <text x="56" y="280" class="font" fill="#52525B" font-size="12.5">合約條款可先替換公司代號（甲方／乙方），避免洩露交易對象</text>
+
+  <rect x="494" y="200" width="430" height="96" rx="12" fill="#18181B" stroke="#18181B" stroke-width="2"/>
+  <text x="514" y="230" class="font" fill="#FBBF24" font-size="12" font-weight="800">紅線 4｜憑證</text>
+  <text x="514" y="256" class="font" fill="#FFFFFF" font-size="15.5" font-weight="800">帳密、API Key 與內部系統連結</text>
+  <text x="514" y="280" class="font" fill="#D4D4D8" font-size="12.5">貼錯誤紀錄給 AI 除錯前，一定要先把金鑰與 Token 整段刪乾淨</text>
+</svg>

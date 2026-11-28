@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320" role="img" aria-label="AI 改變的成本結構與新稀缺資產">
+  <defs><style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/></marker></defs>
+  <rect width="960" height="320" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="26" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="46" class="font" fill="#18181B" font-size="18" font-weight="800">當「執行與產出」越來越便宜，企業真正值錢的護城河會移往哪裡？</text>
+  
+  <rect x="36" y="86" width="430" height="96" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2"/>
+  <text x="56" y="116" class="font" fill="#EA580C" font-size="12" font-weight="800">成本劇降 1</text>
+  <text x="56" y="142" class="font" fill="#18181B" font-size="15.5" font-weight="800">內容製作、翻譯與基礎客服成本</text>
+  <text x="56" y="166" class="font" fill="#52525B" font-size="12.5">初稿生成、多語系在地化與常見問答都能用極低邊際成本完成</text>
+
+  <rect x="494" y="86" width="430" height="96" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2"/>
+  <text x="514" y="116" class="font" fill="#EA580C" font-size="12" font-weight="800">成本劇降 2</text>
+  <text x="514" y="142" class="font" fill="#18181B" font-size="15.5" font-weight="800">資料整理、寫程式原型與設計打樣</text>
+  <text x="514" y="166" class="font" fill="#52525B" font-size="12.5">小團隊幾天就能做出過去要花數月才能開發的最小可行產品</text>
+
+  <rect x="36" y="200" width="430" height="96" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2"/>
+  <text x="56" y="230" class="font" fill="#52525B" font-size="12" font-weight="800">依然昂貴 1</text>
+  <text x="56" y="256" class="font" fill="#18181B" font-size="15.5" font-weight="800">真實信任、品牌指名度與專屬通路</text>
+  <text x="56" y="280" class="font" fill="#52525B" font-size="12.5">當人人都能一秒量產內容，讀者更只願相信有真實人臉與口碑的品牌</text>
+
+  <rect x="494" y="200" width="430" height="96" rx="12" fill="#18181B" stroke="#18181B" stroke-width="2"/>
+  <text x="514" y="230" class="font" fill="#FBBF24" font-size="12" font-weight="800">依然昂貴 2</text>
+  <text x="514" y="256" class="font" fill="#FFFFFF" font-size="15.5" font-weight="800">專有第一手資料與精準商業判斷</text>
+  <text x="514" y="280" class="font" fill="#D4D4D8" font-size="12.5">問對問題、扛下決策風險與深耕垂直場景資料，才是新護城河</text>
+</svg>

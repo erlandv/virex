@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320" role="img" aria-label="受眾拆解四個核心維度">
+  <defs><style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/></marker></defs>
+  <rect width="960" height="320" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="26" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="46" class="font" fill="#18181B" font-size="18" font-weight="800">別再只寫年齡性別：真正有用的受眾畫像，要填滿這 4 格</text>
+  
+  <rect x="36" y="86" width="430" height="96" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2"/>
+  <text x="56" y="116" class="font" fill="#EA580C" font-size="12" font-weight="800">維度 1｜觸發情境</text>
+  <text x="56" y="142" class="font" fill="#18181B" font-size="15.5" font-weight="800">他在哪個瞬間突然想找解法？</text>
+  <text x="56" y="166" class="font" fill="#52525B" font-size="12.5">例如「廣告 ROAS 連掉三週被老闆問」比「行銷人」精準十倍</text>
+
+  <rect x="494" y="86" width="430" height="96" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2"/>
+  <text x="514" y="116" class="font" fill="#EA580C" font-size="12" font-weight="800">維度 2｜核心任務</text>
+  <text x="514" y="142" class="font" fill="#18181B" font-size="15.5" font-weight="800">他買完後想搞定什麼具體進度？</text>
+  <text x="514" y="166" class="font" fill="#52525B" font-size="12.5">買電鑽的人不是要電鑽，而是要在牆上打出一個剛好的洞</text>
+
+  <rect x="36" y="200" width="430" height="96" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2"/>
+  <text x="56" y="230" class="font" fill="#52525B" font-size="12" font-weight="800">維度 3｜卡關障礙</text>
+  <text x="56" y="256" class="font" fill="#18181B" font-size="15.5" font-weight="800">是什麼讓他遲遲沒解決或不敢買？</text>
+  <text x="56" y="280" class="font" fill="#52525B" font-size="12.5">怕學不會、怕買錯浪費預算、怕導入後團隊不配合</text>
+
+  <rect x="494" y="200" width="430" height="96" rx="12" fill="#18181B" stroke="#18181B" stroke-width="2"/>
+  <text x="514" y="230" class="font" fill="#FBBF24" font-size="12" font-weight="800">維度 4｜替代方案</text>
+  <text x="514" y="256" class="font" fill="#FFFFFF" font-size="15.5" font-weight="800">沒有你之前，他原本都怎麼硬撐？</text>
+  <text x="514" y="280" class="font" fill="#D4D4D8" font-size="12.5">你真正的對手往往不是同業，而是「繼續用 Excel 手動硬做」</text>
+</svg>

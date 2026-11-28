@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 290" width="960" height="290" role="img" aria-label="受眾訪談壞問法與好問法對照">
+  <defs><style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/></marker></defs>
+  <rect width="960" height="290" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="28" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="48" class="font" fill="#18181B" font-size="18" font-weight="800">做客戶訪談最常踩的坑：問未來只會得到禮貌客套，問過去才有真相</text>
+  <rect x="36" y="88" width="430" height="168" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2.2"/>
+  <text x="58" y="122" class="font" fill="#EA580C" font-size="15.5" font-weight="800">別這樣問（只會收集到禮貌假話）</text>
+  <text x="58" y="154" class="font" fill="#52525B" font-size="13">• 「如果我們做這個功能，你會想買嗎？」</text>
+  <text x="58" y="180" class="font" fill="#52525B" font-size="13">• 「你覺得這個產品定價 1,990 合理嗎？」</text>
+  <text x="58" y="206" class="font" fill="#52525B" font-size="13">• 對方不想傷你心，90% 都會說「聽起來很不錯！」</text>
+  <text x="58" y="236" class="font" fill="#EA580C" font-size="13" font-weight="800">結果：訪談一片好評，產品上線卻沒人掏錢</text>
+  <rect x="494" y="88" width="430" height="168" rx="12" fill="#18181B"/>
+  <text x="516" y="122" class="font" fill="#FBBF24" font-size="15.5" font-weight="800">改問過去真實行為（驗證有沒有痛）</text>
+  <text x="516" y="154" class="font" fill="#D4D4D8" font-size="13">• 「你上次遇到這個問題是什麼時候？當下怎麼解？」</text>
+  <text x="516" y="180" class="font" fill="#D4D4D8" font-size="13">• 「為了處理這件事，你過去半年花過多少錢或時間？」</text>
+  <text x="516" y="206" class="font" fill="#D4D4D8" font-size="13">• 「現在那套做法，最讓你受不了的步驟是哪一段？」</text>
+  <text x="516" y="236" class="font" fill="#FBBF24" font-size="13" font-weight="800">原則：過去沒為此花過時間或錢，未來通常也不會</text>
+</svg>

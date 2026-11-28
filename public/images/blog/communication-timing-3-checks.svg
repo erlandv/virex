@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-label="溝通時機三個檢查點">
+  <defs><style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/></marker></defs>
+  <rect width="960" height="280" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="28" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="48" class="font" fill="#18181B" font-size="18" font-weight="800">真話挑錯時間講，效果跟說錯話一樣：開口前先掃這 3 個時機訊號</text>
+  
+  <rect x="36" y="92" width="264" height="152" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2.2"/>
+  <text x="56" y="124" class="font" fill="#EA580C" font-size="12" font-weight="800">訊號 1｜情緒水位</text>
+  <text x="56" y="156" class="font" fill="#18181B" font-size="16" font-weight="800">對方現在聽得進去嗎？</text>
+  <text x="56" y="188" class="font" fill="#52525B" font-size="12.8">剛挨罵或正趕著救火時別講大道理</text>
+  <text x="56" y="212" class="font" fill="#52525B" font-size="12.8">先接住情緒，等冷靜再討論解法</text>
+  
+
+  <rect x="348" y="92" width="264" height="152" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2.2"/>
+  <text x="368" y="124" class="font" fill="#EA580C" font-size="12" font-weight="800">訊號 2｜場合對錯</text>
+  <text x="368" y="156" class="font" fill="#18181B" font-size="16" font-weight="800">公開稱讚，私下給建議</text>
+  <text x="368" y="188" class="font" fill="#52525B" font-size="12.8">在會議上當眾糾正只會逼對方防衛</text>
+  <text x="368" y="212" class="font" fill="#52525B" font-size="12.8">一對一對齊，對方才願意承認盲點</text>
+  
+
+  <rect x="660" y="92" width="264" height="152" rx="12" fill="#18181B" stroke="#18181B" stroke-width="2.2"/>
+  <text x="680" y="124" class="font" fill="#FBBF24" font-size="12" font-weight="800">訊號 3｜信任餘額</text>
+  <text x="680" y="156" class="font" fill="#FFFFFF" font-size="16" font-weight="800">先給過價值，再提要求</text>
+  <text x="680" y="188" class="font" fill="#D4D4D8" font-size="12.8">平常零互動、有事才開口最難推動</text>
+  <text x="680" y="212" class="font" fill="#D4D4D8" font-size="12.8">長期累積的信用，決定你一句話的份量</text>
+  
+</svg>

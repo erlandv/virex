@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 290" width="960" height="290" role="img" aria-label="公司紅利與個人可攜帶資產對照">
+  <defs><style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/></marker></defs>
+  <rect width="960" height="290" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="28" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="48" class="font" fill="#18181B" font-size="18" font-weight="800">拿掉公司名片後還剩多少？定期幫自己做一次「依賴度體檢」</text>
+  <rect x="36" y="88" width="430" height="168" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2.2"/>
+  <text x="58" y="122" class="font" fill="#EA580C" font-size="15.5" font-weight="800">其實屬於「公司平台」的紅利</text>
+  <text x="58" y="154" class="font" fill="#52525B" font-size="13">• 廠商主動巴結，是因為背後那筆千萬年度預算</text>
+  <text x="58" y="180" class="font" fill="#52525B" font-size="13">• 提案好過關，是因為在大公司裡熟門熟路</text>
+  <text x="58" y="206" class="font" fill="#52525B" font-size="13">• 頭銜很響亮，但換個產業沒人知道你解決過什麼</text>
+  <text x="58" y="236" class="font" fill="#EA580C" font-size="13" font-weight="800">警訊：一旦組織重整，這些光環會在一夜之間歸零</text>
+  <rect x="494" y="88" width="430" height="168" rx="12" fill="#18181B"/>
+  <text x="516" y="122" class="font" fill="#FBBF24" font-size="15.5" font-weight="800">真正屬於「你個人」的可攜帶資產</text>
+  <text x="516" y="154" class="font" fill="#D4D4D8" font-size="13">• 可跨公司套用的問題診斷框架與交付方法論</text>
+  <text x="516" y="180" class="font" fill="#D4D4D8" font-size="13">• 離開原職位依然願意找你合作的跨界人脈信任</text>
+  <text x="516" y="206" class="font" fill="#D4D4D8" font-size="13">• 公開可查的作品集、文章與獨立專業口碑</text>
+  <text x="516" y="236" class="font" fill="#FBBF24" font-size="13" font-weight="800">目標：在職期間就把 30% 精力拿來累積這份資產</text>
+</svg>

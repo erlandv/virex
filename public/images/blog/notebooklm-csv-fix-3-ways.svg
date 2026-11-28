@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-label="NotebookLM 解決表格亂碼三種做法">
+  <defs><style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/></marker></defs>
+  <rect width="960" height="280" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="28" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="48" class="font" fill="#18181B" font-size="18" font-weight="800">Excel／CSV 丟進 NotebookLM 變亂碼或讀不準？這 3 種轉檔最穩</text>
+  
+  <rect x="36" y="92" width="264" height="152" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2.2"/>
+  <text x="56" y="124" class="font" fill="#EA580C" font-size="12" font-weight="800">做法 1｜最通用</text>
+  <text x="56" y="156" class="font" fill="#18181B" font-size="16" font-weight="800">存成 UTF-8 CSV 或純文字</text>
+  <text x="56" y="188" class="font" fill="#52525B" font-size="12.8">避開 Excel 預設 Big5 編碼造成的中文亂碼</text>
+  <text x="56" y="212" class="font" fill="#52525B" font-size="12.8">先刪掉合併儲存格與多餘空白列</text>
+  
+
+  <rect x="348" y="92" width="264" height="152" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2.2"/>
+  <text x="368" y="124" class="font" fill="#EA580C" font-size="12" font-weight="800">做法 2｜最推薦</text>
+  <text x="368" y="156" class="font" fill="#18181B" font-size="16" font-weight="800">轉成 Markdown 表格或 Google 文件</text>
+  <text x="368" y="188" class="font" fill="#52525B" font-size="12.8">用 Google Sheets 整理後直接匯入 Docs</text>
+  <text x="368" y="212" class="font" fill="#52525B" font-size="12.8">欄位標題清楚，AI 抓取數字準確率最高</text>
+  
+
+  <rect x="660" y="92" width="264" height="152" rx="12" fill="#18181B" stroke="#18181B" stroke-width="2.2"/>
+  <text x="680" y="124" class="font" fill="#FBBF24" font-size="12" font-weight="800">做法 3｜大量運算</text>
+  <text x="680" y="156" class="font" fill="#FFFFFF" font-size="16" font-weight="800">要精算公式請交給試算表或 Claude</text>
+  <text x="680" y="188" class="font" fill="#D4D4D8" font-size="12.8">NotebookLM 擅長「跨文件檢索與理解」</text>
+  <text x="680" y="212" class="font" fill="#D4D4D8" font-size="12.8">萬筆數字加總統計別硬逼它口算</text>
+  
+</svg>

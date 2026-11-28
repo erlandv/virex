@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-label="網紅合作前必對齊三件事">
+  <defs><style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/></marker></defs>
+  <rect width="960" height="280" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="28" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="48" class="font" fill="#18181B" font-size="18" font-weight="800">網紅業配常踩雷？發案前先把這 3 件事白紙黑字對齊就少踩八成坑</text>
+  
+  <rect x="36" y="92" width="264" height="152" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2.2"/>
+  <text x="56" y="124" class="font" fill="#EA580C" font-size="12" font-weight="800">對齊 1｜單一目標</text>
+  <text x="56" y="156" class="font" fill="#18181B" font-size="16" font-weight="800">這檔是要「曝光」還是「導購」？</text>
+  <text x="56" y="188" class="font" fill="#52525B" font-size="12.8">別用開團銷售標準去要求形象型 KOL</text>
+  <text x="56" y="212" class="font" fill="#52525B" font-size="12.8">目標清楚，報價跟衡量指標才不會吵架</text>
+  
+
+  <rect x="348" y="92" width="264" height="152" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2.2"/>
+  <text x="368" y="124" class="font" fill="#EA580C" font-size="12" font-weight="800">對齊 2｜腳本自由</text>
+  <text x="368" y="156" class="font" fill="#18181B" font-size="16" font-weight="800">給「必講賣點」，別給逐字稿</text>
+  <text x="368" y="188" class="font" fill="#52525B" font-size="12.8">把網紅變成讀稿機，粉絲一秒就滑走</text>
+  <text x="368" y="212" class="font" fill="#52525B" font-size="12.8">讓對方用平常的語氣講真實試用心得</text>
+  
+
+  <rect x="660" y="92" width="264" height="152" rx="12" fill="#18181B" stroke="#18181B" stroke-width="2.2"/>
+  <text x="680" y="124" class="font" fill="#FBBF24" font-size="12" font-weight="800">對齊 3｜二次授權</text>
+  <text x="680" y="156" class="font" fill="#FFFFFF" font-size="16" font-weight="800">談妥廣告主權限與素材使用期</text>
+  <text x="680" y="188" class="font" fill="#D4D4D8" font-size="12.8">跑得好的網紅貼文加碼投廣告常最划算</text>
+  <text x="680" y="212" class="font" fill="#D4D4D8" font-size="12.8">報價前就先談好白名單授權與期限</text>
+  
+</svg>

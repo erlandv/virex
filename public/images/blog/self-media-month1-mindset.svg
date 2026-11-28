@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 290" width="960" height="290" role="img" aria-label="自媒體第一個月兩種心態對照">
+  <defs><style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/></marker></defs>
+  <rect width="960" height="290" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="28" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="48" class="font" fill="#18181B" font-size="18" font-weight="800">90% 新手死在第一個月，不是沒才華，而是拿錯了評分標準</text>
+  <rect x="36" y="88" width="430" height="168" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2.2"/>
+  <text x="58" y="122" class="font" fill="#EA580C" font-size="15.5" font-weight="800">第一個月就想證明爆紅（極易斷更）</text>
+  <text x="58" y="154" class="font" fill="#52525B" font-size="13">• 還沒發 5 篇就盯著按讚數跟粉絲數焦慮</text>
+  <text x="58" y="180" class="font" fill="#52525B" font-size="13">• 花三週想完美定位跟設計 Logo，一篇都沒發</text>
+  <text x="58" y="206" class="font" fill="#52525B" font-size="13">• 一篇觸及低就懷疑自己不適合做內容</text>
+  <text x="58" y="236" class="font" fill="#EA580C" font-size="13" font-weight="800">結果：壓力爆棚，撐不到第 30 天就默默停更</text>
+  <rect x="494" y="88" width="430" height="168" rx="12" fill="#18181B"/>
+  <text x="516" y="122" class="font" fill="#FBBF24" font-size="15.5" font-weight="800">把第一個月當「低成本田野測試」</text>
+  <text x="516" y="154" class="font" fill="#D4D4D8" font-size="13">• 目標只設「完成 12 篇發布、測出 3 個好寫主題」</text>
+  <text x="516" y="180" class="font" fill="#D4D4D8" font-size="13">• 觀察哪一類題材自己寫最順、讀者最會留言追問</text>
+  <text x="516" y="206" class="font" fill="#D4D4D8" font-size="13">• 透過真實互動慢慢把模糊定位磨清楚</text>
+  <text x="516" y="236" class="font" fill="#FBBF24" font-size="13" font-weight="800">結果：穩定度過冷啟動期，第二個月開始越寫越順</text>
+</svg>

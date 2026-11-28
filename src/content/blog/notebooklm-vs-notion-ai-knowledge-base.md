@@ -69,6 +69,8 @@ Notion 在我的工作流裡，比較像是「選完之後的雲端空間資料�
 
 ## 為什麼混在一起用通常會變得很亂
 
+![把原始資料與整理結果混放的混亂狀態 vs NotebookLM 與 Notion 清楚分工對照圖](/images/blog/notebooklm-notion-mess-vs-clean.svg)
+
 這讓我想到很多人建知識庫最後都放棄的原因。
 
 有人把所有還沒看過的 PDF、網頁文章全部塞進 Notion，結果資料庫越長越大，裡面九成都是自己根本沒讀過的東西。

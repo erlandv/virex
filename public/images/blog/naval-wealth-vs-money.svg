@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 290" width="960" height="290" role="img" aria-label="納瓦爾寶典金錢與財富對照圖">
+  <defs><style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/></marker></defs>
+  <rect width="960" height="290" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="28" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="48" class="font" fill="#18181B" font-size="18" font-weight="800">納瓦爾的第一堂課：靠「出租時間」很難致富，要追求「財富」</text>
+
+  <rect x="36" y="88" width="430" height="168" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2.2"/>
+  <text x="58" y="122" class="font" fill="#EA580C" font-size="15.5" font-weight="800">金錢／地位遊戲（線性交換）</text>
+  <text x="58" y="154" class="font" fill="#52525B" font-size="13">• 靠賣出工時換薪水，一停工收入就立刻歸零</text>
+  <text x="58" y="180" class="font" fill="#52525B" font-size="13">• 職稱與地位多半是零和遊戲，有人升就有人掉</text>
+  <text x="58" y="206" class="font" fill="#52525B" font-size="13">• 即使時薪很高，天花板依然被一天 24 小時鎖死</text>
+  <text x="58" y="236" class="font" fill="#EA580C" font-size="13" font-weight="800">本質：你是系統裡的零件，沒擁有股權或資產</text>
+
+  <rect x="494" y="88" width="430" height="168" rx="12" fill="#18181B"/>
+  <text x="516" y="122" class="font" fill="#FBBF24" font-size="15.5" font-weight="800">財富（非線性複利資產）</text>
+  <text x="516" y="154" class="font" fill="#D4D4D8" font-size="13">• 擁有「你睡著時也在替你賺錢」的資產與股權</text>
+  <text x="516" y="180" class="font" fill="#D4D4D8" font-size="13">• 軟體、內容、品牌、產品可同時服務成千上萬人</text>
+  <text x="516" y="206" class="font" fill="#D4D4D8" font-size="13">• 創造正和價值：解決社會真問題，市場自然回饋你</text>
+  <text x="516" y="236" class="font" fill="#FBBF24" font-size="13" font-weight="800">本質：投入與產出脫鉤，讓資產替你放大時間</text>
+</svg>

@@ -54,6 +54,8 @@ sources:
 
 ## Substack 跟方格子、Medium、傳統電子報工具差在哪？（2027 比較）
 
+![Substack、方格子、Medium 與傳統電子報工具四大平台定位比較圖](/images/blog/substack-vs-platforms-matrix.svg)
+
 台灣創作者最常在這四類平台之間猶豫，我整理成一張比較表，先看清楚各自適合什麼階段：
 
 | 比較項目 | Substack | 方格子（vocus） | Medium | 傳統 EDM 工具（如 Mailchimp） |
@@ -80,6 +82,8 @@ sources:
    - 確實可以直接開通 Substack 付費訂閱，但要注意跨國稅務申報與匯回成本；如果你的核心讀者都在台灣，先走第一條路簡單非常多。
 
 ## 從零開始手把手：Substack 開站必做的 6 個設定（含繁體中文切換）
+
+![Substack 開站必做六步驟清單：繁中介面、刊頭定位、歡迎信、關於頁、推薦設定與匯入名單](/images/blog/substack-6-setup-steps.svg)
 
 以前很多人卻步是因為英文介面，但 Substack 已經正式推出繁體中文支援，現在從註冊到寄出第一封信大概 30 分鐘就能搞定：
 

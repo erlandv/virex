@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-label="35 歲後學 AI 的三個 ROI 檢驗指標">
+  <defs><style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/></marker></defs>
+  <rect width="960" height="280" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="28" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="48" class="font" fill="#18181B" font-size="18" font-weight="800">別用「上了幾堂課」算進度：用這 3 個回報指標看學 AI 值不值得</text>
+  
+  <rect x="36" y="92" width="264" height="152" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2.2"/>
+  <text x="56" y="124" class="font" fill="#EA580C" font-size="12" font-weight="800">指標 1｜省工時</text>
+  <text x="56" y="156" class="font" fill="#18181B" font-size="16" font-weight="800">每週穩定省下 2–3 小時</text>
+  <text x="56" y="188" class="font" fill="#52525B" font-size="12.8">會議紀錄、資料初整理、報表摘要</text>
+  <text x="56" y="212" class="font" fill="#52525B" font-size="12.8">省下來的時間才能拿去思考與決策</text>
+  
+
+  <rect x="348" y="92" width="264" height="152" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2.2"/>
+  <text x="368" y="124" class="font" fill="#EA580C" font-size="12" font-weight="800">指標 2｜提品質</text>
+  <text x="368" y="156" class="font" fill="#18181B" font-size="16" font-weight="800">提案盲點與錯漏明顯變少</text>
+  <text x="368" y="188" class="font" fill="#52525B" font-size="12.8">讓 AI 扮演反方審稿、模擬老闆提問</text>
+  <text x="368" y="212" class="font" fill="#52525B" font-size="12.8">把原本 70 分的初稿推上 85 分</text>
+  
+
+  <rect x="660" y="92" width="264" height="152" rx="12" fill="#18181B" stroke="#18181B" stroke-width="2.2"/>
+  <text x="680" y="124" class="font" fill="#FBBF24" font-size="12" font-weight="800">指標 3｜能複製</text>
+  <text x="680" y="156" class="font" fill="#FFFFFF" font-size="16" font-weight="800">整理成團隊也能用的工作流</text>
+  <text x="680" y="188" class="font" fill="#D4D4D8" font-size="12.8">把個人心得變成固定提示詞與步驟</text>
+  <text x="680" y="212" class="font" fill="#D4D4D8" font-size="12.8">35 歲最大的優勢是「經驗 × AI」</text>
+  
+</svg>
