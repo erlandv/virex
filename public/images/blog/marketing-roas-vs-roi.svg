@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 290" width="960" height="290" role="img" aria-label="ROAS 與 ROI 差異對照">
+  <defs><style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/></marker></defs>
+  <rect width="960" height="290" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="28" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="48" class="font" fill="#18181B" font-size="18" font-weight="800">只差一個字，算出來天差地遠：別把 ROAS 當成真實淨利 ROI</text>
+  <rect x="36" y="88" width="430" height="168" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2.2"/>
+  <text x="58" y="122" class="font" fill="#EA580C" font-size="15.5" font-weight="800">ROAS（廣告營收報酬率）</text>
+  <text x="58" y="154" class="font" fill="#52525B" font-size="13">• 公式：廣告帶來營收 ÷ 廣告花費</text>
+  <text x="58" y="180" class="font" fill="#52525B" font-size="13">• 只看「進帳多少營業額」，沒扣商品成本與運費</text>
+  <text x="58" y="206" class="font" fill="#52525B" font-size="13">• 適合：投手日常快速比對哪支素材／受眾跑得順</text>
+  <text x="58" y="236" class="font" fill="#EA580C" font-size="13" font-weight="800">盲點：ROAS 很漂亮，公司月底依然可能現金流吃緊</text>
+  <rect x="494" y="88" width="430" height="168" rx="12" fill="#18181B"/>
+  <text x="516" y="122" class="font" fill="#FBBF24" font-size="15.5" font-weight="800">ROI（整體投資報酬率）</text>
+  <text x="516" y="154" class="font" fill="#D4D4D8" font-size="13">• 公式：（淨利 − 總投入成本）÷ 總投入成本</text>
+  <text x="516" y="180" class="font" fill="#D4D4D8" font-size="13">• 納入貨品成本、包材運費、平台抽成與人力開銷</text>
+  <text x="516" y="206" class="font" fill="#D4D4D8" font-size="13">• 適合：老闆與主管決定這個渠道值不值得長期加碼</text>
+  <text x="516" y="236" class="font" fill="#FBBF24" font-size="13" font-weight="800">原則：看 ROAS 調廣告，看 ROI 決定生意怎麼做</text>
+</svg>

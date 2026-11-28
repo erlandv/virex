@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-label="用 NotebookLM 檢驗假設三句型">
+  <defs><style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/></marker></defs>
+  <rect width="960" height="280" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="28" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="48" class="font" fill="#18181B" font-size="18" font-weight="800">別只叫 NotebookLM「幫我寫結論」：這 3 種反詰問法更能幫你避開盲點</text>
+  
+  <rect x="36" y="92" width="264" height="152" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2.2"/>
+  <text x="56" y="124" class="font" fill="#EA580C" font-size="12" font-weight="800">問法 1｜找反證</text>
+  <text x="56" y="156" class="font" fill="#18181B" font-size="16" font-weight="800">「哪些段落打臉我的假設？」</text>
+  <text x="56" y="188" class="font" fill="#52525B" font-size="12.8">先把你目前的判斷丟給它當靶子</text>
+  <text x="56" y="212" class="font" fill="#52525B" font-size="12.8">逼它從原始資料裡列出最強反對證據</text>
+  
+
+  <rect x="348" y="92" width="264" height="152" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2.2"/>
+  <text x="368" y="124" class="font" fill="#EA580C" font-size="12" font-weight="800">問法 2｜查前提</text>
+  <text x="368" y="156" class="font" fill="#18181B" font-size="16" font-weight="800">「這個成功案例成立的條件是什麼？」</text>
+  <text x="368" y="188" class="font" fill="#52525B" font-size="12.8">拆出當時的市場規模、預算與時空背景</text>
+  <text x="368" y="212" class="font" fill="#52525B" font-size="12.8">避免把大公司的做法硬套在小團隊上</text>
+  
+
+  <rect x="660" y="92" width="264" height="152" rx="12" fill="#18181B" stroke="#18181B" stroke-width="2.2"/>
+  <text x="680" y="124" class="font" fill="#FBBF24" font-size="12" font-weight="800">問法 3｜找缺口</text>
+  <text x="680" y="156" class="font" fill="#FFFFFF" font-size="16" font-weight="800">「這些資料裡還缺哪塊關鍵資訊？」</text>
+  <text x="680" y="188" class="font" fill="#D4D4D8" font-size="12.8">讓它指出哪些問題現有文件根本沒回答</text>
+  <text x="680" y="212" class="font" fill="#D4D4D8" font-size="12.8">這就是你下一步真正該去補查的方向</text>
+  
+</svg>

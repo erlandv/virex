@@ -90,6 +90,8 @@ sources:
 
 ## 實際做一次搜尋意圖檢查
 
+![動筆前 3 分鐘看 Google 首頁驗證搜尋意圖的三步驟圖](/images/blog/search-intent-3-serp-checks.svg)
+
 挑一個準備寫的關鍵字，記錄：
 
 1. 搜尋者可能處於哪個決策階段？

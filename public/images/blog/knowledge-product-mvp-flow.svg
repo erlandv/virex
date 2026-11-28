@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-label="知識產品最小可行驗證三步驟">
+  <defs><style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/></marker></defs>
+  <rect width="960" height="280" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="28" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="48" class="font" fill="#18181B" font-size="18" font-weight="800">別閉關半年錄完 20 小時課才發現沒人買：照這 3 步先收錢再擴充</text>
+  
+  <rect x="36" y="92" width="264" height="152" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2.2"/>
+  <text x="56" y="124" class="font" fill="#EA580C" font-size="12" font-weight="800">第 1 步｜賣大綱</text>
+  <text x="56" y="156" class="font" fill="#18181B" font-size="16" font-weight="800">先做 90 分鐘直播或小工作坊</text>
+  <text x="56" y="188" class="font" fill="#52525B" font-size="12.8">用最低製作成本測試有沒有人願意刷卡</text>
+  <text x="56" y="212" class="font" fill="#52525B" font-size="12.8">有 10 個人付費，就證明需求是真的</text>
+  <line x1="300" y1="167" x2="338" y2="167" stroke="#18181B" stroke-width="2" marker-end="url(#a)"/>
+
+  <rect x="348" y="92" width="264" height="152" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2.2"/>
+  <text x="368" y="124" class="font" fill="#EA580C" font-size="12" font-weight="800">第 2 步｜收卡點</text>
+  <text x="368" y="156" class="font" fill="#18181B" font-size="16" font-weight="800">記錄學員現場問最多的問題</text>
+  <text x="368" y="188" class="font" fill="#52525B" font-size="12.8">你以為的重點常不是學員最卡的地方</text>
+  <text x="368" y="212" class="font" fill="#52525B" font-size="12.8">把這些真問題直接補進教材與模板</text>
+  <line x1="612" y1="167" x2="650" y2="167" stroke="#18181B" stroke-width="2" marker-end="url(#a)"/>
+
+  <rect x="660" y="92" width="264" height="152" rx="12" fill="#18181B" stroke="#18181B" stroke-width="2.2"/>
+  <text x="680" y="124" class="font" fill="#FBBF24" font-size="12" font-weight="800">第 3 步｜產品化</text>
+  <text x="680" y="156" class="font" fill="#FFFFFF" font-size="16" font-weight="800">整理成可重複銷售的系統產品</text>
+  <text x="680" y="188" class="font" fill="#D4D4D8" font-size="12.8">錄播課、工具包或付費電子報專欄</text>
+  <text x="680" y="212" class="font" fill="#D4D4D8" font-size="12.8">此時你已經有見證、有口碑、有確定銷量</text>
+  
+</svg>

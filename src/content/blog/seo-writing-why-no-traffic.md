@@ -60,6 +60,8 @@ sources:
 
 ## 三、內容是否提供了值得被選擇的資訊
 
+![沒人想點的平庸 SEO 文 vs 能讓 Google 和讀者都選擇的高價值內容對照圖](/images/blog/seo-content-generic-vs-chosen.svg)
+
 符合搜尋意圖，只代表方向大致正確，不代表內容自然就有競爭力。
 
 看看現有結果已經回答了什麼，再問自己：

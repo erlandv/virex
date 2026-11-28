@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-label="一人公司導入 AI 三大誤區">
+  <defs><style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/></marker></defs>
+  <rect width="960" height="280" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="28" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="48" class="font" fill="#18181B" font-size="18" font-weight="800">一人公司用 AI 最怕越用越忙：避開這 3 個最常踩的系統誤區</text>
+  
+  <rect x="36" y="92" width="264" height="152" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2.2"/>
+  <text x="56" y="124" class="font" fill="#EA580C" font-size="12" font-weight="800">誤區 1｜工具蒐集癖</text>
+  <text x="56" y="156" class="font" fill="#18181B" font-size="16" font-weight="800">同時訂 8 個 AI 卻沒串成流程</text>
+  <text x="56" y="188" class="font" fill="#52525B" font-size="12.8">花一堆時間測新功能，主業交付沒加速</text>
+  <text x="56" y="212" class="font" fill="#52525B" font-size="12.8">先用 2–3 個主力工具跑通一條交付鏈</text>
+  
+
+  <rect x="348" y="92" width="264" height="152" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2.2"/>
+  <text x="368" y="124" class="font" fill="#EA580C" font-size="12" font-weight="800">誤區 2｜全自動幻想</text>
+  <text x="368" y="156" class="font" fill="#18181B" font-size="16" font-weight="800">想把品管跟判斷也全丟給 AI</text>
+  <text x="368" y="188" class="font" fill="#52525B" font-size="12.8">客戶付錢買的是你的信用與把關</text>
+  <text x="368" y="212" class="font" fill="#52525B" font-size="12.8">AI 負責 70% 草稿，你守住最後 30%</text>
+  
+
+  <rect x="660" y="92" width="264" height="152" rx="12" fill="#18181B" stroke="#18181B" stroke-width="2.2"/>
+  <text x="680" y="124" class="font" fill="#FBBF24" font-size="12" font-weight="800">誤區 3｜每次重做</text>
+  <text x="680" y="156" class="font" fill="#FFFFFF" font-size="16" font-weight="800">做完專案沒把提示詞存成 SOP</text>
+  <text x="680" y="188" class="font" fill="#D4D4D8" font-size="12.8">下次接類似案子又從空白對話框重來</text>
+  <text x="680" y="212" class="font" fill="#D4D4D8" font-size="12.8">每次交付完花 5 分鐘存模板才是複利</text>
+  
+</svg>

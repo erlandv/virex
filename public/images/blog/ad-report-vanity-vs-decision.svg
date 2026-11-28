@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 290" width="960" height="290" role="img" aria-label="廣告報告虛榮數字與決策數字對照">
+  <defs><style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/></marker></defs>
+  <rect width="960" height="290" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="28" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="48" class="font" fill="#18181B" font-size="18" font-weight="800">老闆看廣告報告的真實心理：別報一堆曝光，先交代「賺不賺、下一步做什麼」</text>
+  <rect x="36" y="88" width="430" height="168" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2.2"/>
+  <text x="58" y="122" class="font" fill="#EA580C" font-size="15.5" font-weight="800">最該砍掉的「自我安慰式報告」</text>
+  <text x="58" y="154" class="font" fill="#52525B" font-size="13">• 曝光成長 40%、觸及破十萬（但訂單沒動）</text>
+  <text x="58" y="180" class="font" fill="#52525B" font-size="13">• 貼滿 15 張後台截圖卻沒有一句結論</text>
+  <text x="58" y="206" class="font" fill="#52525B" font-size="13">• 成效不好時只寫「演算法波動、持續觀察」</text>
+  <text x="58" y="236" class="font" fill="#EA580C" font-size="13" font-weight="800">結果：老闆越聽越焦慮，開始懷疑預算是不是白花</text>
+  <rect x="494" y="88" width="430" height="168" rx="12" fill="#18181B"/>
+  <text x="516" y="122" class="font" fill="#FBBF24" font-size="15.5" font-weight="800">會讓主管信任你的「決策型報告」</text>
+  <text x="516" y="154" class="font" fill="#D4D4D8" font-size="13">• 開場先報花費、成交額、CAC 與損益水位</text>
+  <text x="516" y="180" class="font" fill="#D4D4D8" font-size="13">• 誠實指出哪一段漏斗掉最多（素材／網頁／定價）</text>
+  <text x="516" y="206" class="font" fill="#D4D4D8" font-size="13">• 明確寫出下週只改哪兩件事，預期改善什麼</text>
+  <text x="516" y="236" class="font" fill="#FBBF24" font-size="13" font-weight="800">結果：報告變成討論資源怎麼配，而不是被審問</text>
+</svg>

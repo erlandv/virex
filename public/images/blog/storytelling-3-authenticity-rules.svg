@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-label="故事行銷真實感三條底線">
+  <defs><style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/></marker></defs>
+  <rect width="960" height="280" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="28" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="48" class="font" fill="#18181B" font-size="18" font-weight="800">讀者對假煽情越來越敏感：寫品牌故事守住這 3 條真實底線</text>
+  
+  <rect x="36" y="92" width="264" height="152" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2.2"/>
+  <text x="56" y="124" class="font" fill="#EA580C" font-size="12" font-weight="800">底線 1｜不硬催淚</text>
+  <text x="56" y="156" class="font" fill="#18181B" font-size="16" font-weight="800">別為了感動硬套悲情公式</text>
+  <text x="56" y="188" class="font" fill="#52525B" font-size="12.8">過度誇張的勵志劇本反而讓人起疑</text>
+  <text x="56" y="212" class="font" fill="#52525B" font-size="12.8">平實交代真實掙扎，說服力更強</text>
+  
+
+  <rect x="348" y="92" width="264" height="152" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2.2"/>
+  <text x="368" y="124" class="font" fill="#EA580C" font-size="12" font-weight="800">底線 2｜敢露缺點</text>
+  <text x="368" y="156" class="font" fill="#18181B" font-size="16" font-weight="800">保留過程中的猶豫與踩坑</text>
+  <text x="368" y="188" class="font" fill="#52525B" font-size="12.8">一路順風的完美故事不像真人寫的</text>
+  <text x="368" y="212" class="font" fill="#52525B" font-size="12.8">承認曾經做錯，讀者才會信你現在講真的</text>
+  
+
+  <rect x="660" y="92" width="264" height="152" rx="12" fill="#18181B" stroke="#18181B" stroke-width="2.2"/>
+  <text x="680" y="124" class="font" fill="#FBBF24" font-size="12" font-weight="800">底線 3｜寫細節</text>
+  <text x="680" y="156" class="font" fill="#FFFFFF" font-size="16" font-weight="800">用畫面與數字取代浮誇形容詞</text>
+  <text x="680" y="188" class="font" fill="#D4D4D8" font-size="12.8">少寫「非常震撼、極致工藝」</text>
+  <text x="680" y="212" class="font" fill="#D4D4D8" font-size="12.8">改寫「退掉第 4 批布料的那個晚上」</text>
+  
+</svg>

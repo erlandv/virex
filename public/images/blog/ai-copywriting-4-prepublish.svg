@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320" role="img" aria-label="AI 文案上架前四項檢查">
+  <defs><style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/></marker></defs>
+  <rect width="960" height="320" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="26" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="46" class="font" fill="#18181B" font-size="18" font-weight="800">廣告與文章按下發布前，花 2 分鐘過這 4 關就能救回一半質感</text>
+  
+  <rect x="36" y="86" width="430" height="96" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2"/>
+  <text x="56" y="116" class="font" fill="#EA580C" font-size="12" font-weight="800">檢查 1｜對象感</text>
+  <text x="56" y="142" class="font" fill="#18181B" font-size="15.5" font-weight="800">這篇是寫給「具體哪一種人」看的？</text>
+  <text x="56" y="166" class="font" fill="#52525B" font-size="12.5">把「大家、企業主」換成真實情境，讀者才會覺得你在對他說話</text>
+
+  <rect x="494" y="86" width="430" height="96" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2"/>
+  <text x="514" y="116" class="font" fill="#EA580C" font-size="12" font-weight="800">檢查 2｜真實度</text>
+  <text x="514" y="142" class="font" fill="#18181B" font-size="15.5" font-weight="800">所有數字、功能與條款都核對過嗎？</text>
+  <text x="514" y="166" class="font" fill="#52525B" font-size="12.5">絕不盲信 AI 編出來的統計數據、優惠期限或競品規格</text>
+
+  <rect x="36" y="200" width="430" height="96" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2"/>
+  <text x="56" y="230" class="font" fill="#52525B" font-size="12" font-weight="800">檢查 3｜口語感</text>
+  <text x="56" y="256" class="font" fill="#18181B" font-size="15.5" font-weight="800">自己唸一遍會不會覺得彆扭？</text>
+  <text x="56" y="280" class="font" fill="#52525B" font-size="12.5">唸起來卡頓或像簡報標題的句子，立刻改回平常跟朋友講話的語氣</text>
+
+  <rect x="494" y="200" width="430" height="96" rx="12" fill="#18181B" stroke="#18181B" stroke-width="2"/>
+  <text x="514" y="230" class="font" fill="#FBBF24" font-size="12" font-weight="800">檢查 4｜下一步</text>
+  <text x="514" y="256" class="font" fill="#FFFFFF" font-size="15.5" font-weight="800">讀完之後，你要對方做哪一個動作？</text>
+  <text x="514" y="280" class="font" fill="#D4D4D8" font-size="12.5">整篇只留一個清楚的 CTA，不要同時丟五個按鈕分散注意力</text>
+</svg>

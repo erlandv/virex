@@ -110,6 +110,8 @@ sources:
 
 ## Excel 與 CSV 亂碼怎麼辦？3 種轉檔與整理實測
 
+![解決 NotebookLM 匯入 Excel 與 CSV 亂碼的三種實測轉檔做法圖](/images/blog/notebooklm-csv-fix-3-ways.svg)
+
 很多人把公司報表或客戶問卷直接用 Excel（`.xlsx`）或 CSV 丟進 NotebookLM，結果不是格式不支援，就是中文全變亂碼、欄位全部錯位。原因有兩個：**台灣 Windows Excel 預設匯出的 CSV 是 Big5 編碼**，而且 NotebookLM 天生擅長讀語意段落，不適合算千筆試算表明細。
 
 | 你的試算表類型 | 推薦轉檔解法 | 注意事項 |
@@ -154,6 +156,8 @@ sources:
 把「初版」「修改版」「最終定案版」全留在同一個筆記本，系統不會自動幫你判別哪一份才算數，常會把去年的舊數字跟今年的新方案混在同一段裡。養成習慣：舊版直接移出筆記本，檔名一律標註日期與來源。
 
 ## 什麼時候乾脆換工具，不要硬留在 NotebookLM？
+
+![留在 NotebookLM 與直接切換其他 AI 工具的任務界線對照圖](/images/blog/notebooklm-when-to-switch.svg)
 
 沒有任何一個 AI 工具適合包辦所有工作，遇到不適合的場景硬撐只會浪費時間。把 NotebookLM 留在「消化大量原始資料、查原文出處」這個位置上，看到以下三種需求就直接果斷切換：
 

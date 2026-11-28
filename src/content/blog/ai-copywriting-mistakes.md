@@ -73,6 +73,8 @@ sources:
 
 ## AI 長文案最常踩的三種毛病與解法
 
+![AI 寫長文案最常踩的三種毛病與快速修正解法圖](/images/blog/ai-copywriting-3-pitfalls.svg)
+
 短文案只有三五句，AI 還守得住重點；但只要篇幅拉長到一千五百字以上的銷售頁或深度置入文，下面三個毛病幾乎一定會出現。與其等寫完改到崩潰，不如在生成階段就先把結構卡死。
 
 | AI 文案常見毛病 | 實際表現 | 最有效的實戰解法 |
@@ -84,6 +86,8 @@ sources:
 想比較不同模型在長文與提案結構上的穩定度，可以對照 [Claude vs ChatGPT：行銷人寫提案差別](/blog/claude-vs-chatgpt-proposal/)；想進一步把賣點織進故事架構裡，推薦搭配 [內容行銷怎麼寫出故事](/blog/story-marketing-emotional-connection/)。
 
 ## 上架前花兩分鐘檢查這四件事
+
+![AI 文案上架前兩分鐘必查四件事：對象清楚、數字核實、唸得順口與明確行動呼籲](/images/blog/ai-copywriting-4-prepublish.svg)
 
 AI 生出草稿後，無論多趕時間，按上架或排程之前固定掃過這四關，就能避開多數法規與轉換踩雷：
 

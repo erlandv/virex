@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 290" width="960" height="290" role="img" aria-label="資深員工被 AI 稀釋與借力放大對照">
+  <defs><style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/></marker></defs>
+  <rect width="960" height="290" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="28" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="48" class="font" fill="#18181B" font-size="18" font-weight="800">AI 不會一夕開除資深員工，它先做的是「把單純熟練的價值壓平」</text>
+  <rect x="36" y="88" width="430" height="168" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2.2"/>
+  <text x="58" y="122" class="font" fill="#EA580C" font-size="15.5" font-weight="800">容易被稀釋的資深型態</text>
+  <text x="58" y="154" class="font" fill="#52525B" font-size="13">• 價值主要來自「熟悉流程、寫報告快、會整理資料」</text>
+  <text x="58" y="180" class="font" fill="#52525B" font-size="13">• 排斥新工具，依然全部手動硬幹耗時間</text>
+  <text x="58" y="206" class="font" fill="#52525B" font-size="13">• 讓會用 AI 的新人用一半薪水交出 80 分產出</text>
+  <text x="58" y="236" class="font" fill="#EA580C" font-size="13" font-weight="800">結果：不是立刻被裁，而是升遷與談薪空間慢慢縮小</text>
+  <rect x="494" y="88" width="430" height="168" rx="12" fill="#18181B"/>
+  <text x="516" y="122" class="font" fill="#FBBF24" font-size="15.5" font-weight="800">越用 AI 越值錢的資深型態</text>
+  <text x="516" y="154" class="font" fill="#D4D4D8" font-size="13">• 把重複執行交給 AI，專心處理跨部門協調與風險判斷</text>
+  <text x="516" y="180" class="font" fill="#D4D4D8" font-size="13">• 一眼看得出 AI 產出哪裡不合現場邏輯、直接抓錯</text>
+  <text x="516" y="206" class="font" fill="#D4D4D8" font-size="13">• 帶隊建立 AI 工作流，一個人扛出整個小團隊的產能</text>
+  <text x="516" y="236" class="font" fill="#FBBF24" font-size="13" font-weight="800">結果：從執行老手升級成不可替代的決策與品管樞紐</text>
+</svg>

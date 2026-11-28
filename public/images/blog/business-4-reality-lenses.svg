@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320" role="img" aria-label="商業模式四個現實生死透鏡">
+  <defs><style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/></marker></defs>
+  <rect width="960" height="320" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="26" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="46" class="font" fill="#18181B" font-size="18" font-weight="800">畫布填得很滿卻賺不到錢？補上這 4 個現實透鏡再檢查一遍</text>
+  
+  <rect x="36" y="86" width="430" height="96" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2"/>
+  <text x="56" y="116" class="font" fill="#EA580C" font-size="12" font-weight="800">透鏡 1｜現金流</text>
+  <text x="56" y="142" class="font" fill="#18181B" font-size="15.5" font-weight="800">錢什麼時候真的進口袋？</text>
+  <text x="56" y="166" class="font" fill="#52525B" font-size="12.5">帳面有賺但貨款押 90 天、廣告費今天就要刷，很多公司是死在周轉</text>
+
+  <rect x="494" y="86" width="430" height="96" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2"/>
+  <text x="514" y="116" class="font" fill="#EA580C" font-size="12" font-weight="800">透鏡 2｜獲客回本</text>
+  <text x="514" y="142" class="font" fill="#18181B" font-size="15.5" font-weight="800">抓一個新客要多久才能賺回成本？</text>
+  <text x="514" y="166" class="font" fill="#52525B" font-size="12.5">如果 CAC 大於首單毛利，你得確認客人真的會回來買第二次</text>
+
+  <rect x="36" y="200" width="430" height="96" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2"/>
+  <text x="56" y="230" class="font" fill="#52525B" font-size="12" font-weight="800">透鏡 3｜替代威脅</text>
+  <text x="56" y="256" class="font" fill="#18181B" font-size="15.5" font-weight="800">如果今天沒你，客人會怎麼解決？</text>
+  <text x="56" y="280" class="font" fill="#52525B" font-size="12.5">你的價格天花板，永遠被「客戶最順手的現有替代方案」框住</text>
+
+  <rect x="494" y="200" width="430" height="96" rx="12" fill="#18181B" stroke="#18181B" stroke-width="2"/>
+  <text x="514" y="230" class="font" fill="#FBBF24" font-size="12" font-weight="800">透鏡 4｜交付負荷</text>
+  <text x="514" y="256" class="font" fill="#FFFFFF" font-size="15.5" font-weight="800">訂單翻倍時，品質會不會直接崩潰？</text>
+  <text x="514" y="280" class="font" fill="#D4D4D8" font-size="12.5">檢視哪些環節過度依賴老闆個人時間，提早設計可擴張的交付方式</text>
+</svg>

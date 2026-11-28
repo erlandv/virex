@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-label="發布前說服力三個快速自檢">
+  <defs><style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/></marker></defs>
+  <rect width="960" height="280" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="28" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="48" class="font" fill="#18181B" font-size="18" font-weight="800">按下發布或寄出提案前，花 2 分鐘過這 3 關，說服力立刻升一階</text>
+  
+  <rect x="36" y="92" width="264" height="152" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2.2"/>
+  <text x="56" y="124" class="font" fill="#EA580C" font-size="12" font-weight="800">自檢 1｜一句結論</text>
+  <text x="56" y="156" class="font" fill="#18181B" font-size="16" font-weight="800">能用一句話講完這篇在主張什麼嗎？</text>
+  <text x="56" y="188" class="font" fill="#52525B" font-size="12.8">如果自己都濃縮不出來，讀者只會更霧煞煞</text>
+  <text x="56" y="212" class="font" fill="#52525B" font-size="12.8">把核心結論拉到第一屏直接講明</text>
+  <line x1="300" y1="167" x2="338" y2="167" stroke="#18181B" stroke-width="2" marker-end="url(#a)"/>
+
+  <rect x="348" y="92" width="264" height="152" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2.2"/>
+  <text x="368" y="124" class="font" fill="#EA580C" font-size="12" font-weight="800">自檢 2｜反方考驗</text>
+  <text x="368" y="156" class="font" fill="#18181B" font-size="16" font-weight="800">挑出最可能被反駁的那一段先補防</text>
+  <text x="368" y="188" class="font" fill="#52525B" font-size="12.8">想一下懷疑派讀者會怎麼吐槽你</text>
+  <text x="368" y="212" class="font" fill="#52525B" font-size="12.8">主動承認前提與限制，反而更讓人信服</text>
+  <line x1="612" y1="167" x2="650" y2="167" stroke="#18181B" stroke-width="2" marker-end="url(#a)"/>
+
+  <rect x="660" y="92" width="264" height="152" rx="12" fill="#18181B" stroke="#18181B" stroke-width="2.2"/>
+  <text x="680" y="124" class="font" fill="#FBBF24" font-size="12" font-weight="800">自檢 3｜刪贅字</text>
+  <text x="680" y="156" class="font" fill="#FFFFFF" font-size="16" font-weight="800">把不影響意思的鋪陳砍掉 15%</text>
+  <text x="680" y="188" class="font" fill="#D4D4D8" font-size="12.8">好文章不是寫得長，而是每段都在推進</text>
+  <text x="680" y="212" class="font" fill="#D4D4D8" font-size="12.8">節奏一緊湊，讀者的完讀率就上來了</text>
+  
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-label="內容成長三大卡點診斷">
+  <defs><style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/></marker></defs>
+  <rect width="960" height="280" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="28" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="48" class="font" fill="#18181B" font-size="18" font-weight="800">一直寫卻沒變現？先對照看你現在卡在「曝光、信任、出口」哪一關</text>
+  
+  <rect x="36" y="92" width="264" height="152" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2.2"/>
+  <text x="56" y="124" class="font" fill="#EA580C" font-size="12" font-weight="800">卡點 1｜沒曝光</text>
+  <text x="56" y="156" class="font" fill="#18181B" font-size="16" font-weight="800">寫得很好但沒人看到</text>
+  <text x="56" y="188" class="font" fill="#52525B" font-size="12.8">檢查標題切角、搜尋意圖與分發節奏</text>
+  <text x="56" y="212" class="font" fill="#52525B" font-size="12.8">好長文要拆成短文去社群把人帶進來</text>
+  <line x1="300" y1="167" x2="338" y2="167" stroke="#18181B" stroke-width="2" marker-end="url(#a)"/>
+
+  <rect x="348" y="92" width="264" height="152" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2.2"/>
+  <text x="368" y="124" class="font" fill="#EA580C" font-size="12" font-weight="800">卡點 2｜沒信任</text>
+  <text x="368" y="156" class="font" fill="#18181B" font-size="16" font-weight="800">有流量但沒人訂閱或留言</text>
+  <text x="368" y="188" class="font" fill="#52525B" font-size="12.8">內容太像教科書整理，少了你的實戰判斷</text>
+  <text x="368" y="212" class="font" fill="#52525B" font-size="12.8">多放具體案例、踩坑紀錄與明確立場</text>
+  <line x1="612" y1="167" x2="650" y2="167" stroke="#18181B" stroke-width="2" marker-end="url(#a)"/>
+
+  <rect x="660" y="92" width="264" height="152" rx="12" fill="#18181B" stroke="#18181B" stroke-width="2.2"/>
+  <text x="680" y="124" class="font" fill="#FBBF24" font-size="12" font-weight="800">卡點 3｜沒出口</text>
+  <text x="680" y="156" class="font" fill="#FFFFFF" font-size="16" font-weight="800">讀者很喜歡但不知道怎麼買</text>
+  <text x="680" y="188" class="font" fill="#D4D4D8" font-size="12.8">文章結尾沒留電子報或產品承接路徑</text>
+  <text x="680" y="212" class="font" fill="#D4D4D8" font-size="12.8">設計清楚的下一步，讓信任自然轉成行動</text>
+  
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 290" width="960" height="290" role="img" aria-label="年資思維與能力翻譯思維對照">
+  <defs><style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/></marker></defs>
+  <rect width="960" height="290" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="28" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="48" class="font" fill="#18181B" font-size="18" font-weight="800">同一個工作做十年，為什麼有人越老越值錢、有人卻越來越焦慮？</text>
+  <rect x="36" y="88" width="430" height="168" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2.2"/>
+  <text x="58" y="122" class="font" fill="#EA580C" font-size="15.5" font-weight="800">只累積「公司綁定年資」</text>
+  <text x="58" y="154" class="font" fill="#52525B" font-size="13">• 熟悉這家公司的內部系統、簽核眉角與人情規則</text>
+  <text x="58" y="180" class="font" fill="#52525B" font-size="13">• 履歷寫滿「負責執行某某活動、配合主管交辦」</text>
+  <text x="58" y="206" class="font" fill="#52525B" font-size="13">• 一旦離開這張名片，外面市場很難看懂你的價值</text>
+  <text x="58" y="236" class="font" fill="#EA580C" font-size="13" font-weight="800">風險：把十年活成「同一年經驗重複用十次」</text>
+  <rect x="494" y="88" width="430" height="168" rx="12" fill="#18181B"/>
+  <text x="516" y="122" class="font" fill="#FBBF24" font-size="15.5" font-weight="800">翻譯成「可遷移問題解法」</text>
+  <text x="516" y="154" class="font" fill="#D4D4D8" font-size="13">• 提煉出可跨產業套用的方法論（診斷、拆解、交付）</text>
+  <text x="516" y="180" class="font" fill="#D4D4D8" font-size="13">• 用「解決過哪種規模的難題」來介紹自己的實績</text>
+  <text x="516" y="206" class="font" fill="#D4D4D8" font-size="13">• 在公司外持續累積作品、人脈與獨立被找到的管道</text>
+  <text x="516" y="236" class="font" fill="#FBBF24" font-size="13" font-weight="800">優勢：無論留任、升遷或轉戰新領域，都握有選擇權</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 290" width="960" height="290" role="img" aria-label="廣泛受眾描述與具體情境描述對照">
+  <defs><style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/></marker></defs>
+  <rect width="960" height="290" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="28" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="48" class="font" fill="#18181B" font-size="18" font-weight="800">受眾寫得越像「大家都能買」，廣告跟文案就越像「沒人覺得跟我有關」</text>
+  <rect x="36" y="88" width="430" height="168" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2.2"/>
+  <text x="58" y="122" class="font" fill="#EA580C" font-size="15.5" font-weight="800">太模糊的廣泛描述（打不到痛點）</text>
+  <text x="58" y="154" class="font" fill="#52525B" font-size="13">• 「25–45 歲注重生活品質的上班族女性」</text>
+  <text x="58" y="180" class="font" fill="#52525B" font-size="13">• 「所有想提升效率的企業主與行銷人」</text>
+  <text x="58" y="206" class="font" fill="#52525B" font-size="13">• 結果：文案只能寫安全牌，點擊率跟記憶點都低</text>
+  <text x="58" y="236" class="font" fill="#EA580C" font-size="13" font-weight="800">問題：聽起來市場很大，實際上沒人會主動對號入座</text>
+  <rect x="494" y="88" width="430" height="168" rx="12" fill="#18181B"/>
+  <text x="516" y="122" class="font" fill="#FBBF24" font-size="15.5" font-weight="800">收斂到具體情境（一眼就有共鳴）</text>
+  <text x="516" y="154" class="font" fill="#D4D4D8" font-size="13">• 「剛升上小主管、每天開會寫週報寫到半夜的行銷 PM」</text>
+  <text x="516" y="180" class="font" fill="#D4D4D8" font-size="13">• 「月廣告預算 3 萬內、自己兼著投 Meta 的電商老闆」</text>
+  <text x="516" y="206" class="font" fill="#D4D4D8" font-size="13">• 結果：對方滑過去 1 秒就會停下來看你怎麼解</text>
+  <text x="516" y="236" class="font" fill="#FBBF24" font-size="13" font-weight="800">關鍵：先打穿一個具體族群，站穩了再往外擴張</text>
+</svg>

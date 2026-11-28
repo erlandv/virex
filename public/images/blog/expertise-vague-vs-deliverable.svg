@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 290" width="960" height="290" role="img" aria-label="模糊專業介紹與清楚交付包裝對照">
+  <defs><style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/></marker></defs>
+  <rect width="960" height="290" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="28" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="48" class="font" fill="#18181B" font-size="18" font-weight="800">為什麼你很專業，客戶卻不知道怎麼找你付費？差在有沒有「包裝成交付物」</text>
+  <rect x="36" y="88" width="430" height="168" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2.2"/>
+  <text x="58" y="122" class="font" fill="#EA580C" font-size="15.5" font-weight="800">太抽象的專業自介（客戶不知道怎麼買）</text>
+  <text x="58" y="154" class="font" fill="#52525B" font-size="13">• 「我有十年行銷經驗，歡迎找我聊品牌與數位轉型」</text>
+  <text x="58" y="180" class="font" fill="#52525B" font-size="13">• 沒講清楚做完會拿到什麼、要花多久、多少預算</text>
+  <text x="58" y="206" class="font" fill="#52525B" font-size="13">• 客戶怕開口問很貴，最後禮貌說「有需要再聯絡」</text>
+  <text x="58" y="236" class="font" fill="#EA580C" font-size="13" font-weight="800">卡點：把「定義合作範圍」的腦力成本丟給了客戶</text>
+  <rect x="494" y="88" width="430" height="168" rx="12" fill="#18181B"/>
+  <text x="516" y="122" class="font" fill="#FBBF24" font-size="15.5" font-weight="800">具體可買的「標準化交付」</text>
+  <text x="516" y="154" class="font" fill="#D4D4D8" font-size="13">• 「2 週官網 SEO＋GA4 健檢：交付 1 份優先修補清單」</text>
+  <text x="516" y="180" class="font" fill="#D4D4D8" font-size="13">• 清楚列出適用對象、交付項目、時程與明確報價區間</text>
+  <text x="516" y="206" class="font" fill="#D4D4D8" font-size="13">• 客戶一眼就知道值不值，決策阻力瞬間少一半</text>
+  <text x="516" y="236" class="font" fill="#FBBF24" font-size="13" font-weight="800">轉變：從「賣模糊的時間」升級成「賣明確的結果」</text>
+</svg>

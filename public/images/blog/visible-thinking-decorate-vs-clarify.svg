@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 290" width="960" height="290" role="img" aria-label="美工裝飾與思考視覺化對照">
+  <defs><style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/></marker></defs>
+  <rect width="960" height="290" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="28" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="48" class="font" fill="#18181B" font-size="18" font-weight="800">畫圖不是為了讓簡報變漂亮：好圖解的任務是「暴露邏輯漏洞、一秒對齊共識」</text>
+  <rect x="36" y="88" width="430" height="168" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2.2"/>
+  <text x="58" y="122" class="font" fill="#EA580C" font-size="15.5" font-weight="800">把視覺化當「事後美化」</text>
+  <text x="58" y="154" class="font" fill="#52525B" font-size="13">• 寫完兩千字滿滿文字，最後套個花俏範本加小圖示</text>
+  <text x="58" y="180" class="font" fill="#52525B" font-size="13">• 畫面很熱鬧，但箭頭跟層級沒有因果關係</text>
+  <text x="58" y="206" class="font" fill="#52525B" font-size="13">• 聽眾看 10 秒還是抓不到這頁到底想講什麼</text>
+  <text x="58" y="236" class="font" fill="#EA580C" font-size="13" font-weight="800">問題：只是在混亂的思考外面包一層糖衣</text>
+  <rect x="494" y="88" width="430" height="168" rx="12" fill="#18181B"/>
+  <text x="516" y="122" class="font" fill="#FBBF24" font-size="15.5" font-weight="800">把視覺化當「思考與對齊工具」</text>
+  <text x="516" y="154" class="font" fill="#D4D4D8" font-size="13">• 在紙上畫方框跟箭頭時，立刻發現哪段邏輯接不上</text>
+  <text x="516" y="180" class="font" fill="#D4D4D8" font-size="13">• 用對照、漏斗、四象限把複雜關係壓縮進一張圖</text>
+  <text x="516" y="206" class="font" fill="#D4D4D8" font-size="13">• 團隊指著同一張圖討論，減少 80% 雞同鴨講</text>
+  <text x="516" y="236" class="font" fill="#FBBF24" font-size="13" font-weight="800">價值：就算只是黑白方塊與線條，一樣極具說服力</text>
+</svg>
