@@ -1,6 +1,7 @@
 ---
 import { Icon } from 'astro-icon/components';
 import { authorBio, name, social } from '@/config/site';
+import { entityConfig } from '@/config/entity';
 import { topics } from '@/lib/topic-curation';
 
 interface Props {
@@ -9,11 +10,43 @@ interface Props {
 
 const { postCount } = Astro.props;
 const topicCount = topics.length;
+const bookCount = entityConfig.books.length;
+
+const publicFootprint = [
+  {
+    count: postCount,
+    unit: '篇',
+    label: '實測與長文筆記',
+    detail: '搭配 170 張原創圖解',
+    href: '/blog/',
+  },
+  {
+    count: 4,
+    unit: '套',
+    label: '免費系統專題',
+    detail: 'AI、行銷、SEO、Threads',
+    href: '/series/',
+  },
+  {
+    count: bookCount,
+    unit: '本',
+    label: '獨立出版電子書',
+    detail: '實戰方法與案例彙整',
+    href: '/about/#books',
+  },
+  {
+    count: topicCount,
+    unit: '大',
+    label: '主題知識地圖',
+    detail: '依工作問題分類收錄',
+    href: '/topics/',
+  },
+];
 
 ---
 
 <section id="about" class="bg-background py-16 md:py-24">
-  <div class="mx-auto max-w-3xl px-4 text-center sm:px-6 lg:px-8" data-reveal>
+  <div class="mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8" data-reveal>
     <img
       src="/avatar.webp"
       alt={name}
@@ -24,7 +57,7 @@ const topicCount = topics.length;
       關於比利陳
     </h2>
 
-    <div class="mt-8 space-y-5 text-left text-base leading-relaxed text-text-muted">
+    <div class="mx-auto mt-8 max-w-3xl space-y-5 text-left text-base leading-relaxed text-text-muted">
       <p class="text-text">
         {authorBio}
       </p>
@@ -39,11 +72,43 @@ const topicCount = topics.length;
       </p>
     </div>
 
-    <p class="mt-8 text-center text-sm leading-relaxed text-text-muted">
-      目前累積 <strong class="tabular-nums text-text" data-count-up={topicCount}>{topicCount}</strong> 個主題、
-      <strong class="tabular-nums text-text" data-count-up="2">2</strong> 套教學、
-      <strong class="tabular-nums text-text" data-count-up={postCount}>{postCount}</strong> 篇文章。
-    </p>
+    <!-- 公開實戰紀錄（可點擊驗證的信任鏈） -->
+    <div class="mt-10" data-reveal style="--reveal-delay: 80ms;">
+      <div class="flex flex-wrap items-center justify-between gap-2 text-left">
+        <p class="text-xs font-bold uppercase tracking-[0.16em] text-primary">
+          公開交付紀錄
+        </p>
+        <a
+          href="/disclaimer/#editorial-policy"
+          class="inline-flex items-center gap-1 text-xs font-medium text-text-muted transition-colors hover:text-primary"
+        >
+          內容製作與 AI 協作原則
+          <span aria-hidden="true">→</span>
+        </a>
+      </div>
+      <div class="mt-3 grid grid-cols-2 gap-3 text-left sm:grid-cols-4">
+        {
+          publicFootprint.map((item) => (
+            <a
+              href={item.href}
+              class="editorial-card group flex flex-col rounded-2xl border border-border bg-surface p-4"
+            >
+              <div class="flex items-baseline gap-1">
+                <span
+                  class="text-2xl font-extrabold tracking-tight tabular-nums text-text transition-colors group-hover:text-primary"
+                  data-count-up={item.count}
+                >
+                  {item.count}
+                </span>
+                <span class="text-xs font-semibold text-primary">{item.unit}</span>
+              </div>
+              <div class="mt-1.5 text-sm font-bold text-text">{item.label}</div>
+              <div class="mt-1 text-xs leading-snug text-text-muted">{item.detail}</div>
+            </a>
+          ))
+        }
+      </div>
+    </div>
 
     <div class="mt-5 flex flex-wrap items-center justify-center gap-4 text-xs text-text-muted">
       <a
