@@ -74,12 +74,12 @@ export const homeSeries: HomeSeries[] = [
     name: '行銷從診斷開始',
     theme: '行銷策略與診斷',
     description:
-      '從需求、通路、訊息三個角開始，學會用四段診斷找問題，再看廣告數字與 90 天計畫。',
+      '不只是賣東西才需要行銷。從需求、通路與訊息三個角切入，看懂為什麼好內容沒人買單、問題卡在哪一段。',
     href: '/marketing/',
     chapters: [
       { label: '先搞懂需求、通路、訊息', href: '/marketing/three-corners/' },
-      { label: '業績掉了先查哪一段', href: '/marketing/diagnosis/' },
-      { label: '廣告數字怎麼看', href: '/marketing/ad-numbers/' },
+      { label: '沒人看、沒轉換先查哪一段', href: '/marketing/diagnosis/' },
+      { label: '學會看懂關鍵數據指標', href: '/marketing/ad-numbers/' },
     ],
   },
   {
@@ -108,31 +108,35 @@ export const homeSeries: HomeSeries[] = [
   },
 ];
 
-/** 首頁「從你感興趣的事情開始」 */
+/** 首頁「在工作之餘開始輸出，你現在卡在哪一關？」四個切入點 */
 export const homeExploreEntries: HomeExploreEntry[] = [
   {
-    label: '工具',
-    question: '有沒有值得使用的工具？',
-    description: 'AI 工具、工作軟體、網站服務與數位資源。',
-    articleId: 'notebooklm-complete-guide-2026',
+    label: '心態與輸出',
+    question: '寫了卻沒人看，不知道怎麼建立信任',
+    description:
+      '問題多半不在文筆，而是少了受眾視角與表達結構。先搞懂怎麼讓對的人理解並記住你。',
+    articleId: 'personal-brand-trust-not-reach',
   },
   {
-    label: '方法',
-    question: '有沒有更好的方法？',
-    description: '工作效率、學習策略、知識管理與實際應用。',
+    label: '閱讀與整理',
+    question: '看了很多書，卻不知道怎麼變成自己的資產',
+    description:
+      '讀完就忘是常態。用最小可行的知識管理系統，把零散閱讀轉化為離開公司也帶得走的底氣。',
     articleId: 'personal-knowledge-system-minimal',
   },
   {
-    label: '閱讀',
-    question: '有什麼值得閱讀？',
-    description: '書籍推薦、閱讀心得與值得認識的知識。',
-    articleId: 'free-zero-price-business-models',
+    label: '槓桿與視野',
+    question: '不想只靠工時換錢，想替人生打開新視野',
+    description:
+      '透過閱讀與輸出累積專屬知識，讓工作之外多出新的探索方向、樂趣與長期選擇權。',
+    articleId: 'almanack-of-naval-ravikant-book-notes',
   },
   {
-    label: '思考',
-    question: '有什麼值得重新思考？',
-    description: '行銷、商業、AI、工作與個人成長的觀察。',
-    articleId: 'ai-era-capability-map',
+    label: 'AI 協作',
+    question: '下班時間有限，光整理資料就耗盡力氣',
+    description:
+      '兼顧正職與個人輸出不能靠硬撐。把資料消化與重複整理交給 AI，把時間留給思考。',
+    articleId: 'notebooklm-complete-guide-2026',
   },
 ];
 
@@ -166,13 +170,29 @@ export const homeFeaturedExplore = [
   'mid-career-portable-assets',
 ];
 
-/** 首頁「一些值得思考的事」觀點文章 ID */
+/** 首頁「一些值得思考的事」觀點文章 ID（避免與上方 01 入口卡片重複） */
 export const homeThinkingPosts = [
   'judgment-in-ai-era',
   'ai-era-capability-map',
   'mid-career-portable-assets',
-  'personal-brand-trust-not-reach',
+  'career-strategy-after-35',
 ];
+
+/**
+ * 首頁「最新文章」過濾規則：
+ * 排除純廣告投放操作與網站技術除錯文章（這類文章仍保留在 /blog/ 與站內搜尋），
+ * 讓首頁維持聚焦在個人成長、書籍導讀、自媒體心態與 AI 工作法。
+ */
+export const homeLatestExcludedCategories = new Set<string>(['廣告與投放']);
+
+export const homeLatestExcludedSlugs = new Set<string>([
+  'ga4-bounce-rate-key-events-guide',
+  'gsc-crawled-not-indexed-fix',
+  'website-speed-seo-checks',
+  'domain-authority-guide',
+  'free-seo-tools',
+  'marketing-calculator',
+]);
 
 export const homepageConfig = {
   latestCount: 4,

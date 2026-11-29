@@ -214,14 +214,35 @@ const buttonAlignClass = align === 'left' ? 'justify-start' : 'justify-center';
     ]}
   >
     <div class:list={[contentWidthClass, alignClass]}>
-      <h1
-        class:list={[
-          'hero-stagger-1 text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight tracking-tight whitespace-pre-line',
-          textClasses.heading,
-        ]}
-      >
-        {title}
-      </h1>
+      {
+        title.includes('\n') ? (
+          <h1
+            class:list={[
+              'hero-stagger-1 font-bold leading-tight tracking-tight',
+              minHeight === 'large' || minHeight === 'screen'
+                ? 'text-[clamp(1.6rem,6.6vw,3.25rem)]'
+                : 'text-4xl sm:text-5xl lg:text-6xl',
+              textClasses.heading,
+            ]}
+          >
+            {title.split('\n').map((line, i, arr) => (
+              <>
+                <span class="inline-block">{line}</span>
+                {i < arr.length - 1 && <br class="hidden sm:inline" />}
+              </>
+            ))}
+          </h1>
+        ) : (
+          <h1
+            class:list={[
+              'hero-stagger-1 text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight tracking-tight whitespace-pre-line',
+              textClasses.heading,
+            ]}
+          >
+            {title}
+          </h1>
+        )
+      }
       <p class:list={['hero-stagger-2 mt-6 text-lg sm:text-xl leading-relaxed', textClasses.body]}>
         {subtitle}
       </p>
