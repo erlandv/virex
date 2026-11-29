@@ -150,12 +150,12 @@ function renderMatrixSection(config, posts) {
   return `<!--MX:MATRIX START-->
 <section class="mx-sec" id="pillar-matrix" aria-labelledby="mx-title">
   <div class="mx-wrap">
-    <p class="mx-kicker">5×4 內容矩陣收錄 · 共 ${posts.length} 篇深度文章</p>
+    <p class="mx-kicker">深度延伸閱讀 · 共 ${posts.length} 篇</p>
     <h2 class="mx-h2" id="mx-title">${esc(config.matrixHeading)}</h2>
     <p class="mx-intro">${esc(config.matrixIntro)}</p>
     ${groupsHtml}
     <div class="mx-cross">
-      <p class="mx-kicker">跨支柱場景連動</p>
+      <p class="mx-kicker">下一步可以接著看</p>
       <div class="mx-cross-grid">${crossHtml}</div>
     </div>
   </div>
@@ -201,21 +201,21 @@ syncStaticPillar(
   {
     file: 'public/ai-work-team/index.html',
     pillar: 'ai-workflow',
-    geoKicker: '支柱 02 · 一句話定義 · AI 工作流與產能',
+    geoKicker: '先說結論：這套指南在解決什麼',
     geoDefinition:
       '打造 AI 工作團隊，不是多買幾個 AI 帳號，而是把重複性的研究、整理與初稿工作拆解成標準流程，分配給不同專長的 AI 角色協作，由人類負責定義問題與最終判斷。透過建立個人工作說明書、多工具交接規則與交付前檢查關卡，上班族即使下班後只有零碎時間，也能穩定產出高品質成果。',
     geoInsertBefore: '<section class="section" id="needs">',
-    matrixHeading: 'AI 工作流與產能文章矩陣',
+    matrixHeading: 'AI 工作流與產能精選文章總整理',
     matrixIntro: '除了上方 6 套系統教學與任務卡，這裡依「痛點診斷 / 實戰操作 / 工具模板」收錄所有 AI 與 NotebookLM 深度文章：',
     crossLinks: [
       {
-        name: '支柱 01：定位與職涯破局',
+        name: '定位與職涯破局',
         summary: '先把能力與可攜帶資產盤點清楚，AI 才不會只幫你加速做錯的事。',
         href: '/positioning-guide/',
         label: '進入定位與職涯破局指南',
       },
       {
-        name: '支柱 04：SEO 與長青資產',
+        name: 'SEO 與長青流量',
         summary: '用 AI 輔助整理長文架構與事實查核，把成果沉澱成 24 小時自然流量。',
         href: '/seo/',
         label: '進入 SEO 從零開始指南',
@@ -229,21 +229,21 @@ syncStaticPillar(
   {
     file: 'public/threads/index.html',
     pillar: 'threads',
-    geoKicker: '支柱 03 · 一句話定義 · Threads 與社群驗證',
+    geoKicker: '先說結論：這套指南在解決什麼',
     geoDefinition:
       'Threads 是一個以「即時對話感」與「興趣演算法分發」為核心的文字社群平台。不同於 IG 講究精緻排版，上班族在 Threads 經營個人品牌不需要露臉或包裝完美人設，只要掌握「黃金前三行勾子、短句輕語氣、留下互動缺口」的節奏，就能低成本驗證觀點、累積信任並自然導流至電子報。',
     geoInsertBefore: '<!-- 會理順的三件事 -->',
-    matrixHeading: 'Threads 與社群驗證深度文章矩陣',
+    matrixHeading: 'Threads 與社群經營精選文章總整理',
     matrixIntro: '配合上方完整心態與寫作章節，這裡收錄站上關於個人品牌、Substack 導流與溝通信任的長文拆解：',
     crossLinks: [
       {
-        name: '支柱 02：AI 工作流與產能',
+        name: '打造 AI 工作團隊',
         summary: '用碎片化語音與 AI 工作流協助整理草稿，降低下班後穩定輸出的阻力。',
         href: '/ai-work-team/',
         label: '進入打造 AI 工作團隊指南',
       },
       {
-        name: '支柱 04：SEO 與長青資產',
+        name: 'SEO 與長青流量',
         summary: '把在 Threads 測試出高互動的觀點，週末擴寫成能長期被搜尋到的深度文章。',
         href: '/seo/',
         label: '進入 SEO 從零開始指南',
