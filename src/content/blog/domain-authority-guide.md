@@ -31,6 +31,11 @@ sources:
     url: https://moz.com/learn/seo/domain-authority
   - label: Ahrefs 官方說明：Domain Rating (DR)
     url: https://ahrefs.com/website-authority-checker
+pillar: seo
+matrixRole: diagnosis
+crossPillars:
+  - threads
+  - monetization
 ---
 
 剛開始經營網站的人，常會被一個名詞嚇到：「你的網站權重（DA 或 DR）只有 10，根本不可能排到 Google 首頁！」

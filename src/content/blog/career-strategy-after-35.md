@@ -21,6 +21,11 @@ faq:
   - q: 35 歲後的下一步一定要透過轉職來驗證嗎？
     a: >-
       不一定。在還沒確認市場需求與轉換成本前，可以先用小型專案、跨部門合作、公開輸出作品或訪談從業者來低成本測試。
+pillar: positioning
+matrixRole: diagnosis
+crossPillars:
+  - threads
+  - monetization
 ---
 
 35 歲不是一條明確的職涯分界線，但工作一段時間後，確實會遇到不同於剛入行時的問題。

@@ -29,6 +29,11 @@ sources:
     url: https://www.facebook.com/business/help/2222300377957363
   - label: Google Ads 說明：自動出價策略總覽
     url: https://support.google.com/google-ads/answer/2979071?hl=zh-Hant
+pillar: monetization
+matrixRole: howto
+crossPillars:
+  - positioning
+  - seo
 ---
 
 過去學廣告投放，教科書幾乎都會教你一條標準公式：預算 70% 拿去拉新客、30% 拿去做再行銷跟老客回購。

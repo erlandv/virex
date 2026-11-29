@@ -27,6 +27,11 @@ sources:
     url: https://support.google.com/notebooklm/?hl=zh-Hant
   - label: NotebookLM 官方網站
     url: https://notebooklm.google.com/
+pillar: ai-workflow
+matrixRole: howto
+crossPillars:
+  - threads
+  - seo
 ---
 
 職場上做研究，最累的狀況常常是資料太多、知識太硬，打開十份 PDF 看了兩小時，還是不知道明天開會要講什麼。

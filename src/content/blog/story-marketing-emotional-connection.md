@@ -29,6 +29,11 @@ sources:
     url: https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=zh-tw
   - label: Google Search Central：SEO 入門指南
     url: https://developers.google.com/search/docs/fundamentals/seo-starter-guide?hl=zh-tw
+pillar: seo
+matrixRole: howto
+crossPillars:
+  - threads
+  - monetization
 ---
 
 提到「故事行銷」，很多行銷人馬上會覺得壓力很大，以為一定要寫出像微電影一樣曲折感人的創業故事。

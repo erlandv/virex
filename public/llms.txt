@@ -1,0 +1,24 @@
+# 比利陳｜行銷裡的路人甲 (www.billy4select.com)
+
+> 在上班與辭職創業之間，你還有第三選擇。陪你在工作之餘透過閱讀與輸出，用行銷視角與 AI 協作，為生活多長出選擇權。
+
+## 關於作者
+比利陳｜行銷裡的路人甲（Billy Chen），十多年 PM、品牌、整合行銷與廣告投放實戰經驗，獨立出版五本電子書：《AI時代職場生存法則》、《從零開始自媒體》、《寫給大家的行銷書》、《流量騙局》、《人人都做得到的知識變現》。所有文章與 Substack 電子報皆由本人思考、實測與撰寫，協助上班族透過「定位與職涯破局、AI 工作流與產能、Threads 與社群驗證、SEO 與長青資產、變現與行銷診斷」五大核心支柱累積可攜帶能力。
+
+- [關於比利陳](https://www.billy4select.com/about/): 完整實戰背景、五本獨立出版電子書、內容查核原則與公開聯絡方式。
+- [Substack 電子報](https://billy4select.substack.com/): 每週一封由比利陳本人撰寫的實戰思考、閱讀拆解與 AI 協作筆記。
+
+## 五大核心支柱（5×4 內容矩陣入口）
+- [支柱 1：定位與職涯破局](https://www.billy4select.com/topics/career/): 協助上班族盤點 T 型可遷移能力與可攜帶資產、建立個人知識管理（PKM），並透過 [書籍導讀](https://www.billy4select.com/topics/book-guides/) 與 [學習與能力](https://www.billy4select.com/topics/learning/) 強化底層判斷力。
+- [支柱 2：AI 工作流與產能](https://www.billy4select.com/ai-work-team/): 打造一人 AI 工作團隊的完整系統教學，搭配 [AI 工作流程與工具](https://www.billy4select.com/topics/ai-workflow/) 與 [NotebookLM 實戰](https://www.billy4select.com/topics/notebooklm/)，用去 AI 味審核與多模型分工建立低耗能產出系統。
+- [支柱 3：Threads 與社群驗證](https://www.billy4select.com/threads/): 從 0 到 1 萬追蹤的 Threads 實測指南，搭配 [自媒體與個人事業](https://www.billy4select.com/topics/personal-business/)，透過對話感寫作低成本驗證市場反應並累積電子報名單。
+- [支柱 4：SEO 與長青資產](https://www.billy4select.com/seo/): 從搜尋原理、搜尋意圖、關鍵字研究、內容架構到技術檢查的 7 章零基礎教學，將驗證過的內容轉化為長期自然搜尋資產。
+- [支柱 5：變現與行銷診斷](https://www.billy4select.com/marketing/): 8 章行銷診斷系統指南，結合 [商業模式與獲利](https://www.billy4select.com/topics/business-model/) 與 [行銷策略與診斷](https://www.billy4select.com/topics/marketing/)，從需求驗證、最小產品到流量／轉換／客單價／回購與損益兩平 ROAS 的完整商業框架。
+
+## 導覽、免費資源與付費工具
+- [從這裡開始](https://www.billy4select.com/start-here/): 依 4 種當下狀態整理的 12 篇精選單篇起步長文。
+- [知識地圖](https://www.billy4select.com/topics/): 整合 4 套系統教學與 8 大主題書櫃的全站學習地圖。
+- [所有文章](https://www.billy4select.com/blog/): 依知識地圖 8 大主題篩選與全文檢索站上所有深度長文。
+- [免費資源](https://www.billy4select.com/resources/): 免費任務卡、AI 協作指令範本、工作流模板與名詞字典（免留 email 直接使用）。
+- [讀者回饋](https://www.billy4select.com/testimonials/): 電子書讀者與社群夥伴的真實實作回饋。
+- [NARRATIVE ENGINE（付費工具）](https://www.billy4select.com/narrative-engine/): 付費社群視覺與敘事腳本工具。

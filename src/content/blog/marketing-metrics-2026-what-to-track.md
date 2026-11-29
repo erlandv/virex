@@ -23,6 +23,11 @@ faq:
   - q: 小品牌也需要做三層指標嗎？
     a: >-
       需要，但可以簡化。生意層看每月貢獻毛利與現金流，通路層只留一個主要通路的 CAC，素材層每週看一次 CTR 與頻次。三層各一個數字，比十個數字更適合小團隊。
+pillar: monetization
+matrixRole: diagnosis
+crossPillars:
+  - positioning
+  - seo
 ---
 
 行銷數據的問題從來不是太少，而是太多。

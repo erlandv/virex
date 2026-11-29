@@ -20,6 +20,11 @@ faq:
   - q: 第一次把專業做成知識產品，應該怎麼降低失敗風險？
     a: >-
       先不要直接做完整課程或大系統，先找少數有真實痛點的受眾，用小規模工作坊、一對一陪跑或最小可用版本測試付費意願。
+pillar: monetization
+matrixRole: howto
+crossPillars:
+  - positioning
+  - seo
 ---
 
 很多人經營一段時間內容後，會開始思考：有沒有可能把這些知識變成收入？

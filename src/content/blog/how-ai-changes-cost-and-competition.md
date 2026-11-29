@@ -19,6 +19,11 @@ faq:
   - q: 當競爭對手都能用同樣的 AI 工具時，該往哪裡建立優勢？
     a: >-
       不要只比誰生成得快，而要決定把省下來的成本投入「更深的客戶理解」、「更可靠的交付品質」或「專屬的資料與流程整合」。
+pillar: monetization
+matrixRole: howto
+crossPillars:
+  - positioning
+  - seo
 ---
 
 多數企業談 AI，談的是「可以用來做什麼」：寫文案、做客服、整理會議、生成圖片。

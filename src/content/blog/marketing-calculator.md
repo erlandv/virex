@@ -36,6 +36,11 @@ sources:
     url: https://support.google.com/google-ads/answer/2454065?hl=zh-Hant
   - label: Google Ads 說明：目標廣告投資報酬率出價
     url: https://support.google.com/google-ads/answer/6268637?hl=zh-Hant
+pillar: monetization
+matrixRole: tool
+crossPillars:
+  - positioning
+  - seo
 ---
 
 開行銷週會最常出現一種尷尬畫面：投手打開後台報表說這個月 CPC 很便宜、ROAS 做到 4.5，老闆月底對完銀行帳戶卻皺著眉頭問：「那為什麼公司這個月沒賺錢？」

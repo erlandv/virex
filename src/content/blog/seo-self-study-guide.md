@@ -31,6 +31,11 @@ sources:
     url: https://developers.google.com/search/docs/fundamentals/seo-starter-guide?hl=zh-tw
   - label: Google Search Console 官方說明中心
     url: https://support.google.com/webmasters/?hl=zh-Hant
+pillar: seo
+matrixRole: howto
+crossPillars:
+  - threads
+  - monetization
 ---
 
 SEO 的資訊很多，教學文章、工具介紹、演算法消息每天都在增加。初學者很容易先學一堆操作，卻不知道這些操作究竟在解決什麼問題。

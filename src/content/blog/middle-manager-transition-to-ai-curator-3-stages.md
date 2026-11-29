@@ -19,6 +19,11 @@ faq:
   - q: 帶團隊導入 AI 時，怎麼避免變成上面喊口號、下面不敢用？
     a: >-
       先從小規模、低風險的真實流程開始實驗，明確訂出哪些資料能進 AI、產出要由誰覆核，累積成功案例後再擴大。
+pillar: positioning
+matrixRole: diagnosis
+crossPillars:
+  - threads
+  - monetization
 ---
 
 當團隊開始使用 AI，主管可能同時遇到幾種狀況：有人用工具加快工作，有人不知道從哪裡開始，也有人交出看起來完整、卻無法確認內容是否正確的報告。

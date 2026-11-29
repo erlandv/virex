@@ -29,6 +29,11 @@ sources:
     url: https://docs.anthropic.com/
   - label: OpenAI 官方說明中心（ChatGPT 功能與使用指南）
     url: https://help.openai.com/
+pillar: ai-workflow
+matrixRole: howto
+crossPillars:
+  - threads
+  - seo
 ---
 
 用 AI 寫提案，最煩的其實不是它寫不出來，而是它寫出一份「看起來很完整、但你根本交不出去」的東西。

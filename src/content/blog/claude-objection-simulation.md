@@ -26,6 +26,11 @@ sources:
     url: https://docs.anthropic.com/
   - label: Claude 官方網站
     url: https://claude.ai/
+pillar: ai-workflow
+matrixRole: howto
+crossPillars:
+  - threads
+  - seo
 ---
 
 做提案簡報最常見的盲點，就是自己越看越順眼。

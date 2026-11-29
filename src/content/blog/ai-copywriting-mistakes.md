@@ -31,6 +31,11 @@ sources:
     url: https://help.openai.com/
   - label: Meta 企業商家使用說明：廣告成效疑難排解
     url: https://www.facebook.com/business/help/1690837864463765
+pillar: monetization
+matrixRole: diagnosis
+crossPillars:
+  - positioning
+  - seo
 ---
 
 現在用 AI 寫短篇廣告文案其實已經很順手，只要先把產品跟受眾的真實文字餵進去，請它產五組測試切角，多數時候微調幾個字就能上架。但只要沒給對原料，AI 寫出來的就會是空泛罐頭詞；而一旦篇幅拉長到銷售頁或長文案，鬼打牆、前後打架跟亂編規格就會接連冒出來。

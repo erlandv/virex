@@ -31,6 +31,11 @@ sources:
     url: https://developers.google.com/search/docs/fundamentals/seo-starter-guide?hl=zh-tw
   - label: Google Search Central：建立實用、可靠且以使用者為優先的內容
     url: https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=zh-tw
+pillar: seo
+matrixRole: howto
+crossPillars:
+  - threads
+  - monetization
 ---
 
 搜尋意圖要回答的問題很簡單：**輸入這組字的人，現在想完成什麼事？**

@@ -27,6 +27,11 @@ sources:
     url: https://support.google.com/notebooklm/?hl=zh-Hant
   - label: Notion 官方說明中心：Notion AI 功能說明
     url: https://www.notion.com/help/category/notion-ai
+pillar: ai-workflow
+matrixRole: howto
+crossPillars:
+  - threads
+  - seo
 ---
 
 想建一個 AI 知識庫，到底該用 NotebookLM，還是直接用 Notion AI？

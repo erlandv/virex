@@ -19,6 +19,11 @@ faq:
   - q: 為什麼作品集對知識工作者很重要？
     a: >-
       作品集不只是求職展示，它能強迫你把零散經驗收斂成可交付的成果，並留下前後版本的對照，讓能力成長看得見。
+pillar: positioning
+matrixRole: howto
+crossPillars:
+  - ai-workflow
+  - threads
 ---
 
 運動員可以重複同一個動作，直到成為肌肉記憶。知識工作者很難，因為每次任務都不一樣，回饋又來得很慢。

@@ -28,6 +28,11 @@ testNotes: 對照觸及、互動、個人檔案造訪與導流點擊等官方指
 sources:
   - label: Instagram 官方說明中心：關於 Instagram 洞察報告
     url: https://help.instagram.com/788388387972460
+pillar: monetization
+matrixRole: howto
+crossPillars:
+  - positioning
+  - seo
 ---
 
 IG 洞察報告的問題不是資料太少，是它把「描述」和「判斷」混在一起給你。

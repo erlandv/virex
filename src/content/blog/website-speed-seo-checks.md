@@ -31,6 +31,11 @@ sources:
     url: https://web.dev/articles/vitals
   - label: Google PageSpeed Insights 官方檢測工具
     url: https://pagespeed.web.dev/
+pillar: seo
+matrixRole: tool
+crossPillars:
+  - threads
+  - monetization
 ---
 
 你在手機上點進一篇文章，結果畫面轉了五秒還是一片白，你會繼續等，還是直接按上一頁？

@@ -17,6 +17,11 @@ faq:
   - q: 什麼是職涯選擇的「可逆性」？為什麼很重要？
     a: >-
       可逆性是指萬一結果不如預期，你有多少退路或轉身空間。可逆性高的選項適合小步測試，可逆性低的決定則需要更充分的事前驗證。
+pillar: positioning
+matrixRole: diagnosis
+crossPillars:
+  - threads
+  - monetization
 ---
 新的工作機會出現時，最先被拿來比較的通常是薪水、職稱與公司規模。
 

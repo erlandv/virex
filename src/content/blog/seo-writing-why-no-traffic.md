@@ -31,6 +31,11 @@ sources:
     url: https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=zh-tw
   - label: Google Search Console：網頁索引報表說明
     url: https://support.google.com/webmasters/answer/7440203?hl=zh-Hant
+pillar: seo
+matrixRole: diagnosis
+crossPillars:
+  - threads
+  - monetization
 ---
 
 文章寫完、發布，也確實花了時間整理資料，過了一段時間卻沒有搜尋流量。這時候最容易做的事，就是再寫一篇，或把原文加長。

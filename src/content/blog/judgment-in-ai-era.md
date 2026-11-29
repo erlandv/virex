@@ -21,6 +21,11 @@ faq:
   - q: 平時可以怎麼訓練自己的專業判斷力？
     a: >-
       遇到重要決策時，簡單記下當時的問題、採用的證據、核心假設與預期結果，過一段時間回頭檢視，分清楚是當初判斷錯還是執行條件改變。
+pillar: positioning
+matrixRole: diagnosis
+crossPillars:
+  - threads
+  - monetization
 ---
 
 AI 讓取得答案的成本降低很多。你可以請它整理資料、比較方案、提出企劃，甚至替一個模糊的問題列出可能的解法。

@@ -35,6 +35,11 @@ sources:
     url: https://support.google.com/gemininotebook/answer/16215270?hl=en
   - label: Google Drive 官方說明：將 PDF 和相片檔案轉換為文字（OCR）
     url: https://support.google.com/drive/answer/176692?hl=zh-Hant
+pillar: ai-workflow
+matrixRole: diagnosis
+crossPillars:
+  - threads
+  - seo
 ---
 
 明明照著網路教學把 PDF 和 Excel 丟進 **NotebookLM（Google 現亦稱 Gemini Notebook）**，結果它不是冷冷回你「來源中未提及」，就是吐出一堆中文亂碼，或是寫出來的文字硬得像操作說明書——這是幾乎每個把它放進日常工作兩週後，一定會碰到的卡關時刻。

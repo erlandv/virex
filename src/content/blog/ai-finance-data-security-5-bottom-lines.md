@@ -28,6 +28,11 @@ sources:
     url: https://privacy.anthropic.com/
   - label: Google Workspace 隱私中心：生成式 AI 資料保護
     url: https://workspace.google.com/security/
+pillar: ai-workflow
+matrixRole: diagnosis
+crossPillars:
+  - threads
+  - seo
 ---
 
 手上拿到一份格式很亂的財務報表，下午開會前要整理出給主管看的重點摘要。

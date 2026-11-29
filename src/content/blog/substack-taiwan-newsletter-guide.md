@@ -36,6 +36,11 @@ sources:
     url: https://support.substack.com/hc/en-us/articles/360041314672-Are-there-any-countries-or-geographies-where-payments-aren-t-supported-on-Substack
   - label: Substack 官方說明：如何設定自訂網域（Custom domain）
     url: https://support.substack.com/hc/en-us/articles/360051222571-How-do-I-set-up-my-custom-domain-on-Substack
+pillar: threads
+matrixRole: howto
+crossPillars:
+  - ai-workflow
+  - seo
 ---
 
 經營自媒體、個人品牌或一人公司一陣子，遲早都會遇到一個很現實的焦慮：**社群演算法說變就變，Threads 或 IG 觸及腰斬的時候，你手上有沒有真正屬於自己、能直接聯絡到讀者的名單？**

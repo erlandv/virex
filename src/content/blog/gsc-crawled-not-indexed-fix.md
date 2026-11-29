@@ -37,6 +37,11 @@ sources:
     url: https://support.google.com/webmasters/answer/9012289?hl=zh-Hant
   - label: Google Search Central 官方說明：建立並提交 Sitemap
     url: https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap?hl=zh-tw
+pillar: seo
+matrixRole: diagnosis
+crossPillars:
+  - threads
+  - monetization
 ---
 
 文章發了好幾天，去 Google 搜 `site:你的網址` 還是完全找不到；打開 **Google Search Console（GSC）**，狀態就卡在「**已檢索，目前未建立索引**」——甚至更讓人困惑的是，有些文章明明已經顯示「已建立索引」，流量卻還是 0，問題到底出在哪？

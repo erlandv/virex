@@ -31,6 +31,11 @@ sources:
     url: https://docs.anthropic.com/
   - label: OpenAI 說明中心：ChatGPT 使用與驗證建議
     url: https://help.openai.com/
+pillar: ai-workflow
+matrixRole: diagnosis
+crossPillars:
+  - threads
+  - seo
 ---
 
 用 AI 幫忙寫報告、整理分析，最容易讓人鬆懈的時刻，就是看到螢幕上跳出一份排版整齊、語氣自信、看起來已經完成九成的草稿。但 AI 產出「看起來完整」跟「可以交出去」完全是兩回事——只要開會時主管指著第二頁問一句「這個市場成長率是哪一年的數字？」，沒審過的草稿就會當場讓你失分。

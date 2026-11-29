@@ -26,6 +26,11 @@ sources:
     url: https://support.google.com/notebooklm/?hl=zh-Hant
   - label: Anthropic Claude 官方文件（長文本處理與 Prompt 指南）
     url: https://docs.anthropic.com/
+pillar: ai-workflow
+matrixRole: howto
+crossPillars:
+  - threads
+  - seo
 ---
 
 拿到一堆內部文件要整理成報告，到底該用 NotebookLM，還是直接丟給 Claude？

@@ -29,6 +29,11 @@ sources:
     url: https://support.google.com/analytics/answer/12195621?hl=zh-Hant
   - label: Meta 企業商家使用說明：廣告成效疑難排解
     url: https://www.facebook.com/business/help/1690837864463765
+pillar: monetization
+matrixRole: diagnosis
+crossPillars:
+  - positioning
+  - seo
 ---
 
 廣告跑了幾天，預算照扣，訂單卻掛零。
