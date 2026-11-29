@@ -243,9 +243,27 @@ const buttonAlignClass = align === 'left' ? 'justify-start' : 'justify-center';
           </h1>
         )
       }
-      <p class:list={['hero-stagger-2 mt-6 text-lg sm:text-xl leading-relaxed', textClasses.body]}>
-        {subtitle}
-      </p>
+      {
+        subtitle.includes('\n') ? (
+          <p
+            class:list={[
+              'hero-stagger-2 mx-auto mt-6 max-w-2xl text-[15.5px] sm:text-xl leading-relaxed text-pretty',
+              textClasses.body,
+            ]}
+          >
+            {subtitle.split('\n').map((line, i, arr) => (
+              <>
+                <span class="inline-block">{line}</span>
+                {i < arr.length - 1 && <br />}
+              </>
+            ))}
+          </p>
+        ) : (
+          <p class:list={['hero-stagger-2 mt-6 text-base sm:text-xl leading-relaxed text-pretty', textClasses.body]}>
+            {subtitle}
+          </p>
+        )
+      }
       {
         trustLine && (
           <p class:list={['hero-stagger-2 mt-4 text-sm font-semibold leading-relaxed', textClasses.heading]}>
