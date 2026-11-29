@@ -18,8 +18,8 @@ export const MATRIX_PILLARS: Record<MatrixPillar, PillarMeta> = {
     id: 'positioning',
     name: '定位與職涯破局',
     shortName: '定位與職涯',
-    hubHref: '/topics/career/',
-    hubLabel: '進入「職涯與定位」主題指南',
+    hubHref: '/positioning-guide/',
+    hubLabel: '進入「定位與職涯破局」支柱指南',
     summary: '盤點可攜帶資產、建立閱讀與知識管理系統，找出工作之餘的第二曲線。',
   },
   'ai-workflow': {

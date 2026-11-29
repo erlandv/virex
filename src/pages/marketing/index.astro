@@ -1,6 +1,7 @@
 ---
 import MarketingLayout from '@/layouts/MarketingLayout.astro';
 import Breadcrumbs from '@/components/Breadcrumbs.astro';
+import PillarMatrixSection from '@/components/series/PillarMatrixSection.astro';
 import { siteConfig } from '@/config';
 import { marketingChapters, marketingChapterUrl } from '@/lib/marketing-series';
 
@@ -29,22 +30,31 @@ const collectionSchema = {
   title={`行銷教學：從零開始的行銷策略與業績診斷入門 8 章 - ${siteConfig.name}`}
   description="八章從診斷開始的行銷教學：從三個角、業績診斷、受眾、定位、內容通路、廣告數字到決策與 90 天計畫，照順序讀完能自己跑一輪。"
 >
-  <Breadcrumbs items={[{ label: '首頁', href: '/' }, { label: '知識地圖', href: '/topics/' }, { label: '行銷教學', href: '/marketing/' }]} />
+  <Breadcrumbs containerClass="max-w-5xl" items={[{ label: '首頁', href: '/' }, { label: '知識地圖', href: '/topics/' }, { label: '行銷教學', href: '/marketing/' }]} />
 
   <section class="page-band">
-    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-      <p class="text-sm font-semibold tracking-[0.15em] text-primary">行銷教學</p>
+    <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+      <p class="text-sm font-semibold tracking-[0.15em] text-primary">支柱 05 · 變現與行銷診斷</p>
       <h1 class="mt-3 text-3xl font-extrabold leading-tight tracking-tight text-text md:text-4xl lg:text-5xl">
         從哪一段壞了開始：八章學會行銷
       </h1>
       <p class="mt-4 max-w-2xl text-base leading-relaxed text-text-muted md:text-lg">
         不從工具開始，從「業績是哪一段掉下來」開始。依序是三個角、診斷、受眾、定位、內容、廣告、決策，最後給一份 90 天可執行的計畫。
       </p>
-      <p class="mt-4 text-sm text-text-muted">8 章 · 每章 5–8 分鐘 · 附深入閱讀</p>
+
+      <!-- 首屏 GEO 定義框 -->
+      <div class="mt-6 max-w-3xl rounded-2xl border border-primary/25 bg-surface/80 p-5 md:p-6">
+        <p class="text-xs font-bold tracking-[0.14em] text-primary">一句話定義 · 核心定位</p>
+        <p class="mt-2 text-sm leading-relaxed text-text md:text-base">
+          變現與行銷不是盲目買曝光或追逐最新平台，而是一套「先診斷真實需求、驗證最小產品、再用數據放大」的商業決策系統。無論是上班族包裝第一個知識服務，還是企業改善營收停滯，都必須先確認有人願意為這個痛點付費，再依序檢查流量、轉換率、客單價與回購率，算出損益兩平點後才投入預算。
+        </p>
+      </div>
+
+      <p class="mt-5 text-sm text-text-muted">8 章系統教學 · 每章 5–8 分鐘 · 下方附本支柱全部實戰文章矩陣</p>
     </div>
   </section>
 
-  <section class="bg-background pb-16 pt-12 md:pb-24 md:pt-14">
+  <section class="bg-background pb-12 pt-12 md:pb-16 md:pt-14">
     <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
       <ol class="space-y-4">
         {
@@ -87,21 +97,16 @@ const collectionSchema = {
           不適合：想找「一套模板套用所有品類」的人。行銷的答案會隨毛利、回購與客群改變。
         </p>
       </div>
-
-      <div class="mt-8 rounded-2xl border border-border bg-surface p-6 md:p-8">
-        <h2 class="text-lg font-extrabold tracking-tight text-text md:text-xl">想先讀單篇？</h2>
-        <p class="mt-3 text-sm leading-relaxed text-text-muted">
-          如果只是想解決一個具體問題，可以直接看文章：
-        </p>
-        <ul class="mt-4 grid gap-2 text-sm text-text">
-          <li><a class="text-primary hover:underline" href="/blog/ads-not-working-diagnosis/">廣告沒效果怎麼辦？三段漏斗排查順序</a></li>
-          <li><a class="text-primary hover:underline" href="/blog/marketing-calculator/">行銷計算機：七個公式、毛利損益平衡與換算</a></li>
-          <li><a class="text-primary hover:underline" href="/blog/ad-budget-new-vs-returning/">廣告預算怎麼分：新客與舊客</a></li>
-          <li><a class="text-primary hover:underline" href="/blog/ad-performance-reporting-stakeholders/">廣告成效報告怎麼寫</a></li>
-        </ul>
-      </div>
     </div>
   </section>
+
+  <PillarMatrixSection
+    pillar="monetization"
+    containerClass="max-w-5xl"
+    heading="變現與行銷診斷文章矩陣"
+    intro="涵蓋知識變現、商業模式、行銷診斷與廣告數據試算，依功能直接切入："
+    crossPillars={['positioning', 'seo']}
+  />
 
   <script type="application/ld+json" set:html={JSON.stringify(collectionSchema)} />
 </MarketingLayout>
