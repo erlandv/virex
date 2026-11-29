@@ -118,6 +118,8 @@ export const articleOutcomes: Record<string, string> = {
   'sales-forecast-4-methods': '四種業績預估法、數字範例與三種情境。',
   'marketing-team-roles': '五種職能、三人小隊怎麼兼，以及外包的界線。',
   'ig-insights-report-guide': '六個真正會改變動作的數字，與三層診斷順序。',
+  'threads-algorithm-and-growth-guide': '對照 Meta 官方排序訊號與 140 天實測，排查瀏覽數高卻沒漲粉的五個卡點。',
+  'threads-content-system-for-office-workers': '上班族不露臉經營 Threads 的安全邊界、每天 15 分鐘產出線、5 套選題公式與 Bio 模板。',
   'audience-broad-or-focused': '市場規模、差異化、產能三個判準決定收多窄。',
   'story-marketing-emotional-connection': '具體場景、轉折、代價、留下的問題四段結構。',
   'writing-persuasion-logic': '具體對照、代價陳述、可驗證的下一步。',
@@ -657,6 +659,8 @@ export const topics: Topic[] = [
       '完整的 Threads 140 天實戰、帳號語氣、貼文曝光、與 IG 分工及商業帳號經營，我都整理在《Threads 經營教學》專題裡；下方可以搭配個人品牌與內容累積的延伸文章一起看。',
     articleIds: [
       'self-media-first-month-positioning-or-posting',
+      'threads-content-system-for-office-workers',
+      'threads-algorithm-and-growth-guide',
       'personal-brand-trust-not-reach',
       'substack-taiwan-newsletter-guide',
       'content-channel-trust-growth',
