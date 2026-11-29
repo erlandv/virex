@@ -12,28 +12,28 @@ const countOf = (ids: string[]) => ids.filter((id) => publishedIds.has(id)).leng
 
 const systemCourses = [
   {
-    no: '支柱 02',
+    no: '02',
     badge: '獨立專題 · AI 工作流',
     title: '打造你的 AI 工作團隊',
     description:
       '給想把 AI 真正放進日常工作，卻一直卡在「每個對話視窗都要從頭交代背景」的人。把角色拆開，示範怎麼組出一套可重複使用的協作架構。',
     meta: '6 個主題 · 6 條流程 · 18 張任務卡',
     href: '/ai-work-team/',
-    cta: '進入支柱指南',
+    cta: '進入指南',
   },
   {
-    no: '支柱 03',
-    badge: '獨立專題 · 社群驗證',
+    no: '03',
+    badge: '獨立專題 · 社群實戰',
     title: 'Threads 經營實戰紀錄',
     description:
       '從 140 天 0 到 1 萬追蹤實測出發，完整拆解 Threads 帳號定位、個人對話語氣、貼文搜尋曝光（SEO）、與 Instagram 分工策略，以及在忙碌日常中維持更新的真實踩坑紀錄。',
     meta: '8 個主題 · 不談爆文公式',
     href: '/threads/',
-    cta: '進入支柱指南',
+    cta: '進入指南',
   },
   {
-    no: '支柱 04',
-    badge: '7 章完整教學 · 長青資產',
+    no: '04',
+    badge: '7 章完整教學 · 長青流量',
     title: 'SEO 從零開始',
     description:
       '社群貼文兩天就沉底，這套教學帶你把寫過的內容變成能被長期搜尋到的資產。不背工具清單，從搜尋意圖切入，走到文章結構、內鏈與 30 天執行計畫。',
@@ -42,7 +42,7 @@ const systemCourses = [
     cta: '開始第 1 章',
   },
   {
-    no: '支柱 05',
+    no: '05',
     badge: '8 章完整教學 · 變現與診斷',
     title: '行銷從診斷開始',
     description:
@@ -164,7 +164,7 @@ const schema = {
 
 <MarketingLayout
   title={`知識地圖 - ${siteConfig.name}`}
-  description="全站知識地圖：整合 5 大核心支柱指南與三大方向 8 大主題書櫃，陪你在工作之餘透過閱讀整理、AI 協作、個人輸出與行銷思維累積長期資產。"
+  description="全站知識地圖：整合 5 套系統學習指南與三大方向 8 大主題書櫃，陪你在工作之餘透過閱讀整理、AI 協作、個人輸出與行銷思維累積長期資產。"
   structuredData={[schema]}
 >
   <Breadcrumbs items={[{ label: '首頁', href: '/' }, { label: '知識地圖' }]} containerClass="max-w-4xl" />
@@ -178,7 +178,7 @@ const schema = {
           知識地圖
         </h1>
         <p class="mt-4 max-w-2xl text-base leading-relaxed text-text-muted md:text-lg">
-          這裡是照問題整理的完整學習路徑，不只是文章列表。想跟著主軸一步步打底，先看上半部的 5 大核心支柱指南；想按領域翻找長文，直接逛下半部的 8 大主題書櫃。
+          這裡是照問題整理的完整學習路徑，不只是文章列表。想跟著主軸一步步打底，先看上半部的 5 套系統指南；想按領域翻找長文，直接逛下半部的 8 大主題書櫃。
         </p>
 
         <!-- 快速錨點跳轉 -->
@@ -187,7 +187,7 @@ const schema = {
             href="#systems"
             class="inline-flex items-center gap-1.5 rounded-full bg-primary px-5 py-2.5 text-sm font-bold text-white transition-all hover:-translate-y-0.5 hover:bg-primary-dark hover:shadow-md hover:shadow-primary/20"
           >
-            看 5 大支柱指南
+            看系統指南
             <span aria-hidden="true">↓</span>
           </a>
           <a
@@ -212,20 +212,20 @@ const schema = {
     </div>
   </section>
 
-  <!-- 上半部：5 大核心支柱（支柱 01 全寬起點主卡 ＋ 支柱 02–05 對稱 2×2，不放付費工具） -->
+  <!-- 上半部：5 套系統指南（01 全寬起點主卡 ＋ 02–05 對稱 2×2，不放付費工具） -->
   <section id="systems" class="scroll-mt-20 bg-surface py-14 md:py-20" aria-labelledby="systems-title">
     <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
       <div class="max-w-2xl" data-reveal>
-        <p class="font-mono text-xs font-bold tracking-[0.15em] text-primary">上篇 · 5 大核心支柱</p>
+        <p class="font-mono text-xs font-bold tracking-[0.15em] text-primary">上篇 · 系統化路徑</p>
         <h2 id="systems-title" class="mt-1.5 text-2xl font-extrabold tracking-tight text-text md:text-3xl">
-          5 根核心支柱與系統教學指南
+          5 套可以照順序讀完的系統指南
         </h2>
         <p class="mt-2 text-sm leading-relaxed text-text-muted md:text-base">
-          從定位破局出發，一路串起 AI 產能、Threads 驗證、SEO 長青資產與變現診斷，依你現在的階段直接切入。
+          從職涯定位出發，一路串起 AI 產能、Threads 實戰、SEO 長青流量與行銷診斷，依你現在的階段直接切入。
         </p>
       </div>
 
-      <!-- 支柱 01：起點主卡（橫跨兩欄） -->
+      <!-- 01：起點主卡（橫跨兩欄） -->
       <a
         href="/positioning-guide/"
         data-reveal
@@ -233,7 +233,7 @@ const schema = {
       >
         <div class="flex flex-wrap items-center justify-between gap-3">
           <span class="font-mono text-xs font-bold tracking-wider text-primary">
-            支柱 01 · 起點指南
+            01 · 起點指南
           </span>
           <span class="rounded-full border border-primary/25 bg-primary/10 px-3 py-1 text-xs font-semibold text-primary">
             定位與職涯破局 · 18 篇精選整合
@@ -250,7 +250,7 @@ const schema = {
         <div class="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-border pt-4">
           <span class="text-xs font-medium text-text-muted">痛點診斷 9 篇 · 實戰操作 9 篇 · 含常見問答</span>
           <span class="inline-flex items-center gap-1.5 text-sm font-bold text-primary">
-            進入支柱 01 指南
+            進入指南
             <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">→</span>
           </span>
         </div>
@@ -352,7 +352,7 @@ const schema = {
                       收錄 {area.articleCount} 篇文章
                     </span>
                     <span class="inline-flex items-center gap-2 text-sm font-semibold text-primary">
-                      進入支柱指南
+                      翻開書櫃
                       <span class="transition-transform group-hover:translate-x-1" aria-hidden="true">→</span>
                     </span>
                   </div>

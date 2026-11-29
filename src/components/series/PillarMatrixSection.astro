@@ -19,8 +19,8 @@ interface Props {
 const {
   pillar,
   containerClass = 'max-w-4xl',
-  heading = '本支柱文章矩陣（依內容功能分組）',
-  intro = '依你現在的狀態直接切入：先診斷問題、照步驟操作，或直接拿工具模板。',
+  heading = '精選文章總整理',
+  intro = '依你現在的狀態直接切入：先找原因、照步驟操作，或直接拿工具模板。',
   crossPillars = [],
 } = Astro.props;
 
@@ -63,7 +63,7 @@ const crossMeta = crossPillars.map((id) => MATRIX_PILLARS[id]).filter(Boolean);
 <section class="bg-background py-14 md:py-16 border-t border-border" aria-labelledby="pillar-matrix-heading">
   <div class={`mx-auto ${containerClass} px-4 sm:px-6 lg:px-8`}>
     <div class="max-w-3xl">
-      <p class="text-xs font-bold tracking-[0.16em] text-primary">5×4 內容矩陣收錄 · 共 {pillarPosts.length} 篇深度文章</p>
+      <p class="text-xs font-bold tracking-[0.16em] text-primary">深度延伸閱讀 · 共 {pillarPosts.length} 篇</p>
       <h2 id="pillar-matrix-heading" class="mt-2 text-2xl font-extrabold tracking-tight text-text md:text-3xl">
         {heading}
       </h2>
@@ -112,8 +112,8 @@ const crossMeta = crossPillars.map((id) => MATRIX_PILLARS[id]).filter(Boolean);
     {
       crossMeta.length > 0 && (
         <div class="mt-12 rounded-2xl border border-border bg-surface/70 p-6">
-          <p class="text-[11px] font-bold tracking-[0.15em] text-primary">跨支柱場景連動</p>
-          <p class="mt-1 text-sm text-text-muted">把這個支柱打穩後，下一步通常會接到這幾個支柱：</p>
+          <p class="text-[11px] font-bold tracking-[0.15em] text-primary">下一步可以接著看</p>
+          <p class="mt-1 text-sm text-text-muted">這套讀完後，通常會接著看這幾個主題：</p>
           <div class="mt-4 grid gap-3 sm:grid-cols-2">
             {crossMeta.map((item) => (
               <a
