@@ -4,10 +4,7 @@ import Breadcrumbs from '@/components/Breadcrumbs.astro';
 import TableOfContents from '@/components/blog/TableOfContents.astro';
 import ArticleEvidence, { type ArticleSource } from '@/components/blog/ArticleEvidence.astro';
 import ArticleFAQ from '@/components/blog/ArticleFAQ.astro';
-import ArticleTopicCluster from '@/components/blog/ArticleTopicCluster.astro';
 import MatrixNavFooter from '@/components/blog/MatrixNavFooter.astro';
-import ArticleNext from '@/components/blog/ArticleNext.astro';
-import ArticleExploreGuide from '@/components/blog/ArticleExploreGuide.astro';
 import ArticleAuthor from '@/components/blog/ArticleAuthor.astro';
 import ArticleNewsletter from '@/components/blog/ArticleNewsletter.astro';
 import ShareTrigger from '@/components/common/ShareTrigger.astro';
@@ -207,13 +204,13 @@ const citations = sources.map((source) => source.url);
 
           {
             tags.length > 0 && (
-              <div class="mt-6 flex flex-wrap gap-2">
+              <div class="mt-5 flex flex-wrap gap-x-3 gap-y-1.5">
                 {tags.map((tag) => (
                   <a
                     href={tagUrl(tag)}
-                    class="rounded-full bg-surface px-3 py-1.5 text-[11px] font-medium text-text-muted transition-all hover:bg-[#FFF0E6] hover:text-[#E85D00] md:text-xs"
+                    class="text-xs text-text-muted/75 transition-colors hover:text-primary"
                   >
-                    {tag}
+                    #{tag}
                   </a>
                 ))}
               </div>
@@ -288,21 +285,24 @@ const citations = sources.map((source) => source.url);
             <slot name="before-faq" />
             <ArticleEvidence testedAt={testedAt} testNotes={testNotes} sources={sources} />
             <ArticleFAQ faqs={faq} />
-            <ShareCard
-              title={displayTitle}
-              description={description}
-              url={canonicalUrl}
-            />
-            <ArticleTopicCluster cluster={topicCluster} />
-            <MatrixNavFooter matrix={matrixNav} />
-            <ArticleNext post={nextPost} />
-            <ArticleExploreGuide />
-            <ArticleAuthor />
+
+            {/* 第一順位：先抓名單與主要轉換（Substack 電子報＋延伸電子書） */}
             <ArticleNewsletter
               categorySlug={category?.slug}
               categoryName={category?.name}
               postId={postId}
               tags={tags}
+            />
+
+            {/* 第二順位：沒訂閱再留人（精簡 3 選 1：完整指南 / 同主題 1 篇 / 跨主題 1 篇） */}
+            <MatrixNavFooter matrix={matrixNav} />
+
+            {/* 極簡收尾：作者信任與分享 */}
+            <ArticleAuthor />
+            <ShareCard
+              title={displayTitle}
+              description={description}
+              url={canonicalUrl}
             />
           </div>
         </div>
