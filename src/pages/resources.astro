@@ -6,33 +6,37 @@ import { entityConfig } from '@/config/entity';
 
 const libraries = [
   {
-    label: 'Prompt 範本',
-    title: '可複製的 AI 指令',
-    description: '13 份實戰 Prompt，涵蓋研究、企劃、編輯與品管。複製之後換成你自己的任務就能用。',
+    label: '任務卡',
+    title: '今天就能跑完的任務卡',
+    description:
+      '不用懂複雜設定。18 張單點任務卡，涵蓋資料摘要、閱讀整理、選題發想與初稿編輯——下班時間有限，挑一張就能直接跑完一輪。',
+    href: '/ai-work-team/workflows/tasks/',
+    meta: '18 張 · 整理 / 發想 / 編輯 / 覆盤',
+    action: '打開任務庫',
+  },
+  {
+    label: '指令範本',
+    title: '可複製的 AI 協作指令',
+    description:
+      '13 份實戰指令，幫你把零散的閱讀筆記理順、檢查文章邏輯盲點、或把長資料濃縮成重點。複製後換成你的題目就能用。',
     href: '/ai-work-team/resources/prompts/',
     meta: '13 份 · 可直接複製',
-    action: '打開 Prompt 範本',
+    action: '打開指令範本',
   },
   {
-    label: '工作流程模板',
-    title: 'SOP 與職務卡',
-    description: '13 份工作流程模板，把重複性工作收成標準步驟。交給 AI 或新夥伴，都能照著跑。',
+    label: '流程模板',
+    title: '可重複使用的工作流模板',
+    description:
+      '13 份標準化步驟模板。把每週固定要做的資料收集、內容整理與日常工作拆成固定流程，交給 AI 接手，不用每次從頭交代背景。',
     href: '/ai-work-team/resources/templates/',
-    meta: '13 份 · SOP / 職務卡',
+    meta: '13 份 · 個人工作流',
     action: '打開模板庫',
-  },
-  {
-    label: '任務卡',
-    title: '可以直接執行的任務',
-    description: '18 張單一任務卡：市場掃描、會議紀錄、貼文產出。挑一張，今天就能跑完一輪。',
-    href: '/ai-work-team/workflows/tasks/',
-    meta: '18 張 · 研究 / 分析 / 企劃 / 編輯',
-    action: '打開任務庫',
   },
   {
     label: '知識字典',
     title: 'AI 名詞與概念查詢',
-    description: '15 個入門名詞的白話解釋。看到不懂的術語，先來這裡查，不用硬猜。',
+    description:
+      '15 個常見概念的白話解釋。讀文章或看工具教學遇到不懂的術語，先來這裡查，不用被技術名詞嚇退。',
     href: '/ai-work-team/resources/glossary/',
     meta: '15 個名詞 · 白話解釋',
     action: '打開知識字典',
@@ -96,7 +100,11 @@ const collectionSchema = {
           免費資源
         </h1>
         <p class="mt-5 text-base leading-relaxed text-text-muted md:text-lg">
-          提供免費的 Prompt、工作流程模板、任務卡與實用工具，讓你可以直接使用。這一頁不放文章、不介紹主題——想讀內容，請到「主題」與「文章」；想在這裡的，是拿走一個能用的東西。
+          提供免費的 Prompt、工作流程模板、任務卡與實用工具，讓你可以直接使用。這一頁不放文章、不介紹系統課程——想讀內容，請到
+          <a href="/topics/" class="font-semibold text-primary hover:underline">「知識地圖」</a>
+          與
+          <a href="/blog/" class="font-semibold text-primary hover:underline">「文章」</a>
+          ；留在這裡的，是拿走一個今天就能用的東西。
         </p>
         <p class="mt-6 text-sm font-semibold text-text-muted">
           全部免費 · 可直接複製或執行 · 不用留 email
@@ -108,25 +116,46 @@ const collectionSchema = {
 
   <section class="bg-background py-16 md:py-20" aria-labelledby="library-title">
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-      <div class="max-w-2xl">
+      <div class="max-w-3xl" data-reveal>
         <p class="text-xs font-bold uppercase tracking-[0.18em] text-primary">免費資源分類</p>
         <h2 id="library-title" class="mt-3 text-2xl font-extrabold tracking-tight text-text md:text-3xl">
           四種可以直接拿走的東西。
         </h2>
         <p class="mt-4 text-sm leading-relaxed text-text-muted md:text-base">
-          不用照順序看。先想你現在要完成的任務，再挑一個分類進去。
+          不用照順序看。先對照你現在的狀況，直接挑一個進去：
         </p>
+        <ul class="mt-5 space-y-2.5 rounded-2xl border border-border bg-surface/60 p-5 text-sm leading-relaxed text-text-muted">
+          <li class="flex flex-wrap items-baseline gap-x-1.5">
+            <strong class="font-semibold text-text">剛讀完一本書或長文，想整理成自己的觀點</strong>
+            <span>→ 先從</span>
+            <a href="/ai-work-team/workflows/tasks/" class="font-semibold text-primary hover:underline">01 今天就能跑完的任務卡</a>
+            <span>開始</span>
+          </li>
+          <li class="flex flex-wrap items-baseline gap-x-1.5">
+            <strong class="font-semibold text-text">草稿寫出來覺得卡卡的，想找幫手順邏輯</strong>
+            <span>→ 直接複製</span>
+            <a href="/ai-work-team/resources/prompts/" class="font-semibold text-primary hover:underline">02 可複製的 AI 協作指令</a>
+          </li>
+          <li class="flex flex-wrap items-baseline gap-x-1.5">
+            <strong class="font-semibold text-text">想把每週固定要做的整理工作變省力</strong>
+            <span>→ 套用</span>
+            <a href="/ai-work-team/resources/templates/" class="font-semibold text-primary hover:underline">03 可重複使用的工作流模板</a>
+          </li>
+        </ul>
       </div>
 
       <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {libraries.map((item, index) => (
           <a
             href={item.href}
-            class="group flex h-full flex-col rounded-2xl border border-border bg-surface p-6 transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md"
+            data-reveal
+            style={`--reveal-delay: ${index * 70}ms;`}
+            class="editorial-card group flex h-full flex-col rounded-2xl border border-border bg-surface p-6"
           >
             <div class="flex items-center justify-between gap-4">
-              <span class="text-[11px] font-bold uppercase tracking-[0.14em] text-primary">{item.label}</span>
-              <span class="text-xs font-bold text-text-muted">0{index + 1}</span>
+              <span class="text-[11px] font-bold uppercase tracking-[0.14em] text-primary">
+                {item.label} · 0{index + 1}
+              </span>
             </div>
             <h3 class="mt-4 text-xl font-extrabold leading-tight tracking-tight text-text transition-colors group-hover:text-primary">
               {item.title}
@@ -144,6 +173,30 @@ const collectionSchema = {
 
   <section class="bg-surface py-16 md:py-20">
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <!-- 輕量電子報承接區 -->
+      <div class="mb-6 rounded-2xl border border-border bg-background p-6 sm:flex sm:items-center sm:justify-between sm:gap-6 md:p-7" data-reveal>
+        <div class="max-w-2xl">
+          <h2 class="text-base font-extrabold tracking-tight text-text md:text-lg">
+            這些工具與指令都不用留 Email 就能直接拿
+          </h2>
+          <p class="mt-2 text-sm leading-relaxed text-text-muted">
+            如果你想看我平時怎麼把這些模板實際用在閱讀與輸出上，歡迎訂閱每週一封的
+            <strong class="font-semibold text-text">比利陳 Substack 電子報</strong>——全程由我真人思考與撰寫，每次有新模板上線也會第一時間放在這裡通知。
+          </p>
+        </div>
+        <div class="mt-4 shrink-0 sm:mt-0">
+          <a
+            href="https://billy4select.substack.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 rounded-full bg-primary px-5 py-2.5 text-sm font-bold text-white transition-all hover:-translate-y-0.5 hover:bg-primary-dark hover:shadow-md hover:shadow-primary/20"
+          >
+            訂閱每週電子報
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+
       <div class="rounded-2xl border border-border bg-background p-5 text-sm leading-relaxed text-text-muted">
         <p>
           <strong class="font-bold text-text">授權與更新：</strong>
