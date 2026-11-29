@@ -26,11 +26,7 @@ const category = getThemeByName(post.data.category);
 const allPosts = await getPublishedPosts();
 const nextPost = getNextPost(post, allPosts);
 const topicCluster = getArticleTopicCluster(post.id, post.data.category, allPosts, nextPost?.id);
-const matrixExcludeIds = [
-  ...(nextPost ? [nextPost.id] : []),
-  ...(topicCluster ? topicCluster.relatedPosts.map((a) => a.id) : []),
-];
-const matrixNav = getMatrixNavigation(post, allPosts, matrixExcludeIds);
+const matrixNav = getMatrixNavigation(post, allPosts);
 ---
 
 <BlogLayout
