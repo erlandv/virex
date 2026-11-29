@@ -7,19 +7,22 @@ import { getThemeByName } from '@/lib/themes';
 interface Props {
   post: BlogPost;
   showCategory?: boolean;
+  filterSlugs?: string[];
 }
 
-const { post, showCategory = true } = Astro.props;
+const { post, showCategory = true, filterSlugs } = Astro.props;
 const readingTime = calculateReadingTime(post.body || '');
 const theme = getThemeByName(post.data.category);
 const publishedDate = post.data.publishedDate.toISOString().slice(0, 10).replaceAll('-', '.');
 const image = post.data.image;
+const dataThemes = filterSlugs && filterSlugs.length > 0 ? filterSlugs.join(' ') : theme.slug;
 ---
 
 <a
   href={postUrl(post.id)}
   data-blog-post
   data-theme={theme.slug}
+  data-themes={dataThemes}
   class:list={[
     'group grid gap-4 border-b border-border py-6 transition-colors hover:bg-surface/80 sm:items-center',
     image ? 'sm:grid-cols-[minmax(0,1fr)_140px]' : '',
