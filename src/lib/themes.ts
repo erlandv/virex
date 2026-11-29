@@ -73,9 +73,9 @@ export const blogThemes: BlogTheme[] = [
     slug: 'self-media',
     name: '自媒體與個人事業',
     shortName: '自媒體',
-    readerQuestion: '怎麼從發出第一篇內容，走到有人願意付費？',
+    readerQuestion: '怎麼在工作之餘開始穩定輸出，慢慢累積信任與影響力？',
     description:
-      '自媒體起步、Threads 經營、個人品牌、一人公司與知識變現，談內容怎麼累積成信任，再變成收入。',
+      '自媒體起步、Threads 經營、個人品牌與內容輸出，談怎麼把思考整理成別人願意讀的內容，再自然長出長期價值與選擇權。',
     indexable: true,
   },
   {
