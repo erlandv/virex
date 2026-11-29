@@ -1,0 +1,137 @@
+---
+import MarketingLayout from '@/layouts/MarketingLayout.astro';
+import Breadcrumbs from '@/components/Breadcrumbs.astro';
+import PillarMatrixSection from '@/components/series/PillarMatrixSection.astro';
+import ArticleFAQ from '@/components/blog/ArticleFAQ.astro';
+import { siteConfig } from '@/config';
+import { entityConfig } from '@/config/entity';
+import { getPublishedPosts, postUrl, sortByDate } from '@/lib/blog';
+
+const positioningPosts = sortByDate(await getPublishedPosts()).filter(
+  (p) => p.data.pillar === 'positioning'
+);
+
+const faqs = [
+  {
+    q: '我只是公司裡的普通執行人員，沒有管理職經驗，也能找到個人定位嗎？',
+    a: '完全可以。市場上多數讀者或付費者找的不是高高在上的大師，而是「比自己早走兩步、剛解決過同樣問題的實戰者」。你在日常工作中處理掉的繁瑣流程或踩過的坑，對剛入行或中小企業來說就是高價值經驗。',
+  },
+  {
+    q: '做自媒體或開始個人輸出，應該先定好完美定位再開始，還是邊寫邊找？',
+    a: '建議先花一週做基礎能力盤點，定出一個「假設性方向」就開始輸出。定位不是在書桌前想出來的，而是透過發佈內容觀察讀者回應與提問，在 30 到 60 天內動態校準出來的。',
+  },
+  {
+    q: '35 歲以後才開始累積個人知識管理或第二曲線會太晚嗎？',
+    a: '反而更有優勢。相較於剛畢業的新人，35 歲以上的上班族擁有真實的產業脈絡、跨部門溝通經驗與商業判斷力，只要善用 AI 彌補時間與執行落差，建立信任的速度通常比年輕創作者更快。',
+  },
+];
+
+const canonical = `${siteConfig.url}/positioning-guide/`;
+
+const collectionSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  '@id': `${canonical}#collection`,
+  name: '定位與職涯破局支柱指南',
+  description:
+    '上班族個人定位、可攜帶資產盤點、個人知識管理（PKM）與商業書單導讀完整指南，不辭職也能在工作之餘累積長期選擇權。',
+  url: canonical,
+  inLanguage: 'zh-Hant-TW',
+  author: { '@id': entityConfig.ids.person },
+  publisher: { '@id': entityConfig.ids.person },
+  isPartOf: { '@id': entityConfig.ids.website },
+  mainEntity: {
+    '@type': 'ItemList',
+    numberOfItems: positioningPosts.length,
+    itemListElement: positioningPosts.map((post, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: post.data.title,
+      url: `${siteConfig.url}${postUrl(post.id)}`,
+    })),
+  },
+};
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((item) => ({
+    '@type': 'Question',
+    name: item.q,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: item.a,
+    },
+  })),
+};
+---
+
+<MarketingLayout
+  title={`定位與職涯破局指南：個人定位、能力盤點與第二曲線 - ${siteConfig.name}`}
+  description="30–45 歲上班族個人定位與能力盤點指南：不辭職創業，透過 T 型能力盤點、個人知識管理（PKM）與經典商業書單拆解，在工作之餘建立可攜帶資產與選擇權。"
+  structuredData={[collectionSchema, faqSchema]}
+>
+  <Breadcrumbs
+    containerClass="max-w-4xl"
+    items={[
+      { label: '首頁', href: '/' },
+      { label: '知識地圖', href: '/topics/' },
+      { label: '定位與職涯破局' },
+    ]}
+  />
+
+  <section class="page-band">
+    <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+      <p class="text-sm font-semibold tracking-[0.15em] text-primary">支柱 01 · 定位與職涯破局</p>
+      <h1 class="mt-3 text-3xl font-extrabold leading-tight tracking-tight text-text md:text-4xl lg:text-5xl">
+        上班族個人定位與能力盤點指南：不辭職也能長出可攜帶的第二曲線
+      </h1>
+
+      <!-- 首屏 GEO 定義框 -->
+      <div class="mt-6 rounded-2xl border border-primary/25 bg-surface/80 p-5 md:p-6">
+        <p class="text-xs font-bold tracking-[0.14em] text-primary">一句話定義 · 核心定位</p>
+        <p class="mt-2 text-sm leading-relaxed text-text md:text-base">
+          個人定位不是憑空想一個響亮的頭銜，而是從你過去累積的職場經驗中，找出「別人覺得痛苦、但你已經解決過」的具體問題。透過系統化的 T 型能力盤點、個人知識管理（PKM）與鎖定受眾的痛點時刻，30 到 45 歲的上班族不需要離職創業，就能在工作之餘找出具備差異化的個人資產起點。
+        </p>
+      </div>
+
+      <p class="mt-5 text-sm text-text-muted">
+        收錄 {positioningPosts.length} 篇深度實戰與書單拆解 · 涵蓋職涯轉型、能力盤點、PKM 與閱讀思考
+      </p>
+    </div>
+  </section>
+
+  <PillarMatrixSection
+    pillar="positioning"
+    heading="定位與職涯破局文章矩陣"
+    intro="先從痛點診斷看清職涯與能力的真實籌碼，再用實戰操作建立個人知識與定位系統。"
+    crossPillars={['threads', 'ai-workflow', 'monetization']}
+  />
+
+  <!-- 專屬電子報誘因與 FAQ -->
+  <section class="bg-background pb-20 pt-6">
+    <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+      <div class="rounded-2xl border border-primary/25 bg-gradient-to-br from-primary/10 via-surface to-background p-6 md:p-8">
+        <p class="text-xs font-bold tracking-[0.15em] text-primary">每週一封 · 真人撰寫電子報</p>
+        <h2 class="mt-2 text-xl font-extrabold tracking-tight text-text md:text-2xl">
+          把十年職場經驗整理成帶得走的思考框架
+        </h2>
+        <p class="mt-2 max-w-2xl text-sm leading-relaxed text-text-muted md:text-base">
+          訂閱 Substack 電子報，每週收到比利陳親自撰寫的閱讀拆解、職涯觀察與 AI 協作實測筆記，陪你在工作之餘穩定累積選擇權。
+        </p>
+        <a
+          href="https://billy4select.substack.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="mt-5 inline-flex items-center gap-2 rounded-full bg-primary px-6 py-2.5 text-sm font-bold text-white transition-colors hover:bg-primary-dark"
+        >
+          免費訂閱 Substack 電子報 <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+
+      <div class="mt-10">
+        <ArticleFAQ faqs={faqs} />
+      </div>
+    </div>
+  </section>
+</MarketingLayout>

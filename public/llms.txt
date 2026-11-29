@@ -9,7 +9,7 @@
 - [Substack 電子報](https://billy4select.substack.com/): 每週一封由比利陳本人撰寫的實戰思考、閱讀拆解與 AI 協作筆記。
 
 ## 五大核心支柱（5×4 內容矩陣入口）
-- [支柱 1：定位與職涯破局](https://www.billy4select.com/topics/career/): 協助上班族盤點 T 型可遷移能力與可攜帶資產、建立個人知識管理（PKM），並透過 [書籍導讀](https://www.billy4select.com/topics/book-guides/) 與 [學習與能力](https://www.billy4select.com/topics/learning/) 強化底層判斷力。
+- [支柱 1：定位與職涯破局](https://www.billy4select.com/positioning-guide/): 協助上班族盤點 T 型可遷移能力與可攜帶資產、建立個人知識管理（PKM），並結合 [職涯與轉型](https://www.billy4select.com/topics/career/)、[書籍導讀](https://www.billy4select.com/topics/book-guides/) 與 [學習與能力](https://www.billy4select.com/topics/learning/) 強化底層判斷力。
 - [支柱 2：AI 工作流與產能](https://www.billy4select.com/ai-work-team/): 打造一人 AI 工作團隊的完整系統教學，搭配 [AI 工作流程與工具](https://www.billy4select.com/topics/ai-workflow/) 與 [NotebookLM 實戰](https://www.billy4select.com/topics/notebooklm/)，用去 AI 味審核與多模型分工建立低耗能產出系統。
 - [支柱 3：Threads 與社群驗證](https://www.billy4select.com/threads/): 從 0 到 1 萬追蹤的 Threads 實測指南，搭配 [自媒體與個人事業](https://www.billy4select.com/topics/personal-business/)，透過對話感寫作低成本驗證市場反應並累積電子報名單。
 - [支柱 4：SEO 與長青資產](https://www.billy4select.com/seo/): 從搜尋原理、搜尋意圖、關鍵字研究、內容架構到技術檢查的 7 章零基礎教學，將驗證過的內容轉化為長期自然搜尋資產。
