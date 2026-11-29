@@ -32,6 +32,11 @@ sources:
     url: https://www.facebook.com/business/help/1738164643098669
   - label: Google Ads 說明：廣告變體與實驗
     url: https://support.google.com/google-ads/answer/6261395?hl=zh-Hant
+pillar: monetization
+matrixRole: howto
+crossPillars:
+  - positioning
+  - seo
 ---
 
 「CTR 1% 算好嗎？」「ROAS 做到 3 倍夠不夠？」「點擊率跟轉換率都拉不起來，到底該換素材還是改受眾？」網路上那些全產業平均值放到真實生意裡幾乎沒辦法直接套用——賣 199 元零食跟賣 50,000 元企業服務的 CTR 天差地遠，毛利率 70% 跟 20% 的 ROAS 門檻也完全不同。

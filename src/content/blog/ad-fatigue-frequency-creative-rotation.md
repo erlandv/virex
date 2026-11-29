@@ -29,6 +29,11 @@ sources:
     url: https://www.facebook.com/business/help/1029863103720319
   - label: Meta 企業商家使用說明：關於廣告頻次
     url: https://www.facebook.com/business/help/1540345696275090
+pillar: monetization
+matrixRole: diagnosis
+crossPillars:
+  - positioning
+  - seo
 ---
 
 一組原本跑得很順的廣告，前兩週獲客成本很漂亮，到了第三週突然開始越買越貴。

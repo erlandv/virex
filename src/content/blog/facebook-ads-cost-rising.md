@@ -29,6 +29,11 @@ sources:
     url: https://www.facebook.com/business/help/430291176997542
   - label: Meta 企業商家使用說明：廣告費用如何計算
     url: https://www.facebook.com/business/help/201828586525529
+pillar: monetization
+matrixRole: diagnosis
+crossPillars:
+  - positioning
+  - seo
 ---
 
 每隔一段時間就會聽到行銷圈在喊：「Facebook 廣告太貴了，現在根本投不動！」

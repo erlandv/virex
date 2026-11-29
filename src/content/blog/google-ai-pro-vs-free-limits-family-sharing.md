@@ -39,6 +39,11 @@ sources:
     url: https://support.google.com/googleone/answer/9004015?hl=en&co=GENIE.Platform%3DDesktop
   - label: Google Gemini 官方生產力說明（技能 Skills、排程動作、Canvas 與 Workspace 整合）
     url: https://gemini.google/tw/overview/productivity/?hl=zh-TW
+pillar: ai-workflow
+matrixRole: howto
+crossPillars:
+  - threads
+  - seo
 ---
 
 最近實際用了一陣子 **Google AI Pro**（前身為 Gemini Advanced／Google One AI Premium），第一個最有感的體感其實跟大家想的不太一樣：**我覺得它 5 小時的運算額度，消耗速度算是滿快的。**

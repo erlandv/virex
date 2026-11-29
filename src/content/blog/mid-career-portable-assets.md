@@ -19,6 +19,11 @@ faq:
   - q: 怎麼檢查自己是不是過度依賴原公司的資源？
     a: >-
       問自己：如果拿掉公司招牌與現有部屬，你能不能獨立對外說清楚你能解決什麼問題，並拿出不涉機密的實績證明？
+pillar: positioning
+matrixRole: diagnosis
+crossPillars:
+  - threads
+  - monetization
 ---
 
 中階主管很容易把「職位給的資源」誤認成「自己的能力」。

@@ -31,6 +31,11 @@ sources:
     url: https://www.facebook.com/business/help/1029863103720319
   - label: Google Analytics (GA4) 說明：參與率與跳出率
     url: https://support.google.com/analytics/answer/12195621?hl=zh-Hant
+pillar: monetization
+matrixRole: diagnosis
+crossPillars:
+  - positioning
+  - seo
 ---
 
 同一組廣告上個月跑得好好的，這個月獲客成本（CAC）卻一路往上飄，預算越花越心痛。

@@ -31,6 +31,11 @@ sources:
     url: https://www.facebook.com/business/help/1690837864463765
   - label: Google Ads 說明：轉換追蹤簡介
     url: https://support.google.com/google-ads/answer/1722022?hl=zh-Hant
+pillar: monetization
+matrixRole: tool
+crossPillars:
+  - positioning
+  - seo
 ---
 
 做廣告投放的人，每週最怕的一件事大概就是寫週報。

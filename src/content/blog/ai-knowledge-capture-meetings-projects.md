@@ -28,6 +28,11 @@ sources:
     url: https://support.google.com/notebooklm/?hl=zh-Hant
   - label: Notion 官方說明中心：Notion AI 與知識庫整理
     url: https://www.notion.com/help/category/notion-ai
+pillar: ai-workflow
+matrixRole: tool
+crossPillars:
+  - threads
+  - seo
 ---
 
 很多團隊都有個共同現象：每次開會都很認真寫紀錄，專案結束也有存結案簡報，雲端硬碟裡塞滿了幾百個檔案。

@@ -31,6 +31,11 @@ sources:
     url: https://support.google.com/analytics/?hl=zh-Hant
   - label: Google PageSpeed Insights 官方檢測工具
     url: https://pagespeed.web.dev/
+pillar: seo
+matrixRole: tool
+crossPillars:
+  - threads
+  - monetization
 ---
 
 上網搜「免費 SEO 工具」，很容易找到那種一次列出二十款、三十款軟體的整理文。

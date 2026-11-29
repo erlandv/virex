@@ -29,6 +29,11 @@ sources:
     url: https://www.facebook.com/business/help/2222300377957363
   - label: Instagram 說明中心：洞察報告與成效指標說明
     url: https://help.instagram.com/788388387972460
+pillar: monetization
+matrixRole: howto
+crossPillars:
+  - positioning
+  - seo
 ---
 
 很多品牌第一次找網紅合作，花了好幾萬找一個追蹤數很高的創作者拍開箱，貼文按讚數不錯，結果開專屬連結一看——只賣出三單。

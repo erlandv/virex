@@ -5,6 +5,7 @@ import TableOfContents from '@/components/blog/TableOfContents.astro';
 import ArticleEvidence, { type ArticleSource } from '@/components/blog/ArticleEvidence.astro';
 import ArticleFAQ from '@/components/blog/ArticleFAQ.astro';
 import ArticleTopicCluster from '@/components/blog/ArticleTopicCluster.astro';
+import MatrixNavFooter from '@/components/blog/MatrixNavFooter.astro';
 import ArticleNext from '@/components/blog/ArticleNext.astro';
 import ArticleExploreGuide from '@/components/blog/ArticleExploreGuide.astro';
 import ArticleAuthor from '@/components/blog/ArticleAuthor.astro';
@@ -16,6 +17,7 @@ import { calculateReadingTime, formatDate } from '@/lib/utils';
 import { tagUrl } from '@/lib/blog';
 import { themeUrl, type BlogTheme } from '@/lib/themes';
 import type { ArticleTopicCluster as TopicClusterData } from '@/lib/topic-curation';
+import type { MatrixNavigation } from '@/lib/content-matrix';
 import { siteConfig } from '@/config';
 import { entityConfig } from '@/config/entity';
 
@@ -50,6 +52,7 @@ interface Props {
   postId?: string;
   nextPost?: NextPost;
   topicCluster?: TopicClusterData;
+  matrixNav?: MatrixNavigation;
   testedAt?: string;
   testNotes?: string;
   sources?: ArticleSource[];
@@ -73,6 +76,7 @@ const {
   postId,
   nextPost,
   topicCluster,
+  matrixNav,
   testedAt,
   testNotes,
   sources = [],
@@ -290,6 +294,7 @@ const citations = sources.map((source) => source.url);
               url={canonicalUrl}
             />
             <ArticleTopicCluster cluster={topicCluster} />
+            <MatrixNavFooter matrix={matrixNav} />
             <ArticleNext post={nextPost} />
             <ArticleExploreGuide />
             <ArticleAuthor />

@@ -35,6 +35,11 @@ sources:
     url: https://support.google.com/analytics/answer/9267568?hl=zh-Hant
   - label: Google Analytics 官方說明：使用自訂網址（UTM）收集廣告活動資料
     url: https://support.google.com/analytics/answer/10917952?hl=zh-Hant
+pillar: monetization
+matrixRole: diagnosis
+crossPillars:
+  - positioning
+  - seo
 ---
 
 網站剛裝好 **Google Analytics 4（GA4）**，打開後台看到滿山滿谷的英文事件名稱，以前最習慣看的「跳出率」跟「轉換」卻全都不見了；更讓人無力的是，明明廣告有在花錢、網站也有人進來，報表翻了十分鐘，週會上還是答不出「到底哪裡出問題」。

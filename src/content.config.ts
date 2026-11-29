@@ -35,6 +35,13 @@ const blog = defineCollection({
       label: z.string(),
       url: z.string().url(),
     })).optional(),
+
+    // --- 5×4 內容矩陣座標欄位（選填，向下相容） ---
+    pillar: z.enum(['positioning', 'ai-workflow', 'threads', 'seo', 'monetization']).optional(),
+    matrixRole: z.enum(['hub', 'diagnosis', 'howto', 'tool']).optional(),
+    crossPillars: z
+      .array(z.enum(['positioning', 'ai-workflow', 'threads', 'seo', 'monetization']))
+      .optional(),
   }),
 });
 

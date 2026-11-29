@@ -18,6 +18,11 @@ faq:
   - q: 資深工作者面對 AI，可以採取哪三個升級方向？
     a: >-
       把重心從「親自做完」轉向「定義問題與驗收標準」、「用 AI 放大自己跨領域的整合交付能力」，以及「把隱性經驗沉澱成團隊流程」。
+pillar: positioning
+matrixRole: diagnosis
+crossPillars:
+  - threads
+  - monetization
 ---
 你打開電腦，看到標題寫著：「AI 已經可以做到 X 工作內容的 80%。」而 X 剛好是你做了十幾年的事。
 

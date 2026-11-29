@@ -28,6 +28,11 @@ sources:
     url: https://privacy.anthropic.com/
   - label: Google Workspace 隱私中心：生成式 AI 資料保護
     url: https://workspace.google.com/security/
+pillar: ai-workflow
+matrixRole: tool
+crossPillars:
+  - threads
+  - seo
 ---
 
 職場上最浪費生命的事情之一，就是開了一小時的會，會後還要花四十分鐘重聽錄音寫會議紀錄。

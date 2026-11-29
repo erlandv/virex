@@ -27,6 +27,11 @@ sources:
     url: https://support.google.com/notebooklm/?hl=zh-Hant
   - label: Notion 官方說明中心：Notion AI 與專案文件整理
     url: https://www.notion.com/help/category/notion-ai
+pillar: ai-workflow
+matrixRole: tool
+crossPillars:
+  - threads
+  - seo
 ---
 
 多數公司的專案複盤都有兩個結局：要嘛變成批鬥大會，大家忙著解釋不是自己的錯；要嘛寫出一份很客氣的檢討報告，結尾寫「下次要加強跨部門溝通」，存進雲端後再也沒人打開。

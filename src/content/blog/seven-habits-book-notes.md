@@ -24,6 +24,11 @@ faq:
   - q: 七個習慣可以怎麼用在行銷工作？
     a: >-
       可以把它轉成工作上的思考：主動分析問題、先確認商業目標、保留時間研究市場與消費者、理解其他部門的目標、先理解消費者真正的情境，並持續更新自己在 AI 時代的判斷能力。
+pillar: positioning
+matrixRole: howto
+crossPillars:
+  - threads
+  - monetization
 ---
 
 你有沒有發現，很多人每天都很忙，卻不一定知道自己究竟在忙什麼？

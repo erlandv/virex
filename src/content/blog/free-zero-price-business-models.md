@@ -24,6 +24,11 @@ faq:
   - q: 知識型自媒體可以怎麼運用免費經濟？
     a: >-
       可以從三個方向思考：不要急著把所有內容都拿來賣、讓免費內容與付費產品解決不同層次的需求，以及把免費內容當成可以重複利用的資產。
+pillar: monetization
+matrixRole: howto
+crossPillars:
+  - positioning
+  - seo
 ---
 
 如果有兩個商品，一個賣 10 元，另一個完全免費，你會選哪一個？

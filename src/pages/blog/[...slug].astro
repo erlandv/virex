@@ -5,6 +5,7 @@ import { siteConfig } from '@/config';
 import { getNextPost, getPublishedPosts } from '@/lib/blog';
 import { getThemeByName } from '@/lib/themes';
 import { getArticleTopicCluster } from '@/lib/topic-curation';
+import { getMatrixNavigation } from '@/lib/content-matrix';
 
 export async function getStaticPaths() {
   const posts = await getPublishedPosts();
@@ -25,6 +26,11 @@ const category = getThemeByName(post.data.category);
 const allPosts = await getPublishedPosts();
 const nextPost = getNextPost(post, allPosts);
 const topicCluster = getArticleTopicCluster(post.id, post.data.category, allPosts, nextPost?.id);
+const matrixExcludeIds = [
+  ...(nextPost ? [nextPost.id] : []),
+  ...(topicCluster ? topicCluster.relatedPosts.map((a) => a.id) : []),
+];
+const matrixNav = getMatrixNavigation(post, allPosts, matrixExcludeIds);
 ---
 
 <BlogLayout
@@ -44,6 +50,7 @@ const topicCluster = getArticleTopicCluster(post.id, post.data.category, allPost
   category={category}
   postId={post.id}
   topicCluster={topicCluster}
+  matrixNav={matrixNav}
   testedAt={post.data.testedAt}
   testNotes={post.data.testNotes}
   sources={post.data.sources}
