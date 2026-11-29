@@ -90,10 +90,10 @@ const collectionSchema = {
     />
   </Fragment>
 
-  <Breadcrumbs items={[{ label: '首頁', href: '/' }, { label: '免費資源' }]} />
+  <Breadcrumbs items={[{ label: '首頁', href: '/' }, { label: '免費資源' }]} containerClass="max-w-4xl" />
 
   <section class="page-band">
-    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
       <div class="max-w-3xl">
         <p class="text-sm font-semibold tracking-[0.15em] text-primary">免費工具與範本</p>
         <h1 class="mt-3 text-3xl font-extrabold leading-tight tracking-tight text-text md:text-4xl lg:text-5xl">
@@ -115,7 +115,7 @@ const collectionSchema = {
 
 
   <section class="bg-background py-16 md:py-20" aria-labelledby="library-title">
-    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
       <div class="max-w-3xl" data-reveal>
         <p class="text-xs font-bold uppercase tracking-[0.18em] text-primary">免費資源分類</p>
         <h2 id="library-title" class="mt-3 text-2xl font-extrabold tracking-tight text-text md:text-3xl">
@@ -144,7 +144,7 @@ const collectionSchema = {
         </ul>
       </div>
 
-      <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <div class="mt-10 grid gap-5 sm:grid-cols-2">
         {libraries.map((item, index) => (
           <a
             href={item.href}
@@ -172,7 +172,7 @@ const collectionSchema = {
   </section>
 
   <section class="bg-surface py-16 md:py-20">
-    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
       <!-- 輕量電子報承接區 -->
       <div class="mb-6 rounded-2xl border border-border bg-background p-6 sm:flex sm:items-center sm:justify-between sm:gap-6 md:p-7" data-reveal>
         <div class="max-w-2xl">

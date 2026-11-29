@@ -13,10 +13,10 @@ const themeCounts = getThemeCounts(allPosts);
 ---
 
 <MarketingLayout title="所有文章" description="比利陳的全部文章。依主題篩選，或直接搜尋想了解的問題。">
-  <Breadcrumbs items={[{ label: '首頁', href: '/' }, { label: '文章' }]} />
+  <Breadcrumbs containerClass="max-w-4xl" items={[{ label: '首頁', href: '/' }, { label: '文章' }]} />
 
   <section class="page-band">
-    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
       <h1 class="text-3xl font-extrabold leading-tight tracking-tight text-text md:text-4xl lg:text-5xl" data-blog-heading>
         所有文章
       </h1>
@@ -34,7 +34,7 @@ const themeCounts = getThemeCounts(allPosts);
   </section>
 
   <section class="bg-background pb-20 pt-12 md:pt-14" data-blog-browse>
-    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
       <BlogTopicNav items={themeCounts} variant="pills" />
 
       <section

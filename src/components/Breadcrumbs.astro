@@ -8,9 +8,15 @@ interface Props {
   items: BreadcrumbItem[];
   ariaLabel?: string;
   class?: string;
+  containerClass?: string;
 }
 
-const { items, ariaLabel = '麵包屑', class: className = '' } = Astro.props;
+const {
+  items,
+  ariaLabel = '麵包屑',
+  class: className = '',
+  containerClass = 'max-w-7xl',
+} = Astro.props;
 ---
 
 <nav
@@ -18,7 +24,7 @@ const { items, ariaLabel = '麵包屑', class: className = '' } = Astro.props;
   class:list={['bg-background', className]}
   data-pagefind-ignore
 >
-  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+  <div class:list={['mx-auto px-4 sm:px-6 lg:px-8', containerClass]}>
     <ol
       class="flex min-h-10 flex-wrap items-center gap-x-1.5 gap-y-0.5 py-2.5 text-xs font-medium text-text-muted"
       role="list"
