@@ -1,7 +1,6 @@
 ---
-title: "NotebookLM PDF 讀不到？免費 OCR 轉換法與常見缺點排錯指南（2027）"
-description: >-
-  用 NotebookLM 遇到掃描 PDF 讀不到、Excel／CSV 亂碼、檔案超過上限、文字很硬像說明書或引用亂掉？這篇整合免費版上限與支援格式速查、三種免費 OCR 轉換法、Excel／CSV 轉檔實測與 7 大痛點排查，一次解決。
+title: "NotebookLM PDF 讀不到？免費 OCR 轉換法與常見問題排錯"
+description: "NotebookLM 掃描 PDF 讀不到、Excel／CSV 亂碼、超過上限或引用亂掉？這篇整理免費版上限與格式速查、三種免費 OCR 轉換法，以及 7 個常見痛點的排查。"
 publishedDate: 2026-04-10T00:00:00Z
 updatedDate: 2026-11-27T08:00:00+08:00
 author: 比利陳 Billy Chen

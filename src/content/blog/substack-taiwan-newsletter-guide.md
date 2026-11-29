@@ -1,7 +1,6 @@
 ---
-title: "Substack 台灣怎麼用（2027）？中文介面設定、收費限制與從社群導流實戰"
-description: >-
-  Substack 是什麼？台灣創作者怎麼用 Substack 經營電子報？這篇 2027 最新實戰指南完整拆解 Substack 繁體中文介面切換、五大核心模組（電子報、Notes、跨站互推）、跟方格子／Medium／Mailchimp 的差別、台灣 Stripe 收費限制解法，以及我實際經營電子報的歡迎信與導流做法。
+title: "Substack 台灣怎麼用（2027）？中文介面、收費限制與導流實戰"
+description: "台灣創作者怎麼用 Substack 經營電子報？這篇整理繁體中文介面切換、五大核心模組、與方格子／Medium／Mailchimp 的差別、台灣 Stripe 收費限制解法，以及我實際經營的歡迎信與導流做法。"
 publishedDate: 2026-11-27T06:00:00Z
 updatedDate: 2026-11-28T10:00:00+08:00
 author: 比利陳 Billy Chen

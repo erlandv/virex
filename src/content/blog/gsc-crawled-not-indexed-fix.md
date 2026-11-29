@@ -1,7 +1,6 @@
 ---
-title: "Google Search Console 沒收錄怎麼辦？「已檢索未建立索引」排查與拉流量指南（2027）"
-description: >-
-  文章發了好幾週卻在 Google 搜不到？打開 Google Search Console 看到「已檢索，目前未建立索引」卻不知從何下手？這篇從排除收錄卡關的 5 步實戰排查法講起，一路帶你做到收錄後用 GSC 成效報表撈出第 2 頁潛力關鍵字、把第一波搜尋流量拉起來。
+title: "Search Console 沒收錄怎麼辦？「已檢索未建立索引」5 步排查"
+description: "文章發了幾週，Google 卻搜不到？這篇用 5 步排查「已檢索，目前未建立索引」，收錄後再用 GSC 成效報表找出第 2 頁的潛力關鍵字，拉起第一波搜尋流量。"
 publishedDate: 2026-11-27T04:00:00Z
 updatedDate: 2026-11-28T11:00:00+08:00
 author: 比利陳 Billy Chen

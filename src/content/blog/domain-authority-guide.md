@@ -1,5 +1,5 @@
 ---
-title: "網站權重（DA／DR）是什麼？別把第三方分數當 Google 評分，SEO 該看什麼"
+title: "網站權重（DA／DR）是什麼？別把第三方分數當 Google 評分"
 description: >-
   很多人做 SEO 天天盯著 DA、DR 等網站權重分數焦慮。這篇用白話講清楚網站權重其實是第三方工具估算值，以及比起追分數，你真正該先看懂的 GSC 與內容指標。
 publishedDate: 2023-03-27T01:00:00Z
