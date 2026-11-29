@@ -111,18 +111,18 @@ const breadcrumbs = [
 
 <MarketingLayout
   title={`網站地圖 - ${siteConfig.name}`}
-  description={`全站 ${totalPages} 個頁面的索引：主要頁面、四套教學專題、九個文章分類與全部文章。`}
+  description={`全站 ${totalPages} 個頁面的索引：主要頁面、四套系統教學、${blogThemes.length} 大主題分類與全部文章。`}
 >
-  <Breadcrumbs items={breadcrumbs} />
+  <Breadcrumbs containerClass="max-w-4xl" items={breadcrumbs} />
 
   <section class="page-band">
-    <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+    <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
       <p class="text-sm font-semibold tracking-[0.15em] text-primary">網站地圖</p>
       <h1 class="mt-3 text-3xl font-extrabold leading-tight tracking-tight text-text md:text-4xl">
         全站 {totalPages} 個頁面，一次看完
       </h1>
       <p class="mt-4 max-w-2xl text-base leading-relaxed text-text-muted md:text-lg">
-        找不到想看的東西，從這裡開始。分成四塊：主要頁面、教學專題、文章分類、其他頁面。
+        找不到想看的東西，從這裡開始。分成四塊：主要頁面、系統教學、文章分類、其他頁面。
       </p>
       <p class="mt-5 text-sm text-text-muted">
         給 Google 的版本是 XML：<a class="font-semibold text-primary underline" href={xmlSitemap}>{xmlSitemap}</a>
@@ -131,7 +131,7 @@ const breadcrumbs = [
   </section>
 
   <section class="bg-background pb-14 pt-10 md:pt-12">
-    <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 space-y-12">
+    <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 space-y-12">
       <div>
         <h2 class="text-xl font-extrabold tracking-tight text-text">主要頁面</h2>
         <ul class="mt-4 grid grid-cols-2 gap-x-6 gap-y-2 text-sm sm:grid-cols-3">
@@ -148,8 +148,8 @@ const breadcrumbs = [
       </div>
 
       <div>
-        <h2 class="text-xl font-extrabold tracking-tight text-text">教學專題</h2>
-        <p class="mt-2 text-sm text-text-muted">四套系列，各有章節順序，建議照編號讀。</p>
+        <h2 class="text-xl font-extrabold tracking-tight text-text">系統教學</h2>
+        <p class="mt-2 text-sm text-text-muted">四套系統指南，各有章節順序，建議照編號讀（完整收錄於 <a class="font-semibold text-primary hover:underline" href="/topics/">知識地圖</a>）。</p>
         <div class="mt-5 grid gap-4 md:grid-cols-2">
           {
             series.map((item) => (
@@ -176,8 +176,23 @@ const breadcrumbs = [
       </div>
 
       <div>
+        <h2 class="text-xl font-extrabold tracking-tight text-text">知識地圖（8 大主題書櫃）</h2>
+        <p class="mt-2 text-sm text-text-muted">依閱讀思考、AI 協作、個人輸出與行銷策略整理的主題支柱頁。</p>
+        <ul class="mt-4 grid grid-cols-2 gap-x-6 gap-y-2 text-sm sm:grid-cols-4">
+          <li><a class="text-text-muted hover:text-primary" href="/topics/book-guides/">書籍導讀</a></li>
+          <li><a class="text-text-muted hover:text-primary" href="/topics/learning/">學習與能力</a></li>
+          <li><a class="text-text-muted hover:text-primary" href="/topics/ai-workflow/">AI 工作流程與工具</a></li>
+          <li><a class="text-text-muted hover:text-primary" href="/topics/notebooklm/">NotebookLM 實戰</a></li>
+          <li><a class="text-text-muted hover:text-primary" href="/topics/career/">職涯與轉型</a></li>
+          <li><a class="text-text-muted hover:text-primary" href="/topics/personal-business/">自媒體與個人事業</a></li>
+          <li><a class="text-text-muted hover:text-primary" href="/topics/marketing/">行銷、SEO 與廣告</a></li>
+          <li><a class="text-text-muted hover:text-primary" href="/topics/business-model/">商業模式與獲利</a></li>
+        </ul>
+      </div>
+
+      <div>
         <h2 class="text-xl font-extrabold tracking-tight text-text">文章分類</h2>
-        <p class="mt-2 text-sm text-text-muted">目前共有 {posts.length} 篇文章，依主題分類排列。</p>
+        <p class="mt-2 text-sm text-text-muted">目前共有 {posts.length} 篇文章，依 {blogThemes.length} 個文章分類排列。</p>
         <div class="mt-5 space-y-6">
           {
             byTheme

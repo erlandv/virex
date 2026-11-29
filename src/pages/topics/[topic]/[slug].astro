@@ -129,9 +129,10 @@ const schema = {
   structuredData={[schema]}
 >
   <Breadcrumbs
+    containerClass="max-w-4xl"
     items={[
       { label: '首頁', href: '/' },
-      { label: '主題', href: '/topics/' },
+      { label: '知識地圖', href: '/topics/' },
       { label: area.name, href: `/topics/${area.slug}/` },
       { label: heroHeading },
     ]}
@@ -255,7 +256,7 @@ const schema = {
       }
       <p class="mt-8 text-sm text-text-muted">
         <a href="/topics/" class="font-semibold text-primary hover:text-primary-dark">
-          ← 回到所有主題
+          ← 回到知識地圖
         </a>
       </p>
     </div>
