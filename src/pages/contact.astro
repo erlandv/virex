@@ -1,7 +1,6 @@
 ---
 import MarketingLayout from '@/layouts/MarketingLayout.astro';
 import Breadcrumbs from '@/components/Breadcrumbs.astro';
-import PageHeader from '@sections/content/PageHeader.astro';
 import ContactForm from '@forms/ContactForm.astro';
 import { Icon } from 'astro-icon/components';
 import { siteConfig, contact, contactMethods, contactFAQs } from '@/config';
@@ -11,20 +10,30 @@ const office = contact.address;
 ---
 
 <MarketingLayout
-  title={`聯絡我們 - ${siteConfig.name}`}
-  description={`有任何問題或想進一步交流嗎？歡迎透過表單或社群媒體與 ${siteConfig.name} 聯絡。`}
+  title={`聯絡我 - ${siteConfig.name}`}
+  description={`有任何問題、專欄邀稿或想進一步交流嗎？歡迎透過表單、Email 或社群平台與 ${siteConfig.name} 聯絡。`}
 >
-  <Breadcrumbs items={[{ label: '首頁', href: '/' }, { label: '聯絡我們' }]} />
+  <Breadcrumbs containerClass="max-w-4xl" items={[{ label: '首頁', href: '/' }, { label: '聯絡我' }]} />
 
-  <PageHeader title="與我聯絡" align="left" maxWidth="lg" />
+  <section class="page-band">
+    <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+      <p class="text-sm font-semibold tracking-[0.15em] text-primary">聯絡與交流</p>
+      <h1 class="mt-3 text-3xl font-extrabold leading-tight tracking-tight text-text md:text-4xl lg:text-5xl">
+        與我聯絡
+      </h1>
+      <p class="mt-4 max-w-2xl text-base leading-relaxed text-text-muted md:text-lg">
+        無論是文章交流、專欄邀稿、書籍或工具實測合作，都歡迎直接填寫表單或寫信給我。
+      </p>
+    </div>
+  </section>
 
   <section class="py-section bg-surface">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
         <div>
           <h2 class="text-2xl font-bold text-text mb-8">傳送訊息</h2>
           <ContactForm />
-          <p class="mt-4 text-sm text-text-muted">我們會保護你的隱私資訊，並僅用於回覆你的請求。</p>
+          <p class="mt-4 text-sm text-text-muted">我會保護你的隱私資訊，並僅用於回覆你的來信。</p>
         </div>
 
         <div class="space-y-8">

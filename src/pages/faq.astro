@@ -1,59 +1,63 @@
 ---
 import MarketingLayout from '@/layouts/MarketingLayout.astro';
 import Breadcrumbs from '@/components/Breadcrumbs.astro';
-import PageHeader from '@sections/content/PageHeader.astro';
 import FAQSection from '@sections/content/FAQSection.astro';
 import CTA from '@sections/marketing/CTA.astro';
 import { siteConfig } from '@/config';
 
 const faqCategories = [
   {
-    name: '關於部落格',
+    name: '關於這個網站',
     faqs: [
       {
-        question: `關於 ${siteConfig.name}？`,
+        question: '比利陳｜行銷裡的路人甲主要寫什麼內容？',
         answer:
-          `${siteConfig.name} 是一個專注於技術分享、選物評論與個人成長的空間。我希望透過文字，將複雜的技術簡單化，並記錄下生活中的各種啟發。`,
+          '這裡不追每天的 AI 新聞，也不鼓勵盲目辭職創業。網站聚焦在「工作之餘如何透過閱讀整理、個人輸出、行銷視角與 AI 協作，累積帶得走的思考框架與選擇權」，所有內容都來自十年實戰經驗、大量閱讀拆解與親自實測。',
       },
       {
-        question: '這個網站是用什麼技術架設的？',
+        question: '第一次來這裡，建議從哪裡開始看？',
         answer:
-          '本站採用 Astro 框架建構，結合 Tailwind CSS 進行樣式設計。這讓網站擁有極快的加載速度與優秀的閱讀體驗。',
+          '如果想依自己現在的狀態挑一篇長文馬上讀，可以先看「這裡開始（/start-here/）」；想照章節學完整專題或依 8 大主題書櫃翻找，可以直接逛「知識地圖（/topics/）」。',
       },
       {
-        question: '我該如何訂閱最新的文章？',
+        question: '網站的文章與電子報是 AI 寫的嗎？',
         answer:
-          '您可以定期回到本站查看「最新文章」區塊，或者追蹤我的社群媒體，我會在發布新內容時同步更新。',
+          '站上的文章與 Substack 電子報都由比利陳本人思考、定調與撰寫；研究整理與架構校對過程中會善用 AI 輔助，但核心觀點、實測驗證與最終定案皆由真人把關。',
+      },
+      {
+        question: '我該如何訂閱最新內容？',
+        answer:
+          '最推薦免費訂閱我的 Substack 電子報（billy4select.substack.com），每週會寄出一封實戰思考與精選筆記；也可以追蹤 Threads 或 YouTube 同步收到更新。',
       },
     ],
   },
   {
-    name: '內容授權與轉載',
+    name: '內容授權與參考來源',
     faqs: [
       {
-        question: '我可以轉載部落格的文章嗎？',
+        question: '我可以轉載或引用站上的文章與資源嗎？',
         answer:
-          '歡迎在非商業用途下分享文章連結。若是全文轉載，請事先來信聯絡取得授權，並在標題或文首註明原文出處與作者。',
+          '歡迎在非商業用途下分享文章連結，或直接取用「免費資源」頁面的指令範本、任務卡與模板。若是全文轉載，請事先來信取得授權，並在文首註明原文出處與作者。',
       },
       {
-        question: '文章內容是否有參考資料？',
+        question: '工具教學與評測的資料有依據嗎？',
         answer:
-          '為了確保正確性，技術類文章我都會盡量附上官方文件連結或參考來源。若您發現內容有誤，非常歡迎留言或聯絡我修正。',
+          '涉及 AI 工具、平台規格、廣告或 SEO 實測的文章，我都會標註實測時間與官方參考來源。如果發現平台改版或內容有誤，非常歡迎來信提醒我更新。',
       },
     ],
   },
   {
-    name: '合作與交流',
+    name: '交流與聯絡方式',
     faqs: [
       {
-        question: '有提供技術諮詢或合作計畫嗎？',
+        question: '有提供專欄邀稿、演講或合作交流嗎？',
         answer:
-          '我非常歡迎各類型的技術交流、專欄邀稿或產品評論合作。請透過聯絡頁面或 Email 提供詳細說明，我會盡快回覆您。',
+          '歡迎內容交流、專欄邀稿、書籍／產品實測合作或企業內訓洽談。請透過聯絡頁面或直接寄信到 billy4select@gmail.com 說明需求，我會盡快回覆。',
       },
       {
-        question: '如何聯絡到作者本人？',
+        question: '怎麼聯絡到比利陳本人？',
         answer:
-          '最快的方式是透過「聯絡我們」頁面的表單，或是直接發送郵件到我的電子信箱。我也常出沒在 Discord 社群中，歡迎加入一起聊天。',
+          '最快的方式是透過「聯絡我」頁面的表單，或直接寫信到 billy4select@gmail.com；日常短篇交流也常出沒在 Threads（@billy4select）。',
       },
     ],
   },
@@ -62,21 +66,30 @@ const faqCategories = [
 
 <MarketingLayout
   title={`常見問題 - ${siteConfig.name}`}
-  description={`關於 ${siteConfig.name} 的常見問題解答。了解本站的內容、授權規範與合作方式。`}
+  description="關於比利陳｜行銷裡的路人甲的常見問題：網站定位、新手閱讀路線、電子報訂閱、內容授權與聯絡方式。"
 >
-  <Breadcrumbs items={[{ label: '首頁', href: '/' }, { label: '常見問題' }]} />
+  <Breadcrumbs containerClass="max-w-4xl" items={[{ label: '首頁', href: '/' }, { label: '常見問題' }]} />
 
-  <PageHeader title="常見問題">
-    <a href="/contact/" class="text-[#FF6A00] hover:underline">找不到答案？直接與我聯絡。</a>
-  </PageHeader>
+  <section class="page-band">
+    <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+      <p class="text-sm font-semibold tracking-[0.15em] text-primary">常見問答</p>
+      <h1 class="mt-3 text-3xl font-extrabold leading-tight tracking-tight text-text md:text-4xl lg:text-5xl">
+        常見問題
+      </h1>
+      <p class="mt-4 max-w-2xl text-base leading-relaxed text-text-muted md:text-lg">
+        整理大家最常問的幾個問題。找不到答案的話，歡迎直接
+        <a href="/contact/" class="font-semibold text-primary hover:underline">寫信與我聯絡</a>。
+      </p>
+    </div>
+  </section>
 
   <FAQSection categories={faqCategories} variant="accordion" background="default" />
 
   <CTA
     title="還有其他疑問？"
-    description="直接寫信給我。"
+    description="可以直接寫信給我，或先免費訂閱每週一封的 Substack 電子報。"
     action={{ label: '前往聯絡頁面', href: '/contact/' }}
-    secondaryAction={{ label: '加入社群討論', href: siteConfig.social.discord || '#' }}
+    secondaryAction={{ label: '免費訂閱 Substack 電子報', href: 'https://billy4select.substack.com/' }}
     background="muted"
   />
 </MarketingLayout>

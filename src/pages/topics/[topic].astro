@@ -75,7 +75,7 @@ const hubMeta: Record<string, { title: string; description: string; heading: str
   'book-guides': {
     title: '商業書籍導讀與重點整理總覽：行銷、商業模式與職涯讀書筆記',
     description:
-      '比利陳精選 9 本商業模式、行銷心理與職涯思維書單導讀，把厚重理論拆成職場與一人公司可以直接拿來用的判斷框架。',
+      '比利陳精選 9 本商業模式、行銷心理與職涯思維書單導讀，把厚重理論拆成職場與日常決策可以直接拿來用的判斷框架。',
     heading: '書籍導讀',
   },
   'personal-business': {
@@ -124,9 +124,10 @@ const schema = {
   structuredData={[schema]}
 >
   <Breadcrumbs
+    containerClass="max-w-4xl"
     items={[
       { label: '首頁', href: '/' },
-      { label: '主題', href: '/topics/' },
+      { label: '知識地圖', href: '/topics/' },
       { label: area.name },
     ]}
   />

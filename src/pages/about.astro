@@ -81,7 +81,7 @@ const booksSchema = {
 
 <MarketingLayout
   title={`關於 ${entityConfig.canonicalBrand}`}
-  description="比利陳｜行銷裡的路人甲（Billy Chen）。十多年 PM、品牌、整合行銷與廣告投放實戰經驗，獨立出版五本電子書，公開聯絡信箱 billy4select@gmail.com。分享 AI 工作流、行銷策略、SEO 與個人事業的實測與觀察。"
+  description="比利陳｜行銷裡的路人甲（Billy Chen）。十多年 PM、品牌、整合行銷與廣告投放實戰經驗，獨立出版五本電子書。透過閱讀、研究與觀察，整理成學習、個人輸出與日常工作都能直接用上的思考框架。"
   structuredData={[profilePageSchema, booksSchema]}
 >
   <Breadcrumbs items={[{ label: '首頁', href: '/' }, { label: '關於我' }]} containerClass="max-w-4xl" />
@@ -110,7 +110,7 @@ const booksSchema = {
         </div>
 
         <p class="mt-6 max-w-2xl text-base leading-relaxed text-text-muted md:text-lg">
-          認識比利陳（Billy Chen）與這個知識庫的建立初衷。了解我如何結合十年實戰與親自實測，整理出可驗證、可執行的行銷與 AI 方法。
+          平常除了工作，最大的習慣就是透過大量閱讀、研究與觀察，把零散的知識整理成清楚的思考框架。這裡記錄的，是經過消化、拆解後，能幫你在學習、輸出與日常工作上少走彎路的實用方法。
         </p>
 
         <dl class="mt-6 grid grid-cols-1 gap-3 rounded-2xl border border-border bg-background/80 p-4 text-xs sm:grid-cols-2 sm:p-5 sm:text-sm">
@@ -148,7 +148,7 @@ const booksSchema = {
           </p>
 
           <p>
-            2025 到 2026 年，我獨立出版了五本電子書，也持續研究 AI 如何改變工作流程、內容行銷與一人商業模式。
+            2025 到 2026 年，我獨立出版了五本電子書，也持續研究如何把閱讀整理、AI 工作流與行銷思維放進日常工作與個人輸出裡，累積真正帶得走的能力。
           </p>
         </div>
 
@@ -302,8 +302,9 @@ const booksSchema = {
   <!-- 文章入口 -->
   <CTA
     title="繼續探索"
-    description="從主題挑一個開始，或直接看最新文章。"
-    action={{ label: '看看最新文章', href: '/blog/' }}
+    description="從知識地圖挑一個領域開始，或直接逛最新文章。"
+    action={{ label: '探索知識地圖', href: '/topics/' }}
+    secondaryAction={{ label: '看看最新文章', href: '/blog/' }}
     background="muted"
   />
 </MarketingLayout>
