@@ -15,6 +15,8 @@ import ThemePostRow from '@/components/blog/ThemePostRow.astro';
 import { sortByDate, postUrl, getPublishedPosts } from '@/lib/blog';
 import {
   homeExploreEntries,
+  homeLatestExcludedCategories,
+  homeLatestExcludedSlugs,
   homeSeries,
   homeThinkingPosts,
   homepageConfig,
@@ -23,7 +25,13 @@ import { siteConfig } from '@/config';
 
 const allPosts = await getPublishedPosts();
 const sortedPosts = sortByDate(allPosts);
-const latestPosts = sortedPosts.slice(0, homepageConfig.latestCount);
+const latestPosts = sortedPosts
+  .filter(
+    (post) =>
+      !homeLatestExcludedCategories.has(post.data.category) &&
+      !homeLatestExcludedSlugs.has(post.id)
+  )
+  .slice(0, homepageConfig.latestCount);
 
 const postById = new Map(allPosts.map((p) => [p.id, p]));
 const thinkingPosts = homeThinkingPosts
@@ -65,14 +73,14 @@ const readerFeedback = (featuredTestimonials.length > 0 ? featuredTestimonials :
 >
   <Hero
     title={"讓工作與生活，\n多一些值得探索的可能。"}
-    subtitle="分享值得使用的工具、值得學習的方法、值得閱讀的內容，以及對行銷、商業、AI、工作與個人成長的觀察。"
+    subtitle={"在上班與辭職創業之間，你還有第三選擇。\n陪你在工作之餘透過閱讀與輸出，\n用行銷視角與 AI 協作，為生活多長出選擇權。"}
     primaryCTA={{
       label: '從這裡開始',
       href: '/start-here/',
     }}
     secondaryCTA={{
-      label: '瀏覽 4 大教學專題',
-      href: '/series/',
+      label: '關於我',
+      href: '/about/',
     }}
     minHeight="large"
   />
