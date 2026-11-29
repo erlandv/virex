@@ -12,20 +12,28 @@ const { series } = Astro.props;
 <section id="series" class="bg-surface py-16 md:py-24">
   <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
     <div class="flex flex-col gap-3 md:flex-row md:items-end md:justify-between" data-reveal>
-      <div class="max-w-xl">
+      <div class="max-w-2xl">
         <h2 class="text-2xl font-extrabold tracking-tight text-text md:text-3xl">
           深入學習
         </h2>
+        <p class="mt-2 text-sm leading-relaxed text-text-muted md:text-base">
+          精選四套可以照順序讀完的系統指南，更多主題書櫃收錄在知識地圖。
+        </p>
       </div>
-      <p class="max-w-sm text-sm leading-relaxed text-text-muted md:text-right">
-        四套可以照順序讀完的教學。
-      </p>
+      <a
+        href="/topics/"
+        class="inline-flex shrink-0 items-center gap-1 text-sm font-semibold text-primary transition-colors hover:underline"
+      >
+        進入完整知識地圖（含 8 大主題書櫃）
+        <span aria-hidden="true">→</span>
+      </a>
     </div>
 
-    <div class="mt-12 grid gap-6 lg:grid-cols-2">
+    <div class="mt-10 grid gap-5 lg:grid-cols-2">
       {
         series.map((item, sIndex) => (
-          <article
+          <a
+            href={item.href}
             data-reveal
             style={`--reveal-delay: ${sIndex * 80}ms;`}
             class="editorial-card group flex h-full flex-col rounded-2xl border border-border bg-background p-6"
@@ -39,47 +47,21 @@ const { series } = Astro.props;
               </span>
             </div>
 
-            <h3 class="mt-5 text-xl font-extrabold tracking-tight text-text md:text-2xl">
+            <h3 class="mt-4 text-xl font-extrabold tracking-tight text-text transition-colors group-hover:text-primary md:text-2xl">
               {item.name}
             </h3>
-            <p class="mt-3 text-sm leading-relaxed text-text-muted md:text-base">
+            <p class="mt-2.5 flex-1 line-clamp-2 text-sm leading-relaxed text-text-muted md:text-base">
               {item.description}
             </p>
 
-            <ul class="mt-6 space-y-0 border-t border-border">
-              {
-                item.chapters.map((chapter, index) => (
-                  <li class="border-b border-border">
-                    <a
-                      href={chapter.href}
-                      class="group flex items-center gap-3 py-3.5 transition-colors hover:text-primary"
-                    >
-                      <span class="font-mono text-xs tabular-nums text-primary/40">
-                        {String(index + 1).padStart(2, '0')}
-                      </span>
-                      <span class="flex-1 text-sm font-medium text-text transition-colors group-hover:text-primary">
-                        {chapter.label}
-                      </span>
-                      <Icon
-                        name="lucide:arrow-up-right"
-                        class="h-3.5 w-3.5 shrink-0 text-text-muted transition-colors group-hover:text-primary"
-                      />
-                    </a>
-                  </li>
-                ))
-              }
-            </ul>
-
-            <div class="mt-auto pt-6">
-              <a
-                href={item.href}
-                class="inline-flex items-center gap-1.5 text-sm font-semibold text-primary transition-colors hover:underline"
-              >
-                進入教學
-                <Icon name="lucide:arrow-right" class="h-4 w-4" />
-              </a>
+            <div class="mt-6 flex items-center gap-1.5 border-t border-border pt-4 text-sm font-semibold text-primary">
+              <span>進入教學</span>
+              <Icon
+                name="lucide:arrow-right"
+                class="h-4 w-4 transition-transform group-hover:translate-x-0.5"
+              />
             </div>
-          </article>
+          </a>
         ))
       }
     </div>
