@@ -5,10 +5,11 @@ interface Props {
   items: { theme: BlogTheme; count: number }[];
   current?: string;
   variant?: 'cards' | 'pills' | 'tabs';
+  totalCount?: number;
 }
 
-const { items, current, variant = 'cards' } = Astro.props;
-const totalCount = items.reduce((sum, item) => sum + item.count, 0);
+const { items, current, variant = 'cards', totalCount: explicitTotalCount } = Astro.props;
+const totalCount = explicitTotalCount ?? items.reduce((sum, item) => sum + item.count, 0);
 ---
 
 {

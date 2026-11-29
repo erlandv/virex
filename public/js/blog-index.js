@@ -20,11 +20,17 @@
     themes[pill.getAttribute('data-blog-filter') || 'all'] = true;
   });
 
+  var legacyThemeMap = {
+    advertising: 'marketing-strategy',
+    'seo-content': 'marketing-strategy',
+  };
+
   var state = { theme: 'all', page: 1 };
 
   function readUrl() {
     var params = new URLSearchParams(window.location.search);
-    var theme = params.get('theme') || 'all';
+    var rawTheme = params.get('theme') || 'all';
+    var theme = legacyThemeMap[rawTheme] || rawTheme;
     state.theme = themes[theme] ? theme : 'all';
 
     var page = parseInt(params.get('page') || '1', 10);
@@ -105,7 +111,8 @@
       state.theme === 'all'
         ? rows
         : rows.filter(function (row) {
-            return row.getAttribute('data-theme') === state.theme;
+            var attr = row.getAttribute('data-themes') || row.getAttribute('data-theme') || '';
+            return attr.split(/\s+/).indexOf(state.theme) !== -1;
           });
 
     var totalPages = Math.max(1, Math.ceil(matching.length / pageSize));
