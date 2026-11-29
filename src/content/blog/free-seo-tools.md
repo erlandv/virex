@@ -46,7 +46,7 @@ crossPillars:
 
 ## 為什麼先把這兩支用熟就夠了
 
-![Google Search Console 與 GA4 兩大免費官方 SEO 工具分工對照圖](/images/blog/free-seo-tools-gsc-ga4.svg)
+![Search Console 與 GA4 的分工對照圖](/images/blog/free-seo-tools-gsc-ga4.svg)
 
 因為做網站真正要搞懂的事只有兩件：**人從哪裡來**，以及**進來之後的反應好不好**。
 
@@ -60,11 +60,11 @@ GSC 是 Google 官方直接給你的第一手數據，沒有任何第三方工�
 
 人進來網站之後，到底有沒有真的在看你的東西？
 
-進 GA4 確認流量來源（是自然搜尋、Threads 還是廣告進來的），再看停留時間、跳出率跟轉換事件。如果某頁從搜尋進來很多人、跳出率卻超高，就代表內容沒接住搜尋意圖。
+進 GA4 確認流量來源（是自然搜尋、Threads 還是廣告進來的），再看停留時間、跳出率跟重要事件。如果某頁從搜尋進來很多人、跳出率卻超高，就代表內容沒接住搜尋意圖。
 
 ## 其他偶爾輔助用的免費工具
 
-![GSC 與 GA4 以外偶爾輔助用的三類免費 SEO 工具：速度檢測、搜尋結果直看與技術檢查](/images/blog/free-seo-tools-aux-3.svg)
+![GSC 與 GA4 以外的三類輔助免費工具](/images/blog/free-seo-tools-aux-3.svg)
 
 | 你當下要解決的問題 | 免費工具 | 什麼時候再開 |
 | :--- | :--- | :--- |

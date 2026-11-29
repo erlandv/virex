@@ -104,9 +104,9 @@ Claude 在這點上老實很多。你跟它說預算只有 30 萬，它比較會
 
 跑完這兩步，通常 30 分鐘內就會有一份結構還算能看的初稿。剩下來的時間，拿去核對數字跟補上你自己對客戶的理解就好。
 
-## Claude Pro vs ChatGPT Plus 值得買嗎（2026）？訂閱選擇對照
+## Claude Pro vs ChatGPT Plus 值得買嗎？訂閱選擇對照
 
-![Claude Pro 與 ChatGPT Plus 訂閱決策三種建議：重寫作選 Claude、重全能選 ChatGPT、重度實戰雙修](/images/blog/claude-vs-chatgpt-buy-decision.svg)
+![Claude Pro 與 ChatGPT Plus 訂閱決策的三種建議](/images/blog/claude-vs-chatgpt-buy-decision.svg)
 
 如果你正在評估每月該付費訂閱哪一個 AI 工具，不用看複雜的跑分表，直接依你每天花最多時間的工作來選：
 

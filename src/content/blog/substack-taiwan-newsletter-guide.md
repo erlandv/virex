@@ -56,7 +56,7 @@ crossPillars:
 4. **Recommendations（跨作者推薦網路）**：這是 Substack 最特別的成長機制。你可以把欣賞的其他電子報加進推薦清單；當別人訂閱 A 作者時，系統會順便跳出「A 作者也推薦訂閱 B（你）」，勾選一下就能一鍵同步訂閱。
 5. **內建 Podcast 與討論區（Chat）**：如果你想做語音節目或跟核心訂戶開小型文字討論串，Substack 後台都直接內建，不需要額外租主機或開另一個 App。
 
-## Substack 跟方格子、Medium、傳統電子報工具差在哪？（2027 比較）
+## Substack 跟方格子、Medium、傳統電子報工具差在哪？
 
 ![Substack、方格子、Medium 與傳統電子報工具四大平台定位比較圖](/images/blog/substack-vs-platforms-matrix.svg)
 
@@ -73,7 +73,7 @@ crossPillars:
 
 如果讓我給剛起步的個人品牌、顧問或一人公司一個務實建議：在還沒靠內容穩定賺到錢之前，每個月多扛一兩千元軟體月費其實很消耗耐心。從這個角度看，Substack 是目前零固定成本累積 Email 名單最無痛的起點。
 
-## 台灣創作者最大的痛點：Stripe 不能收款，Substack 還值得用嗎？
+## 台灣創作者的痛點：Stripe 不能收款，還值得用嗎？
 
 先講事實：Substack 免費電子報永遠免費，但只要你想開啟站內「付費訂閱（Paid Subscription）」，後台強制綁定 **Stripe** 收款（Substack 抽成 10%＋Stripe 金流手續費）。截至目前，**台灣本地個人銀行帳戶與台灣登記公司仍未納入 Stripe 官方直接支援國家清單**。
 
@@ -85,9 +85,9 @@ crossPillars:
 2. **如果你本來就有海外公司／美國銀行帳戶**：
    - 確實可以直接開通 Substack 付費訂閱，但要注意跨國稅務申報與匯回成本；如果你的核心讀者都在台灣，先走第一條路簡單非常多。
 
-## 從零開始手把手：Substack 開站必做的 6 個設定（含繁體中文切換）
+## Substack 開站必做的 6 個設定（含繁體中文切換）
 
-![Substack 開站必做六步驟清單：繁中介面、刊頭定位、歡迎信、關於頁、推薦設定與匯入名單](/images/blog/substack-6-setup-steps.svg)
+![Substack 開站必做的六個步驟](/images/blog/substack-6-setup-steps.svg)
 
 以前很多人卻步是因為英文介面，但 Substack 已經正式推出繁體中文支援，現在從註冊到寄出第一封信大概 30 分鐘就能搞定：
 
@@ -133,7 +133,7 @@ Substack 允許你一次性支付 50 美金，把 `yourname.substack.com` 綁到
 - **固定節奏比高頻率重要**：每週一封或雙週一封都可以，最怕這週連寄三封、接著消失兩個月。
 - **一封信只講透一個核心主題**：不要把電子報寫成什麼都塞的大雜燴，講完一個具體判斷，文末放 1–2 個延伸長文連結點擊率反而最高。
 
-## 我怎麼從 Threads、部落格把人導進 Substack？（實際運作節奏）
+## 我怎麼從 Threads、部落格把人導進 Substack？
 
 ![一魚三吃導流線：從自有官網長文與 Threads 導流進 Substack 電子報名單](/images/blog/substack-content-funnel.svg)
 

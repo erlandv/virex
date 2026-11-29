@@ -158,3 +158,9 @@ AI 可以幫你快速抓出背景資訊，但真正的理解，必須由你自�
 如果不確定今天該從哪裡開始整理，最簡單的做法是打開你的瀏覽器書籤或待讀清單，挑一份超過一個月沒動過的資料，問自己：「我當初為什麼存它？現在會用在哪個輸出裡？」——答不出來就立刻刪掉。讓系統變乾淨，永遠比讓系統變龐大更重要。
 
 想看如何把日常會議與客戶專案資料也接進這套沉澱流程，可以接著看[《會議與專案資料怎麼沉澱成知識庫？四欄模板與 AI 整理法》](/blog/ai-knowledge-capture-meetings-projects/)，或是逛逛[《學習與能力》主題書櫃](/topics/learning/)與[《定位與職涯破局完整指南》](/positioning-guide/)。
+
+## 延伸閱讀
+
+- [NotebookLM vs Notion AI（2027）：知識庫怎麼選？](/blog/notebooklm-vs-notion-ai-knowledge-base/)
+- [會議與專案資料怎麼沉澱成知識庫？四欄模板與 AI 整理法](/blog/ai-knowledge-capture-meetings-projects/)
+- [用 AI 學新領域：從陌生到能交付的 30 天學習計畫](/blog/learn-new-field-with-ai-30-days/)

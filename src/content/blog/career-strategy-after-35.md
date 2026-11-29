@@ -114,7 +114,7 @@ crossPillars:
 
 ## 延伸閱讀
 
-- [離開公司後帶得走的能力：2027 中階主管的 5 項可攜帶資產與職涯護城河](/blog/mid-career-portable-assets/)
+- [離開公司後帶得走的能力：2027 中階主管的 5 項可攜帶資產](/blog/mid-career-portable-assets/)
 - [面對新的工作機會，怎麼判斷值不值得？把看得見與看不見的成本都算進去](/blog/career-opportunity-cost-decision/)
 - [AI 時代需要什麼能力？從操作工具到解決問題的職場能力地圖](/blog/ai-era-capability-map/)
 - [職涯轉型主題總覽](/topics/career/career-transition/)

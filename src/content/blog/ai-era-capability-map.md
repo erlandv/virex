@@ -110,7 +110,7 @@ crossPillars:
 
 ---
 
-## AI 時代該培養什麼能力：延伸閱讀
+## 延伸閱讀
 
 - [如何用 AI 學新領域？從陌生到能交付的 30 天路徑](/blog/learn-new-field-with-ai-30-days/)
 - [怎麼做能力盤點？寫出 T 型能力與可遷移技能的工作坊](/blog/capability-inventory-workshop/)

@@ -1,5 +1,5 @@
 ---
-title: "Google AI Pro（Gemini）值得買嗎？2027 費用與額度實測"
+title: "Google AI Pro（Gemini）值得買嗎（2027）？費用與額度實測"
 description: "Google AI Pro（Gemini）每月 NT$ 650 值得買嗎？這篇以整批上傳檔案、5 小時額度的實際消耗為基礎，比較 ChatGPT、Claude 的費用，並整理家庭共享規則與買後的工作流設定。"
 publishedDate: 2026-11-27T12:00:00+08:00
 updatedDate: 2026-11-28T10:30:00+08:00
@@ -85,7 +85,7 @@ Google 已將旗下個人 AI 訂閱整併為 **Google AI** 系列方案。先看
 
 所以付費買 Google AI Pro，買到的多半不是「單句話變聰明十倍」，而是**一次塞進大批資料不失憶的容量，加上更穩定的工作續航力**。如果你連免費工具都還沒跑順，可以先看我整理的 [打造 AI 工作團隊｜主題 02：AI 工具挑選評估與免費組合](/ai-work-team/lesson-02/)，確定自己常撞到上限再升級。
 
-### 3. 橫向比別家：Google AI vs ChatGPT vs Claude 怎麼選？
+### 3. Google AI vs ChatGPT vs Claude 怎麼選？
 
 如果把台灣目前最主流的三家付費 AI 放在一起比，從入門檔到主力檔各有定位：
 
@@ -119,7 +119,7 @@ NT$ 650 買到的不只是聊天框，而是一整組綁在 Google 帳號裡的�
 
 ## 三、真的買的人該怎麼用？把額度與功能用到極致的實戰教學
 
-![Google AI Pro 依任務難度切換快速模式、Pro 思考深度與 NotebookLM 的省額度分工圖](/images/blog/google-ai-pro-workflow-routing.svg)
+![Google AI Pro 依任務難度分配額度的分工圖](/images/blog/google-ai-pro-workflow-routing.svg)
 
 ### 1. 開通後先檢查 2 個設定
 
@@ -181,11 +181,11 @@ NT$ 650 買到的不只是聊天框，而是一整組綁在 Google 帳號裡的�
 
 1. **第一棒（外部廣度搜集）→ Gemini Deep Research**：掃描公開市場報告與競品資訊，一鍵匯出成 Google 文件。
 2. **第二棒（內部深度查證）→ Gemini Notebook**：把那份 Google 文件，連同內部財報、PDF 與訪談逐字稿放進同一本筆記本（Pro 上限達 300 個來源），專心做「只看上傳來源、附原文引用」的交叉比對與語音摘要（操作見 [NotebookLM (Gemini Notebook) 教學](/blog/notebooklm-complete-guide-2026/)）。
-3. **第三棒（正式撰寫與精修）→ 回到 Gemini**：先在一般對話框套用你的寫作技能搭配「中」思考深度產出初稿（因目前 Canvas 模式尚未支援直接呼叫技能），架構與語氣到位後再進 Canvas 做局部微調，最後照 [AI 產出怎麼檢查？去 AI 味、避免 AI 幻覺的 4 道交付前檢查關卡](/blog/ai-output-quality-check/) 把關交付。
+3. **第三棒（正式撰寫與精修）→ 回到 Gemini**：先在一般對話框套用你的寫作技能搭配「中」思考深度產出初稿（因目前 Canvas 模式尚未支援直接呼叫技能），架構與語氣到位後再進 Canvas 做局部微調，最後照 [AI 產出怎麼檢查？去 AI 味、避免幻覺的 4 道交付前檢查](/blog/ai-output-quality-check/) 把關交付。
 
 ## 四、家人帳號的額度共用嗎？3 種福利分級一次看懂
 
-![Google AI Pro 家庭群組三種福利分級：雲端空間共用、AI 額度獨立與對話隱私隔離](/images/blog/google-ai-family-sharing-3-tiers.svg)
+![Google AI Pro 家庭群組的三種福利分級](/images/blog/google-ai-family-sharing-3-tiers.svg)
 
 很多人訂閱 Google AI Pro 是看中 Google One 可以最多與 5 位家人共享（共 6 人），覺得攤下來很划算。但依 Google One 家庭共享官方說明，並不是每個人都各自拿到一份完整獨立的福利，要分三種狀況看：
 
@@ -210,5 +210,5 @@ NT$ 650 買到的不只是聊天框，而是一整組綁在 Google 帳號裡的�
 - [AI 工作流程與工具實戰總覽](/topics/ai-workflow/)
 - [打造你的 AI 工作團隊｜主題 02：AI 工具挑選評估與免費組合](/ai-work-team/lesson-02/)
 - [NotebookLM (Gemini Notebook) 教學 2026：功能實測、提問指令與知識庫指南](/blog/notebooklm-complete-guide-2026/)
-- [AI 產出怎麼檢查？去 AI 味、避免 AI 幻覺的 4 道交付前檢查關卡](/blog/ai-output-quality-check/)
+- [AI 產出怎麼檢查？去 AI 味、避免幻覺的 4 道交付前檢查](/blog/ai-output-quality-check/)
 - [Claude vs ChatGPT 怎麼選（2026）？寫提案與長文實測比較，哪個更少改稿？](/blog/claude-vs-chatgpt-proposal/)
