@@ -16,8 +16,8 @@ import path from 'node:path';
 
 const ROOT = path.resolve(process.cwd(), 'public');
 const MAIN_NAV = [
-  { label: '主題', href: '/topics/' },
-  { label: '教學', href: '/series/' },
+  { label: '這裡開始', href: '/start-here/' },
+  { label: '知識地圖', href: '/topics/' },
   { label: '文章', href: '/blog/' },
   { label: '免費資源', href: '/resources/' },
   { label: '關於我', href: '/about/' },
@@ -61,7 +61,7 @@ const MARK_JSONLD = /<!--SR:JSONLD START-->[\s\S]*?<!--SR:JSONLD END-->/;
 function jsonLd(series, currentPath) {
   const items = [
     { name: '首頁', url: 'https://www.billy4select.com/' },
-    { name: '教學', url: 'https://www.billy4select.com/series/' },
+    { name: '知識地圖', url: 'https://www.billy4select.com/topics/' },
     { name: series.name, url: 'https://www.billy4select.com' + series.root },
   ];
   const chapter = series.nav.find(
@@ -151,7 +151,7 @@ function headBlock(series, currentPath) {
   // 教學名稱只出現在章節列，不再當成第二個品牌
   const mainLinks = MAIN_NAV.map((item) => {
     const active =
-      item.href === '/series/' ||
+      item.href === '/topics/' ||
       (item.href !== '/' && currentPath.startsWith(item.href));
     return `<a href="${item.href}"${
       active ? ' aria-current="page"' : ''
@@ -213,15 +213,15 @@ function footBlock(series) {
   <div class="sr-foot-in">
     <div class="sr-foot-brand">
       <b>比利陳 Billy Chen</b>
-      <p>十年整合行銷與產品經驗，獨立出版三本書。這裡把 AI、商業與個人發展的觀察，整理成可以照著走的教學。</p>
+      <p>不用把現在的生活推倒重來。陪你在工作之餘透過閱讀、輸出與實戰思維，為生活多長出選擇權。</p>
       <span class="sr-theme-space" aria-hidden="true"></span>
       <a class="sr-cta" href="https://billy4select.substack.com/" target="_blank" rel="noopener">訂閱電子報</a>
     </div>
     <div class="sr-foot-col">
       <b>主站</b>
-      <a href="/topics/">主題</a>
+      <a href="/start-here/">這裡開始</a>
+      <a href="/topics/">知識地圖</a>
       <a href="/blog/">文章</a>
-      <a href="/series/">教學總覽</a>
       <a href="/resources/">免費資源</a>
       <a href="/about/">關於我</a>
     </div>
