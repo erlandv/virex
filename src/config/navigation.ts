@@ -4,11 +4,20 @@ export const navigation: Navigation = {
   header: {
     main: [
       { label: '這裡開始', href: '/start-here/' },
-      { label: '教學', href: '/series/' },
       {
-        label: '主題',
+        label: '知識地圖',
         href: '/topics/',
         children: [
+          {
+            label: '書籍導讀',
+            href: '/topics/book-guides/',
+            description: '商管、心理與職場思維好書的完整拆解筆記',
+          },
+          {
+            label: '學習與能力',
+            href: '/topics/learning/',
+            description: '個人知識管理（PKM）、思考與清晰表達',
+          },
           {
             label: 'AI 工作流程與工具',
             href: '/topics/ai-workflow/',
@@ -20,24 +29,9 @@ export const navigation: Navigation = {
             description: '文件整理、提問指令、OCR 排錯與工具比較',
           },
           {
-            label: '行銷、SEO 與廣告',
-            href: '/topics/marketing/',
-            description: '漏斗診斷、受眾定位、SEO 與廣告數據判讀',
-          },
-          {
-            label: '商業模式與獲利',
-            href: '/topics/business-model/',
-            description: '需求驗證、單筆獲利結構、定價與策略分析',
-          },
-          {
-            label: '職涯與 AI 時代',
+            label: '職涯與轉型',
             href: '/topics/career/',
             description: '35 歲後定位、能力盤點與 AI 時代判斷力',
-          },
-          {
-            label: '學習與知識管理',
-            href: '/topics/learning/',
-            description: '30 天上手新領域、知識系統與清晰表達',
           },
           {
             label: '自媒體與個人事業',
@@ -45,9 +39,14 @@ export const navigation: Navigation = {
             description: '自媒體起步、Threads 經營、一人公司與變現',
           },
           {
-            label: '書籍導讀',
-            href: '/topics/book-guides/',
-            description: '商管、行銷與思考類好書的完整拆解筆記',
+            label: '行銷策略與診斷',
+            href: '/topics/marketing/',
+            description: '漏斗診斷、受眾定位、SEO 與數據判讀',
+          },
+          {
+            label: '商業模式與獲利',
+            href: '/topics/business-model/',
+            description: '需求驗證、單筆獲利結構、定價與策略分析',
           },
         ],
       },
@@ -62,8 +61,7 @@ export const navigation: Navigation = {
   footer: {
     product: [
       { label: '這裡開始', href: '/start-here/' },
-      { label: '教學總覽', href: '/series/' },
-      { label: '主題', href: '/topics/' },
+      { label: '知識地圖', href: '/topics/' },
       { label: '文章', href: '/blog/' },
       { label: '免費資源', href: '/resources/' },
       { label: '網站地圖', href: '/site-map/' },
