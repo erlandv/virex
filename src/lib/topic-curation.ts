@@ -428,3 +428,82 @@ export const topics: Topic[] = [
     series: { name: 'Threads 經營教學', href: '/topics/personal-business/threads-growth/' },
   },
 ];
+
+export interface ArticleTopicCluster {
+  pillarName: string;
+  pillarHref: string;
+  pillarLead: string;
+  areaName: string;
+  areaHref: string;
+  relatedPosts: Array<{
+    id: string;
+    title: string;
+    summary: string;
+    href: string;
+  }>;
+}
+
+interface MinimalPost {
+  id: string;
+  data: {
+    title: string;
+    description: string;
+    category?: string;
+  };
+}
+
+/**
+ * 幫單篇文章找出所屬的主題書櫃與 2 篇同主題延伸文章。
+ */
+export function getArticleTopicCluster(
+  postId: string,
+  categoryName: string | undefined,
+  publishedPosts: MinimalPost[],
+  excludeId?: string
+): ArticleTopicCluster | undefined {
+  const postById = new Map(publishedPosts.map((post) => [post.id, post]));
+  const matchedTopic =
+    topics.find((topic) => topic.articleIds.includes(postId)) ??
+    topics.find((topic) => categoryName && topic.category === categoryName);
+
+  if (!matchedTopic) {
+    return undefined;
+  }
+
+  const currentIndex = matchedTopic.articleIds.indexOf(postId);
+  const orderedCandidates =
+    currentIndex >= 0
+      ? [
+          ...matchedTopic.articleIds.slice(currentIndex + 1),
+          ...matchedTopic.articleIds.slice(0, currentIndex),
+        ]
+      : matchedTopic.articleIds;
+
+  const filteredCandidates = orderedCandidates.filter(
+    (id) => id !== postId && postById.has(id)
+  );
+  const preferred = filteredCandidates.filter((id) => id !== excludeId);
+  const pickedIds = (preferred.length >= 2 ? preferred : filteredCandidates).slice(0, 2);
+
+  const relatedPosts = pickedIds
+    .map((id) => {
+      const item = postById.get(id);
+      if (!item) return null;
+      return {
+        id: item.id,
+        title: item.data.title,
+        summary: articleOutcomes[item.id] || item.data.description,
+        href: `/blog/${item.id}/`,
+      };
+    })
+    .filter((item): item is NonNullable<typeof item> => Boolean(item));
+
+  return {
+    pillarName: matchedTopic.name,
+    pillarHref: `/topics/${matchedTopic.slug}/`,
+    pillarLead: matchedTopic.intro,
+    areaName: matchedTopic.category,
+    areaHref: '/topics/',
+    relatedPosts,
+  };
+}
