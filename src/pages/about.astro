@@ -3,7 +3,7 @@ import MarketingLayout from '@/layouts/MarketingLayout.astro';
 import { topics as topicList } from '@/lib/topic-curation';
 import Breadcrumbs from '@/components/Breadcrumbs.astro';
 import CTA from '@sections/marketing/CTA.astro';
-import { siteConfig, socialLinks, personInfo } from '@/config';
+import { siteConfig, socialLinks } from '@/config';
 import { entityConfig } from '@/config/entity';
 
 const canonical = `${siteConfig.url}/about/`;
@@ -42,7 +42,7 @@ const topicAreas = Array.from(
 const personSchema = {
   '@type': 'Person',
   '@id': entityConfig.ids.person,
-  name: personInfo.name,
+  name: '比利陳',
   alternateName: '行銷裡的路人甲',
   url: canonical,
   image: `${siteConfig.url}/avatar.webp`,
