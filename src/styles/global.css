@@ -3,9 +3,8 @@
 
 @theme {
   /* 品牌顏色 - 已換成亮橘色 */
-  /* 品牌橘：白字／淺底上對比 ≥ 4.5:1（原 oklch(0.7 0.2 50) 白字僅 2.85:1，未達 WCAG AA） */
-  --color-primary: oklch(0.55 0.18 42);
-  --color-primary-dark: oklch(0.47 0.17 40); /* 懸停 */
+  --color-primary: oklch(0.7 0.2 50);        /* 亮橘色 */
+  --color-primary-dark: oklch(0.6 0.2 45);   /* 深橘色（懸停） */
   --color-on-primary: oklch(1 0 0);          /* 橘底上的文字 */
   --color-secondary: oklch(0.85 0.15 80);    /* 輔助淺黃 */
 
