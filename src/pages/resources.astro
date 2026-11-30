@@ -1,6 +1,5 @@
 ---
 import MarketingLayout from '@/layouts/MarketingLayout.astro';
-import Breadcrumbs from '@/components/Breadcrumbs.astro';
 import { siteConfig } from '@/config';
 import { entityConfig } from '@/config/entity';
 
@@ -11,46 +10,30 @@ const libraries = [
     description:
       '不用懂複雜設定。整合內容產製、市場研究、客戶溝通與會議專案 4 套可直接照跑的實戰工作流與模板——挑一個情境就能跑完一輪。',
     href: '/topics/ai-workflow/',
-    meta: '18 張 · 整理 / 發想 / 編輯 / 覆盤',
-    action: '打開任務庫',
+    meta: '4 大工作流 · 內容 / 研究 / 溝通 / 會議',
+    action: '打開工作流',
   },
   {
-    label: '指令範本',
-    title: '可複製的 AI 協作指令',
+    label: '指令庫',
+    title: '可直接複製的 Prompt 範本庫',
     description:
-      '13 份實戰指令，幫你把零散的閱讀筆記理順、檢查文章邏輯盲點、或把長資料濃縮成重點。複製後換成你的題目就能用。',
+      '針對寫作、研究、整理與檢查情境整理的指令範本。不是萬用一句話，而是交代角色、輸入與輸出格式的可用草稿。',
     href: '/blog/ai-work-team-resources-prompts/',
-    meta: '13 份 · 可直接複製',
-    action: '打開指令範本',
+    meta: '多情境範本 · 持續補充',
+    action: '查看指令庫',
   },
   {
-    label: '流程模板',
-    title: '可重複使用的工作流模板',
+    label: '字典',
+    title: 'AI 與行銷常見名詞白話字典',
     description:
-      '13 份標準化步驟模板。把每週固定要做的資料收集、內容整理與日常工作拆成固定流程，交給 AI 接手，不用每次從頭交代背景。',
-    href: '/blog/ai-work-team-resources-templates/',
-    meta: '13 份 · 個人工作流',
-    action: '打開模板庫',
-  },
-  {
-    label: '知識字典',
-    title: 'AI 名詞與概念查詢',
-    description:
-      '15 個常見概念的白話解釋。讀文章或看工具教學遇到不懂的術語，先來這裡查，不用被技術名詞嚇退。',
+      '把容易讓人卡住的專有名詞翻成白話，並標示「什麼情況下需要理它、什麼時候可以先跳過」。',
     href: '/blog/ai-work-team-resources-glossary/',
-    meta: '15 個名詞 · 白話解釋',
-    action: '打開知識字典',
+    meta: '白話對照 · 查完就走',
+    action: '翻閱名詞字典',
   },
 ];
 
-// Google AdSense：只有本頁載入
-const ADSENSE_CLIENT = 'ca-pub-3229697751722054';
-// 填上「廣告單元」的 10 位數字（AdSense → 廣告 → 按廣告單元 → 取得程式碼裡的 data-ad-slot）
-// 留空則不顯示下方標示為「廣告」的版位（自動廣告仍會由 Google 自行插入）
-const ADSENSE_SLOT = '5433378708'; // billy4select_resources_2026
-
 const collectionSchema = {
-  '@context': 'https://schema.org',
   '@type': 'CollectionPage',
   '@id': 'https://www.billy4select.com/resources/#collection',
   name: '免費資源',
@@ -61,18 +44,25 @@ const collectionSchema = {
   author: { '@id': entityConfig.ids.person },
   publisher: { '@id': entityConfig.ids.person },
   isPartOf: { '@id': entityConfig.ids.website },
-  mainEntity: {
-    '@type': 'ItemList',
-    name: '免費資源分類',
-    numberOfItems: libraries.length,
-    itemListElement: libraries.map((item, index) => ({
+};
+
+const breadcrumbSchema = {
+  '@type': 'BreadcrumbList',
+  '@id': 'https://www.billy4select.com/resources/#breadcrumb',
+  itemListElement: [
+    {
       '@type': 'ListItem',
-      position: index + 1,
-      name: item.label,
-      description: item.description,
-      url: `https://www.billy4select.com${item.href}`,
-    })),
-  },
+      position: 1,
+      name: '首頁',
+      item: 'https://www.billy4select.com/',
+    },
+    {
+      '@type': 'ListItem',
+      position: 2,
+      name: '免費資源',
+      item: 'https://www.billy4select.com/resources/',
+    },
+  ],
 };
 ---
 
@@ -82,21 +72,16 @@ const collectionSchema = {
   structuredData={[collectionSchema]}
 >
   <Fragment slot="head">
-    <script
-      is:inline
-      async
-      src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`}
-      crossorigin="anonymous"
-    />
+    <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
   </Fragment>
 
-  <Breadcrumbs items={[{ label: '首頁', href: '/' }, { label: '免費資源' }]} containerClass="max-w-4xl" />
-
-  <section class="page-band">
-    <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+  <section class="py-14 md:py-20">
+    <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
       <div class="max-w-3xl">
-        <p class="text-sm font-semibold tracking-[0.15em] text-primary">免費工具與範本</p>
-        <h1 class="mt-3 text-3xl font-extrabold leading-tight tracking-tight text-text md:text-4xl lg:text-5xl">
+        <p class="text-xs font-semibold uppercase tracking-[0.2em] text-primary">
+          FREE RESOURCES
+        </p>
+        <h1 class="mt-3 font-serif text-3xl font-bold tracking-tight text-text sm:text-4xl md:text-5xl">
           免費資源
         </h1>
         <p class="mt-5 text-base leading-relaxed text-text-muted md:text-lg">
@@ -104,27 +89,42 @@ const collectionSchema = {
           <a href="/topics/" class="font-semibold text-primary hover:underline">「知識地圖」</a>
           與
           <a href="/blog/" class="font-semibold text-primary hover:underline">「文章」</a>
-          ；留在這裡的，是拿走一個今天就能用的東西。
-        </p>
-        <p class="mt-6 text-sm font-semibold text-text-muted">
-          全部免費 · 可直接複製或執行 · 不用留 email
+          。
         </p>
       </div>
-    </div>
-  </section>
 
+      <div class="mt-12 grid gap-6 md:grid-cols-3">
+        {libraries.map((lib) => (
+          <article class="flex flex-col justify-between rounded-2xl border border-border bg-surface p-6 transition hover:border-primary/40">
+            <div>
+              <p class="text-xs font-semibold uppercase tracking-[0.16em] text-primary">
+                {lib.label}
+              </p>
+              <h2 class="mt-2 font-serif text-xl font-bold text-text">
+                {lib.title}
+              </h2>
+              <p class="mt-3 text-sm leading-relaxed text-text-muted">
+                {lib.description}
+              </p>
+            </div>
+            <div class="mt-6 border-t border-border/70 pt-4">
+              <p class="text-xs text-text-muted">{lib.meta}</p>
+              <a
+                href={lib.href}
+                class="mt-3 inline-flex items-center text-sm font-semibold text-primary hover:underline"
+              >
+                {lib.action} →
+              </a>
+            </div>
+          </article>
+        ))}
+      </div>
 
-  <section class="bg-background py-16 md:py-20" aria-labelledby="library-title">
-    <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-      <div class="max-w-3xl" data-reveal>
-        <p class="text-xs font-bold uppercase tracking-[0.18em] text-primary">免費資源分類</p>
-        <h2 id="library-title" class="mt-3 text-2xl font-extrabold tracking-tight text-text md:text-3xl">
-          四種可以直接拿走的東西。
+      <div class="mt-14 rounded-2xl border border-border bg-surface p-6 sm:p-8">
+        <h2 class="font-serif text-xl font-bold text-text">
+          按情境挑一個直接開始
         </h2>
-        <p class="mt-4 text-sm leading-relaxed text-text-muted md:text-base">
-          不用照順序看。先對照你現在的狀況，直接挑一個進去：
-        </p>
-        <ul class="mt-5 space-y-2.5 rounded-2xl border border-border bg-surface/60 p-5 text-sm leading-relaxed text-text-muted">
+        <ul class="mt-4 space-y-3 text-sm text-text-muted sm:text-base">
           <li class="flex flex-wrap items-baseline gap-x-1.5">
             <strong class="font-semibold text-text">剛讀完一本書或長文，想整理成自己的觀點</strong>
             <span>→ 先從</span>
@@ -132,100 +132,19 @@ const collectionSchema = {
             <span>開始</span>
           </li>
           <li class="flex flex-wrap items-baseline gap-x-1.5">
-            <strong class="font-semibold text-text">草稿寫出來覺得卡卡的，想找幫手順邏輯</strong>
-            <span>→ 直接複製</span>
-            <a href="/blog/ai-work-team-resources-prompts/" class="font-semibold text-primary hover:underline">02 可複製的 AI 協作指令</a>
+            <strong class="font-semibold text-text">寫文案或回訊息常卡住，想看現成指令</strong>
+            <span>→ 到</span>
+            <a href="/blog/ai-work-team-resources-prompts/" class="font-semibold text-primary hover:underline">02 可直接複製的 Prompt 範本庫</a>
+            <span>挑一則改字就能用</span>
           </li>
           <li class="flex flex-wrap items-baseline gap-x-1.5">
-            <strong class="font-semibold text-text">想把每週固定要做的整理工作變省力</strong>
-            <span>→ 套用</span>
-            <a href="/blog/ai-work-team-resources-templates/" class="font-semibold text-primary hover:underline">03 可重複使用的工作流模板</a>
+            <strong class="font-semibold text-text">看文章或討論時遇到不懂的詞</strong>
+            <span>→ 打開</span>
+            <a href="/blog/ai-work-team-resources-glossary/" class="font-semibold text-primary hover:underline">03 AI 與行銷常見名詞白話字典</a>
+            <span>查完就走</span>
           </li>
         </ul>
       </div>
-
-      <div class="mt-10 grid gap-5 sm:grid-cols-2">
-        {libraries.map((item, index) => (
-          <a
-            href={item.href}
-            data-reveal
-            style={`--reveal-delay: ${index * 70}ms;`}
-            class="editorial-card group flex h-full flex-col rounded-2xl border border-border bg-surface p-6"
-          >
-            <div class="flex items-center justify-between gap-4">
-              <span class="text-[11px] font-bold uppercase tracking-[0.14em] text-primary">
-                {item.label} · 0{index + 1}
-              </span>
-            </div>
-            <h3 class="mt-4 text-xl font-extrabold leading-tight tracking-tight text-text transition-colors group-hover:text-primary">
-              {item.title}
-            </h3>
-            <p class="mt-3 flex-1 text-sm leading-relaxed text-text-muted">{item.description}</p>
-            <p class="mt-5 text-xs font-semibold text-text-muted">{item.meta}</p>
-            <span class="mt-3 inline-flex items-center gap-1 text-sm font-bold text-primary">
-              {item.action} <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">→</span>
-            </span>
-          </a>
-        ))}
-      </div>
     </div>
   </section>
-
-  <section class="bg-surface py-16 md:py-20">
-    <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-      <!-- 輕量電子報承接區 -->
-      <div class="mb-6 rounded-2xl border border-border bg-background p-6 sm:flex sm:items-center sm:justify-between sm:gap-6 md:p-7" data-reveal>
-        <div class="max-w-2xl">
-          <h2 class="text-base font-extrabold tracking-tight text-text md:text-lg">
-            這些工具與指令都不用留 Email 就能直接拿
-          </h2>
-          <p class="mt-2 text-sm leading-relaxed text-text-muted">
-            如果你想看我平時怎麼把這些模板實際用在閱讀與輸出上，歡迎訂閱每週一封的
-            <strong class="font-semibold text-text">比利陳 Substack 電子報</strong>——全程由我真人思考與撰寫，每次有新模板上線也會第一時間放在這裡通知。
-          </p>
-        </div>
-        <div class="mt-4 shrink-0 sm:mt-0">
-          <a
-            href="https://billy4select.substack.com/"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="inline-flex items-center gap-1.5 rounded-full bg-primary px-5 py-2.5 text-sm font-bold text-on-primary transition-[transform,translate,scale,background-color,box-shadow] duration-200 active:scale-[0.97] hover:-translate-y-0.5 hover:bg-primary-dark hover:shadow-md hover:shadow-primary/20"
-          >
-            訂閱每週電子報
-            <span aria-hidden="true">→</span>
-          </a>
-        </div>
-      </div>
-
-      <div class="rounded-2xl border border-border bg-background p-5 text-sm leading-relaxed text-text-muted">
-        <p>
-          <strong class="font-bold text-text">授權與更新：</strong>
-          這一頁的所有資源免費使用，歡迎用在自己的工作與團隊內，引用請註明來源。請不要整份轉售、包裝成自己的付費產品，或大量複製成內容農場。最後更新：<span class="whitespace-nowrap">2026-11-26</span>。
-        </p>
-      </div>
-
-      {
-        ADSENSE_SLOT && (
-          <div id="ad-slot" class="mt-6 rounded-2xl border border-border bg-background p-4">
-            <p class="text-[11px] font-bold uppercase tracking-[0.16em] text-text-muted">廣告</p>
-            <p class="mt-1 text-xs text-text-muted">以下內容由 Google AdSense 提供，非本站編輯內容。</p>
-            <ins
-              class="adsbygoogle mt-4 block"
-              style="display:block"
-              data-ad-client={ADSENSE_CLIENT}
-              data-ad-slot={ADSENSE_SLOT}
-              data-ad-format="auto"
-              data-full-width-responsive="true"
-            />
-            <script is:inline>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-          </div>
-        )
-      }
-    </div>
-  </section>
-
-  <style is:inline>
-    .adsbygoogle[data-ad-status="unfilled"] { display: none !important; }
-    #ad-slot:has(.adsbygoogle[data-ad-status="unfilled"]) { display: none !important; }
-  </style>
 </MarketingLayout>
