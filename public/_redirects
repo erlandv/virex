@@ -194,4 +194,36 @@
 /threads/rhythm/ /topics/personal-business/threads-growth/ 301
 /threads/rhythm /topics/personal-business/threads-growth/ 301
 /threads/persona/ /blog/threads-not-pro/ 301
-/threads/persona /blog/threads-not-这次_不要_直接寫入，先確認行號
+/threads/persona /blog/threads-not-pro/ 301
+/threads/stage-vs-chat/ /blog/threads-not-pro/ 301
+/threads/stage-vs-chat /blog/threads-not-pro/ 301
+/threads/monetize/ /blog/threads-monetize/ 301
+/threads/monetize /blog/threads-monetize/ 301
+/threads/faq/ /blog/threads-not-pro/ 301
+/threads/faq /blog/threads-not-pro/ 301
+/threads/about/ /topics/personal-business/threads-growth/ 301
+/threads/about /topics/personal-business/threads-growth/ 301
+/blog/mid-career-portable-assets/ /blog/career-strategy-after-35/ 301
+/blog/mid-career-portable-assets /blog/career-strategy-after-35/ 301
+/blog/capability-inventory-workshop/ /blog/career-strategy-after-35/ 301
+/blog/capability-inventory-workshop /blog/career-strategy-after-35/ 301
+/blog/seo-writing-why-no-traffic/ /blog/gsc-crawled-not-indexed-fix/ 301
+/blog/seo-writing-why-no-traffic /blog/gsc-crawled-not-indexed-fix/ 301
+/blog/story-marketing-emotional-connection /blog/writing-persuasion-logic/ 301
+/blog/story-marketing-emotional-connection/ /blog/writing-persuasion-logic/ 301
+
+# 2026-11 方案 A：四大系統教學入口整併至 /topics/ 301 轉址
+/ai-work-team /topics/ai-workflow/ 301
+/ai-work-team/ /topics/ai-workflow/ 301
+/threads /topics/personal-business/threads-growth/ 301
+/threads/ /topics/personal-business/threads-growth/ 301
+/seo /topics/marketing/seo-from-zero/ 301
+/seo/ /topics/marketing/seo-from-zero/ 301
+/marketing /topics/marketing/ 301
+/marketing/ /topics/marketing/ 301
+
+# Final overlap consolidation (86 -> 84 posts)
+/blog/ai-meeting-notes-workflow-summary/ /blog/ai-work-team-workflows-meeting-notes/ 301
+/blog/ai-meeting-notes-workflow-summary /blog/ai-work-team-workflows-meeting-notes/ 301
+/blog/marketing-90-day-plan/ /blog/marketing-diagnosis/ 301
+/blog/marketing-90-day-plan /blog/marketing-diagnosis/ 301
