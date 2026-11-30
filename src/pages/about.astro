@@ -3,7 +3,8 @@ import MarketingLayout from '@/layouts/MarketingLayout.astro';
 import { topics as topicList } from '@/lib/topic-curation';
 import Breadcrumbs from '@/components/Breadcrumbs.astro';
 import CTA from '@sections/marketing/CTA.astro';
-import { siteConfig, socialLinks } from '@/config';
+import { siteConfig } from '@/config';
+import { contactInfo } from '@/config/contact';
 import { entityConfig } from '@/config/entity';
 
 const canonical = `${siteConfig.url}/about/`;
@@ -39,6 +40,13 @@ const topicAreas = Array.from(
   }, new Map<string, { slug: string; name: string; summary: string; topics: typeof topicList }>())
 ).map(([, area]) => area);
 
+const socialChannels = [
+  { label: '電子報（Substack）', href: contactInfo.substackUrl },
+  { label: 'Threads', href: contactInfo.threadsUrl },
+  { label: 'Instagram', href: contactInfo.instagramUrl },
+  { label: 'YouTube', href: contactInfo.youtubeUrl },
+];
+
 const personSchema = {
   '@type': 'Person',
   '@id': entityConfig.ids.person,
@@ -62,12 +70,7 @@ const personSchema = {
     '自媒體與電子報經營',
     '職涯判斷與決策',
   ],
-  sameAs: [
-    socialLinks.youtube,
-    socialLinks.instagram,
-    socialLinks.threads,
-    socialLinks.substack,
-  ],
+  sameAs: socialChannels.map((item) => item.href),
 };
 
 const aboutPageSchema = {
@@ -149,50 +152,19 @@ const aboutPageSchema = {
             每週我都會透過電子報分享閱讀啟發、工具實測與持續輸出的真實覆盤；日常短觀察與深度長文則同步更新在社群與網站上。
           </p>
           <ul class="mt-4 list-disc space-y-2 pl-5 text-sm text-text-muted sm:text-base">
-            <li>
-              電子報（Substack）：
-              <a
-                href={socialLinks.substack}
-                target="_blank"
-                rel="noopener noreferrer"
-                class="font-semibold text-primary hover:underline"
-              >
-                {socialLinks.substack}
-              </a>
-            </li>
-            <li>
-              Threads：
-              <a
-                href={socialLinks.threads}
-                target="_blank"
-                rel="noopener noreferrer"
-                class="font-semibold text-primary hover:underline"
-              >
-                {socialLinks.threads}
-              </a>
-            </li>
-            <li>
-              Instagram：
-              <a
-                href={socialLinks.instagram}
-                target="_blank"
-                rel="noopener noreferrer"
-                class="font-semibold text-primary hover:underline"
-              >
-                {socialLinks.instagram}
-              </a>
-            </li>
-            <li>
-              YouTube：
-              <a
-                href={socialLinks.youtube}
-                target="_blank"
-                rel="noopener noreferrer"
-                class="font-semibold text-primary hover:underline"
-              >
-                {socialLinks.youtube}
-              </a>
-            </li>
+            {socialChannels.map((channel) => (
+              <li>
+                {channel.label}：
+                <a
+                  href={channel.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="font-semibold text-primary hover:underline"
+                >
+                  {channel.href}
+                </a>
+              </li>
+            ))}
           </ul>
         </section>
       </div>
