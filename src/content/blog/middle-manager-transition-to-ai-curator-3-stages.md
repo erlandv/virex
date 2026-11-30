@@ -18,7 +18,7 @@ pillar: positioning
 matrixRole: diagnosis
 crossPillars:
   - ai-workflow
-  - career
+  - threads
 ---
 
 中階主管以前花最多時間做的事，往往不是拍板，而是催進度、對齊規格、把零散的產出收攏成一份能交差的東西。AI 普及之後，初階草稿與重複整理變快了，但如果只是把原本的工作交給 AI 再人工修一遍，忙的感覺不會少多少。
