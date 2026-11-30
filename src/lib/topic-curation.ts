@@ -218,7 +218,6 @@ export const topics: Topic[] = [
       'claude-vs-chatgpt-proposal',
       'google-ai-pro-vs-free-limits-family-sharing',
     ],
-    series: { name: '打造 AI 工作團隊', href: '/topics/ai-workflow/' },
   },
   {
     slug: 'ai-tool-stack',
@@ -236,7 +235,6 @@ export const topics: Topic[] = [
       'ai-work-team-resources-templates',
       'ai-work-team-resources-glossary',
     ],
-    series: { name: '打造 AI 工作團隊（多工具分工）', href: '/blog/ai-work-team-lesson-05/' },
   },
   {
     slug: 'ai-meetings-proposals',
@@ -318,7 +316,6 @@ export const topics: Topic[] = [
       'notebooklm-vs-claude-internal-docs',
       'notebooklm-vs-notion-ai-knowledge-base',
     ],
-    series: { name: '打造 AI 工作團隊（三種 AI 大腦分工）', href: '/blog/ai-work-team-lesson-05/' },
   },
 
   // ───────── 商業模式與獲利 ─────────
@@ -361,7 +358,6 @@ export const topics: Topic[] = [
       'how-ai-changes-cost-and-competition',
       'what-i-didnt-learn-in-business-school',
     ],
-    series: { name: '行銷從診斷開始（品牌定位章節）', href: '/blog/marketing-positioning/' },
   },
 
   // ───────── 行銷與文案 ─────────
@@ -382,7 +378,6 @@ export const topics: Topic[] = [
       'traffic-pool-book-notes',
       'marketing-90-day-plan',
     ],
-    series: { name: '行銷從診斷開始（業績診斷章節）', href: '/blog/marketing-diagnosis/' },
   },
   {
     slug: 'know-your-audience',
@@ -396,7 +391,6 @@ export const topics: Topic[] = [
       'audience-broad-or-focused',
       'ai-batch-review-analysis',
     ],
-    series: { name: '行銷從診斷開始（受眾定義章節）', href: '/blog/audience-is-not-a-label/' },
   },
   {
     slug: 'brand-positioning',
@@ -411,7 +405,6 @@ export const topics: Topic[] = [
       'personal-brand-trust-not-reach',
       'content-channel-trust-growth',
     ],
-    series: { name: '行銷從診斷開始（品牌定位章節）', href: '/blog/marketing-positioning/' },
   },
   {
     slug: 'copywriting',
@@ -437,15 +430,14 @@ export const topics: Topic[] = [
       '從 SEO 自學順序、搜尋意圖、無流量排錯到網站速度，並搭配《SEO 從零開始》關鍵字、文章結構與內部連結章節，把網站寫出穩定流量。',
     articleIds: [
       'seo-how-seo-works',
+      'search-intent-guide',
       'seo-keywords',
       'seo-on-page',
       'seo-internal-links',
-      'seo-self-study-guide',
-      'search-intent-guide',
       'gsc-crawled-not-indexed-fix',
+      'seo-self-study-guide',
       'website-speed-seo-checks',
     ],
-    series: { name: 'SEO 從零開始（完整 7 章教學）', href: '/topics/marketing/seo-from-zero/' },
   },
   {
     slug: 'seo-authority-tools',
@@ -631,7 +623,6 @@ export const topics: Topic[] = [
       'storytelling-marketing-book-notes',
       'laws-of-communication-book-notes',
     ],
-    series: { name: 'Threads 經營教學', href: '/topics/personal-business/threads-growth/' },
   },
   {
     slug: 'monetize-expertise',
@@ -658,7 +649,6 @@ export const topics: Topic[] = [
     articleIds: [
       'one-person-company-ai-work-system',
     ],
-    series: { name: '打造 AI 工作團隊', href: '/topics/ai-workflow/' },
   },
   {
     slug: 'threads-growth',
@@ -666,7 +656,7 @@ export const topics: Topic[] = [
     name: '我想在 Threads 上從零開始經營',
     lead: '先有觀點，再談流量，最後才是導流與變現。',
     intro:
-      '完整的 Threads 140 天實戰、帳號語氣、貼文曝光、與 IG 分工及商業帳號經營，我都整理在《Threads 經營教學》專題裡；下方可以搭配個人品牌與內容累積的延伸文章一起看。',
+      '從新手心態、帳號定位、10 個選題與對話感公式，一路到發文頻率、留言互動、自然導流與不推銷變現，搭配個人品牌與電子報累積長期資產。',
     articleIds: [
       'threads-not-pro',
       'threads-what-to-post',
@@ -677,7 +667,6 @@ export const topics: Topic[] = [
       'content-channel-trust-growth',
       'laws-of-communication-book-notes',
     ],
-    series: { name: 'Threads 經營教學', href: '/topics/personal-business/threads-growth/' },
   },
 ];
 

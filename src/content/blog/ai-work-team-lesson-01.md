@@ -1,5 +1,5 @@
 ---
-title: "從自己的工作開始思考"
+title: "怎麼開始用 AI 工作？先盤點最值得交給 AI 的 3 類日常任務"
 description: "不急著找工具。從最近兩週的工作開始，用 A／B／C 分類盤點，找出第一個值得交給 AI、又容易驗收的任務；閱讀約 8 分鐘。"
 publishedDate: 2026-11-24T00:00:00Z
 author: "比利陳 Billy Chen"

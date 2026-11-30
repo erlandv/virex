@@ -9,7 +9,6 @@ import { siteConfig } from '@/config';
 import { entityConfig } from '@/config/entity';
 import { postUrl, getPublishedPosts } from '@/lib/blog';
 import { calculateReadingTime } from '@/lib/utils';
-import { homeSeries } from '@/lib/homepage';
 import {
   topics,
   articleOutcomes,
@@ -58,9 +57,6 @@ const articles = topic.articleIds.map((id) => {
 }).filter(({ post }) => publishedIds.has(post.id)); // 排程中的文章先不列出
 
 const totalMinutes = articles.reduce((sum, item) => sum + item.minutes, 0);
-const series = topic.series
-  ? homeSeries.find((item) => item.href === topic.series?.href)
-  : undefined;
 const siblings = getTopicsByArea(topic.area).filter(
   (item) => item.slug !== topic.slug && item.articleIds.some((id) => publishedIds.has(id))
 );
@@ -149,43 +145,6 @@ const schema = {
   </section>
 
   {subHubSlug && <MarketingSubHubGuide slug={subHubSlug} />}
-
-  {
-    series && (
-      <section class="bg-background pt-12 md:pt-16" aria-labelledby="topic-series-title">
-        <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-          <div class="rounded-2xl border border-primary/30 bg-primary/5 p-6 md:p-8">
-            <p class="text-[11px] font-bold tracking-[0.15em] text-primary">完整教學</p>
-            <h2 id="topic-series-title" class="mt-2 text-xl font-bold tracking-tight text-text md:text-2xl">
-              {series.name}
-            </h2>
-            <p class="mt-2 text-sm leading-relaxed text-text-muted md:text-base">
-              {series.description}
-            </p>
-            <ol class="mt-5 space-y-2 text-sm text-text">
-              {series.chapters.map((chapter, chapterIndex) => (
-                <li>
-                  <a href={chapter.href} class="group inline-flex items-baseline gap-3 hover:text-primary">
-                    <span class="font-mono text-xs tabular-nums text-primary">
-                      {String(chapterIndex + 1).padStart(2, '0')}
-                    </span>
-                    <span class="font-semibold">{chapter.label}</span>
-                  </a>
-                </li>
-              ))}
-            </ol>
-            <a
-              href={series.href}
-              class="mt-6 inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-on-primary transition-opacity hover:opacity-90"
-            >
-              從頭開始學
-              <span aria-hidden="true">→</span>
-            </a>
-          </div>
-        </div>
-      </section>
-    )
-  }
 
   <section class="bg-background pt-10 md:pt-14" aria-labelledby="topic-articles-title">
     <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">

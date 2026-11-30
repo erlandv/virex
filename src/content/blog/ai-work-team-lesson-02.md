@@ -1,5 +1,5 @@
 ---
-title: "認識免費 AI 工具"
+title: "免費 AI 工具怎麼選？ChatGPT、Claude、Gemini、Perplexity 分工對照"
 description: "不同 AI 工具各有專長。先弄清楚工作需要哪些能力，再比較免費方案的專長、額度與限制，建立隨時可替換的工具清單；閱讀約 10 分鐘。"
 publishedDate: 2026-11-24T00:00:00Z
 author: "比利陳 Billy Chen"

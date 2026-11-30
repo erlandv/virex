@@ -1,5 +1,5 @@
 ---
-title: "文章結構：標題、首段、H2、圖片的六項檢查"
+title: "SEO 文章結構怎麼寫？標題、首段、H2、圖片與 On-Page 六項檢查"
 description: "同一篇內容，結構對了排名差很多。這章給一份發布前十分鐘能跑完的檢查清單，每項都有判準。"
 publishedDate: 2026-11-20T00:00:00Z
 author: "比利陳 Billy Chen"
