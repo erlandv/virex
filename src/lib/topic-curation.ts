@@ -190,7 +190,7 @@ export const topics: Topic[] = [
       'claude-vs-chatgpt-proposal',
       'google-ai-pro-vs-free-limits-family-sharing',
     ],
-    series: { name: '打造 AI 工作團隊', href: '/ai-work-team/' },
+    series: { name: '打造 AI 工作團隊', href: '/topics/ai-workflow/' },
   },
   {
     slug: 'ai-tool-stack',
@@ -404,7 +404,7 @@ export const topics: Topic[] = [
       'gsc-crawled-not-indexed-fix',
       'website-speed-seo-checks',
     ],
-    series: { name: 'SEO 從零開始（完整 7 章教學）', href: '/seo/' },
+    series: { name: 'SEO 從零開始（完整 7 章教學）', href: '/topics/marketing/seo-from-zero/' },
   },
   {
     slug: 'seo-authority-tools',
@@ -590,7 +590,7 @@ export const topics: Topic[] = [
       'storytelling-marketing-book-notes',
       'laws-of-communication-book-notes',
     ],
-    series: { name: 'Threads 經營教學', href: '/threads/' },
+    series: { name: 'Threads 經營教學', href: '/topics/personal-business/threads-growth/' },
   },
   {
     slug: 'monetize-expertise',
@@ -617,7 +617,7 @@ export const topics: Topic[] = [
     articleIds: [
       'one-person-company-ai-work-system',
     ],
-    series: { name: '打造 AI 工作團隊', href: '/ai-work-team/' },
+    series: { name: '打造 AI 工作團隊', href: '/topics/ai-workflow/' },
   },
   {
     slug: 'threads-growth',
@@ -633,7 +633,7 @@ export const topics: Topic[] = [
       'content-channel-trust-growth',
       'laws-of-communication-book-notes',
     ],
-    series: { name: 'Threads 經營教學', href: '/threads/' },
+    series: { name: 'Threads 經營教學', href: '/topics/personal-business/threads-growth/' },
   },
 ];
 

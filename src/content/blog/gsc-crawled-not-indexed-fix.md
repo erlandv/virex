@@ -153,7 +153,7 @@ seriesOrder: 6
 
 - [SEO 文章沒流量怎麼辦？有寫卻沒排名，先檢查這 5 個環節](/blog/gsc-crawled-not-indexed-fix/)
 - [免費 SEO 工具推薦：GSC、GA4 先用熟就夠（2027）](/blog/free-seo-tools/)
-- 想把整套網站搜尋基礎一次打通，推薦照順序讀 [SEO 教學（2027）：從零開始的 7 章實戰](/seo/)，或回到 [行銷策略與診斷實戰總覽](/topics/marketing/)。
+- 想把整套網站搜尋基礎一次打通，推薦照順序讀 [SEO 教學（2027）：從零開始的 7 章實戰](/topics/marketing/seo-from-zero/)，或回到 [行銷策略與診斷實戰總覽](/topics/marketing/)。
 
 ## SEO 技術面檢查順序補充（收錄、Canonical 與 Sitemap）
 

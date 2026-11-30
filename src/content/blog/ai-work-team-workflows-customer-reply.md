@@ -168,7 +168,7 @@ seriesOrder: 9
 
 上一個流程簡報製作下一個流程會議記錄與行動追蹤
 
-[← 回到工作流程總覽](/ai-work-team/)
+[← 回到工作流程總覽](/topics/ai-workflow/)
 
 ## AI 跟進郵件
 
@@ -288,7 +288,7 @@ seriesOrder: 9
 
 上一個任務FAQ 生成下一個任務專案進度追蹤
 
-[← 回到任務庫](/ai-work-team/)
+[← 回到任務庫](/topics/ai-workflow/)
 
 ## AI 客訴分類
 
@@ -413,7 +413,7 @@ seriesOrder: 9
 
 上一個任務文章大綱下一個任務FAQ 生成
 
-[← 回到任務庫](/ai-work-team/)
+[← 回到任務庫](/topics/ai-workflow/)
 
 ## AI FAQ 生成
 
@@ -531,4 +531,4 @@ seriesOrder: 9
 
 上一個任務客訴分類下一個任務跟進郵件
 
-[← 回到任務庫](/ai-work-team/)
+[← 回到任務庫](/topics/ai-workflow/)

@@ -10,10 +10,10 @@
 
 ## 五大核心支柱（5×4 內容矩陣入口）
 - [支柱 1：定位與職涯破局](https://www.billy4select.com/positioning-guide/): 協助上班族盤點 T 型可遷移能力與可攜帶資產、建立個人知識管理（PKM），並結合 [職涯與轉型](https://www.billy4select.com/topics/career/)、[書籍導讀](https://www.billy4select.com/topics/book-guides/) 與 [學習與能力](https://www.billy4select.com/topics/learning/) 強化底層判斷力。
-- [支柱 2：AI 工作流與產能](https://www.billy4select.com/ai-work-team/): 打造一人 AI 工作團隊的完整系統教學，搭配 [AI 工作流程與工具](https://www.billy4select.com/topics/ai-workflow/) 與 [NotebookLM 實戰](https://www.billy4select.com/topics/notebooklm/)，用去 AI 味審核與多模型分工建立低耗能產出系統。
-- [支柱 3：Threads 與社群驗證](https://www.billy4select.com/threads/): 從 0 到 1 萬追蹤的 Threads 實測指南，搭配 [自媒體與個人事業](https://www.billy4select.com/topics/personal-business/)，透過對話感寫作低成本驗證市場反應並累積電子報名單。
-- [支柱 4：SEO 與長青資產](https://www.billy4select.com/seo/): 從搜尋原理、搜尋意圖、關鍵字研究、內容架構到技術檢查的 7 章零基礎教學，將驗證過的內容轉化為長期自然搜尋資產。
-- [支柱 5：變現與行銷診斷](https://www.billy4select.com/marketing/): 8 章行銷診斷系統指南，結合 [商業模式與獲利](https://www.billy4select.com/topics/business-model/) 與 [行銷策略與診斷](https://www.billy4select.com/topics/marketing/)，從需求驗證、最小產品到流量／轉換／客單價／回購與損益兩平 ROAS 的完整商業框架。
+- [支柱 2：AI 工作流與產能](https://www.billy4select.com/topics/ai-workflow/): 打造一人 AI 工作團隊的完整系統教學，搭配 [AI 工作流程與工具](https://www.billy4select.com/topics/ai-workflow/) 與 [NotebookLM 實戰](https://www.billy4select.com/topics/notebooklm/)，用去 AI 味審核與多模型分工建立低耗能產出系統。
+- [支柱 3：Threads 與社群驗證](https://www.billy4select.com/topics/personal-business/threads-growth/): 從 0 到 1 萬追蹤的 Threads 實測指南，搭配 [自媒體與個人事業](https://www.billy4select.com/topics/personal-business/)，透過對話感寫作低成本驗證市場反應並累積電子報名單。
+- [支柱 4：SEO 與長青資產](https://www.billy4select.com/topics/marketing/seo-from-zero/): 從搜尋原理、搜尋意圖、關鍵字研究、內容架構到技術檢查的 7 章零基礎教學，將驗證過的內容轉化為長期自然搜尋資產。
+- [支柱 5：變現與行銷診斷](https://www.billy4select.com/topics/marketing/): 8 章行銷診斷系統指南，結合 [商業模式與獲利](https://www.billy4select.com/topics/business-model/) 與 [行銷策略與診斷](https://www.billy4select.com/topics/marketing/)，從需求驗證、最小產品到流量／轉換／客單價／回購與損益兩平 ROAS 的完整商業框架。
 
 ## 導覽、免費資源與付費工具
 - [從這裡開始](https://www.billy4select.com/start-here/): 依 4 種當下狀態整理的 12 篇精選單篇起步長文。
