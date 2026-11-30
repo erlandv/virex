@@ -1,390 +1,88 @@
 ---
+import { getCollection } from 'astro:content';
 import MarketingLayout from '@/layouts/MarketingLayout.astro';
 import Breadcrumbs from '@/components/Breadcrumbs.astro';
-import ArticleAuthor from '@/components/blog/ArticleAuthor.astro';
+import CTA from '@sections/marketing/CTA.astro';
 import { siteConfig } from '@/config';
-import { entityConfig } from '@/config/entity';
-import { getPublishedPosts } from '@/lib/blog';
-import { topicAreas, topics, getTopicsByArea } from '@/lib/topic-curation';
+import { topics } from '@/lib/topic-curation';
 
-const publishedPosts = await getPublishedPosts();
-const publishedIds = new Set(publishedPosts.map((post) => post.id));
-const countOf = (ids: string[]) => ids.filter((id) => publishedIds.has(id)).length;
-const getTopicBySlug = (slug: string) => topics.find((topic) => topic.slug === slug);
-
-const quickStarts = [
-  {
-    no: '01',
-    tag: '職涯與定位',
-    question: '不確定下班後能寫什麼、怎麼把職場經驗變資產？',
-    title: '定位與職涯破局指南',
-    description: '整合 T 型能力盤點、中階工作者可攜帶資產、PKM 知識整理與商業書單拆解。',
-    href: '/positioning-guide/',
-    meta: '完整整合專頁 · 含常見問答',
-    cta: '進入起點指南',
-  },
-  {
-    no: '02',
-    tag: 'AI 協作',
-    question: '想把 AI 放進日常工作，不想每次重頭交代背景？',
-    title: '打造你的 AI 工作團隊',
-    description: '從角色分工、指令模板到內容、研究、會議與客服 4 大核心工作流一次串起。',
-    href: '/topics/ai-workflow/start-with-ai/',
-    meta: `${countOf(getTopicBySlug('start-with-ai')?.articleIds ?? [])} 篇起步路線 · 含工作流模板`,
-    cta: '開始建立團隊',
-  },
-  {
-    no: '03',
-    tag: '自媒體實戰',
-    question: '想在 Threads 從零經營，但不想寫說教文或爆文套路？',
-    title: 'Threads 經營實戰紀錄',
-    description: '從心態定位、選題對話感公式，一路到互動頻率與不推銷變現的完整實測。',
-    href: '/topics/personal-business/threads-growth/',
-    meta: `${countOf(getTopicBySlug('threads-growth')?.articleIds ?? [])} 篇系統實戰 · 不談爆文公式`,
-    cta: '看實戰路線',
-  },
-  {
-    no: '04',
-    tag: '長青流量',
-    question: '社群貼文兩天就沉底，想讓文章被長期搜尋到？',
-    title: 'SEO 從零開始',
-    description: '不背工具清單，從搜尋意圖、頁面結構、GSC 收錄排查到 30 天執行計畫。',
-    href: '/topics/marketing/seo-from-zero/',
-    meta: `${countOf(getTopicBySlug('seo-from-zero')?.articleIds ?? [])} 篇系統教學 · 含 30 天計畫`,
-    cta: '開始 SEO 路線',
-  },
-];
-
-const displayNames: Record<string, string> = {
-  'book-guides': '書籍導讀',
-  learning: '學習與能力',
-  'ai-workflow': 'AI 工作流程與工具',
-  notebooklm: 'NotebookLM 實戰指南',
-  career: '職涯與轉型',
-  'personal-business': '自媒體與個人事業',
-  marketing: '行銷策略、SEO 與廣告',
-  'business-model': '商業模式與獲利',
-};
-
-const customSummaries: Record<string, string> = {
-  'book-guides': '從閱讀一本好書開始，理解商業、心理與職場思維，把觀念放進工作與生活。',
-  learning: '怎麼把讀到、學到的東西變成帶得走的資產？涵蓋知識管理（PKM）、思考與表達。',
-  'ai-workflow': '怎麼把 AI 放進日常工作、研究、會議與交付審核，而不是只停留在偶爾試用？',
-  notebooklm: '怎麼用 NotebookLM 讀透複雜資料、書籍筆記與研究報告，同時避開常見雷區？',
-  career:
-    '面對 AI 與職涯轉折，離開公司後還能帶走什麼？涵蓋能力盤點、中階定位與判斷力。',
-  'personal-business':
-    '怎麼在工作之餘開始輸出，建立寫得長久的內容系統？涵蓋起步心態、Threads 與一人事業。',
-  marketing:
-    '行銷卡住該先查哪一段？涵蓋受眾定位、文案、SEO 搜尋意圖、行銷診斷與廣告數字判讀。',
-  'business-model':
-    '一門生意為什麼成立，又怎麼創造價值？涵蓋需求驗證、獲利結構、定價與公司案例分析。',
-};
-
-const areaMap = new Map(
-  topicAreas
-    .map((area) => {
-      const activeTopics = getTopicsByArea(area.slug)
-        .map((topic) => ({
-          ...topic,
-          liveCount: countOf(topic.articleIds),
-        }))
-        .filter((topic) => topic.liveCount > 0);
-
-      return {
-        ...area,
-        displayName: displayNames[area.slug] ?? area.name,
-        displaySummary: customSummaries[area.slug] ?? area.summary,
-        topics: activeTopics,
-        topicCount: activeTopics.length,
-        articleCount: new Set(
-          activeTopics.flatMap((topic) => topic.articleIds).filter((id) => publishedIds.has(id)),
-        ).size,
-      };
-    })
-    .filter((area) => area.topicCount > 0)
-    .map((area) => [area.slug, area]),
-);
-
-const topicGroups = [
-  {
-    no: '方向 01',
-    title: '閱讀思考與 AI 效率',
-    subtitle: '先用閱讀建立判斷力、整理個人知識庫，再用 AI 幫下班後的自己省出思考與執行時間。',
-    slugs: ['book-guides', 'learning', 'ai-workflow', 'notebooklm'],
-  },
-  {
-    no: '方向 02',
-    title: '職涯探索與個人輸出',
-    subtitle: '不用辭職創業，在原本的工作之外盤點可攜帶能力，慢慢建立屬於自己的輸出與影響力。',
-    slugs: ['career', 'personal-business'],
-  },
-  {
-    no: '方向 03',
-    title: '行銷視角與商業底層邏輯',
-    subtitle: '不只是做生意才需要懂行銷。看懂需求、受眾與價值交換，讓你的內容與專業被對的人看見。',
-    slugs: ['marketing', 'business-model'],
-  },
-].map((group) => ({
-  ...group,
-  items: group.slugs
-    .map((slug) => areaMap.get(slug))
-    .filter((item): item is NonNullable<typeof item> => Boolean(item)),
-}));
-
-const allDisplayedAreas = topicGroups.flatMap((group) => group.items);
-const totalRoutes = allDisplayedAreas.reduce((sum, area) => sum + area.topicCount, 0);
-const totalArticles = publishedPosts.length;
 const canonical = `${siteConfig.url}/topics/`;
 
-const schema = {
-  '@context': 'https://schema.org',
-  '@type': 'CollectionPage',
-  '@id': `${canonical}#collection`,
-  name: '知識地圖 — 依問題快速選路與 8 大領域書櫃',
-  description: `全站知識地圖，收錄 ${totalArticles} 篇長文與 ${totalRoutes} 條依問題排序的學習路線：涵蓋閱讀整理、AI 工作流、NotebookLM、職涯探索、個人輸出、SEO 行銷與商業底層邏輯。`,
-  url: canonical,
-  inLanguage: 'zh-Hant-TW',
-  author: { '@id': entityConfig.ids.person },
-  publisher: { '@id': entityConfig.ids.person },
-  isPartOf: { '@id': entityConfig.ids.website },
-  mainEntity: {
-    '@type': 'ItemList',
-    numberOfItems: allDisplayedAreas.length,
-    itemListElement: allDisplayedAreas.map((area, index) => ({
-      '@type': 'ListItem',
-      position: index + 1,
-      name: area.displayName,
-      url: `${siteConfig.url}/topics/${area.slug}/`,
-    })),
-  },
-};
+const allPosts = await getCollection('blog', ({ data }) => !data.draft);
+const postMap = new Map(allPosts.map((post) => [post.id, post]));
+
+const groupedCategories = Array.from(
+  topics.reduce((acc, topic) => {
+    if (!acc.has(topic.category)) {
+      acc.set(topic.category, []);
+    }
+    acc.get(topic.category)!.push(topic);
+    return acc;
+  }, new Map<string, typeof topics>())
+).map(([category, categoryTopics]) => ({
+  category,
+  topics: categoryTopics,
+}));
 ---
 
 <MarketingLayout
-  title={`知識地圖 - ${siteConfig.name}`}
-  description={`全站知識地圖：依你現在卡住的問題快速選路，並整理三大方向 8 大主題書櫃與 ${totalRoutes} 條閱讀路線，收錄 ${totalArticles} 篇實戰長文。`}
-  structuredData={[schema]}
+  title={`知識地圖與主題書櫃 - ${siteConfig.name}`}
+  description="依讀者處境與四塊定位整理的知識地圖與主題書櫃，幫你在職涯、行銷、SEO 與自媒體之間找到清楚的閱讀順序。"
+  canonical={canonical}
 >
-  <Breadcrumbs items={[{ label: '首頁', href: '/' }, { label: '知識地圖' }]} containerClass="max-w-4xl" />
+  <section class="py-12 md:py-16">
+    <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+      <Breadcrumbs
+        items={[
+          { label: '首頁', href: '/' },
+          { label: '知識地圖', href: '/topics/' },
+        ]}
+      />
 
-  <!-- 頁首 Hero 區 -->
-  <section class="page-band">
-    <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-      <div class="max-w-3xl">
-        <p class="text-sm font-semibold tracking-[0.15em] text-primary">
-          全站知識地圖 · {allDisplayedAreas.length} 大領域 · {totalRoutes} 條路線 · {totalArticles} 篇實戰長文
+      <header class="mt-6 border-b border-border pb-10">
+        <p class="text-xs font-semibold uppercase tracking-[0.2em] text-primary">
+          TOPIC CURATION · KNOWLEDGE MAP
         </p>
-        <h1 class="mt-3 text-3xl font-extrabold leading-tight tracking-tight text-text md:text-4xl lg:text-5xl">
-          知識地圖
+        <h1 class="mt-3 font-serif text-3xl font-bold tracking-tight text-text sm:text-4xl md:text-5xl">
+          知識地圖：依主題與處境整理的閱讀書櫃
         </h1>
-        <p class="mt-4 max-w-2xl text-base leading-relaxed text-text-muted md:text-lg">
-          這裡不是按時間堆疊的文章列表，而是照「你現在卡住的問題」排好閱讀順序的索引。趕時間可以先點上方 4 個熱門起點；想按領域系統翻找，直接逛下方 8 大主題書櫃。
+        <p class="mt-5 text-base leading-relaxed text-text-muted md:text-lg">
+          全站文章不必從頭到尾死讀。你可以依照目前最想解決的問題，挑一個主題書櫃順著往下看，把觀念與方法變成自己的判斷力。
         </p>
+      </header>
 
-        <div class="mt-6 flex flex-wrap items-center gap-3">
-          <a
-            href="#quick-start"
-            class="inline-flex items-center gap-1.5 rounded-full bg-primary px-5 py-2.5 text-sm font-bold text-on-primary transition-[transform,translate,scale,background-color,box-shadow] duration-200 active:scale-[0.97] hover:-translate-y-0.5 hover:bg-primary-dark hover:shadow-md hover:shadow-primary/20"
-          >
-            依問題快速選路
-            <span aria-hidden="true">↓</span>
-          </a>
-          <a
-            href="#shelves"
-            class="inline-flex items-center gap-1.5 rounded-full border border-border bg-background px-5 py-2.5 text-sm font-semibold text-text transition-[transform,translate,scale,color,border-color] duration-200 active:scale-[0.97] hover:-translate-y-0.5 hover:border-primary/40 hover:text-primary"
-          >
-            逛 8 大主題書櫃
-            <span aria-hidden="true">↓</span>
-          </a>
-          <a
-            href="/blog/"
-            class="inline-flex items-center gap-1.5 rounded-full border border-border bg-background px-5 py-2.5 text-sm font-semibold text-text-muted transition-colors hover:border-primary/40 hover:text-primary"
-          >
-            直接搜尋文章 →
-          </a>
-        </div>
-
-        <p class="mt-5 text-sm text-text-muted">
-          第一次來到這裡、還沒決定先看哪一塊？可以先逛
-          <a
-            href="/start-here/"
-            class="font-semibold text-primary underline decoration-primary/35 underline-offset-4 transition-colors hover:text-primary-dark"
-          >
-            從這裡開始 →
-          </a>
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- 依現在卡住的問題快速選路（4 條不重複熱門起點） -->
-  <section id="quick-start" class="scroll-mt-20 bg-surface py-12 md:py-16" aria-labelledby="quick-start-title">
-    <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-      <div class="max-w-2xl" data-reveal>
-        <p class="font-mono text-xs font-bold tracking-[0.15em] text-primary">快速分流 · 4 個最常卡關的起點</p>
-        <h2 id="quick-start-title" class="mt-1.5 text-2xl font-extrabold tracking-tight text-text md:text-3xl">
-          你現在最想先解決哪一題？
-        </h2>
-        <p class="mt-2 text-sm leading-relaxed text-text-muted md:text-base">
-          這 4 條路線都已排好閱讀順序，直接點進最貼近你當下處境的那一題。
-        </p>
-      </div>
-
-      <div class="mt-7 grid gap-4 md:grid-cols-2 lg:gap-5">
-        {
-          quickStarts.map((item, idx) => (
-            <a
-              href={item.href}
-              data-reveal
-              style={`--reveal-delay: ${idx * 60}ms;`}
-              class="editorial-card group flex h-full flex-col rounded-2xl border border-border bg-background p-5 md:p-6"
-            >
-              <div class="flex items-center justify-between gap-3">
-                <span class="font-mono text-xs font-bold tracking-wider text-primary">{item.no}</span>
-                <span class="rounded-full border border-border bg-surface px-2.5 py-0.5 text-xs font-semibold text-text-muted">
-                  {item.tag}
-                </span>
-              </div>
-
-              <p class="mt-3 text-xs font-medium text-primary/90">{item.question}</p>
-              <h3 class="mt-1.5 text-lg font-extrabold tracking-tight text-text transition-colors group-hover:text-primary md:text-xl">
-                {item.title}
-              </h3>
-              <p class="mt-2 flex-1 text-sm leading-relaxed text-text-muted">
-                {item.description}
-              </p>
-
-              <div class="mt-5 flex items-center justify-between border-t border-border pt-3.5">
-                <span class="text-xs font-medium text-text-muted">{item.meta}</span>
-                <span class="inline-flex items-center gap-1 text-sm font-semibold text-primary">
-                  {item.cta}
-                  <span class="transition-transform group-hover:translate-x-1" aria-hidden="true">→</span>
-                </span>
-              </div>
-            </a>
-          ))
-        }
-      </div>
-    </div>
-  </section>
-
-  <!-- 主體：全站 8 大主題書櫃（3 大方向 × 直接列出子路線） -->
-  <section id="shelves" class="scroll-mt-20 bg-background py-14 md:py-20" aria-label="全站 8 大主題書櫃">
-    <div class="mx-auto max-w-4xl space-y-14 px-4 sm:px-6 lg:px-8">
-      <div class="max-w-2xl" data-reveal>
-        <p class="font-mono text-xs font-bold tracking-[0.15em] text-primary">完整索引 · 3 大方向 × 8 大領域書櫃</p>
-        <h2 class="mt-1.5 text-2xl font-extrabold tracking-tight text-text md:text-3xl">
-          全站 8 大主題書櫃
-        </h2>
-        <p class="mt-2 text-sm leading-relaxed text-text-muted md:text-base">
-          由內而外依「閱讀與 AI 效率 → 職涯與個人輸出 → 行銷與商業底層邏輯」排列。你可以直接點下方任一條具體問題路線，或進入整個書櫃總覽。
-        </p>
-      </div>
-
-      {
-        topicGroups.map((group) => (
-          <section class="border-t border-border pt-10">
-            <div class="max-w-2xl" data-reveal>
-              <p class="font-mono text-xs font-bold tracking-[0.15em] text-primary">{group.no}</p>
-              <h3 class="mt-1.5 text-xl font-extrabold tracking-tight text-text md:text-2xl">
-                {group.title}
-              </h3>
-              <p class="mt-2 text-sm leading-relaxed text-text-muted md:text-base">
-                {group.subtitle}
-              </p>
-            </div>
-
-            <div class="mt-6 grid gap-5 md:grid-cols-2 lg:gap-6">
-              {group.items.map((area, idx) => (
-                <article
-                  data-reveal
-                  style={`--reveal-delay: ${idx * 60}ms;`}
-                  class="editorial-card flex flex-col rounded-2xl border border-border bg-surface p-6 md:p-7"
-                >
-                  <div class="flex items-start justify-between gap-4">
-                    <span class="font-mono text-xs font-semibold tracking-wider text-primary">
-                      {String(idx + 1).padStart(2, '0')}
-                    </span>
-                    <span class="rounded-full border border-border bg-background px-3 py-1 text-xs font-medium text-text-muted">
-                      {area.topicCount} 條路線 · {area.articleCount} 篇
-                    </span>
-                  </div>
-
-                  <div class="mt-4">
-                    <h4 class="text-xl font-bold tracking-tight text-text md:text-2xl">
-                      <a
-                        href={`/topics/${area.slug}/`}
-                        class="transition-colors hover:text-primary"
-                      >
-                        {area.displayName}
-                      </a>
-                    </h4>
-                    <p class="mt-2 text-sm leading-relaxed text-text-muted">
-                      {area.displaySummary}
-                    </p>
-                  </div>
-
-                  <!-- 該領域底下的問題路線直達連結 -->
-                  <ul class="mt-5 flex-1 space-y-2 border-t border-border/70 pt-4" aria-label={`${area.displayName} 閱讀路線`}>
-                    {area.topics.map((topic) => (
-                      <li>
-                        <a
-                          href={`/topics/${area.slug}/${topic.slug}/`}
-                          class="group/link flex items-baseline justify-between gap-2 rounded-lg px-2 py-1.5 -mx-2 text-sm text-text transition-colors hover:bg-background hover:text-primary"
-                        >
-                          <span class="leading-snug">{topic.name}</span>
-                          <span class="shrink-0 font-mono text-[11px] text-text-muted group-hover/link:text-primary">
-                            {topic.liveCount} 篇 →
-                          </span>
+      <div class="mt-10 space-y-12">
+        {groupedCategories.map((group) => (
+          <section>
+            <h2 class="font-serif text-2xl font-bold text-text">{group.category}</h2>
+            <div class="mt-5 grid gap-5 md:grid-cols-2">
+              {group.topics.map((topic) => {
+                const validCount = topic.articleIds.filter((id) => postMap.has(id)).length;
+                return (
+                  <article class="flex flex-col justify-between rounded-2xl border border-border bg-surface p-6">
+                    <div>
+                      <h3 class="text-lg font-bold text-text">
+                        <a href={`/topics/${topic.slug}/`} class="hover:text-primary">
+                          {topic.name}
                         </a>
-                      </li>
-                    ))}
-                  </ul>
-
-                  <div class="mt-5 flex items-center justify-end border-t border-border pt-4">
-                    <a
-                      href={`/topics/${area.slug}/`}
-                      class="group inline-flex items-center gap-1.5 text-sm font-semibold text-primary transition-colors hover:text-primary-dark"
-                    >
-                      進入完整書櫃
-                      <span class="transition-transform group-hover:translate-x-1" aria-hidden="true">→</span>
-                    </a>
-                  </div>
-                </article>
-              ))}
+                      </h3>
+                      <p class="mt-2 text-sm leading-relaxed text-text-muted">{topic.intro}</p>
+                    </div>
+                    <div class="mt-5 flex items-center justify-between text-xs text-text-muted">
+                      <span>收錄 {validCount} 篇文章</span>
+                      <a href={`/topics/${topic.slug}/`} class="font-semibold text-primary hover:underline">
+                        進入書櫃 →
+                      </a>
+                    </div>
+                  </article>
+                );
+              })}
             </div>
           </section>
-        ))
-      }
-
-      <!-- 底部承接區：關於作者＋真人撰寫電子報 -->
-      <div class="border-t border-border pt-12 space-y-8">
-        <div class="rounded-2xl border border-border bg-surface p-6 sm:flex sm:items-center sm:justify-between sm:gap-6 md:p-8">
-          <div class="max-w-2xl">
-            <p class="text-xs font-bold uppercase tracking-[0.15em] text-primary">每週一封 · 全程真人思考與撰寫</p>
-            <h2 class="mt-1.5 text-lg font-extrabold tracking-tight text-text md:text-xl">
-              把值得探索與思考的事情，每週寄給你
-            </h2>
-            <p class="mt-2 text-sm leading-relaxed text-text-muted">
-              網路上的 AI 摘要已經夠多了。這份電子報全程由我真人思考與撰寫，每週分享一則閱讀啟發、實測過的工具心得，以及在工作之餘持續輸出的真實覆盤。
-            </p>
-          </div>
-          <div class="mt-5 flex shrink-0 flex-col items-start gap-2 sm:mt-0 sm:items-end">
-            <a
-              href="https://billy4select.substack.com/"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="inline-flex items-center gap-1.5 rounded-full bg-primary px-5 py-2.5 text-sm font-bold text-on-primary transition-[transform,translate,scale,background-color,box-shadow] duration-200 active:scale-[0.97] hover:-translate-y-0.5 hover:bg-primary-dark hover:shadow-md hover:shadow-primary/20"
-            >
-              訂閱 Substack 電子報 →
-            </a>
-            <span class="text-[11px] text-text-muted">絕不發推銷信，隨時一鍵退訂</span>
-          </div>
-        </div>
-
-        <ArticleAuthor />
+        ))}
       </div>
     </div>
   </section>
+
+  <CTA />
 </MarketingLayout>

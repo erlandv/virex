@@ -1,223 +1,75 @@
 ---
+import { getCollection } from 'astro:content';
 import MarketingLayout from '@/layouts/MarketingLayout.astro';
 import Breadcrumbs from '@/components/Breadcrumbs.astro';
-import MarketingSubHubGuide, {
-  type MarketingSubHubSlug,
-} from '@/components/topics/MarketingSubHubGuide.astro';
-import { getCollection } from 'astro:content';
+import CTA from '@sections/marketing/CTA.astro';
 import { siteConfig } from '@/config';
-import { entityConfig } from '@/config/entity';
-import { postUrl, getPublishedPosts } from '@/lib/blog';
-import { calculateReadingTime } from '@/lib/utils';
-import {
-  topics,
-  articleOutcomes,
-  getArea,
-  getTopicsByArea,
-  topicUrl,
-} from '@/lib/topic-curation';
-
-interface Props {
-  topicSlug: string;
-}
+import { topics, articleOutcomes } from '@/lib/topic-curation';
 
 export async function getStaticPaths() {
-  const publishedIds = new Set((await getPublishedPosts()).map((post) => post.id));
-  const seen = new Set<string>();
-  // 還沒有任何已上線文章的主題先不產生頁面（首頁與領域頁也會同步隱藏）
-  const visible = topics.filter((topic) => topic.articleIds.some((id) => publishedIds.has(id)));
-  return visible.map((topic) => {
-    if (seen.has(topic.slug)) throw new Error(`主題 slug 重複：${topic.slug}`);
-    seen.add(topic.slug);
-    return {
-      params: { topic: topic.area, slug: topic.slug },
-      props: { topicSlug: topic.slug },
-    };
-  });
+  return topics.map((topic) => ({
+    params: { topic: topic.category, slug: topic.slug },
+    props: { topic },
+  }));
 }
 
-const { topicSlug } = Astro.props;
-const topic = topics.find((item) => item.slug === topicSlug);
-if (!topic) throw new Error(`找不到主題：${topicSlug}`);
+const { topic } = Astro.props;
+const canonical = `${siteConfig.url}/topics/${topic.slug}/`;
 
-const area = getArea(topic.area);
-if (!area) throw new Error(`主題 ${topic.slug} 的領域不存在：${topic.area}`);
-
-// 檢查用：所有非草稿文章（含排程中），確認 articleIds 沒打錯
 const allPosts = await getCollection('blog', ({ data }) => !data.draft);
-const publishedIds = new Set((await getPublishedPosts()).map((post) => post.id));
-const postById = new Map(allPosts.map((post) => [post.id, post]));
+const postMap = new Map(allPosts.map((post) => [post.id, post]));
 
-const articles = topic.articleIds.map((id) => {
-  const post = postById.get(id);
-  if (!post) throw new Error(`主題 ${topic.slug} 找不到文章：${id}`);
-  const outcome = articleOutcomes[id];
-  if (!outcome) throw new Error(`文章 ${id} 缺少 articleOutcomes 的一句話`);
-  return { post, outcome, minutes: calculateReadingTime(post.body || '') };
-}).filter(({ post }) => publishedIds.has(post.id)); // 排程中的文章先不列出
-
-const totalMinutes = articles.reduce((sum, item) => sum + item.minutes, 0);
-const siblings = getTopicsByArea(topic.area).filter(
-  (item) => item.slug !== topic.slug && item.articleIds.some((id) => publishedIds.has(id))
-);
-
-const subHubMeta: Record<MarketingSubHubSlug, { title: string; description: string; heading: string }> = {
-  'ads-numbers': {
-    title: '廣告與投放：看懂 CPA、ROAS 與受眾背後的真實數字',
-    description:
-      '比利陳整理數位廣告實戰筆記，拆解受眾定義錯誤、預算測試節奏、CPA 與毛利結構計算，以及廣告燒錢卻沒轉換的排查方法。',
-    heading: '廣告與投放',
-  },
-  'seo-from-zero': {
-    title: '內容與 SEO 從零開始：搜尋意圖、架構與長期自然流量',
-    description:
-      '比利陳整理從零做 SEO 的實戰筆記，涵蓋搜尋意圖判斷、主題架構規劃、內部連結設計，以及 Search Console 數據調校。',
-    heading: '內容與 SEO 從零開始',
-  },
-  copywriting: {
-    title: '文案與賣點：從產品規格提煉到受眾語言轉換',
-    description:
-      '比利陳整理的實戰文案筆記，拆解如何把冰冷規格轉成打動人的賣點、AI 寫文案常犯的三種錯，以及餵對受眾資料的具體做法。',
-    heading: '文案與賣點',
-  },
-};
-
-const isMarketingSubHub =
-  topic.slug === 'ads-numbers' || topic.slug === 'seo-from-zero' || topic.slug === 'copywriting';
-const subHubSlug = isMarketingSubHub ? (topic.slug as MarketingSubHubSlug) : undefined;
-const customMeta = subHubSlug ? subHubMeta[subHubSlug] : undefined;
-
-const pageTitle = customMeta
-  ? `${customMeta.title} - ${siteConfig.name}`
-  : `${topic.name} - ${siteConfig.name}`;
-const pageDescription = customMeta ? customMeta.description : topic.intro;
-const heroHeading = customMeta ? customMeta.heading : topic.name;
-
-const canonical = `${siteConfig.url}${topicUrl(topic)}`;
-const schema = {
-  '@context': 'https://schema.org',
-  '@type': 'CollectionPage',
-  '@id': `${canonical}#collection`,
-  name: heroHeading,
-  description: pageDescription,
-  url: canonical,
-  inLanguage: 'zh-Hant-TW',
-  author: { '@id': entityConfig.ids.person },
-  publisher: { '@id': entityConfig.ids.person },
-  isPartOf: { '@id': entityConfig.ids.website },
-  mainEntity: {
-    '@type': 'ItemList',
-    itemListOrder: 'https://schema.org/ItemListOrderAscending',
-    numberOfItems: articles.length,
-    itemListElement: articles.map(({ post }, index) => ({
-      '@type': 'ListItem',
-      position: index + 1,
-      name: post.data.title,
-      url: `${siteConfig.url}${postUrl(post.id)}`,
-    })),
-  },
-};
+const curatedArticles = topic.articleIds
+  .map((id) => postMap.get(id))
+  .filter((post): post is NonNullable<typeof post> => Boolean(post));
 ---
 
 <MarketingLayout
-  title={pageTitle}
-  description={pageDescription}
-  structuredData={[schema]}
+  title={`${topic.name} - ${siteConfig.name}`}
+  description={topic.intro}
+  canonical={canonical}
 >
-  <Breadcrumbs
-    containerClass="max-w-4xl"
-    items={[
-      { label: '首頁', href: '/' },
-      { label: '知識地圖', href: '/topics/' },
-      { label: area.name, href: `/topics/${area.slug}/` },
-      { label: heroHeading },
-    ]}
-  />
-
-  <section class="page-band">
+  <section class="py-12 md:py-16">
     <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-      <p class="text-sm font-semibold tracking-[0.15em] text-primary">{area.name}</p>
-      <h1 class="mt-3 text-3xl font-extrabold leading-tight tracking-tight text-text md:text-4xl lg:text-5xl">
-        {heroHeading}
-      </h1>
-      <p class="mt-4 max-w-3xl text-base leading-relaxed text-text-muted md:text-lg">{topic.lead}</p>
-    </div>
-  </section>
+      <Breadcrumbs
+        items={[
+          { label: '首頁', href: '/' },
+          { label: '知識地圖', href: '/topics/' },
+          { label: topic.name, href: `/topics/${topic.slug}/` },
+        ]}
+      />
 
-  {subHubSlug && <MarketingSubHubGuide slug={subHubSlug} />}
+      <header class="mt-6 border-b border-border pb-10">
+        <p class="text-xs font-semibold uppercase tracking-[0.2em] text-primary">
+          {topic.category}
+        </p>
+        <h1 class="mt-3 font-serif text-3xl font-bold tracking-tight text-text sm:text-4xl">
+          {topic.name}
+        </h1>
+        <p class="mt-4 text-base leading-relaxed text-text-muted md:text-lg">
+          {topic.intro}
+        </p>
+      </header>
 
-  <section class="bg-background pt-10 md:pt-14" aria-labelledby="topic-articles-title">
-    <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-      <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-        <h2 id="topic-articles-title" class="text-xl font-bold tracking-tight text-text md:text-2xl">
-          照這個順序讀
-        </h2>
-        <p class="text-sm text-text-muted">共 {articles.length} 篇，約 {totalMinutes} 分鐘</p>
-      </div>
-
-      <ol class="mt-5 border-y border-border">
-        {
-          articles.map(({ post, outcome, minutes }, index) => (
-            <li class="border-b border-border last:border-b-0">
-              <a
-                href={postUrl(post.id)}
-                class="group grid grid-cols-[2rem_minmax(0,1fr)] gap-x-3 py-5 transition-colors hover:bg-surface/70 sm:grid-cols-[2.5rem_minmax(0,1fr)_auto] sm:gap-x-4"
-              >
-                <span class="pt-1 font-mono text-sm font-medium tabular-nums text-primary">
-                  {String(index + 1).padStart(2, '0')}
-                </span>
-                <div class="min-w-0">
-                  <h3 class="text-lg font-bold leading-snug text-text transition-colors group-hover:text-primary">
-                    {post.data.title}
-                  </h3>
-                  <p class="mt-1.5 text-sm leading-relaxed text-text-muted">
-                    <span class="font-semibold text-text">讀完你會知道：</span>
-                    {outcome}
-                  </p>
-                </div>
-                <span class="col-start-2 mt-2 text-xs text-text-muted sm:col-start-3 sm:mt-1 sm:whitespace-nowrap">
-                  {minutes} 分鐘
-                </span>
+      <div class="mt-10 space-y-4">
+        {curatedArticles.map((post, index) => (
+          <article class="rounded-2xl border border-border bg-surface p-5">
+            <div class="text-xs font-semibold text-primary">
+              第 {index + 1} 篇
+            </div>
+            <h2 class="mt-1 text-lg font-bold text-text">
+              <a href={`/blog/${post.id}/`} class="hover:text-primary">
+                {post.data.title}
               </a>
-            </li>
-          ))
-        }
-      </ol>
+            </h2>
+            <p class="mt-2 text-sm leading-relaxed text-text-muted">
+              {articleOutcomes[post.id] || post.data.description}
+            </p>
+          </article>
+        ))}
+      </div>
     </div>
   </section>
 
-  <section class="bg-background py-12 md:py-16">
-    <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-      {
-        siblings.length > 0 && (
-          <div>
-            <h2 class="text-base font-bold text-text md:text-lg">{area.name}的其他主題</h2>
-            <ul class="mt-3 border-t border-border">
-              {siblings.map((item) => (
-                <li class="border-b border-border">
-                  <a
-                    href={topicUrl(item)}
-                    class="group flex items-baseline gap-3 py-3 transition-colors hover:bg-surface/70"
-                  >
-                    <span class="min-w-0 flex-1 text-[15px] font-semibold leading-snug text-text transition-colors group-hover:text-primary">
-                      {item.name}
-                    </span>
-                    <span class="whitespace-nowrap text-xs text-text-muted">
-                      {item.articleIds.filter((id) => publishedIds.has(id)).length} 篇
-                    </span>
-                    <span aria-hidden="true" class="text-primary">→</span>
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
-        )
-      }
-      <p class="mt-8 text-sm text-text-muted">
-        <a href="/topics/" class="font-semibold text-primary hover:text-primary-dark">
-          ← 回到知識地圖
-        </a>
-      </p>
-    </div>
-  </section>
+  <CTA />
 </MarketingLayout>

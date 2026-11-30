@@ -1,150 +1,124 @@
 ---
 import MarketingLayout from '@/layouts/MarketingLayout.astro';
+import Breadcrumbs from '@/components/Breadcrumbs.astro';
+import CTA from '@sections/marketing/CTA.astro';
 import { siteConfig } from '@/config';
-import { entityConfig } from '@/config/entity';
 
-const libraries = [
+const canonical = `${siteConfig.url}/resources/`;
+
+const workflowCards = [
   {
-    label: '工作流',
-    title: '4 大 AI 實戰工作流',
-    description:
-      '不用懂複雜設定。整合內容產製、市場研究、客戶溝通與會議專案 4 套可直接照跑的實戰工作流與模板——挑一個情境就能跑完一輪。',
-    href: '/topics/ai-workflow/',
-    meta: '4 大工作流 · 內容 / 研究 / 溝通 / 會議',
-    action: '打開工作流',
+    title: '內容產製與改寫工作流',
+    desc: '從選題、大綱、初稿到社群貼文改寫，搭配人工審稿檢查，避免寫出滿篇 AI 腔。',
+    href: '/blog/ai-work-team-workflows-content-creation/',
+    cta: '查看內容工作流',
   },
   {
-    label: '指令庫',
-    title: '可直接複製的 Prompt 範本庫',
-    description:
-      '針對寫作、研究、整理與檢查情境整理的指令範本。不是萬用一句話，而是交代角色、輸入與輸出格式的可用草稿。',
-    href: '/blog/ai-work-team-resources-prompts/',
-    meta: '多情境範本 · 持續補充',
-    action: '查看指令庫',
+    title: '會議紀錄、週報與知識沉澱',
+    desc: '把會議決策、專案進度與週報整理成可查閱的脈絡，不再開完會就忘記定了什麼。',
+    href: '/blog/ai-work-team-workflows-meeting-notes/',
+    cta: '查看會議與週報流',
   },
   {
-    label: '字典',
-    title: 'AI 與行銷常見名詞白話字典',
-    description:
-      '把容易讓人卡住的專有名詞翻成白話，並標示「什麼情況下需要理它、什麼時候可以先跳過」。',
-    href: '/blog/ai-work-team-resources-glossary/',
-    meta: '白話對照 · 查完就走',
-    action: '翻閱名詞字典',
+    title: '市場研究、競品與訪談整理',
+    desc: '整理產業資料、競品觀察與受眾洞察，把零散資訊收斂成有判斷依據的摘要。',
+    href: '/blog/ai-work-team-workflows-market-research/',
+    cta: '查看研究工作流',
+  },
+  {
+    title: '客戶詢問、跟進與 FAQ 模板',
+    desc: '建立安全可控的回覆與跟進架構，在維持專業語氣的同時減少重複溝通耗時。',
+    href: '/blog/ai-work-team-workflows-customer-reply/',
+    cta: '查看溝通與回覆流',
   },
 ];
 
-const collectionSchema = {
-  '@type': 'CollectionPage',
-  '@id': 'https://www.billy4select.com/resources/#collection',
-  name: '免費資源',
-  description: '免費的 Prompt、工作流程模板、實戰工作流與名詞字典，讓讀者可以直接使用。',
-  url: 'https://www.billy4select.com/resources/',
-  inLanguage: 'zh-Hant-TW',
-  dateModified: '2026-11-30',
-  author: { '@id': entityConfig.ids.person },
-  publisher: { '@id': entityConfig.ids.person },
-  isPartOf: { '@id': entityConfig.ids.website },
-};
-
-const breadcrumbSchema = {
-  '@type': 'BreadcrumbList',
-  '@id': 'https://www.billy4select.com/resources/#breadcrumb',
-  itemListElement: [
-    {
-      '@type': 'ListItem',
-      position: 1,
-      name: '首頁',
-      item: 'https://www.billy4select.com/',
-    },
-    {
-      '@type': 'ListItem',
-      position: 2,
-      name: '免費資源',
-      item: 'https://www.billy4select.com/resources/',
-    },
-  ],
-};
+const freeTools = [
+  {
+    name: 'Google Search Console',
+    role: '查看搜尋曝光、點擊率、關鍵字表現與索引／收錄狀態的第一手資料。',
+    href: '/blog/gsc-crawled-not-indexed-fix/',
+  },
+  {
+    name: 'Google Analytics 4',
+    role: '觀察訪客進入網站後的停留、互動與轉換路徑，搭配搜尋資料一起看。',
+    href: '/blog/free-seo-tools/',
+  },
+  {
+    name: 'NotebookLM',
+    role: '適合把多份文件、筆記與資料集中交叉比對與消化，再由自己抽出觀點。',
+    href: '/blog/notebooklm-complete-guide-2026/',
+  },
+  {
+    name: '職場 AI 提示詞範本庫',
+    role: '提供研究、寫作、會議與整理場景的可調整提示詞起點，依任務微調使用。',
+    href: '/blog/ai-work-team-resources-prompts/',
+  },
+];
 ---
 
 <MarketingLayout
-  title={`免費資源 - ${siteConfig.name}`}
-  description="免費的 Prompt、工作流程模板、實戰工作流與名詞字典。進來之後，直接拿走一個有用的東西。"
-  structuredData={[collectionSchema]}
+  title={`免費資源與工作流 - ${siteConfig.name}`}
+  description="整理在職者常用的 AI 工作流程、SEO 與流量檢核工具，以及知識整理資源，幫你在有限時間裡少走彎路。"
+  canonical={canonical}
 >
-  <Fragment slot="head">
-    <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
-  </Fragment>
+  <section class="py-12 md:py-16">
+    <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+      <Breadcrumbs
+        items={[
+          { label: '首頁', href: '/' },
+          { label: '免費資源', href: '/resources/' },
+        ]}
+      />
 
-  <section class="py-14 md:py-20">
-    <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
-      <div class="max-w-3xl">
+      <header class="mt-6 border-b border-border pb-10">
         <p class="text-xs font-semibold uppercase tracking-[0.2em] text-primary">
-          FREE RESOURCES
+          RESOURCES & WORKFLOWS
         </p>
         <h1 class="mt-3 font-serif text-3xl font-bold tracking-tight text-text sm:text-4xl md:text-5xl">
-          免費資源
+          免費資源與實戰工作流
         </h1>
         <p class="mt-5 text-base leading-relaxed text-text-muted md:text-lg">
-          提供免費的 Prompt、工作流程模板、實戰工作流與實用工具，讓你可以直接使用。這一頁不放文章、不介紹系統課程——想讀內容，請到
-          <a href="/topics/" class="font-semibold text-primary hover:underline">「知識地圖」</a>
-          與
-          <a href="/blog/" class="font-semibold text-primary hover:underline">「文章」</a>
-          。
+          工具與模板只是起點，真正幫你省下時間的是清楚的步驟與人工檢查點。這裡收錄四條核心 AI 工作流與常用檢核資源。
         </p>
-      </div>
+      </header>
 
-      <div class="mt-12 grid gap-6 md:grid-cols-3">
-        {libraries.map((lib) => (
-          <article class="flex flex-col justify-between rounded-2xl border border-border bg-surface p-6 transition hover:border-primary/40">
-            <div>
-              <p class="text-xs font-semibold uppercase tracking-[0.16em] text-primary">
-                {lib.label}
-              </p>
-              <h2 class="mt-2 font-serif text-xl font-bold text-text">
-                {lib.title}
-              </h2>
-              <p class="mt-3 text-sm leading-relaxed text-text-muted">
-                {lib.description}
-              </p>
-            </div>
-            <div class="mt-6 border-t border-border/70 pt-4">
-              <p class="text-xs text-text-muted">{lib.meta}</p>
-              <a
-                href={lib.href}
-                class="mt-3 inline-flex items-center text-sm font-semibold text-primary hover:underline"
-              >
-                {lib.action} →
-              </a>
-            </div>
-          </article>
-        ))}
-      </div>
+      <div class="mt-10 space-y-12 text-base leading-relaxed text-text">
+        <section>
+          <h2 class="font-serif text-2xl font-bold text-text">四條核心 AI 工作流</h2>
+          <div class="mt-6 grid gap-4 sm:grid-cols-2">
+            {workflowCards.map((item) => (
+              <div class="flex flex-col justify-between rounded-2xl border border-border bg-surface p-6">
+                <div>
+                  <h3 class="text-lg font-bold text-text">{item.title}</h3>
+                  <p class="mt-2 text-sm leading-relaxed text-text-muted">{item.desc}</p>
+                </div>
+                <div class="mt-5">
+                  <a href={item.href} class="text-sm font-semibold text-primary hover:underline">
+                    {item.cta} →
+                  </a>
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
 
-      <div class="mt-14 rounded-2xl border border-border bg-surface p-6 sm:p-8">
-        <h2 class="font-serif text-xl font-bold text-text">
-          按情境挑一個直接開始
-        </h2>
-        <ul class="mt-4 space-y-3 text-sm text-text-muted sm:text-base">
-          <li class="flex flex-wrap items-baseline gap-x-1.5">
-            <strong class="font-semibold text-text">剛讀完一本書或長文，想整理成自己的觀點</strong>
-            <span>→ 先從</span>
-            <a href="/topics/ai-workflow/" class="font-semibold text-primary hover:underline">01 4 大 AI 實戰工作流</a>
-            <span>開始</span>
-          </li>
-          <li class="flex flex-wrap items-baseline gap-x-1.5">
-            <strong class="font-semibold text-text">寫文案或回訊息常卡住，想看現成指令</strong>
-            <span>→ 到</span>
-            <a href="/blog/ai-work-team-resources-prompts/" class="font-semibold text-primary hover:underline">02 可直接複製的 Prompt 範本庫</a>
-            <span>挑一則改字就能用</span>
-          </li>
-          <li class="flex flex-wrap items-baseline gap-x-1.5">
-            <strong class="font-semibold text-text">看文章或討論時遇到不懂的詞</strong>
-            <span>→ 打開</span>
-            <a href="/blog/ai-work-team-resources-glossary/" class="font-semibold text-primary hover:underline">03 AI 與行銷常見名詞白話字典</a>
-            <span>查完就走</span>
-          </li>
-        </ul>
+        <section>
+          <h2 class="font-serif text-2xl font-bold text-text">常用工具與指南索引</h2>
+          <ul class="mt-5 space-y-3">
+            {freeTools.map((tool) => (
+              <li class="rounded-xl border border-border bg-surface p-4">
+                <a href={tool.href} class="font-semibold text-primary hover:underline">
+                  {tool.name}
+                </a>
+                <p class="mt-1 text-sm text-text-muted">{tool.role}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
       </div>
     </div>
   </section>
+
+  <CTA />
 </MarketingLayout>
