@@ -64,7 +64,7 @@ const isNextDisabled = currentPage === totalPages;
       ) : (
         <a
           href={getPageUrl(currentPage - 1)}
-          class="px-4 py-2 text-sm font-medium text-text bg-surface rounded-md hover:bg-primary/10 hover:text-primary transition-colors"
+          class="px-4 py-2 text-sm font-medium text-text bg-surface rounded-md hover:bg-primary/10 hover:text-primary transition-[color,background-color,transform,translate,scale] active:scale-[0.97]"
         >
           {prevText}
         </a>
@@ -75,7 +75,7 @@ const isNextDisabled = currentPage === totalPages;
         <a
           href={getPageUrl(page)}
           class:list={[
-            'px-4 py-2 text-sm font-medium rounded-md transition-colors',
+            'px-4 py-2 text-sm font-medium rounded-md transition-[color,background-color,transform,translate,scale] active:scale-[0.97]',
             page === currentPage
               ? 'bg-primary text-white'
               : 'bg-surface text-text-muted hover:bg-primary/10 hover:text-primary',
@@ -94,7 +94,7 @@ const isNextDisabled = currentPage === totalPages;
       ) : (
         <a
           href={getPageUrl(currentPage + 1)}
-          class="px-4 py-2 text-sm font-medium text-text bg-surface rounded-md hover:bg-primary/10 hover:text-primary transition-colors"
+          class="px-4 py-2 text-sm font-medium text-text bg-surface rounded-md hover:bg-primary/10 hover:text-primary transition-[color,background-color,transform,translate,scale] active:scale-[0.97]"
         >
           {nextText}
         </a>

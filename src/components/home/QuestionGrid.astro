@@ -22,7 +22,7 @@ const { questions } = Astro.props;
         questions.map((item) => (
           <a
             href={item.href}
-            class="group flex h-full flex-col rounded-2xl border border-border bg-background p-6 transition-all duration-300 hover:border-primary/40 hover:shadow-md"
+            class="group flex h-full flex-col rounded-2xl border border-border bg-background p-6 transition-[border-color,box-shadow] duration-200 hover:border-primary/40 hover:shadow-md"
           >
             <div class="border-b border-border pb-4">
               <span class="text-[11px] font-bold uppercase tracking-[0.18em] text-primary">

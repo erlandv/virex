@@ -13,8 +13,9 @@ interface Props {
 
 const { tags, current = 'all' } = Astro.props;
 
-const base = 'px-4 py-2 rounded-full text-xs font-medium transition-all border';
-const on = 'bg-[#FFF0E6] text-[#E85D00] border-[#FF6A00] font-semibold';
+const base =
+  'px-4 py-2 rounded-full text-xs font-medium transition-[color,background-color,border-color,transform,translate,scale] active:scale-[0.97] border';
+const on = 'bg-primary/10 text-primary border-primary font-semibold';
 const off = 'bg-surface text-text-muted border-transparent hover:bg-primary/10 hover:text-primary';
 ---
 

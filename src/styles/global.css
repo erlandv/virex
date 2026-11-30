@@ -28,6 +28,11 @@
   --spacing-section: 6rem;
   --spacing-content: 2rem;
 
+  /* 動態：內建 ease-out 太弱，換成更有力道的曲線，並讓所有 transition-* 預設使用 */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --default-transition-timing-function: cubic-bezier(0.23, 1, 0.32, 1);
+
   /* 圓角 */
   --radius-sm: 0.375rem;
   --radius-md: 0.5rem;
@@ -56,6 +61,11 @@
   --color-info-bg: oklch(0.25 0.05 240);
 }
 
+/* 自訂 CSS 共用的動態曲線（與 @theme 的 --ease-out 同值，確保一定會輸出） */
+:root {
+  --ease-ui: cubic-bezier(0.23, 1, 0.32, 1);
+}
+
 /* 基礎樣式 */
 html {
   scroll-behavior: smooth;
@@ -70,6 +80,9 @@ body {
     BlinkMacSystemFont,
     'Segoe UI',
     Roboto,
+    'PingFang TC',
+    'Noto Sans TC',
+    'Microsoft JhengHei',
     'Helvetica Neue',
     Arial,
     sans-serif;
@@ -408,7 +421,12 @@ select:focus-visible {
     opacity: 0;
     transform: translateY(-6px) scale(0.98);
     transform-origin: top right;
-    transition: opacity 0.16s ease, transform 0.16s ease;
+    transition: opacity 0.16s var(--ease-ui), transform 0.16s var(--ease-ui);
+  }
+  @media (max-width: 639px) {
+    .share-popover {
+      transform-origin: top left;
+    }
   }
   .share-popover[data-open='true'] {
     opacity: 1;
@@ -458,7 +476,7 @@ select:focus-visible {
     opacity: 0;
     transform: translate(-50%, 10px);
     pointer-events: none;
-    transition: opacity 0.2s ease, transform 0.2s ease;
+    transition: opacity 0.2s var(--ease-ui), transform 0.2s var(--ease-ui);
   }
   .share-toast[data-visible='true'] {
     opacity: 1;
@@ -523,10 +541,10 @@ select:focus-visible {
   /* Scroll Reveal: progressively enhanced only when JS sets .motion-ready */
   .motion-ready [data-reveal] {
     opacity: 0;
-    transform: translate3d(0, 16px, 0);
+    transform: translate3d(0, 12px, 0);
     transition:
-      opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1),
-      transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+      opacity 0.4s var(--ease-ui),
+      transform 0.4s var(--ease-ui);
     transition-delay: var(--reveal-delay, 0ms);
   }
 
@@ -538,15 +556,23 @@ select:focus-visible {
   /* Tactile Editorial Card Hover */
   .editorial-card {
     transition:
-      transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
-      border-color 0.25s ease,
-      box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+      transform 0.2s var(--ease-ui),
+      border-color 0.2s var(--ease-ui),
+      box-shadow 0.2s var(--ease-ui);
   }
 
-  .editorial-card:hover {
-    transform: translate3d(0, -3px, 0);
-    border-color: color-mix(in oklab, var(--color-primary) 42%, transparent);
-    box-shadow: 0 12px 28px -12px color-mix(in oklab, var(--color-primary) 24%, rgb(0 0 0 / 0.12));
+  /* 觸控裝置點一下就會觸發 :hover，只在真的有滑鼠時才浮起 */
+  @media (hover: hover) and (pointer: fine) {
+    .editorial-card:hover {
+      transform: translate3d(0, -3px, 0);
+      border-color: color-mix(in oklab, var(--color-primary) 42%, transparent);
+      box-shadow: 0 12px 28px -12px color-mix(in oklab, var(--color-primary) 24%, rgb(0 0 0 / 0.12));
+    }
+  }
+
+  .editorial-card:active {
+    transform: scale(0.99);
+    transition-duration: 0.1s;
   }
 
   /* Smooth Reader Feedback Marquee */
@@ -603,14 +629,13 @@ select:focus-visible {
   /* Article Inline SVG Diagram Interactive Polish & Lightbox */
   .prose img {
     cursor: zoom-in;
-    transition:
-      transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
-      box-shadow 0.25s ease;
+    transition: box-shadow 0.2s var(--ease-ui);
   }
 
-  .prose img:hover {
-    transform: translate3d(0, -2px, 0);
-    box-shadow: 0 10px 24px -10px rgb(0 0 0 / 0.14);
+  @media (hover: hover) and (pointer: fine) {
+    .prose img:hover {
+      box-shadow: 0 10px 24px -10px rgb(0 0 0 / 0.14);
+    }
   }
 
   .diagram-lightbox {
@@ -625,7 +650,7 @@ select:focus-visible {
     backdrop-filter: blur(6px);
     opacity: 0;
     pointer-events: none;
-    transition: opacity 0.22s ease;
+    transition: opacity 0.22s var(--ease-ui);
   }
 
   .diagram-lightbox[data-open='true'] {
@@ -642,7 +667,7 @@ select:focus-visible {
     align-items: center;
     gap: 0.75rem;
     transform: scale(0.96);
-    transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+    transition: transform 0.22s var(--ease-ui);
   }
 
   .diagram-lightbox[data-open='true'] .diagram-lightbox-panel {
@@ -676,7 +701,7 @@ select:focus-visible {
     }
 
     .editorial-card:hover,
-    .prose img:hover {
+    .editorial-card:active {
       transform: none !important;
     }
 
@@ -684,5 +709,56 @@ select:focus-visible {
       overflow-x: auto;
       -webkit-mask-image: none;
       mask-image: none;
+    }
+  }
+
+
+  /* ==========================================================================
+   * Header 浮層進場（下拉選單、搜尋面板、手機選單）
+   * 以 @starting-style 讓 hidden / display:none 切換也有進場動態；
+   * 關閉時維持瞬間消失（離場要比進場快）。不支援的瀏覽器會直接顯示，不影響功能。
+   * ========================================================================== */
+  [data-nav-dropdown-menu] > div {
+    transition:
+      opacity 0.14s var(--ease-ui),
+      transform 0.14s var(--ease-ui);
+    transform-origin: top center;
+    @starting-style {
+      opacity: 0;
+      transform: translateY(-4px) scale(0.98);
+    }
+  }
+
+  #header-search-panel {
+    transition:
+      opacity 0.18s var(--ease-ui),
+      transform 0.18s var(--ease-ui);
+    @starting-style {
+      opacity: 0;
+      transform: translateY(-8px);
+    }
+  }
+
+  #header-search-backdrop {
+    transition: opacity 0.18s var(--ease-ui);
+    @starting-style {
+      opacity: 0;
+    }
+  }
+
+  #mobile-menu-panel {
+    transition:
+      opacity 0.18s var(--ease-ui),
+      transform 0.18s var(--ease-ui);
+    @starting-style {
+      opacity: 0;
+      transform: translateY(-8px);
+    }
+  }
+
+  #mobile-menu-backdrop {
+    transition: opacity 0.18s var(--ease-ui);
+    @starting-style {
+      opacity: 0;
     }
   }

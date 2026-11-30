@@ -29,8 +29,8 @@ import { Icon } from 'astro-icon/components';
 
 <button
   type="button"
-  aria-label="Toggle dark mode"
-  class="theme-toggle cursor-pointer p-2 rounded-md hover:bg-surface transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background"
+  aria-label="切換深色／淺色模式"
+  class="theme-toggle cursor-pointer p-2 rounded-md hover:bg-surface transition-[color,background-color,transform,translate,scale] active:scale-[0.97] focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background"
 >
   <!-- Sun icon (shown in dark mode) -->
   <Icon name="lucide:sun" class="sun-icon hidden w-5 h-5 text-text" />

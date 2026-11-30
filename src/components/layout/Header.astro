@@ -43,7 +43,7 @@ const isActive = (href: string) => {
               height="44"
               loading="eager"
               fetchpriority="high"
-              class="h-10 w-10 md:h-11 md:w-11 rounded-full object-cover border-2 border-primary/20 group-hover:border-primary transition-all duration-300 shadow-sm" 
+              class="h-10 w-10 md:h-11 md:w-11 rounded-full object-cover border-2 border-primary/20 group-hover:border-primary transition-colors duration-200 shadow-sm" 
             />
           ) : null
         }
@@ -165,7 +165,7 @@ const isActive = (href: string) => {
           aria-expanded="false"
           aria-controls="header-search-panel"
           aria-label="搜尋文章"
-          class="inline-flex h-9 items-center gap-2 rounded-md px-2 text-sm font-medium text-text-muted transition-colors hover:bg-surface hover:text-text focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background"
+          class="inline-flex h-9 items-center gap-2 rounded-md px-2 text-sm font-medium text-text-muted transition-[color,background-color,transform,translate,scale] active:scale-[0.97] hover:bg-surface hover:text-text focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background"
         >
           <Icon name="lucide:search" class="h-4 w-4" aria-hidden="true" />
           <span class="hidden xl:inline">搜尋</span>
@@ -185,7 +185,7 @@ const isActive = (href: string) => {
           primaryCTA && (
             <a
               href={primaryCTA.href}
-              class="px-4 py-2 rounded-md bg-primary text-white text-sm font-medium hover:bg-primary-dark transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background"
+              class="px-4 py-2 rounded-md bg-primary text-white text-sm font-medium hover:bg-primary-dark transition-[color,background-color,transform,translate,scale] active:scale-[0.97] focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background"
             >
               {primaryCTA.label}
             </a>
@@ -200,7 +200,7 @@ const isActive = (href: string) => {
           aria-expanded="false"
           aria-controls="header-search-panel"
           aria-label="搜尋文章"
-          class="rounded-md p-2 transition-colors hover:bg-surface focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background"
+          class="rounded-md p-2 transition-[color,background-color,transform,translate,scale] active:scale-[0.97] hover:bg-surface focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background"
         >
           <Icon name="lucide:search" class="h-5 w-5 text-text" aria-hidden="true" />
         </button>
@@ -211,7 +211,7 @@ const isActive = (href: string) => {
           aria-label="開啟導覽選單"
           aria-expanded="false"
           aria-controls="mobile-menu"
-          class="p-2 rounded-md hover:bg-surface transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background"
+          class="p-2 rounded-md hover:bg-surface transition-[color,background-color,transform,translate,scale] active:scale-[0.97] focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background"
         >
           <Icon
             name="lucide:menu"
@@ -358,7 +358,7 @@ const isActive = (href: string) => {
         primaryCTA && (
           <a
             href={primaryCTA.href}
-            class="block px-3 py-3 rounded-md bg-primary text-white hover:bg-primary-dark transition-colors text-base font-medium text-center focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-inset"
+            class="block px-3 py-3 rounded-md bg-primary text-white hover:bg-primary-dark transition-[color,background-color,transform,translate,scale] active:scale-[0.97] text-base font-medium text-center focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-inset"
           >
             {primaryCTA.label}
           </a>
