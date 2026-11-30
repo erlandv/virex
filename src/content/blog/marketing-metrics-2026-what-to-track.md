@@ -28,8 +28,9 @@ matrixRole: diagnosis
 crossPillars:
   - positioning
   - seo
+series: "行銷從診斷開始"
+seriesOrder: 7
 ---
-
 行銷數據的問題從來不是太少，而是太多。
 
 GA4 有幾十個指標，廣告後台有幾十個，社群平台又有幾十個。全部追蹤等於沒有追蹤，因為你不知道哪個數字真的影響業務，哪些只是讓儀表板看起來很滿。
@@ -101,3 +102,11 @@ GA4 有幾十個指標，廣告後台有幾十個，社群平台又有幾十個�
 
 - [IG 洞察報告怎麼看？六個數字、三個診斷順序，別再只看觸及](/blog/ig-insights-report-guide/)
 - [行銷策略與診斷主題總覽](/topics/marketing/)
+
+## 系統教學補充：從數據到決策與該放棄的指標
+
+## undefined
+
+## undefined
+
+## undefined

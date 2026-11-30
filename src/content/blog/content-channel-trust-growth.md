@@ -26,8 +26,9 @@ matrixRole: howto
 crossPillars:
   - positioning
   - seo
+series: "行銷從診斷開始"
+seriesOrder: 5
 ---
-
 曝光是最容易被看見的成長指標。流量增加、貼文觸及變高、影片觀看變多，都能讓人感覺事情正在前進。
 
 但看過內容的人，不一定記得品牌；記得品牌的人，不一定相信你；相信你的人，也不一定在當下有購買需求。若把這些狀態都當成同一種成長，就容易用錯方法。
@@ -78,3 +79,11 @@ crossPillars:
 - [個人品牌怎麼做才有效？讓對的人理解、信任、記得你](/blog/personal-brand-trust-not-reach/)
 - [網紅合作怎麼評估？別搞錯任務目標，曝光型跟導購型根本是兩回事](/blog/influencer-marketing-next-step/)
 - [行銷診斷主題總覽](/topics/marketing/marketing-diagnosis/)
+
+## 系統教學補充：內容的四段分工
+
+## undefined
+
+## undefined
+
+## undefined

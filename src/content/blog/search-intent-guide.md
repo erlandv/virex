@@ -36,8 +36,9 @@ matrixRole: howto
 crossPillars:
   - threads
   - monetization
+series: "SEO 從零開始"
+seriesOrder: 2
 ---
-
 搜尋意圖要回答的問題很簡單：**輸入這組字的人，現在想完成什麼事？**
 
 有人搜尋「電子報」，可能想知道電子報是什麼，也可能在比較寄信工具，或已經準備找平台開始使用。只看關鍵字本身，很難知道他真正需要哪一種內容。
@@ -113,3 +114,11 @@ crossPillars:
 ## 延伸閱讀
 
 - [SEO 與內容策略主題總覽](/topics/marketing/seo-from-zero/)
+
+## 系統教學補充：搜尋意圖與轉換階段
+
+## undefined
+
+## undefined
+
+## undefined

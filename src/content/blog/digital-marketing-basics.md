@@ -30,8 +30,9 @@ matrixRole: howto
 crossPillars:
   - positioning
   - seo
+series: "行銷從診斷開始"
+seriesOrder: 1
 ---
-
 數位行銷常被拆成很多工具：SEO、社群、廣告、電子報、網站分析。學習時很容易變成逐一認識工具，卻不知道遇到一個實際的行銷問題時，該先做什麼。
 
 我會先把問題拉回消費者身上。他為什麼開始找這個商品？在哪裡找資料？比較時在意什麼？最後又需要什麼理由，才願意採取行動？這些問題會影響後面所有行銷選擇。
@@ -98,3 +99,11 @@ crossPillars:
 - [行銷從診斷開始｜第 2 章：業績掉了先查哪一段（流量、轉換、客單價與回購）](/marketing/diagnosis/)
 - [行銷團隊怎麼分工？三個人也能跑完一整條漏斗的分法](/blog/marketing-team-roles/)
 - [行銷診斷主題總覽](/topics/marketing/marketing-diagnosis/)
+
+## 系統教學補充：行銷不是曝光（需求、通路、訊息三個角）
+
+## undefined
+
+## undefined
+
+## undefined
