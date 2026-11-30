@@ -82,7 +82,7 @@ seriesOrder: 6
 >
 >
 >
-> [單一 AI 員工反覆交付案例](/blog/ai-work-team-workflows-solo-case/)用同一份訪談整理員職務卡連續跑兩次，可以看到格式穩定但事實邊界仍需人。需要空白格式時，用[重複交付檢查表](/blog/ai-work-team-resources-templates/)。
+> [單一 AI 員工反覆交付案例](/blog/ai-work-team-workflows-market-research/)用同一份訪談整理員職務卡連續跑兩次，可以看到格式穩定但事實邊界仍需人。需要空白格式時，用[重複交付檢查表](/blog/ai-work-team-resources-templates/)。
 
 ## PART 04｜可以怎麼嘗試
 
@@ -136,7 +136,7 @@ seriesOrder: 6
 - [工作流程](/ai-work-team/)——直接用任務分類找可執行的做法。
 - [實用資源](/ai-work-team/)——Prompt、工作流程模板與 AI 名詞字典。
 - [AI 產出品質檢查：事實、邏輯、語氣與責任的四道關卡](/blog/ai-output-quality-check/)——事實、邏輯、語氣與責任四道關卡。
-- [AI 專案複盤與知識庫：如何讓一次專案的經驗，變成下一次能直接用的知識？](/blog/ai-project-review-knowledge-base/)——把一次專案的經驗變成下一次能直接用的知識。
+- [AI 專案複盤與知識庫：如何讓一次專案的經驗，變成下一次能直接用的知識？](/blog/ai-knowledge-capture-meetings-projects/)——把一次專案的經驗變成下一次能直接用的知識。
 
 上一個主題讓不同 AI 員工一起工作回到開始探索6 個主題的閱讀地圖
 

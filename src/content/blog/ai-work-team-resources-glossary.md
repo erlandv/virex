@@ -9,7 +9,7 @@ featured: false
 draft: false
 schemaType: "Article"
 series: "打造 AI 工作團隊"
-seriesOrder: 34
+seriesOrder: 13
 ---
 
 15 個入門會遇到的名詞，按使用情境分成四組。先理解工作裡什麼時候會用到，再決定要不要往下查。

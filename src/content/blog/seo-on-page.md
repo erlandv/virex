@@ -53,5 +53,5 @@ seriesOrder: 4
 
 ## 延伸閱讀
 
-- [好文章為什麼沒流量：五個結構原因](/blog/seo-writing-why-no-traffic/)
+- [好文章為什麼沒流量：五個結構原因](/blog/gsc-crawled-not-indexed-fix/)
 - [文章說服力：三個結構](/blog/writing-persuasion-logic/)

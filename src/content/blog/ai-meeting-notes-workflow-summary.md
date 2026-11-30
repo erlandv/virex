@@ -68,12 +68,12 @@ AI 聽逐字稿偶爾會有辨識錯字或搞混講者，寄給團隊前快速�
 
 - **人名跟專有名詞**：語音轉文字常把同事名字、產品型號聽錯。
 - **誰負責、哪天交**：AI 有時候會把 A 提議的事誤寫成 A 負責，確認一下才不會害同事背鍋。
-- **資料權限**：如果這場會議談到未公開數據或客戶隱私，記得對照[處理敏感數據的資安底線](/blog/ai-finance-data-security-5-bottom-lines/)，沒有授權的工具不要隨便丟整份錄音檔。
+- **資料權限**：如果這場會議談到未公開數據或客戶隱私，記得對照[處理敏感數據的資安底線](/blog/ai-output-quality-check/)，沒有授權的工具不要隨便丟整份錄音檔。
 
 會議紀錄整理完如果不收進知識庫，一個月後一樣會被洗掉。想把這些決策留下來變成團隊資產，可以接著看[會議與專案資料怎麼沉澱成可用的知識](/blog/ai-knowledge-capture-meetings-projects/)。
 
 ## 延伸閱讀
 
 - [AI 工作流程主題總覽](/topics/ai-workflow/)
-- [AI 協助專案複盤：把結果、原因與下一次的做法分開](/blog/ai-project-review-knowledge-base/)
+- [AI 協助專案複盤：把結果、原因與下一次的做法分開](/blog/ai-knowledge-capture-meetings-projects/)
 - [打造你的 AI 工作團隊｜主題 01：工作盤點與第一條 AI 流程](/ai-work-team/lesson-01/)

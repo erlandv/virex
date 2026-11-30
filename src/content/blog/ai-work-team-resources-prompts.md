@@ -9,7 +9,7 @@ featured: false
 draft: false
 schemaType: "Article"
 series: "打造 AI 工作團隊"
-seriesOrder: 32
+seriesOrder: 11
 ---
 
 ## 13 份指令
