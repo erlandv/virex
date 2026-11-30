@@ -17,7 +17,7 @@ const { code, title, message, showHomeButton = true, showContactButton = true } 
 <div class="container mx-auto px-6 text-center py-20">
   <div class="max-w-md mx-auto">
     <div class="mb-8">
-      <p class="text-[10rem] md:text-[12rem] font-black text-[#FF6A00] opacity-10 select-none leading-none">
+      <p class="text-[10rem] md:text-[12rem] font-black text-primary opacity-10 select-none leading-none">
         {code}
       </p>
     </div>
@@ -34,7 +34,7 @@ const { code, title, message, showHomeButton = true, showContactButton = true } 
       {showHomeButton && (
         <a 
           href="/" 
-          class="inline-flex items-center justify-center px-10 py-3.5 bg-[#FF6A00] text-white font-bold rounded-full hover:shadow-lg hover:shadow-[#FF6A00]/20 transition-all active:scale-95"
+          class="inline-flex items-center justify-center px-10 py-3.5 bg-primary text-on-primary font-bold rounded-full hover:shadow-lg hover:shadow-primary/20 transition-all active:scale-95"
         >
           返回首頁
         </a>

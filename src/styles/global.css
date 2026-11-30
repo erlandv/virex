@@ -3,8 +3,10 @@
 
 @theme {
   /* 品牌顏色 - 已換成亮橘色 */
-  --color-primary: oklch(0.7 0.2 50);        /* 亮橘色 */
-  --color-primary-dark: oklch(0.6 0.2 45);   /* 深橘色（懸停） */
+  /* 品牌橘：白字／淺底上對比 ≥ 4.5:1（原 oklch(0.7 0.2 50) 白字僅 2.85:1，未達 WCAG AA） */
+  --color-primary: oklch(0.55 0.18 42);
+  --color-primary-dark: oklch(0.47 0.17 40); /* 懸停 */
+  --color-on-primary: oklch(1 0 0);          /* 橘底上的文字 */
   --color-secondary: oklch(0.85 0.15 80);    /* 輔助淺黃 */
 
   /* 語意顏色 */
@@ -47,8 +49,10 @@
   --color-text-muted: oklch(0.65 0 0);
   --color-border: oklch(0.3 0 0);
 
-  /* 深色模式下的按鈕橘色稍微調亮一點 */
+  /* 深色模式：橘色調亮（在深底上對比 ≈ 8:1）；橘底改配深色文字，懸停時變更亮 */
   --color-primary: oklch(0.75 0.2 55);
+  --color-primary-dark: oklch(0.82 0.17 58);
+  --color-on-primary: oklch(0.15 0 0);
 
   /* Dashboard 狀態顏色 - 深色模式 */
   --color-success: oklch(0.65 0.15 145);
@@ -245,15 +249,47 @@ select:focus-visible {
   outline-offset: 2px;
 }
 
-/* 減少動態效果設定 */
+/* 減少動態效果設定：拿掉位移、縮放與循環動畫；顏色與透明度的過渡保留（幫助理解狀態變化） */
 @media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
   *,
   *::before,
   *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
+  }
+
+  [class*='hover:-translate-y']:hover,
+  [class*='hover:scale']:hover,
+  [class*='active:scale']:active {
+    translate: none;
+    scale: none;
+  }
+
+  .share-popover,
+  .share-popover[data-open='true'] {
+    transform: none;
+  }
+
+  .share-toast,
+  .share-toast[data-visible='true'] {
+    transform: translate(-50%, 0);
+  }
+
+  .diagram-lightbox-panel {
+    transform: none;
+  }
+
+  [data-nav-dropdown-menu] > div,
+  #header-search-panel,
+  #mobile-menu-panel {
+    @starting-style {
+      transform: none;
+    }
   }
 }
 
@@ -266,7 +302,7 @@ select:focus-visible {
 /* 讓搜尋框跟主站一致：膠囊圓角（同標籤）、一般字重、跟標籤同級的小字 */
   .blog-search-ui .pagefind-ui {
     --pagefind-ui-scale: 1;
-    --pagefind-ui-primary: #ff6a00;
+    --pagefind-ui-primary: var(--color-primary);
     --pagefind-ui-text: var(--color-text);
     --pagefind-ui-background: var(--color-background);
     --pagefind-ui-border: var(--color-border);
@@ -293,7 +329,7 @@ select:focus-visible {
   }
   .blog-search-ui .pagefind-ui .pagefind-ui__search-input:focus {
     outline: none;
-    border-color: #ff6a00 !important;
+    border-color: var(--color-primary) !important;
     background-color: var(--color-background) !important;
   }
   .blog-search-ui .pagefind-ui .pagefind-ui__form::before {
@@ -342,7 +378,7 @@ select:focus-visible {
     font-weight: 700;
   }
   .blog-search-ui .pagefind-ui__result-link:hover {
-    color: #ff6a00;
+    color: var(--color-primary);
   }
   .blog-search-ui .pagefind-ui__result-excerpt {
     font-size: 14px;
@@ -350,8 +386,8 @@ select:focus-visible {
     color: var(--color-text-muted);
   }
   .blog-search-ui .pagefind-ui__result-excerpt mark {
-    background: #fff0e6;
-    color: #e85d00;
+    background: color-mix(in oklab, var(--color-primary) 12%, var(--color-background));
+    color: var(--color-primary);
     border-radius: 3px;
     padding: 0 2px;
   }
@@ -366,8 +402,8 @@ select:focus-visible {
     color: var(--color-text-muted);
   }
   .blog-search-ui .pagefind-ui__button:hover {
-    border-color: #ff6a00;
-    color: #ff6a00;
+    border-color: var(--color-primary);
+    color: var(--color-primary);
     background: var(--color-background);
   }
 
@@ -390,8 +426,8 @@ select:focus-visible {
     background-color: var(--color-background) !important;
   }
   .blog-search-ui .pagefind-ui .pagefind-ui__search-input:focus {
-    border-color: #ff6a00 !important;
-    border-bottom-color: #ff6a00 !important;
+    border-color: var(--color-primary) !important;
+    border-bottom-color: var(--color-primary) !important;
   }
   .blog-search-ui .pagefind-ui .pagefind-ui__form::before { top: 12px !important; }
   .blog-search-ui .pagefind-ui .pagefind-ui__search-clear { height: 40px !important; top: 0 !important; }

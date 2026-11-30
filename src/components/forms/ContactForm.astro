@@ -47,7 +47,7 @@ const {
         name="firstName"
         required
         minlength="1"
-        class="w-full px-4 py-3 rounded-md border border-border bg-background text-text placeholder-text-muted focus:outline-none focus:ring-2 focus:ring-[#FF6A00] focus:border-transparent transition-colors"
+        class="w-full px-4 py-3 rounded-md border border-border bg-background text-text placeholder-text-muted focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-colors"
         placeholder="王"
       />
       <p class="mt-1 text-sm text-red-500 hidden" data-error="firstName"></p>
@@ -62,7 +62,7 @@ const {
         name="lastName"
         required
         minlength="1"
-        class="w-full px-4 py-3 rounded-md border border-border bg-background text-text placeholder-text-muted focus:outline-none focus:ring-2 focus:ring-[#FF6A00] focus:border-transparent transition-colors"
+        class="w-full px-4 py-3 rounded-md border border-border bg-background text-text placeholder-text-muted focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-colors"
         placeholder="小明"
       />
       <p class="mt-1 text-sm text-red-500 hidden" data-error="lastName"></p>
@@ -78,7 +78,7 @@ const {
       id="email"
       name="email"
       required
-      class="w-full px-4 py-3 rounded-md border border-border bg-background text-text placeholder-text-muted focus:outline-none focus:ring-2 focus:ring-[#FF6A00] focus:border-transparent transition-colors"
+      class="w-full px-4 py-3 rounded-md border border-border bg-background text-text placeholder-text-muted focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-colors"
       placeholder="example@mail.com"
     />
     <p class="mt-1 text-sm text-red-500 hidden" data-error="email"></p>
@@ -93,7 +93,7 @@ const {
         id="subject"
         name="subject"
         required
-        class="w-full px-4 py-3 pr-10 rounded-md border border-border bg-background text-text focus:outline-none focus:ring-2 focus:ring-[#FF6A00] focus:border-transparent transition-colors appearance-none cursor-pointer"
+        class="w-full px-4 py-3 pr-10 rounded-md border border-border bg-background text-text focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-colors appearance-none cursor-pointer"
       >
         <option value="">請選擇一個主題</option>
         <option value="一般諮詢">一般諮詢</option>
@@ -121,7 +121,7 @@ const {
       rows="5"
       required
       minlength="10"
-      class="w-full px-4 py-3 rounded-md border border-border bg-background text-text placeholder-text-muted focus:outline-none focus:ring-2 focus:ring-[#FF6A00] focus:border-transparent resize-none transition-colors"
+      class="w-full px-4 py-3 rounded-md border border-border bg-background text-text placeholder-text-muted focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent resize-none transition-colors"
       placeholder="請輸入您想說的話..."></textarea>
     <p class="mt-1 text-sm text-red-500 hidden" data-error="message"></p>
   </div>
@@ -141,11 +141,11 @@ const {
     <button
       type="submit"
       id="submit-button"
-      class="w-full sm:w-auto px-10 py-3 rounded-full bg-primary text-white font-bold hover:bg-primary-dark hover:shadow-lg hover:shadow-primary/30 transition-[background-color,box-shadow,transform,translate,scale] active:scale-[0.97] disabled:opacity-50 disabled:active:scale-100"
+      class="w-full sm:w-auto px-10 py-3 rounded-full bg-primary text-on-primary font-bold hover:bg-primary-dark hover:shadow-lg hover:shadow-primary/30 transition-[background-color,box-shadow,transform,translate,scale] active:scale-[0.97] disabled:opacity-50 disabled:active:scale-100"
     >
       <span id="button-text">確認送出</span>
       <span id="button-loading" class="hidden flex items-center">
-        <svg class="animate-spin h-5 w-5 mr-3 text-white" viewBox="0 0 24 24">
+        <svg class="animate-spin h-5 w-5 mr-3 text-on-primary" viewBox="0 0 24 24">
           <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
           <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
         </svg>
