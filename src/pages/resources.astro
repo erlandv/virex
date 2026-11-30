@@ -6,10 +6,10 @@ import { entityConfig } from '@/config/entity';
 
 const libraries = [
   {
-    label: '任務卡',
-    title: '今天就能跑完的任務卡',
+    label: '工作流',
+    title: '4 大 AI 實戰工作流',
     description:
-      '不用懂複雜設定。18 張單點任務卡，涵蓋資料摘要、閱讀整理、選題發想與初稿編輯——下班時間有限，挑一張就能直接跑完一輪。',
+      '不用懂複雜設定。整合內容產製、市場研究、客戶溝通與會議專案 4 套可直接照跑的實戰工作流與模板——挑一個情境就能跑完一輪。',
     href: '/topics/ai-workflow/',
     meta: '18 張 · 整理 / 發想 / 編輯 / 覆盤',
     action: '打開任務庫',
@@ -54,10 +54,10 @@ const collectionSchema = {
   '@type': 'CollectionPage',
   '@id': 'https://www.billy4select.com/resources/#collection',
   name: '免費資源',
-  description: '免費的 Prompt、工作流程模板、任務卡與知識字典，讓讀者可以直接使用。',
+  description: '免費的 Prompt、工作流程模板、實戰工作流與名詞字典，讓讀者可以直接使用。',
   url: 'https://www.billy4select.com/resources/',
   inLanguage: 'zh-Hant-TW',
-  dateModified: '2026-11-26',
+  dateModified: '2026-11-30',
   author: { '@id': entityConfig.ids.person },
   publisher: { '@id': entityConfig.ids.person },
   isPartOf: { '@id': entityConfig.ids.website },
@@ -78,7 +78,7 @@ const collectionSchema = {
 
 <MarketingLayout
   title={`免費資源 - ${siteConfig.name}`}
-  description="免費的 Prompt、工作流程模板、任務卡與知識字典。進來之後，直接拿走一個有用的東西。"
+  description="免費的 Prompt、工作流程模板、實戰工作流與名詞字典。進來之後，直接拿走一個有用的東西。"
   structuredData={[collectionSchema]}
 >
   <Fragment slot="head">
@@ -100,7 +100,7 @@ const collectionSchema = {
           免費資源
         </h1>
         <p class="mt-5 text-base leading-relaxed text-text-muted md:text-lg">
-          提供免費的 Prompt、工作流程模板、任務卡與實用工具，讓你可以直接使用。這一頁不放文章、不介紹系統課程——想讀內容，請到
+          提供免費的 Prompt、工作流程模板、實戰工作流與實用工具，讓你可以直接使用。這一頁不放文章、不介紹系統課程——想讀內容，請到
           <a href="/topics/" class="font-semibold text-primary hover:underline">「知識地圖」</a>
           與
           <a href="/blog/" class="font-semibold text-primary hover:underline">「文章」</a>
@@ -128,7 +128,7 @@ const collectionSchema = {
           <li class="flex flex-wrap items-baseline gap-x-1.5">
             <strong class="font-semibold text-text">剛讀完一本書或長文，想整理成自己的觀點</strong>
             <span>→ 先從</span>
-            <a href="/topics/ai-workflow/" class="font-semibold text-primary hover:underline">01 今天就能跑完的任務卡</a>
+            <a href="/topics/ai-workflow/" class="font-semibold text-primary hover:underline">01 4 大 AI 實戰工作流</a>
             <span>開始</span>
           </li>
           <li class="flex flex-wrap items-baseline gap-x-1.5">

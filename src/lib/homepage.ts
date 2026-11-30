@@ -146,13 +146,13 @@ export const homeQuestions: HomeQuestion[] = [
     label: '職涯',
     question: '離開公司後，你還帶得走什麼？',
     description: '頭銜與預算多半留在公司；方法、信任與判斷，才是你能帶走的資產。',
-    href: '/blog/mid-career-portable-assets/',
+    href: '/blog/career-strategy-after-35/',
   },
   {
     label: '知識變現',
     question: '專業要怎麼變成有人願意付費的 offer？',
     description: '從能力盤點到第一個付費方案，把累積的經驗整理成市場聽得懂的價值。',
-    href: '/blog/turn-expertise-into-market-value/',
+    href: '/blog/content-to-product-knowledge-business/',
   },
   {
     label: '個人品牌',
