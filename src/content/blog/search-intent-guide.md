@@ -110,7 +110,7 @@ seriesOrder: 2
 
 搜尋意圖也會隨產品、競爭者與市場狀況改變。舊文章不必固定每半年重寫一次，但當曝光、點擊或搜尋結果形式出現明顯變化時，就值得重新檢查。
 
-延伸閱讀：[關鍵字怎麼找？](/seo/keywords/)、[SEO 寫作怎麼做？](/blog/seo-writing-why-no-traffic/)。
+延伸閱讀：[關鍵字怎麼找？](/seo/keywords/)、[SEO 寫作怎麼做？](/blog/gsc-crawled-not-indexed-fix/)。
 
 ## 延伸閱讀
 
@@ -148,4 +148,4 @@ SEO 最核心的能力不是寫作，是判斷「搜這個詞的人現在想幹�
 ### 延伸閱讀
 
 - [搜尋意圖怎麼判斷：四型與兩個測試](/blog/search-intent-guide/)
-- [好文章為什麼沒流量：五個結構原因](/blog/seo-writing-why-no-traffic/)
+- [好文章為什麼沒流量：五個結構原因](/blog/gsc-crawled-not-indexed-fix/)

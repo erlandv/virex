@@ -80,5 +80,5 @@ crossPillars:
 ## 延伸閱讀
 
 - [SEO 與內容策略主題總覽](/topics/marketing/seo-from-zero/)
-- [SEO 文章有寫卻沒流量？先檢查這五個環節](/blog/seo-writing-why-no-traffic/)
+- [SEO 文章有寫卻沒流量？先檢查這五個環節](/blog/gsc-crawled-not-indexed-fix/)
 - [SEO 自學怎麼開始？別先急著調版型，照這四步把流量跑起來](/blog/seo-self-study-guide/)

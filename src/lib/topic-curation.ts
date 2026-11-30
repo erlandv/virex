@@ -53,12 +53,9 @@ export interface Topic {
 export const articleOutcomes: Record<string, string> = {
   'ai-batch-review-analysis': '怎麼把大量評論，整理成可排序的改善清單。',
   'ai-copywriting-mistakes': '從賣點提煉、餵真實受眾資料到修正 AI 長文案三大毛病的完整解法。',
-  'ai-data-analysis-human-ai-collaboration-professionalism': '用 AI 做分析時，怎麼保住專業判斷與可信度。',
-  'ai-finance-data-security-5-bottom-lines': '把敏感數據交給 AI 之前的五條安全底線。',
   'ai-knowledge-capture-meetings-projects': '怎麼把會議與專案，沉澱成下次能用的知識。',
   'ai-meeting-notes-workflow-summary': '怎麼把逐字稿，整理成行動清單與決策摘要。',
   'ai-output-quality-check': '交付前四道審核關卡、去 AI 味編輯三動作，以及主管週報實戰流程。',
-  'ai-project-review-knowledge-base': '怎麼把一次專案的經驗，變成可檢索的團隊知識庫。',
   'analyze-company-strategy-public-info': '從收入、顧客、成本、投資、定價五條線索看策略。',
   'audience-is-not-a-label': '從情境、任務、障礙、替代方案到五個低成本市場需求實測驗證。',
   'career-opportunity-cost-decision': '面對新機會，怎麼把看得見與看不見的成本都算進去。',
@@ -96,7 +93,6 @@ export const articleOutcomes: Record<string, string> = {
   'website-speed-seo-checks': 'TTFB、LCP、CLS 三個門檻，以及修復的優先順序。',
   'seo-self-study-guide': '四階段自學路徑與一份 30 天可執行計畫。',
   'search-intent-guide': '四種意圖、兩個現場測試，判斷該寫哪種內容。',
-  'seo-writing-why-no-traffic': '好文章沒曝光的五個結構原因與檢測方法。',
   'domain-authority-guide': 'Google 判斷專業度的四個線索，新站該先做哪三件。',
   'free-seo-tools': '九個免費工具各自解決什麼問題、又做不到什麼。',
   'digital-marketing-basics': '需求、通路、訊息三個角，工具是最後一步。',
@@ -113,7 +109,6 @@ export const articleOutcomes: Record<string, string> = {
   'marketing-team-roles': '五種職能、三人小隊怎麼兼，以及外包的界線。',
   'ig-insights-report-guide': '六個真正會改變動作的數字，與三層診斷順序。',
   'audience-broad-or-focused': '市場規模、差異化、產能三個判準決定收多窄。',
-  'story-marketing-emotional-connection': '具體場景、轉折、代價、留下的問題四段結構。',
   'writing-persuasion-logic': '具體對照、代價陳述、可驗證的下一步。',
   'influencer-marketing-next-step': '大網紅失效後，四種正在取代的做法。',
   'gsc-crawled-not-indexed-fix': '拆解四種 GSC 未收錄狀態，用五步排查順序解決孤島頁、重複內容與收錄卡關。',
@@ -225,7 +220,6 @@ export const topics: Topic[] = [
       'claude-vs-chatgpt-proposal',
       'claude-objection-simulation',
       'ai-knowledge-capture-meetings-projects',
-      'ai-project-review-knowledge-base',
     ],
   },
   {
@@ -237,7 +231,6 @@ export const topics: Topic[] = [
       '用 AI 批次分析顧客評論、處理分析資料、從文件中長出觀點，並在交付前檢查產出的可信度。',
     articleIds: [
       'ai-batch-review-analysis',
-      'ai-data-analysis-human-ai-collaboration-professionalism',
       'notebooklm-workplace-research',
       'ai-output-quality-check',
     ],
@@ -250,8 +243,6 @@ export const topics: Topic[] = [
     intro:
       '財報、內部文件與分析數據交給 AI 之前，先建立資安底線，並學會檢查產出、保住專業判斷與可信度。',
     articleIds: [
-      'ai-finance-data-security-5-bottom-lines',
-      'ai-data-analysis-human-ai-collaboration-professionalism',
       'ai-output-quality-check',
       'notebooklm-vs-claude-internal-docs',
     ],
@@ -395,7 +386,6 @@ export const topics: Topic[] = [
       '把產品規格提煉成賣點、先理解受眾再下筆，並避開 AI 文案最常見的三種錯。',
     articleIds: [
       'audience-is-not-a-label',
-      'story-marketing-emotional-connection',
       'writing-persuasion-logic',
       'ai-copywriting-mistakes',
     ],
@@ -412,7 +402,6 @@ export const topics: Topic[] = [
       'seo-self-study-guide',
       'search-intent-guide',
       'gsc-crawled-not-indexed-fix',
-      'seo-writing-why-no-traffic',
       'website-speed-seo-checks',
     ],
     series: { name: 'SEO 從零開始（完整 7 章教學）', href: '/seo/' },
@@ -507,7 +496,6 @@ export const topics: Topic[] = [
       '用三個層次與決策紀錄訓練判斷力，並在用 AI 分析與交付時，保住專業判斷與可信度。',
     articleIds: [
       'judgment-in-ai-era',
-      'ai-data-analysis-human-ai-collaboration-professionalism',
       'ai-output-quality-check',
       'deliberate-practice-knowledge-work',
     ],
@@ -537,7 +525,6 @@ export const topics: Topic[] = [
     articleIds: [
       'personal-knowledge-system-minimal',
       'ai-knowledge-capture-meetings-projects',
-      'ai-project-review-knowledge-base',
       'notebooklm-vs-notion-ai-knowledge-base',
     ],
   },

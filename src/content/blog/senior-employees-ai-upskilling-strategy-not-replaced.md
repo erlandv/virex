@@ -72,7 +72,7 @@ AI 擅長大量生產，卻不擅長判斷「在特定情境下對不對」。�
 * 從生產者走向審核者。
 * 從執行標準的人，走向**定義標準的人**。
 
-→ [速度快了，但你站得住腳嗎？PM 使用 AI 做數據分析的生存指南](https://www.billy4select.com/blog/ai-data-analysis-human-ai-collaboration-professionalism/)
+→ [速度快了，但你站得住腳嗎？PM 使用 AI 做數據分析的生存指南](https://www.billy4select.com/blog/ai-output-quality-check/)
 
 ---
 
