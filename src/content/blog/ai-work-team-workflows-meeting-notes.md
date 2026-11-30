@@ -160,7 +160,7 @@ seriesOrder: 8
 
 上一個流程客戶詢問回覆下一個流程每週工作整理
 
-[← 回到工作流程總覽](/ai-work-team/)
+[← 回到工作流程總覽](/topics/ai-workflow/)
 
 ## AI 會議議程
 
@@ -280,7 +280,7 @@ seriesOrder: 8
 
 上一個任務SOP 撰寫下一個任務圖片需求單
 
-[← 回到任務庫](/ai-work-team/)
+[← 回到任務庫](/topics/ai-workflow/)
 
 ## AI 專案進度追蹤
 
@@ -400,7 +400,7 @@ seriesOrder: 8
 
 上一個任務跟進郵件下一個任務SOP 撰寫
 
-[← 回到任務庫](/ai-work-team/)
+[← 回到任務庫](/topics/ai-workflow/)
 
 ## AI 每週工作整理
 
@@ -551,7 +551,7 @@ seriesOrder: 8
 
 上一個流程會議記錄與行動追蹤回到工作流程選擇其他工作
 
-[← 回到工作流程總覽](/ai-work-team/)
+[← 回到工作流程總覽](/topics/ai-workflow/)
 
 ## AI SOP 撰寫
 
@@ -674,4 +674,4 @@ seriesOrder: 8
 
 上一個任務專案進度追蹤下一個任務會議議程
 
-[← 回到任務庫](/ai-work-team/)
+[← 回到任務庫](/topics/ai-workflow/)

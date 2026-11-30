@@ -165,7 +165,7 @@ ChatGPT、Gemini、Claude、Perplexity 都可以是候選，但不需要為每�
 
 上一個流程市場研究下一個流程簡報製作
 
-[← 回到工作流程總覽](/ai-work-team/)
+[← 回到工作流程總覽](/topics/ai-workflow/)
 
 ## AI 文章大綱
 
@@ -287,7 +287,7 @@ ChatGPT、Gemini、Claude、Perplexity 都可以是候選，但不需要為每�
 
 上一個任務電子報下一個任務客訴分類
 
-[← 回到任務庫](/ai-work-team/)
+[← 回到任務庫](/topics/ai-workflow/)
 
 ## AI 封面企劃
 
@@ -412,7 +412,7 @@ ChatGPT、Gemini、Claude、Perplexity 都可以是候選，但不需要為每�
 
 上一個任務圖片需求單下一個任務資訊圖表腳本
 
-[← 回到任務庫](/ai-work-team/)
+[← 回到任務庫](/topics/ai-workflow/)
 
 ## AI 圖片需求單
 
@@ -538,7 +538,7 @@ ChatGPT、Gemini、Claude、Perplexity 都可以是候選，但不需要為每�
 
 上一個任務會議議程下一個任務封面視覺
 
-[← 回到任務庫](/ai-work-team/)
+[← 回到任務庫](/topics/ai-workflow/)
 
 ## AI 資訊圖表腳本
 
@@ -660,7 +660,7 @@ ChatGPT、Gemini、Claude、Perplexity 都可以是候選，但不需要為每�
 
 上一個任務封面視覺下一個任務工作背景更新
 
-[← 回到任務庫](/ai-work-team/)
+[← 回到任務庫](/topics/ai-workflow/)
 
 ## AI 社群貼文
 
@@ -777,7 +777,7 @@ ChatGPT、Gemini、Claude、Perplexity 都可以是候選，但不需要為每�
 
 上一個任務趨勢摘要下一個任務電子報
 
-[← 回到任務庫](/ai-work-team/)
+[← 回到任務庫](/topics/ai-workflow/)
 
 ## AI 電子報製作
 
@@ -903,4 +903,4 @@ ChatGPT、Gemini、Claude、Perplexity 都可以是候選，但不需要為每�
 
 上一個任務社群貼文下一個任務文章大綱
 
-[← 回到任務庫](/ai-work-team/)
+[← 回到任務庫](/topics/ai-workflow/)

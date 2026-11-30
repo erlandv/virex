@@ -180,7 +180,7 @@ ChatGPT、Gemini、Claude、Perplexity 都可以是候選，但不要把它們�
 
 工作流程總覽選擇其他工作下一個流程內容製作
 
-[← 回到工作流程總覽](/ai-work-team/)
+[← 回到工作流程總覽](/topics/ai-workflow/)
 
 ## AI 簡報製作流程
 
@@ -336,7 +336,7 @@ ChatGPT、Gemini、Claude、Perplexity 都可以是候選，但不要把它們�
 
 上一個流程內容製作下一個流程客戶詢問回覆
 
-[← 回到工作流程總覽](/ai-work-team/)
+[← 回到工作流程總覽](/topics/ai-workflow/)
 
 ## 同一份說明書，連續處理兩份訪談
 
@@ -442,7 +442,7 @@ ChatGPT、Gemini、Claude、Perplexity 都可以是候選，但不要把它們�
 
 工作流程庫回到流程庫下一步下載職務卡
 
-[← 回到工作流程總覽](/ai-work-team/)
+[← 回到工作流程總覽](/topics/ai-workflow/)
 
 ## AI 競品掃描
 
@@ -566,7 +566,7 @@ ChatGPT、Gemini、Claude、Perplexity 都可以是候選，但不要把它們�
 
 任務庫回到任務索引下一個任務訪談整理
 
-[← 回到任務庫](/ai-work-team/)
+[← 回到任務庫](/topics/ai-workflow/)
 
 ## AI 趨勢摘要
 
@@ -687,7 +687,7 @@ ChatGPT、Gemini、Claude、Perplexity 都可以是候選，但不要把它們�
 
 上一個任務訪談整理下一個任務社群貼文
 
-[← 回到任務庫](/ai-work-team/)
+[← 回到任務庫](/topics/ai-workflow/)
 
 ## AI 訪談整理
 
@@ -804,4 +804,4 @@ ChatGPT、Gemini、Claude、Perplexity 都可以是候選，但不要把它們�
 
 上一個任務競品掃描下一個任務趨勢摘要
 
-[← 回到任務庫](/ai-work-team/)
+[← 回到任務庫](/topics/ai-workflow/)

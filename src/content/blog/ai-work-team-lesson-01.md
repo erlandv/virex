@@ -131,10 +131,10 @@ C. 暫時由我自己處理。
 
 - [主題 02：認識免費 AI 工具](/blog/ai-work-team-lesson-02/)——把工作需求翻成能力，再比較免費方案。
 - [主題 03：讓 AI 成為你的工作夥伴](/blog/ai-work-team-lesson-03/)——把測試任務變成有職責的角色。
-- [工作流程](/ai-work-team/)——看看市場研究、內容製作與簡報製作的實際分工。
+- [工作流程](/topics/ai-workflow/)——看看市場研究、內容製作與簡報製作的實際分工。
 - [AI 時代該培養什麼能力？哪些在貶值、哪些會複利](/blog/senior-employees-ai-upskilling-strategy-not-replaced/)——先盤點真正值得投資的能力。
 - [怎麼做能力盤點？寫出 T 型能力與可遷移技能的工作坊](/blog/career-strategy-after-35/)——用工作坊整理 T 型能力與可遷移技能。
 
 開始探索6 個主題的閱讀地圖下一個主題認識免費 AI 工具
 
-[← 回到開始探索，查看 6 個主題](/ai-work-team/)
+[← 回到開始探索，查看 6 個主題](/topics/ai-workflow/)

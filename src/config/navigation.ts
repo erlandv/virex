@@ -77,10 +77,6 @@ export const navigation: Navigation = {
     ],
     resources: [
       { label: '訂閱電子報', href: 'https://billy4select.substack.com/' },
-      { label: '打造 AI 團隊', href: '/ai-work-team/' },
-      { label: 'Threads 教學', href: '/threads/' },
-      { label: '行銷從診斷開始', href: '/marketing/' },
-      { label: 'SEO 從零開始', href: '/seo/' },
       { label: 'NARRATIVE ENGINE', href: '/narrative-engine/' },
     ],
     company: [

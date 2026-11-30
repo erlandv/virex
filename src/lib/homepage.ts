@@ -63,7 +63,7 @@ export const homeSeries: HomeSeries[] = [
     theme: 'AI 工作流程與工具',
     description:
       '從單一 AI 工具到可以分工、交接與重複執行的工作流程。',
-    href: '/ai-work-team/',
+    href: '/topics/ai-workflow/',
     chapters: [
       { label: '先找出值得交給 AI 的事', href: '/ai-work-team/lesson-01/' },
       { label: '建立角色、職責與工作說明書', href: '/ai-work-team/lesson-03/' },
@@ -75,7 +75,7 @@ export const homeSeries: HomeSeries[] = [
     theme: '行銷策略與診斷',
     description:
       '不只是賣東西才需要行銷。從需求、通路與訊息三個角切入，看懂為什麼好內容沒人買單、問題卡在哪一段。',
-    href: '/marketing/',
+    href: '/topics/marketing/',
     chapters: [
       { label: '先搞懂需求、通路、訊息', href: '/marketing/three-corners/' },
       { label: '沒人看、沒轉換先查哪一段', href: '/marketing/diagnosis/' },
@@ -87,7 +87,7 @@ export const homeSeries: HomeSeries[] = [
     theme: '內容與 SEO',
     description:
       '從搜尋機制、意圖、關鍵字、文章結構、內鏈到技術檢查，七章走完一輪可以自己執行的 SEO。',
-    href: '/seo/',
+    href: '/topics/marketing/seo-from-zero/',
     chapters: [
       { label: '先搞懂搜尋怎麼運作', href: '/seo/how-seo-works/' },
       { label: '判斷搜尋意圖', href: '/seo/search-intent/' },
@@ -99,9 +99,9 @@ export const homeSeries: HomeSeries[] = [
     theme: '自媒體與個人事業',
     description:
       '從帳號定位、內容規劃到互動與經營，建立一套做得到的內容節奏。',
-    href: '/threads/',
+    href: '/topics/personal-business/threads-growth/',
     chapters: [
-      { label: '先調整起步心態，不急著完美', href: '/threads/' },
+      { label: '先調整起步心態，不急著完美', href: '/topics/personal-business/threads-growth/' },
       { label: '用人設與定位找到你的說法', href: '/threads/persona/' },
       { label: '從信任累積到自然變現', href: '/threads/monetize/' },
     ],
