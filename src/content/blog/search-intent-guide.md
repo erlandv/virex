@@ -147,4 +147,4 @@ SEO 最核心的能力不是寫作，是判斷「搜這個詞的人現在想幹�
 
 ## 延伸閱讀
 
-- [SEO 與內容策略主題總覽](/topics/seo-from-zero/)
+- [SEO 與內容策略主題總覽](/topics/marketing/seo-from-zero/)

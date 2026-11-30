@@ -128,5 +128,5 @@ crossPillars:
 - [35 歲職涯規劃怎麼做（2027）？中年轉職前先盤點你的市場價值](/blog/career-strategy-after-35/)
 - [離開公司後帶得走的能力：2027 中階主管的 5 項可攜帶資產](/blog/career-strategy-after-35/)
 - [AI 時代如何培養判斷力？從問題、證據到後果的決策訓練](/blog/judgment-in-ai-era/)
-- [職涯轉型主題總覽](/topics/career/)
+- [職涯轉型主題總覽](/topics/career/career-transition/)
 - [定位與職涯破局完整指南](/positioning-guide/)

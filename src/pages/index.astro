@@ -16,7 +16,6 @@ import { sortByDate, postUrl, getPublishedPosts } from '@/lib/blog';
 import {
   homeExploreEntries,
   homeLatestExcludedCategories,
-  homeHero,
   homeLatestExcludedSlugs,
   homeSeries,
   homeThinkingPosts,
@@ -73,10 +72,16 @@ const readerFeedback = (featuredTestimonials.length > 0 ? featuredTestimonials :
   description={siteConfig.description}
 >
   <Hero
-    title={homeHero.title}
-    subtitle={homeHero.subtitle}
-    primaryCTA={homeHero.primaryCTA}
-    secondaryCTA={homeHero.secondaryCTA}
+    title={"讓工作與生活，\n多一些值得探索的可能。"}
+    subtitle="在上班與辭職創業之間，你還有第三選擇。陪你在工作之餘透過閱讀與輸出，用行銷視角與 AI 協作，為生活多長出選擇權。"
+    primaryCTA={{
+      label: '從這裡開始',
+      href: '/start-here/',
+    }}
+    secondaryCTA={{
+      label: '探索知識地圖',
+      href: '/topics/',
+    }}
     minHeight="large"
   />
 

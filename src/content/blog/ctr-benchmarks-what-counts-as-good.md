@@ -112,7 +112,7 @@ crossPillars:
 
 ## 延伸閱讀
 
-- [廣告數據與預算主題總覽](/topics/growth-metrics/)
+- [廣告數據與預算主題總覽](/topics/marketing/ads-numbers/)
 - [行銷計算機：CPC、CTR、CPM、CPA、ROAS、ROI 公式與換算範例](/blog/marketing-calculator/)
 - [廣告疲勞怎麼判斷？看懂頻次、受眾飽和與換素材的時機](/blog/ad-fatigue-frequency-creative-rotation/)
 - [受眾分析怎麼做？從情境、任務與替代方案理解顧客](/blog/audience-is-not-a-label/)

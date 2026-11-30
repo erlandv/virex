@@ -89,4 +89,4 @@ crossPillars:
 
 - [一人公司怎麼運作？用 AI 建立可穩定交付的工作系統](/blog/one-person-company-ai-work-system/)
 - [數位行銷是什麼？從消費者決策理解需求、通路與訊息](/blog/digital-marketing-basics/)
-- [行銷診斷主題總覽](/topics/marketing-diagnosis/)
+- [行銷診斷主題總覽](/topics/marketing/marketing-diagnosis/)

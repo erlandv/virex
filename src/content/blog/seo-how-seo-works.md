@@ -63,11 +63,11 @@ sources:
 
 ## 下一步行動
 
-剛開始接觸 SEO，建議先幫網站裝好 Google Search Console，確認首頁與主力文章都順利通過「爬取與索引」兩關，再進入 [SEO 從零開始完整路線](/topics/seo-from-zero/) 依序打通搜尋意圖、關鍵字與文章結構。
+剛開始接觸 SEO，建議先幫網站裝好 Google Search Console，確認首頁與主力文章都順利通過「爬取與索引」兩關，再進入 [SEO 從零開始完整路線](/topics/marketing/seo-from-zero/) 依序打通搜尋意圖、關鍵字與文章結構。
 
 ## 延伸閱讀
 
-- [SEO 從零開始：完整 7 章實戰路線總覽](/topics/seo-from-zero/)
+- [SEO 從零開始：完整 7 章實戰路線總覽](/topics/marketing/seo-from-zero/)
 - [下一章｜搜尋意圖是什麼？4 種類型與判斷方法](/blog/search-intent-guide/)
 - [SEO 自學怎麼開始？5 階段學習路線＋30 天起步執行清單（2027）](/blog/seo-self-study-guide/)
 - [網站權重（DA／DR）是什麼？別把第三方分數當 Google 評分](/blog/domain-authority-guide/)

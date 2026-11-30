@@ -169,7 +169,7 @@ CPM＝花費÷曝光×1000；CPC＝花費÷點擊；CTR＝點擊÷曝光；CVR�
 
 ## 延伸閱讀
 
-- [廣告數據與預算主題總覽](/topics/growth-metrics/)
+- [廣告數據與預算主題總覽](/topics/marketing/ads-numbers/)
 - [CTR、ROAS、CPC 多少算好？先確認比較基準與獲利條件](/blog/ctr-benchmarks-what-counts-as-good/)
 - [業績預估怎麼做？四種方法、公式與可以直接套用的範例](/blog/sales-forecast-4-methods/)
 - [一門生意為什麼成立？從需求、價值、定價與獲利結構看商業模式](/blog/why-business-exists-nine-questions/)

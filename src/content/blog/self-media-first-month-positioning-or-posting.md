@@ -121,6 +121,6 @@ crossPillars:
 
 - [個人知識管理（PKM）怎麼做？收集、理解到輸出的最小系統（2026）](/blog/personal-knowledge-system-minimal/)
 - [Substack 完整教學與台灣創作者實戰指南（2027）](/blog/substack-taiwan-newsletter-guide/)
-- [Threads 經營實戰教學專題：從起步心態到自然導流變現](/topics/threads-growth/)
+- [Threads 經營實戰教學專題：從起步心態到自然導流變現](/topics/personal-business/threads-growth/)
 - [自媒體與個人事業主題總覽](/topics/personal-business/)
 - [定位與職涯破局完整指南](/positioning-guide/)

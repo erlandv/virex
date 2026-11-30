@@ -131,7 +131,7 @@ faq:
 
 ## 延伸閱讀
 
-- [Threads 經營實戰路線總覽（3 篇完整系統）](/topics/threads-growth/)
+- [Threads 經營實戰路線總覽（3 篇完整系統）](/topics/personal-business/threads-growth/)
 - [下一篇｜Threads 要發什麼？10 個選題切入點、對話感寫法與三步互動公式](/blog/threads-what-to-post/)
 - [第三篇｜Threads 發文頻率、留言互動與自然變現](/blog/threads-monetize/)
 - [自媒體與個人事業主題書櫃](/topics/personal-business/)

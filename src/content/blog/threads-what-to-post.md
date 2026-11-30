@@ -134,7 +134,7 @@ faq:
 
 ## 延伸閱讀
 
-- [Threads 經營實戰路線總覽（3 篇完整系統）](/topics/threads-growth/)
+- [Threads 經營實戰路線總覽（3 篇完整系統）](/topics/personal-business/threads-growth/)
 - [上一篇｜Threads 新手入門與定位指南：不靠專家頭銜也能開始](/blog/threads-not-pro/)
 - [下一篇｜Threads 發文頻率、留言互動與自然變現](/blog/threads-monetize/)
 - [有說服力的文章怎麼寫？從具體故事到邏輯證據](/blog/writing-persuasion-logic/)
