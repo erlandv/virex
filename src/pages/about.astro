@@ -4,7 +4,6 @@ import { topics as topicList } from '@/lib/topic-curation';
 import Breadcrumbs from '@/components/Breadcrumbs.astro';
 import CTA from '@sections/marketing/CTA.astro';
 import { siteConfig } from '@/config';
-import { contactInfo } from '@/config/contact';
 import { entityConfig } from '@/config/entity';
 
 const canonical = `${siteConfig.url}/about/`;
@@ -41,10 +40,9 @@ const topicAreas = Array.from(
 ).map(([, area]) => area);
 
 const socialChannels = [
-  { label: '電子報（Substack）', href: contactInfo.substackUrl },
-  { label: 'Threads', href: contactInfo.threadsUrl },
-  { label: 'Instagram', href: contactInfo.instagramUrl },
-  { label: 'YouTube', href: contactInfo.youtubeUrl },
+  { label: '電子報（Substack）', href: 'https://billy4select.substack.com' },
+  { label: 'Threads', href: 'https://www.threads.net/@billy4select' },
+  { label: 'Instagram', href: 'https://www.instagram.com/billy4select/' },
 ];
 
 const personSchema = {
