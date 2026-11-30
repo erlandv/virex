@@ -50,3 +50,10 @@ seriesOrder: 13
 | Autonomy 自主權 | AI 可以自己做到什麼程度。常見順序是：只能讀取、只能寫草稿、核准後執行、有限自主。 | 想讓 AI 直接完成任務，或要決定是否降低人工檢查比例時。 |
 
 進階名詞如 RAG、MCP、API、Fine-tuning、Temperature，等實際遇到相關需求時再查即可，不必一開始就全部讀完。
+
+## 延伸閱讀
+
+- [AI 工作流程與工具主題總覽](/topics/ai-workflow/)
+- [職場 AI Prompt 指令範本庫：研究、寫作、會議與客服可直接複製](/blog/ai-work-team-resources-prompts/)
+- [AI 工作流程模板大全：背景說明書、七欄位交接摘要與品質檢查表](/blog/ai-work-team-resources-templates/)
+- [AI 產出怎麼檢查才不出包？交付四道關卡與資安 5 底線](/blog/ai-output-quality-check/)
