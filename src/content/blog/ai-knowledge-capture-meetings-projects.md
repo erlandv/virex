@@ -2,13 +2,16 @@
 title: "會議與專案資料怎麼沉澱成知識庫？四欄模板與 AI 整理法"
 description: "開完會、做完專案卻留不下可複用資料？這篇提供四欄沉澱模板（脈絡背景、核心決策、待辦行動、關鍵依據）與三步 AI 整理流程，把散落討論變成團隊與個人資產。"
 publishedDate: 2026-11-20T09:00:00Z
-updatedDate: 2026-11-30T17:54:00Z
+updatedDate: 2026-11-30T18:05:00+08:00
 author: 比利陳 Billy Chen
 tags:
   - 知識管理
-  - AI工作流
+  - AI 工作流
   - 專案管理
-category: AI 工作流與知識管理
+  - 專案複盤
+  - 知識沉澱
+category: AI 工作流程與工具
+featured: false
 testedAt: "2026-11-29"
 testNotes: "依據會議記錄、專案複盤與需求訪談實務流程，搭配結構化四欄模板與 AI 摘要檢查點整理。"
 sources:
@@ -17,17 +20,10 @@ sources:
 boost: false
 draft: false
 schemaType: Article
-faq:
-  - q: "會議錄音或逐字稿已經有了，為什麼還需要另外寫四欄摘要？"
-    a: "逐字稿是原始素材，包含大量寒暄、重複討論與未定案的發想；四欄摘要把「誰在什麼背景下、拍板了什麼決定、接下來誰要做什麼、依據是什麼」抽出來，下次花 2 分鐘就能掌握全貌，不用重聽一小時錄音或重翻幾千字紀錄。"
-  - q: "小型專案或個人工作，四欄模板會不會太繁瑣？"
-    a: "不會。每個欄位只要寫一到三句重點即可，重點不是填滿字數，而是確保關鍵決策與責任歸屬不會消失。若只是簡單對齊進度、沒有新決策，甚至可以省略不建檔。"
-  - q: "把會議逐字稿丟給 AI 整理時，最需要注意什麼？"
-    a: "第一要注意資料隱私與客戶保密規範，敏感專案避免貼進未受保護的公開工具；第二要明確要求 AI 區分「已確認決策」與「仍在討論的猜測」，最後由人工核對是否遺漏關鍵限制條件。"
-pillar: positioning
-matrixRole: howto
+pillar: ai-workflow
+matrixRole: tool
 crossPillars:
-  - ai-workflow
+  - positioning
   - threads
 ---
 
@@ -67,7 +63,7 @@ AI 的確能幫你把逐字稿抓成幾點，但如果沒先講好「哪些資�
 
 ## 四欄沉澱模板：每次會議與專案只要填這四格
 
-不管你用 Notion、Obsidian、Google 文件還是純 Markdown 筆記，只要固定這四欄，之後回頭查案子或寫複盤，比較容易看懂當時怎麼想的：
+不管你用 Notion、Obsidian、Google 文件還是純 Markdown 筆記，只要固定這四欄，之後回頭查案子或寫複盤，比較容易看懂當時怎麼想：
 
 | 欄位名稱 | 要寫進什麼內容 | 常見漏寫的盲點 |
 | :--- | :--- | :--- |
@@ -142,4 +138,4 @@ AI 產出草稿後，自己快速對照一次：決策有沒有寫反？待辦�
 * [一人公司怎麼運作？用 AI 建立可穩定交付的工作系統（2027）](/blog/one-person-company-ai-work-system/)
 * [AI 輸出品質怎麼把關？避免幻覺、空話與失真的五道檢查關卡](/blog/ai-output-quality-check/)
 * [AI 工作流與知識管理主題總覽](/topics/ai-workflow/)
-* **延伸起點**：如果你正在建立個人或團隊的 AI 協作流程，可以先看 [打造 AI 工作團隊](/ai-work-team/)；若想把日常觀察轉成對外內容，可接著看 [自媒體第一個月做什麼（2027）？新手該先定位還是先發文](/blog/self-media-first-month-positioning-or-posting/)。
+* **延伸起點**：如果你正在建立個人或團隊的 AI 協作流程，可以先看 [打造 AI 工作團隊](/topics/ai-workflow/)；若想把日常觀察轉成對外內容，可接著看 [自媒體第一個月做什麼（2027）？新手該先定位還是先發文](/blog/self-media-first-month-positioning-or-posting/)。
