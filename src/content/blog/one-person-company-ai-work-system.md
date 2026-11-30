@@ -123,4 +123,4 @@ crossPillars:
 * [個人知識管理（PKM）怎麼做？收集、理解到輸出的最小系統（2026）](/blog/personal-knowledge-system-minimal/)
 * [離開公司後帶得走的能力：中階主管的 5 項可攜帶資產（2027）](/blog/career-strategy-after-35/)
 * [職涯與 AI 轉型主題總覽](/topics/career/) ｜ [一人事業與自媒體主題總覽](/topics/personal-business/)
-* **延伸起點**：想看這篇在整套教學裡的位置，回到 [打造 AI 工作團隊](/topics/ai-workflow/)；如果你要把產出變成對外內容，再從 [Threads 起步心態指南](/topics/personal-business/threads-growth/) 開始。
+* **延伸起點**：想看這篇在整套教學裡的位置，回到 [打造 AI 工作團隊](/topics/ai-workflow/)；如果你要把產出變成對外內容，再從 [Threads 起步心態指南](/topics/threads-growth/) 開始。

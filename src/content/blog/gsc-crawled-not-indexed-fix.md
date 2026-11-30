@@ -169,7 +169,7 @@ seriesOrder: 6
 
 ## 延伸閱讀
 
-- [SEO 教學：從零開始的完整實戰路線](/topics/marketing/seo-from-zero/)
+- [SEO 教學：從零開始的完整實戰路線](/topics/seo-from-zero/)
 - [SEO 文章發布前怎麼檢查？On-Page 優化清單](/blog/seo-on-page/)
 - [網站速度怎麼影響 SEO？Core Web Vitals 實務檢查](/blog/website-speed-seo-checks/)
 - [免費 SEO 工具推薦：GSC、GA4 先用熟就夠（2027）](/blog/free-seo-tools/)

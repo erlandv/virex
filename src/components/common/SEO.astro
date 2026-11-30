@@ -29,6 +29,8 @@ interface Props {
   topicPillar?: TopicPillarRef;
   citations?: string[];
   noindex?: boolean;
+  /** 絕對網址；未提供時以目前路徑為 canonical */
+  canonical?: string;
 }
 
 const {
@@ -45,6 +47,7 @@ const {
   topicPillar,
   citations = [],
   noindex = false,
+  canonical,
 } = Astro.props;
 
 const brand = siteConfig.name;
@@ -58,7 +61,9 @@ const cleanTitle =
     .replace(` | ${brand}`, '')
     .trim() || normalizedTitle;
 
-const canonicalURL = new URL(Astro.url.pathname, siteConfig.url);
+const canonicalURL = canonical
+  ? new URL(canonical)
+  : new URL(Astro.url.pathname, siteConfig.url);
 const isDefaultImage = !image;
 const imageUrl = image || siteConfig.ogImage;
 const ogImage = imageUrl ? new URL(imageUrl, siteConfig.url).href : undefined;

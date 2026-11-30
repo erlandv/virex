@@ -45,7 +45,7 @@ export const navigation: Navigation = {
           },
           {
             label: '商業模式與獲利',
-            href: '/topics/business-model/',
+            href: '/topics/growth-metrics/',
             description: '需求驗證、單筆獲利結構、定價與策略分析',
           },
         ],

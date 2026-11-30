@@ -113,5 +113,5 @@ crossPillars:
 * [自媒體第一個月做什麼（2027）？新手該先定位還是先發文](/blog/self-media-first-month-positioning-or-posting/)
 * [知識變現怎麼做（2027）？先從一個有人願意付費解決的問題開始](/blog/content-to-product-knowledge-business/)
 * [個人知識管理（PKM）怎麼做？收集、理解到輸出的最小系統（2026）](/blog/personal-knowledge-system-minimal/)
-* [Threads 經營實戰教學專題：從起步心態到自然導流變現](/topics/personal-business/threads-growth/)
-* [開始經營自媒體主題總覽](/topics/personal-business/start-self-media/)
+* [Threads 經營實戰教學專題：從起步心態到自然導流變現](/topics/threads-growth/)
+* [開始經營自媒體主題總覽](/topics/start-self-media/)

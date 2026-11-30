@@ -68,7 +68,7 @@ faq:
 
 ## 延伸閱讀
 
-- [品牌與個人定位路線總覽](/topics/marketing/brand-positioning/)
+- [品牌與個人定位路線總覽](/topics/brand-positioning/)
 - [目標客群 TA 怎麼找？受眾分析從情境、任務與替代方案開始](/blog/audience-is-not-a-label/)
 - [目標客群要廣還是窄？利基市場 vs 大眾市場取捨](/blog/audience-broad-or-focused/)
 - [個人品牌怎麼做才有效（2027）？沒流量也能讓對的人信任你](/blog/personal-brand-trust-not-reach/)

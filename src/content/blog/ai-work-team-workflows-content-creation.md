@@ -136,7 +136,7 @@ sources:
 ## 延伸閱讀
 
 - [AI 工作流程與工具主題總覽](/topics/ai-workflow/)
-- [打造 AI 工作團隊起步路線](/topics/ai-workflow/start-with-ai/)
+- [打造 AI 工作團隊起步路線](/topics/ai-workflow/)
 - [AI 文案常見的三種問題：從賣點提煉、餵真實資料到避開長文案毛病](/blog/ai-copywriting-mistakes/)
 - [AI 產出怎麼檢查才不出包？交付四道關卡與資安 5 底線](/blog/ai-output-quality-check/)
 - [有說服力的文章怎麼寫？從具體故事切入、用邏輯證據站穩](/blog/writing-persuasion-logic/)

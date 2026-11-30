@@ -134,7 +134,7 @@ sources:
 ## 延伸閱讀
 
 - [AI 工作流程與工具主題總覽](/topics/ai-workflow/)
-- [我想用 AI 做資料、評論與研究分析（專屬路線）](/topics/ai-workflow/ai-analysis/)
+- [我想用 AI 做資料、評論與研究分析（專屬路線）](/topics/ai-workflow/)
 - [AI 產出怎麼檢查才不出包？交付四道關卡與資安 5 底線](/blog/ai-output-quality-check/)
 - [客戶簡報前用 Claude 跑反對意見模擬](/blog/claude-objection-simulation/)
 - [NotebookLM 完整實戰指南：讀透研究報告與訪談逐字稿](/blog/notebooklm-complete-guide-2026/)

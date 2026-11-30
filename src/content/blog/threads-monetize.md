@@ -108,7 +108,7 @@ Threads 正文直接塞外部連結通常觸及較保守，實務上依你的目
 
 ## 延伸閱讀
 
-- [Threads 經營實戰路線總覽（3 篇完整系統）](/topics/personal-business/threads-growth/)
+- [Threads 經營實戰路線總覽（3 篇完整系統）](/topics/threads-growth/)
 - [第一篇｜Threads 新手入門與定位指南：不靠專家頭銜也能開始](/blog/threads-not-pro/)
 - [上一篇｜Threads 要發什麼？10 個選題切入點、對話感寫法與三步互動公式](/blog/threads-what-to-post/)
 - [自媒體與個人事業主題書櫃](/topics/personal-business/)

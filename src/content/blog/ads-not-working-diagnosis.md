@@ -85,7 +85,7 @@ crossPillars:
 
 ## 延伸閱讀
 
-- [廣告數據與預算主題總覽](/topics/marketing/ads-numbers/)
+- [廣告數據與預算主題總覽](/topics/growth-metrics/)
 - [行銷計算機：CPC、CTR、CPM、CPA、ROAS、ROI 公式與損益平衡表](/blog/marketing-calculator/)
 - [CTR、ROAS、CPC 多少算好？比較基準、漏斗排查與 2 天 A/B 測試](/blog/ctr-benchmarks-what-counts-as-good/)
 - [網紅合作怎麼評估？別搞錯任務目標，曝光型跟導購型根本是兩回事](/blog/influencer-marketing-next-step/)

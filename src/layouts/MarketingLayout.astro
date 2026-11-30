@@ -23,6 +23,7 @@ interface Props {
   topicPillar?: { name: string; url: string };
   citations?: string[];
   noindex?: boolean;
+  canonical?: string;
   structuredData?: Record<string, unknown>[];
 }
 
@@ -43,6 +44,7 @@ const {
   topicPillar,
   citations,
   noindex = false,
+  canonical,
   structuredData = [],
 } = Astro.props;
 
@@ -100,6 +102,7 @@ if (schemaType === 'HowTo' && steps && steps.length > 0) {
   topicPillar={topicPillar}
   citations={citations}
   noindex={noindex}
+  canonical={canonical}
 >
   <Fragment slot="head">
     {schemas.map((schema) => (

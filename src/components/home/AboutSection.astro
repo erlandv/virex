@@ -2,6 +2,7 @@
 import { Icon } from 'astro-icon/components';
 import { name, social } from '@/config/site';
 import { topics } from '@/lib/topic-curation';
+import { homeAbout } from '@/lib/homepage';
 
 interface Props {
   postCount: number;
@@ -21,19 +22,15 @@ const topicCount = topics.length;
       loading="lazy"
     />
     <h2 class="mt-4 text-2xl font-extrabold tracking-tight text-text md:text-3xl">
-      關於比利陳
+      {homeAbout.title}
     </h2>
 
     <div class="mt-8 space-y-5 text-left text-base leading-relaxed text-text-muted">
-      <p class="text-text">
-        我是比利陳，過去十年跑過 PM、品牌與整合行銷。平常除了工作，最大的習慣就是透過大量閱讀、研究與觀察，把零散的知識整理成清楚的思考框架。
-      </p>
-      <p>
-        這個網站記錄的，是我從好書、產業觀察與工作經驗裡梳理出來的「更好的做法」——不一定每一招都是我從零發明的，但都是經過消化、拆解後，能真正幫你在學習、輸出與日常工作上少走彎路的實用方法。
-      </p>
-      <p>
-        網站文章與電子報皆由我真人思考與撰寫，希望能陪你一起建立更系統化的成長節奏。
-      </p>
+      {
+        homeAbout.paragraphs.map((text, index) => (
+          <p class={index === 0 ? 'text-text' : undefined}>{text}</p>
+        ))
+      }
     </div>
 
     <p class="mt-8 text-center text-sm leading-relaxed text-text-muted">

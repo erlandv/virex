@@ -273,6 +273,6 @@ crossPillars:
 
 - [面對新的工作機會，怎麼判斷值不值得？把看得見與看不見的成本都算進去](/blog/career-opportunity-cost-decision/)
 - [AI 時代需要什麼能力？從操作工具到解決問題的職場能力地圖](/blog/senior-employees-ai-upskilling-strategy-not-replaced/)
-- [職涯轉型主題總覽](/topics/career/career-transition/)
+- [職涯轉型主題總覽](/topics/career/)
 - [定位與職涯破局完整指南](/positioning-guide/)
 - [職涯與轉型主題總覽](/topics/career/)

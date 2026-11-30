@@ -156,8 +156,8 @@ AI 很愛把相關性寫成流暢的因果故事。報告裡務必分三層寫�
 ## 延伸閱讀
 
 - [AI 工作流程與工具主題總覽](/topics/ai-workflow/)
-- [我想放心地用 AI 處理公司資料與數字（安全路線）](/topics/ai-workflow/ai-data-safety/)
-- [AI 數據分析路線總覽](/topics/ai-workflow/ai-analysis/)
+- [我想放心地用 AI 處理公司資料與數字（安全路線）](/topics/ai-workflow/)
+- [AI 數據分析路線總覽](/topics/ai-workflow/)
 - [Claude vs ChatGPT：行銷人寫提案，哪個比較不會讓你改到崩潰](/blog/claude-vs-chatgpt-proposal/)
 - [AI 文案常見的三種問題：從賣點提煉、餵真實資料到避開長文案毛病](/blog/ai-copywriting-mistakes/)
 - [AI 時代如何培養判斷力？從問題、證據到後果](/blog/judgment-in-ai-era/)
