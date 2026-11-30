@@ -97,12 +97,7 @@ GA4 有幾十個指標，廣告後台有幾十個，社群平台又有幾十個�
 
 然後在每個數字旁邊寫一句話，說明「這個數字變差時，我要先動哪裡」。寫不出那句話的指標，就代表你還沒有能力用它做決策，先別看。
 
-想看更完整的拆解，可以接著讀[業績掉了先查哪一段](/marketing/diagnosis/)與[定價與獲利結構](/blog/why-business-exists-nine-questions/)。
-
-## 延伸閱讀
-
-- [IG 洞察報告怎麼看？六個數字、三個診斷順序，別再只看觸及](/blog/ig-insights-report-guide/)
-- [行銷策略與診斷主題總覽](/topics/marketing/)
+想看更完整的拆解，可以接著讀[業績掉了先查哪一段](/blog/marketing-diagnosis/)與[定價與獲利結構](/blog/why-business-exists-nine-questions/)。
 
 ## 行銷診斷重點補充：從數據到決策與該放棄的指標
 
@@ -132,4 +127,8 @@ GA4 有幾十個指標，廣告後台有幾十個，社群平台又有幾十個�
 
 - [廣告成效報告：四段結構](/blog/ad-performance-reporting-stakeholders/)
 - [行銷團隊怎麼分工：三人小隊](/blog/marketing-team-roles/)
-- [2026 行銷指標要追什麼](/blog/marketing-metrics-2026-what-to-track/)
+
+## 延伸閱讀
+
+- [IG 洞察報告怎麼看？六個數字、三個診斷順序，別再只看觸及](/blog/ig-insights-report-guide/)
+- [行銷策略與診斷主題總覽](/topics/marketing/)

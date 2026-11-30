@@ -119,12 +119,6 @@ crossPillars:
 
 知識變現不需要等粉絲破萬才開始。只要你曾經真實解決過某個問題、走過一段別人正在卡關的路，把這段做法拆成別人跟得上的步驟，先從 1 對 1 諮詢、小班工作坊或工具包開始收費驗證，就已經跨出最重要的一步。
 
-## 延伸閱讀
-
-- [專業變現怎麼開始？把工作專長包裝成市場價值與具體服務](/blog/turn-expertise-into-market-value/)
-- [一人公司怎麼運作？用 AI 建立可穩定交付的工作系統（2027）](/blog/one-person-company-ai-work-system/)
-- [個人品牌怎麼做才有效（2027）？沒流量也能讓對的人理解、信任、記得你](/blog/personal-brand-trust-not-reach/)
-
 ## 專業變現怎麼開始？把工作專長包裝成市場價值
 
 很多人累積了多年工作經驗，卻不容易把專業轉成市場上的服務。原因可能不是能力不夠，而是能力的描述仍停留在職稱、年資或抽象形容詞，別人看不出來你能幫他解決什麼問題。
@@ -175,7 +169,8 @@ crossPillars:
 
 ## 延伸閱讀
 
+- [一人公司怎麼運作？用 AI 建立可穩定交付的工作系統（2027）](/blog/one-person-company-ai-work-system/)
+- [個人品牌怎麼做才有效（2027）？沒流量也能讓對的人理解、信任、記得你](/blog/personal-brand-trust-not-reach/)
 - [Threads 經營實戰教學專題：從起步心態到自然導流變現](/topics/personal-business/threads-growth/)
-- [知識怎麼變成收入？先從一個有人願意付費解決的問題開始](/blog/content-to-product-knowledge-business/)
-- [怎麼做能力盤點？寫出 T 型能力與可遷移技能的工作坊](/blog/capability-inventory-workshop/)
+- [怎麼做能力盤點？寫出 T 型能力與可遷移技能的工作坊](/blog/career-strategy-after-35/)
 - [專業變現主題總覽](/topics/personal-business/monetize-expertise/)

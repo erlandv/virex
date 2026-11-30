@@ -15,7 +15,7 @@ featured: false
 draft: false
 schemaType: "Article"
 series: "打造 AI 工作團隊"
-seriesOrder: 10
+seriesOrder: 8
 faq:
   - q: 用 AI 做市場研究與競品分析，最容易犯的錯是什麼？
     a: 兩個最常見的錯：一是沒先寫清楚「這次要回答哪個決策問題」就叫 AI 亂搜，結果產出一堆用不上的百科資料；二是沒要求附來源連結與日期，交付前才發現 AI 編造了數據或混用舊資訊。

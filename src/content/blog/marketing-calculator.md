@@ -133,15 +133,6 @@ ROAS 只管廣告費與營業額，是給廣告投手看「這檔投放效率」
 
 算完公式、確認毛利底線後，下一步如果你想知道「自己目前的 CTR、ROAS 表現到底算不算好、偏低時該怎麼測素材與受眾」，可以直接接著看 [CTR 點擊率、ROAS 多少算好？比較基準與實戰排查](/blog/ctr-benchmarks-what-counts-as-good/)。
 
-## 延伸閱讀
-
-- [廣告數據與預算主題總覽](/topics/marketing/ads-numbers/)
-- [CTR、ROAS、CPC 多少算好？先確認比較基準與獲利條件](/blog/ctr-benchmarks-what-counts-as-good/)
-- [業績預估怎麼做？四種方法、公式與可以直接套用的範例](/blog/sales-forecast-4-methods/)
-- [一門生意為什麼成立？從需求、價值、定價與獲利結構看商業模式](/blog/why-business-exists-nine-questions/)
-- [廣告沒效果怎麼辦？先看轉換率與 GA4 跳出率，照順序找出卡在哪一段](/blog/ads-not-working-diagnosis/)
-- [廣告成效報告怎麼寫？少貼一堆流量圖，直接講轉換率與下一步](/blog/ad-performance-reporting-stakeholders/)
-
 ## 行銷診斷重點補充：廣告數字三層對照與損益兩平點
 
 看不懂數字的人，只能用預算買經驗；看得懂的人，用經驗省預算。
@@ -173,6 +164,14 @@ CPM＝花費÷曝光×1000；CPC＝花費÷點擊；CTR＝點擊÷曝光；CVR�
 
 ### 延伸閱讀
 
-- [行銷計算機：六個公式與換算](/blog/marketing-calculator/)
 - [CTR、ROAS 多少算好：三層對照](/blog/ctr-benchmarks-what-counts-as-good/)
 - [廣告預算怎麼分：看回購週期](/blog/ad-budget-new-vs-returning/)
+
+## 延伸閱讀
+
+- [廣告數據與預算主題總覽](/topics/marketing/ads-numbers/)
+- [CTR、ROAS、CPC 多少算好？先確認比較基準與獲利條件](/blog/ctr-benchmarks-what-counts-as-good/)
+- [業績預估怎麼做？四種方法、公式與可以直接套用的範例](/blog/sales-forecast-4-methods/)
+- [一門生意為什麼成立？從需求、價值、定價與獲利結構看商業模式](/blog/why-business-exists-nine-questions/)
+- [廣告沒效果怎麼辦？先看轉換率與 GA4 跳出率，照順序找出卡在哪一段](/blog/ads-not-working-diagnosis/)
+- [廣告成效報告怎麼寫？少貼一堆流量圖，直接講轉換率與下一步](/blog/ad-performance-reporting-stakeholders/)

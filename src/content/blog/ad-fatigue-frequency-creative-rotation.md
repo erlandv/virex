@@ -82,7 +82,7 @@ crossPillars:
 
 同時也別忘了回頭看 GA4 的跳出率跟轉換率，確認換了新素材切進來的新受眾，真的是會買單的人，而不是只來逛逛的流量。
 
-想看更完整的成本排查步驟，可以接著讀[CAC 一直上升怎麼辦](/blog/cac-rising-5-checks/)，或是看[CTR A/B 測試怎麼做](/blog/ctr-benchmarks-what-counts-as-good/)。
+想看更完整的成本排查步驟，可以接著讀[CAC 一直上升怎麼辦](/blog/facebook-ads-cost-rising/)，或是看[CTR A/B 測試怎麼做](/blog/ctr-benchmarks-what-counts-as-good/)。
 
 ## 延伸閱讀
 

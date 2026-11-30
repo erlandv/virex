@@ -86,11 +86,7 @@ AI 擅長大量生產，卻不擅長判斷「在特定情境下對不對」。�
 
 這個問題沒有通用答案，但它值得你花時間想清楚，而不是等答案自己出現。
 
-想把累積的經驗重新定價，可以看[如何把專業變成市場價值？從能力盤點到第一個付費 offer](/blog/turn-expertise-into-market-value/)；想看整體職涯方向，可以看[35 歲以後的職涯怎麼走？把經驗變成判斷力的 3 個方向](/blog/career-strategy-after-35/)。
-
-## 延伸閱讀
-
-- [職涯與 AI 轉型主題總覽](/topics/career/)
+想把累積的經驗重新定價，可以看[如何把專業變成市場價值？從能力盤點到第一個付費 offer](/blog/content-to-product-knowledge-business/)；想看整體職涯方向，可以看[35 歲以後的職涯怎麼走？把經驗變成判斷力的 3 個方向](/blog/career-strategy-after-35/)。
 
 ## 35 歲學 AI 會太晚嗎？入門順序與投入報酬評估
 
@@ -158,12 +154,7 @@ AI 擅長大量生產，卻不擅長判斷「在特定情境下對不對」。�
 
 最簡單的開始方式，是拿一項本週就會遇到的工作試一次。從結果看出 AI 能幫上什麼忙、有哪些限制，再決定下一步要不要深入。
 
-如果你正在思考整體職涯方向，可以接著看[35 歲以後的職涯怎麼走？](/blog/career-strategy-after-35/)；若想了解 AI 時代哪些能力值得持續培養，也可以看[AI 時代該培養什麼能力？](/blog/ai-era-capability-map/)。
-
-## 延伸閱讀
-
-- [AI 會取代我的工作嗎？資深員工可以怎麼重新定位](/blog/senior-employees-ai-upskilling-strategy-not-replaced/)
-- [職涯與 AI 轉型主題總覽](/topics/career/)
+如果你正在思考整體職涯方向，可以接著看[35 歲以後的職涯怎麼走？](/blog/career-strategy-after-35/)；若想了解 AI 時代哪些能力值得持續培養，也可以看AI 時代該培養什麼能力？。
 
 ## AI 時代需要什麼能力？從操作工具到解決問題的能力地圖
 
@@ -241,8 +232,9 @@ AI 可以幫你列出十種執行選項，但它不知道你們公司這季的�
 
 ## 延伸閱讀
 
+- [職涯與 AI 轉型主題總覽](/topics/career/)
 - [如何用 AI 學新領域？從陌生到能交付的 30 天路徑](/blog/learn-new-field-with-ai-30-days/)
-- [怎麼做能力盤點？寫出 T 型能力與可遷移技能的工作坊](/blog/capability-inventory-workshop/)
+- [怎麼做能力盤點？寫出 T 型能力與可遷移技能的工作坊](/blog/career-strategy-after-35/)
 - [AI 時代如何培養判斷力？從問題、證據到後果的決策訓練](/blog/judgment-in-ai-era/)
 - [AI 時代判斷力主題總覽](/topics/career/ai-judgment/)
 - [定位與職涯破局完整指南](/positioning-guide/)

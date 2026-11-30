@@ -94,13 +94,6 @@ seriesOrder: 1
 
 當你能說清楚這三件事，SEO、廣告或社群才會變成解決問題的方法，而不是待辦清單。
 
-## 延伸閱讀
-
-- [自學行銷的順序：為什麼多數人一開始就畫錯流程](/blog/learn-marketing-roadmap/)
-- [行銷從診斷開始｜第 2 章：業績掉了先查哪一段（流量、轉換、客單價與回購）](/marketing/diagnosis/)
-- [行銷團隊怎麼分工？三個人也能跑完一整條漏斗的分法](/blog/marketing-team-roles/)
-- [行銷診斷主題總覽](/topics/marketing/marketing-diagnosis/)
-
 ## 行銷診斷重點補充：需求、通路、訊息三個角
 
 多數人行銷做不起來，不是不夠努力，是一開始就從工具開始。
@@ -131,5 +124,11 @@ seriesOrder: 1
 
 ### 延伸閱讀
 
-- [數位行銷是什麼：需求、通路、訊息](/blog/digital-marketing-basics/)
 - [自學行銷的順序：五個階段](/blog/learn-marketing-roadmap/)
+
+## 延伸閱讀
+
+- [自學行銷的順序：為什麼多數人一開始就畫錯流程](/blog/learn-marketing-roadmap/)
+- [行銷從診斷開始｜第 2 章：業績掉了先查哪一段（流量、轉換、客單價與回購）](/blog/marketing-diagnosis/)
+- [行銷團隊怎麼分工？三個人也能跑完一整條漏斗的分法](/blog/marketing-team-roles/)
+- [行銷診斷主題總覽](/topics/marketing/marketing-diagnosis/)

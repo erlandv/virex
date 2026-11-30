@@ -74,13 +74,6 @@ seriesOrder: 5
 
 因此，內容策略不能只看下一篇要發什麼，也要看讀者接觸你之後，是否有地方能繼續了解、比較、詢問與使用服務。通路把人帶進來，後續體驗才決定關係能不能留下。
 
-## 延伸閱讀
-
-- [2026 行銷指標要追什麼？從曝光到留存，只留五個真的會影響決策的數字](/blog/marketing-metrics-2026-what-to-track/)
-- [個人品牌怎麼做才有效？讓對的人理解、信任、記得你](/blog/personal-brand-trust-not-reach/)
-- [網紅合作怎麼評估？別搞錯任務目標，曝光型跟導購型根本是兩回事](/blog/influencer-marketing-next-step/)
-- [行銷診斷主題總覽](/topics/marketing/marketing-diagnosis/)
-
 ## 行銷診斷重點補充：內容的四段分工
 
 把曝光當成果，是行銷最貴的誤會。
@@ -107,5 +100,11 @@ seriesOrder: 5
 
 ### 延伸閱讀
 
-- [從內容、通路到信任：成長怎麼累積](/blog/content-channel-trust-growth/)
 - [IG 洞察報告怎麼看：六個數字](/blog/ig-insights-report-guide/)
+
+## 延伸閱讀
+
+- [2026 行銷指標要追什麼？從曝光到留存，只留五個真的會影響決策的數字](/blog/marketing-metrics-2026-what-to-track/)
+- [個人品牌怎麼做才有效？讓對的人理解、信任、記得你](/blog/personal-brand-trust-not-reach/)
+- [網紅合作怎麼評估？別搞錯任務目標，曝光型跟導購型根本是兩回事](/blog/influencer-marketing-next-step/)
+- [行銷診斷主題總覽](/topics/marketing/marketing-diagnosis/)

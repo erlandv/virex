@@ -81,7 +81,7 @@ crossPillars:
 
 頁面打開第一眼看不出這東西幫我解決什麼問題、沒有真實評價、手機版按鈕點半天沒反應——這種網頁不管換哪個投手、調哪套後台參數，轉換率都很難拉起來。
 
-下次發現廣告跑不動，先照著轉換率跟跳出率把問題切出來。想進一步判斷前端點擊低該改哪裡，可以接著看[CTR 低是素材問題還是受眾問題](/blog/ctr-benchmarks-what-counts-as-good/)，或是看[CAC 一直上升怎麼辦](/blog/cac-rising-5-checks/)。
+下次發現廣告跑不動，先照著轉換率跟跳出率把問題切出來。想進一步判斷前端點擊低該改哪裡，可以接著看[CTR 低是素材問題還是受眾問題](/blog/ctr-benchmarks-what-counts-as-good/)，或是看[CAC 一直上升怎麼辦](/blog/facebook-ads-cost-rising/)。
 
 ## 延伸閱讀
 

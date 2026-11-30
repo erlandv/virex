@@ -82,7 +82,7 @@ crossPillars:
 2. **單兵測試**：沒有現有部屬幫忙執行、沒有原本的預算池，你一個人做得到嗎？
 3. **驗證測試**：外部雇主或客戶要看成果時，你拿得出不涉機密的案例或流程文件嗎？
 
-如果答起來有點心虛，代表過去累積的比較多是組織給的資源順風車。想把日常工作沉澱成帶得走的籌碼，可以對照[《離開公司後帶得走的能力：中階主管的 5 項可攜帶資產（2027）》](/blog/mid-career-portable-assets/)。
+如果答起來有點心虛，代表過去累積的比較多是組織給的資源順風車。想把日常工作沉澱成帶得走的籌碼，可以對照《離開公司後帶得走的能力：中階主管的 5 項可攜帶資產（2027）》。
 
 ---
 
@@ -108,14 +108,6 @@ crossPillars:
 - **撐得過空窗期嗎？** 萬一新工作磨合不順，或接案前半年案源不穩，手邊現金流夠不夠撐過這段時間？
 
 職涯走到中段，最吃虧的往往是繼續用二十幾歲的慣性埋頭硬衝，沒發現外面的遊戲規則已經換了。先花一個週末把籌碼攤開來看清楚，再用小成本試水溫，會比急著換下一個頭銜穩得多。
-
-## 延伸閱讀
-
-- [離開公司後帶得走的能力：中階主管的 5 項可攜帶資產（2027）](/blog/mid-career-portable-assets/)
-- [面對新的工作機會，怎麼判斷值不值得？把看得見與看不見的成本都算進去](/blog/career-opportunity-cost-decision/)
-- [AI 時代需要什麼能力？從操作工具到解決問題的職場能力地圖](/blog/ai-era-capability-map/)
-- [職涯轉型主題總覽](/topics/career/career-transition/)
-- [定位與職涯破局完整指南](/positioning-guide/)
 
 ## 離開公司後帶得走的能力：中階主管的 5 項可攜帶資產
 
@@ -209,14 +201,7 @@ crossPillars:
 
 現在就可以挑一項你最常做的工作，先試著拿掉公司名稱寫成一頁操作步驟；光是動手寫這一步，就能看出哪些是自己真的會、哪些只是靠公司資源撐起來的。
 
-想看更完整的職涯長線佈局，可以接著讀[《35 歲以後的職涯策略》](/blog/career-strategy-after-35/)；如果你正在思考怎麼在團隊導入新工作流，可以對照[《中階主管在 AI 時代怎麼轉型？從旁觀者到策展人的 3 階段》](/blog/middle-manager-transition-to-ai-curator-3-stages/)。
-
-## 延伸閱讀
-
-- [面對新的工作機會，怎麼判斷值不值得？把看得見與看不見的成本都算進去](/blog/career-opportunity-cost-decision/)
-- [AI 時代需要什麼能力？從操作工具到解決問題的職場能力地圖](/blog/ai-era-capability-map/)
-- [職涯與轉型主題總覽](/topics/career/)
-- [定位與職涯破局完整指南](/positioning-guide/)
+想看更完整的職涯長線佈局，可以接著讀《35 歲以後的職涯策略》；如果你正在思考怎麼在團隊導入新工作流，可以對照[《中階主管在 AI 時代怎麼轉型？從旁觀者到策展人的 3 階段》](/blog/middle-manager-transition-to-ai-curator-3-stages/)。
 
 ## 能力盤點怎麼做？T 型能力與可遷移技能盤點
 
@@ -282,8 +267,12 @@ crossPillars:
 
 這份盤點不是永久不變的個人標籤。工作內容改變、接觸新任務或取得新證據後，都可以重新調整。
 
-如果要把能力整理成市場能理解的服務，可以接著看[如何把專業變成市場價值](/blog/turn-expertise-into-market-value/)；如果正在評估職涯轉換，也可以看[35 歲以後的職涯怎麼走](/blog/career-strategy-after-35/)。
+如果要把能力整理成市場能理解的服務，可以接著看[如何把專業變成市場價值](/blog/content-to-product-knowledge-business/)；如果正在評估職涯轉換，也可以看35 歲以後的職涯怎麼走。
 
 ## 延伸閱讀
 
-- [職涯與 AI 轉型主題總覽](/topics/career/)
+- [面對新的工作機會，怎麼判斷值不值得？把看得見與看不見的成本都算進去](/blog/career-opportunity-cost-decision/)
+- [AI 時代需要什麼能力？從操作工具到解決問題的職場能力地圖](/blog/senior-employees-ai-upskilling-strategy-not-replaced/)
+- [職涯轉型主題總覽](/topics/career/career-transition/)
+- [定位與職涯破局完整指南](/positioning-guide/)
+- [職涯與轉型主題總覽](/topics/career/)

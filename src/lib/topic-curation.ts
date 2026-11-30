@@ -51,6 +51,28 @@ export interface Topic {
 
 /** 每篇文章的一句「讀完你會知道」，所有主題共用 */
 export const articleOutcomes: Record<string, string> = {
+  'ai-work-team-lesson-01': '盤點日常工作中最值得交給 AI 的重複任務，避免一開始就選錯起點。',
+  'ai-work-team-lesson-02': '認識 ChatGPT、Claude、Gemini、Perplexity 免費版強項與切換原則。',
+  'ai-work-team-lesson-03': '幫 AI 拆出明確角色與職責邊界，從零碎提問升級成穩定協作夥伴。',
+  'ai-work-team-lesson-04': '寫出可重複貼上的背景說明書，不用每次開新對話都從頭交代。',
+  'ai-work-team-lesson-05': '用七欄位交接摘要讓多個 AI 角色分工合作，維持一致品質。',
+  'ai-work-team-lesson-06': '建立測試、抽查與定期優化循環，讓 AI 工作團隊越用越順。',
+  'ai-work-team-resources-glossary': '快速查懂提示詞、幻覺、上下文視窗等 AI 協作常用術語。',
+  'ai-work-team-resources-prompts': '直接複製套用的職場 AI 協作 Prompt 範本庫。',
+  'ai-work-team-resources-templates': '可重複使用的 AI 工作說明書、交接摘要與交付檢查模板。',
+  'ai-work-team-workflows-content-creation': '從長文大綱、分段初稿到拆解社群貼文、電子報與視覺企劃的完整模板。',
+  'ai-work-team-workflows-customer-reply': '安全可控的客戶詢問回覆、跟進郵件、客訴分類與 FAQ 生成模板。',
+  'ai-work-team-workflows-market-research': '市場調查、競品掃描、客戶訪談整理到提案簡報架構的完整工作流。',
+  'ai-work-team-workflows-meeting-notes': '從會前議程、會後決策紀錄、專案進度追蹤到週報與 SOP 的全週期模板。',
+  'marketing-90-day-plan': '把行銷診斷落實成 90 天三階段執行節奏與每週檢核點。',
+  'marketing-positioning': '從品類與替代方案切入，找到讓顧客一眼記住的品牌與個人定位。',
+  'seo-how-seo-works': '看懂搜尋引擎爬取、索引與排序原理，建立正確 SEO 地基。',
+  'seo-internal-links': '用主題集群與自然內鏈把單篇文章串成互相拉抬的權重網。',
+  'seo-keywords': '不靠昂貴工具，從真實痛點與搜尋結果挖出有轉換價值的關鍵字。',
+  'seo-on-page': '文章發布前必查的標題、段落結構、內鏈與可讀性 On-Page 清單。',
+  'threads-not-pro': '放下專家焦慮，從聊天室心態、人設邊界、前 30 篇排查到 Threads vs IG 分工。',
+  'threads-what-to-post': '10 個馬上能動筆的選題切入點、15 分鐘語音破冰與停下來→共鳴→留下公式。',
+  'threads-monetize': '從低標發文頻率、聊天室留言互動到 4 種導流位置比較與不推銷變現。',
   'ai-batch-review-analysis': '怎麼把大量評論，整理成可排序的改善清單。',
   'ai-copywriting-mistakes': '從賣點提煉、餵真實受眾資料到修正 AI 長文案三大毛病的完整解法。',
   'ai-knowledge-capture-meetings-projects': '怎麼把會議與專案，沉澱成下次能用的知識。',
@@ -185,6 +207,12 @@ export const topics: Topic[] = [
     intro:
       '想用 AI 工作卻不知道從哪開始？配合《打造 AI 工作團隊》專題與交付前的品質檢查，帶你把 AI 放進真實工作。',
     articleIds: [
+      'ai-work-team-lesson-01',
+      'ai-work-team-lesson-02',
+      'ai-work-team-lesson-03',
+      'ai-work-team-lesson-04',
+      'ai-work-team-lesson-05',
+      'ai-work-team-lesson-06',
       'ai-output-quality-check',
       'ai-meeting-notes-workflow-summary',
       'claude-vs-chatgpt-proposal',
@@ -204,8 +232,11 @@ export const topics: Topic[] = [
       'claude-vs-chatgpt-proposal',
       'notebooklm-vs-claude-internal-docs',
       'notebooklm-vs-notion-ai-knowledge-base',
+      'ai-work-team-resources-prompts',
+      'ai-work-team-resources-templates',
+      'ai-work-team-resources-glossary',
     ],
-    series: { name: '打造 AI 工作團隊（多工具分工）', href: '/ai-work-team/lesson-05/' },
+    series: { name: '打造 AI 工作團隊（多工具分工）', href: '/blog/ai-work-team-lesson-05/' },
   },
   {
     slug: 'ai-meetings-proposals',
@@ -220,6 +251,8 @@ export const topics: Topic[] = [
       'claude-vs-chatgpt-proposal',
       'claude-objection-simulation',
       'ai-knowledge-capture-meetings-projects',
+      'ai-work-team-workflows-meeting-notes',
+      'ai-work-team-workflows-customer-reply',
     ],
   },
   {
@@ -233,6 +266,7 @@ export const topics: Topic[] = [
       'ai-batch-review-analysis',
       'notebooklm-workplace-research',
       'ai-output-quality-check',
+      'ai-work-team-workflows-market-research',
     ],
   },
   {
@@ -284,7 +318,7 @@ export const topics: Topic[] = [
       'notebooklm-vs-claude-internal-docs',
       'notebooklm-vs-notion-ai-knowledge-base',
     ],
-    series: { name: '打造 AI 工作團隊（三種 AI 大腦分工）', href: '/ai-work-team/lesson-05/' },
+    series: { name: '打造 AI 工作團隊（三種 AI 大腦分工）', href: '/blog/ai-work-team-lesson-05/' },
   },
 
   // ───────── 商業模式與獲利 ─────────
@@ -327,7 +361,7 @@ export const topics: Topic[] = [
       'how-ai-changes-cost-and-competition',
       'what-i-didnt-learn-in-business-school',
     ],
-    series: { name: '行銷從診斷開始（品牌定位章節）', href: '/marketing/positioning/' },
+    series: { name: '行銷從診斷開始（品牌定位章節）', href: '/blog/marketing-positioning/' },
   },
 
   // ───────── 行銷與文案 ─────────
@@ -346,8 +380,9 @@ export const topics: Topic[] = [
       'content-channel-trust-growth',
       'marketing-team-roles',
       'traffic-pool-book-notes',
+      'marketing-90-day-plan',
     ],
-    series: { name: '行銷從診斷開始（業績診斷章節）', href: '/marketing/diagnosis/' },
+    series: { name: '行銷從診斷開始（業績診斷章節）', href: '/blog/marketing-diagnosis/' },
   },
   {
     slug: 'know-your-audience',
@@ -361,7 +396,7 @@ export const topics: Topic[] = [
       'audience-broad-or-focused',
       'ai-batch-review-analysis',
     ],
-    series: { name: '行銷從診斷開始（受眾定義章節）', href: '/marketing/audience/' },
+    series: { name: '行銷從診斷開始（受眾定義章節）', href: '/blog/audience-is-not-a-label/' },
   },
   {
     slug: 'brand-positioning',
@@ -371,11 +406,12 @@ export const topics: Topic[] = [
     intro:
       '從品類與競爭看品牌定位，再到個人品牌如何靠信任而不是觸及累積，以及內容與通路的分工。',
     articleIds: [
+      'marketing-positioning',
       'audience-is-not-a-label',
       'personal-brand-trust-not-reach',
       'content-channel-trust-growth',
     ],
-    series: { name: '行銷從診斷開始（品牌定位章節）', href: '/marketing/positioning/' },
+    series: { name: '行銷從診斷開始（品牌定位章節）', href: '/blog/marketing-positioning/' },
   },
   {
     slug: 'copywriting',
@@ -388,6 +424,7 @@ export const topics: Topic[] = [
       'audience-is-not-a-label',
       'writing-persuasion-logic',
       'ai-copywriting-mistakes',
+      'ai-work-team-workflows-content-creation',
     ],
   },
 
@@ -399,6 +436,10 @@ export const topics: Topic[] = [
     intro:
       '從 SEO 自學順序、搜尋意圖、無流量排錯到網站速度，並搭配《SEO 從零開始》關鍵字、文章結構與內部連結章節，把網站寫出穩定流量。',
     articleIds: [
+      'seo-how-seo-works',
+      'seo-keywords',
+      'seo-on-page',
+      'seo-internal-links',
       'seo-self-study-guide',
       'search-intent-guide',
       'gsc-crawled-not-indexed-fix',
@@ -627,6 +668,9 @@ export const topics: Topic[] = [
     intro:
       '完整的 Threads 140 天實戰、帳號語氣、貼文曝光、與 IG 分工及商業帳號經營，我都整理在《Threads 經營教學》專題裡；下方可以搭配個人品牌與內容累積的延伸文章一起看。',
     articleIds: [
+      'threads-not-pro',
+      'threads-what-to-post',
+      'threads-monetize',
       'self-media-first-month-positioning-or-posting',
       'personal-brand-trust-not-reach',
       'substack-taiwan-newsletter-guide',

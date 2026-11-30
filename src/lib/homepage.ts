@@ -65,9 +65,9 @@ export const homeSeries: HomeSeries[] = [
       '從單一 AI 工具到可以分工、交接與重複執行的工作流程。',
     href: '/topics/ai-workflow/',
     chapters: [
-      { label: '先找出值得交給 AI 的事', href: '/ai-work-team/lesson-01/' },
-      { label: '建立角色、職責與工作說明書', href: '/ai-work-team/lesson-03/' },
-      { label: '讓不同 AI 員工一起工作', href: '/ai-work-team/lesson-05/' },
+      { label: '先找出值得交給 AI 的事', href: '/blog/ai-work-team-lesson-01/' },
+      { label: '建立角色、職責與工作說明書', href: '/blog/ai-work-team-lesson-03/' },
+      { label: '讓不同 AI 員工一起工作', href: '/blog/ai-work-team-lesson-05/' },
     ],
   },
   {
@@ -77,9 +77,9 @@ export const homeSeries: HomeSeries[] = [
       '不只是賣東西才需要行銷。從需求、通路與訊息三個角切入，看懂為什麼好內容沒人買單、問題卡在哪一段。',
     href: '/topics/marketing/',
     chapters: [
-      { label: '先搞懂需求、通路、訊息', href: '/marketing/three-corners/' },
-      { label: '沒人看、沒轉換先查哪一段', href: '/marketing/diagnosis/' },
-      { label: '學會看懂關鍵數據指標', href: '/marketing/ad-numbers/' },
+      { label: '先搞懂需求、通路、訊息', href: '/blog/digital-marketing-basics/' },
+      { label: '沒人看、沒轉換先查哪一段', href: '/blog/marketing-diagnosis/' },
+      { label: '學會看懂關鍵數據指標', href: '/blog/marketing-calculator/' },
     ],
   },
   {
@@ -89,9 +89,9 @@ export const homeSeries: HomeSeries[] = [
       '從搜尋機制、意圖、關鍵字、文章結構、內鏈到技術檢查，七章走完一輪可以自己執行的 SEO。',
     href: '/topics/marketing/seo-from-zero/',
     chapters: [
-      { label: '先搞懂搜尋怎麼運作', href: '/seo/how-seo-works/' },
-      { label: '判斷搜尋意圖', href: '/seo/search-intent/' },
-      { label: '把文章串成集群', href: '/seo/internal-links/' },
+      { label: '先搞懂搜尋怎麼運作', href: '/blog/seo-how-seo-works/' },
+      { label: '判斷搜尋意圖', href: '/blog/search-intent-guide/' },
+      { label: '把文章串成集群', href: '/blog/seo-internal-links/' },
     ],
   },
   {
@@ -102,8 +102,8 @@ export const homeSeries: HomeSeries[] = [
     href: '/topics/personal-business/threads-growth/',
     chapters: [
       { label: '先調整起步心態，不急著完美', href: '/topics/personal-business/threads-growth/' },
-      { label: '用人設與定位找到你的說法', href: '/threads/persona/' },
-      { label: '從信任累積到自然變現', href: '/threads/monetize/' },
+      { label: '用人設與定位找到你的說法', href: '/blog/threads-not-pro/' },
+      { label: '從信任累積到自然變現', href: '/blog/threads-monetize/' },
     ],
   },
 ];

@@ -113,4 +113,4 @@ Claude 強的地方在組織架構跟多輪修改。
 - [NotebookLM 實戰主題總覽](/topics/notebooklm/)
 - [NotebookLM 教學：2026 最新功能實測、五種提問指令與知識庫建立完整指南](/blog/notebooklm-complete-guide-2026/)
 - [Claude vs ChatGPT：行銷人寫提案，哪個比較不會讓你改到崩潰](/blog/claude-vs-chatgpt-proposal/)
-- [打造你的 AI 工作團隊｜主題 05：三種 AI 大腦與多工具實戰分工](/ai-work-team/lesson-05/)
+- [打造你的 AI 工作團隊｜主題 05：三種 AI 大腦與多工具實戰分工](/blog/ai-work-team-lesson-05/)

@@ -120,7 +120,7 @@ AI 寫出來的東西通常排版整齊、語氣篤定，但裡面常常混著�
 
 ## 延伸閱讀
 
-- [AI 時代該培養什麼能力？從操作工具到解決問題](/blog/ai-era-capability-map/)
+- [AI 時代該培養什麼能力？從操作工具到解決問題](/blog/senior-employees-ai-upskilling-strategy-not-replaced/)
 - [AI 產出怎麼檢查？交付前確認事實、推論與責任](/blog/ai-output-quality-check/)
 - [AI 時代判斷力主題總覽](/topics/career/ai-judgment/)
 - [定位與職涯破局完整指南](/positioning-guide/)

@@ -81,13 +81,7 @@ crossPillars:
 
    廣告停了流量就歸零。一邊投廣告驗證市場，一邊把常見問題寫成 SEO 文章或經營社群信任，才能慢慢降低對單一廣告平台的依賴。
 
-想看更細的成本排查方式，可以接著看[CAC 一直上升怎麼辦](/blog/cac-rising-5-checks/)，以及[廣告預算怎麼分配](/blog/ad-budget-new-vs-returning/)。
-
-## 延伸閱讀
-
-- [廣告數據與預算主題總覽](/topics/marketing/ads-numbers/)
-- [廣告疲勞怎麼判斷？看懂頻次、受眾飽和與換素材的時機](/blog/ad-fatigue-frequency-creative-rotation/)
-- [行銷計算機：CPC、CTR、CPM、CPA、ROAS、ROI 公式與毛利損益平衡表](/blog/marketing-calculator/)
+想看更細的成本排查方式，可以接著看CAC 一直上升怎麼辦，以及[廣告預算怎麼分配](/blog/ad-budget-new-vs-returning/)。
 
 ## CAC 獲客成本一直上升怎麼辦？先換素材切新受眾，再查這 5 件事
 
@@ -137,10 +131,11 @@ CAC 變貴的原因很多，但現場操作最忌諱一次把受眾、素材、�
 
 如果素材換了好幾輪、受眾也切過了、網站動線也沒壞，卻還是救不起轉換率，這時候把預算先收小，回頭檢查商品組合或找舊客訪談，比繼續調整廣告後台有用得多。
 
-如果你同時也覺得 Meta 廣告整體越來越貴，可以接著看[Facebook 廣告為什麼越來越貴](/blog/facebook-ads-cost-rising/)，以及[廣告預算怎麼分配給新客與回購](/blog/ad-budget-new-vs-returning/)。
+如果你同時也覺得 Meta 廣告整體越來越貴，可以接著看Facebook 廣告為什麼越來越貴，以及[廣告預算怎麼分配給新客與回購](/blog/ad-budget-new-vs-returning/)。
 
 ## 延伸閱讀
 
 - [廣告數據與預算主題總覽](/topics/marketing/ads-numbers/)
-- [廣告沒效果怎麼辦？先找出流量、點擊與轉換哪裡出問題](/blog/ads-not-working-diagnosis/)
+- [廣告疲勞怎麼判斷？看懂頻次、受眾飽和與換素材的時機](/blog/ad-fatigue-frequency-creative-rotation/)
 - [行銷計算機：CPC、CTR、CPM、CPA、ROAS、ROI 公式與毛利損益平衡表](/blog/marketing-calculator/)
+- [廣告沒效果怎麼辦？先找出流量、點擊與轉換哪裡出問題](/blog/ads-not-working-diagnosis/)

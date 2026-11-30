@@ -14,7 +14,7 @@ featured: false
 draft: false
 schemaType: "Article"
 series: "打造 AI 工作團隊"
-seriesOrder: 11
+seriesOrder: 9
 faq:
   - q: 用 AI 回覆客戶詢問，最容易出包的風險是什麼？
     a: 最大風險是讓 AI 自行補完報價、交期、退款或合約承諾。正確做法是把 AI 定位成「草稿與整理助理」，強制它只引用你提供的官方文件，把無法確認的項目列成「待確認清單」交由人類核准。

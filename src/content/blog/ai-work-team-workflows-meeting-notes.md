@@ -15,7 +15,7 @@ featured: false
 draft: false
 schemaType: "Article"
 series: "打造 AI 工作團隊"
-seriesOrder: 12
+seriesOrder: 10
 faq:
   - q: 用 AI 整理會議紀錄，怎麼避免它把「大家隨口聊聊」寫成「已決定事項」？
     a: 在 Prompt 中明確規定必須把內容拆成「已決定」「討論中／待確認」「只是想法」三類，並禁止 AI 自行補上負責人或期限；素材裡沒提到的欄位一律強制標示「待指定」。
