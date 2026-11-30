@@ -429,6 +429,17 @@ export const topics: Topic[] = [
   },
 ];
 
+export function getTopicsByArea(areaSlug: string): Topic[] {
+  const normalized = areaSlug.toLowerCase();
+  return topics.filter((topic) => {
+    const categorySlug = topic.category
+      .toLowerCase()
+      .replace(/\s+/g, '-')
+      .replace(/[^\w\u4e00-\u9fa5-]/g, '');
+    return categorySlug === normalized || topic.slug.toLowerCase() === normalized;
+  });
+}
+
 export interface ArticleTopicCluster {
   pillarName: string;
   pillarHref: string;
