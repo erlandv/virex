@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://www.billy4select.com/ai-work-team/sitemap.xml

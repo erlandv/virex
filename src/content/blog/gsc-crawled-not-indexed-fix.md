@@ -41,8 +41,9 @@ matrixRole: diagnosis
 crossPillars:
   - threads
   - monetization
+series: "SEO 從零開始"
+seriesOrder: 6
 ---
-
 文章發了好幾天，去 Google 搜 `site:你的網址` 還是完全找不到；打開 **Google Search Console（GSC）**，狀態就卡在「**已檢索，目前未建立索引**」——甚至更讓人困惑的是，有些文章明明已經顯示「已建立索引」，流量卻還是 0，問題到底出在哪？
 
 在急著狂按「要求建立索引」之前，先想通一個 Google 不會明講的底層邏輯：**Google 每天要處理幾十億個網頁，對它來說，每抓一頁、每存一頁進資料庫都要花伺服器與算力成本**。所以它只在乎一件事：這一頁對搜尋者來說，有沒有「其他網頁沒給過的增量價值」？想通這件事，你就會明白為什麼沒收錄多半不是網站壞掉，而是卡在「探索 → 檢索 → 建立索引」的某一關；就算收錄了，也只是拿到入場券，能不能把曝光轉成點擊才是下半場。
@@ -152,3 +153,11 @@ crossPillars:
 - [SEO 文章沒流量怎麼辦？有寫卻沒排名，先檢查這 5 個環節](/blog/seo-writing-why-no-traffic/)
 - [免費 SEO 工具推薦：GSC、GA4 先用熟就夠（2027）](/blog/free-seo-tools/)
 - 想把整套網站搜尋基礎一次打通，推薦照順序讀 [SEO 教學（2027）：從零開始的 7 章實戰](/seo/)，或回到 [行銷策略與診斷實戰總覽](/topics/marketing/)。
+
+## SEO 技術面檢查順序補充（收錄、Canonical 與 Sitemap）
+
+## undefined
+
+## undefined
+
+## undefined

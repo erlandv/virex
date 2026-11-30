@@ -5,6 +5,7 @@ import TableOfContents from '@/components/blog/TableOfContents.astro';
 import ArticleEvidence, { type ArticleSource } from '@/components/blog/ArticleEvidence.astro';
 import ArticleFAQ from '@/components/blog/ArticleFAQ.astro';
 import MatrixNavFooter from '@/components/blog/MatrixNavFooter.astro';
+import SeriesNav from '@/components/blog/SeriesNav.astro';
 import ArticleAuthor from '@/components/blog/ArticleAuthor.astro';
 import ArticleNewsletter from '@/components/blog/ArticleNewsletter.astro';
 import ShareTrigger from '@/components/common/ShareTrigger.astro';
@@ -77,6 +78,7 @@ const {
   testedAt,
   testNotes,
   sources = [],
+  series,
 } = Astro.props;
 
 const readingTime = calculateReadingTime(content);
@@ -295,6 +297,7 @@ const citations = sources.map((source) => source.url);
             />
 
             {/* 第二順位：沒訂閱再留人（精簡 3 選 1：完整指南 / 同主題 1 篇 / 跨主題 1 篇） */}
+            {series && postId && <SeriesNav seriesName={series} currentSlug={postId} />}
             <MatrixNavFooter matrix={matrixNav} />
 
             {/* 極簡收尾：作者信任與分享 */}

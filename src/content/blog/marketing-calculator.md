@@ -41,8 +41,9 @@ matrixRole: tool
 crossPillars:
   - positioning
   - seo
+series: "行銷從診斷開始"
+seriesOrder: 6
 ---
-
 開行銷週會最常出現一種尷尬畫面：投手打開後台報表說這個月 CPC 很便宜、ROAS 做到 4.5，老闆月底對完銀行帳戶卻皺著眉頭問：「那為什麼公司這個月沒賺錢？」
 
 問題往往不在誰算錯數字，而是大家把兩本完全不同的帳混在一起看了。**廣告平台後台只管「幫你帶回多少下單金額」，它不會幫你扣掉商品進貨成本、運費、平台抽成、退貨與公司人事開銷**。想通這層底層邏輯，在預算花出去之前先把毛利底線算清楚，才不會落入「廣告越投越順、公司越賣越虧」的陷阱。
@@ -139,3 +140,11 @@ ROAS 只管廣告費與營業額，是給廣告投手看「這檔投放效率」
 - [一門生意為什麼成立？從需求、價值、定價與獲利結構看商業模式](/blog/why-business-exists-nine-questions/)
 - [廣告沒效果怎麼辦？先看轉換率與 GA4 跳出率，照順序找出卡在哪一段](/blog/ads-not-working-diagnosis/)
 - [廣告成效報告怎麼寫？少貼一堆流量圖，直接講轉換率與下一步](/blog/ad-performance-reporting-stakeholders/)
+
+## 系統教學補充：廣告數字三層對照與損益兩平點
+
+## undefined
+
+## undefined
+
+## undefined

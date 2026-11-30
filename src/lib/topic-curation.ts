@@ -54,7 +54,6 @@ export const articleOutcomes: Record<string, string> = {
   'ai-batch-review-analysis': '怎麼把大量評論，整理成可排序的改善清單。',
   'ai-copywriting-mistakes': '從賣點提煉、餵真實受眾資料到修正 AI 長文案三大毛病的完整解法。',
   'ai-data-analysis-human-ai-collaboration-professionalism': '用 AI 做分析時，怎麼保住專業判斷與可信度。',
-  'ai-era-capability-map': '判斷力、操作力、學習力三層，決定下一步要學什麼。',
   'ai-finance-data-security-5-bottom-lines': '把敏感數據交給 AI 之前的五條安全底線。',
   'ai-knowledge-capture-meetings-projects': '怎麼把會議與專案，沉澱成下次能用的知識。',
   'ai-meeting-notes-workflow-summary': '怎麼把逐字稿，整理成行動清單與決策摘要。',
@@ -62,7 +61,6 @@ export const articleOutcomes: Record<string, string> = {
   'ai-project-review-knowledge-base': '怎麼把一次專案的經驗，變成可檢索的團隊知識庫。',
   'analyze-company-strategy-public-info': '從收入、顧客、成本、投資、定價五條線索看策略。',
   'audience-is-not-a-label': '從情境、任務、障礙、替代方案到五個低成本市場需求實測驗證。',
-  'capability-inventory-workshop': '用 60 分鐘工作坊，盤點 T 型能力與可遷移技能。',
   'career-opportunity-cost-decision': '面對新機會，怎麼把看得見與看不見的成本都算進去。',
   'career-strategy-after-35': '35 歲後，怎麼把經驗轉成市場看得懂的判斷力。',
   'claude-objection-simulation': '簡報前，怎麼用 Claude 先找出客戶會卡住的地方。',
@@ -74,9 +72,7 @@ export const articleOutcomes: Record<string, string> = {
   'google-ai-pro-vs-free-limits-family-sharing': 'Google AI Pro 與免費版的核心差距、5 小時額度消耗邏輯與家庭共享規則。',
   'how-ai-changes-cost-and-competition': 'AI 讓哪些成本變便宜、哪些變貴，資源該往哪移。',
   'judgment-in-ai-era': '用三個層次與決策紀錄，訓練 AI 時代的判斷力。',
-  'learn-ai-at-35-too-late-roi-metrics': '為什麼十年經驗，是學 AI 時最稀缺的資產。',
   'learn-new-field-with-ai-30-days': '用四週從陌生走到能交付，而不只是大量收藏。',
-  'mid-career-portable-assets': '頭銜與預算帶不走，哪五項資產才真正屬於你。',
   'middle-manager-transition-to-ai-curator-3-stages': '中階主管轉型成 AI 策展人的三個階段。',
   'notebooklm-complete-guide-2026': '從上傳前準備、五種提問指令到 Audio Overview 實測的完整使用指南。',
   'notebooklm-problems-solutions': '掃描 PDF 讀不到的免費 OCR 轉換法，加上亂碼、表格與引用錯誤的 7 個排錯方案。',
@@ -88,7 +84,6 @@ export const articleOutcomes: Record<string, string> = {
   'personal-knowledge-system-minimal': '收集、理解、輸出三層，建一個最小的知識管理系統。',
   'self-media-first-month-positioning-or-posting': '第一個月不用想完美：先寫暫定定位，再用發文測試修正。',
   'senior-employees-ai-upskilling-strategy-not-replaced': '資深員工面對 AI，可以重新定位的三個方向。',
-  'turn-expertise-into-market-value': '六個步驟，整理出第一個可以賣的服務。',
   'almanack-of-naval-ravikant-book-notes': '財富與金錢的差別、專屬知識與三種槓桿，讓價值不只隨工作時間增加。',
   'expert-secrets-book-notes': '專業要變成收入，需要一條從新機會、信念到銷售漏斗與價值階梯的路徑。',
   'storytelling-marketing-book-notes': '用故事替商品與個人品牌增加心理價值，並避開為了感動而失真。',
@@ -109,7 +104,6 @@ export const articleOutcomes: Record<string, string> = {
   'marketing-calculator': 'CPC、CTR、CPM、CPA、ROAS、ROI 七大公式換算、毛利損益平衡點與報表判讀順序。',
   'ctr-benchmarks-what-counts-as-good': '三層基準判斷好壞、五段漏斗排查受眾與素材，加上 2 天 A/B 測試四象限。',
   'ad-fatigue-frequency-creative-rotation': '頻率上限與素材輪替的節奏怎麼定。',
-  'cac-rising-5-checks': '新客成本上升時，五個要依序排除的原因。',
   'ads-not-working-diagnosis': '曝光、點擊、轉換三段診斷，一次只改一段。',
   'ad-budget-new-vs-returning': '用回購週期與毛利率算新客舊客的預算比例。',
   'facebook-ads-cost-rising': 'CPM 上漲的四個結構原因，與三條不離場的路。',
@@ -463,7 +457,6 @@ export const topics: Topic[] = [
       'ads-not-working-diagnosis',
       'ctr-benchmarks-what-counts-as-good',
       'ad-fatigue-frequency-creative-rotation',
-      'cac-rising-5-checks',
       'facebook-ads-cost-rising',
       'ad-budget-new-vs-returning',
     ],
@@ -478,9 +471,7 @@ export const topics: Topic[] = [
     intro:
       '35 歲與資深員工面對 AI 時，該學什麼、經驗為什麼仍是稀缺資產，以及怎麼重新定位自己。',
     articleIds: [
-      'ai-era-capability-map',
       'senior-employees-ai-upskilling-strategy-not-replaced',
-      'learn-ai-at-35-too-late-roi-metrics',
     ],
   },
   {
@@ -494,7 +485,6 @@ export const topics: Topic[] = [
       'middle-manager-transition-to-ai-curator-3-stages',
       'career-strategy-after-35',
       'career-opportunity-cost-decision',
-      'mid-career-portable-assets',
     ],
   },
   {
@@ -505,9 +495,6 @@ export const topics: Topic[] = [
     intro:
       '用能力盤點工作坊與可攜帶資產，找出能帶到下一個角色的能力，並培養 AI 時代的判斷力。',
     articleIds: [
-      'ai-era-capability-map',
-      'capability-inventory-workshop',
-      'mid-career-portable-assets',
       'judgment-in-ai-era',
     ],
   },
@@ -626,7 +613,6 @@ export const topics: Topic[] = [
     intro:
       '從能力到第一個付費 offer、知識從內容走向產品的三種模式，以及一人公司的工作系統。',
     articleIds: [
-      'turn-expertise-into-market-value',
       'content-to-product-knowledge-business',
       'one-person-company-ai-work-system',
       'free-zero-price-business-models',
@@ -643,8 +629,6 @@ export const topics: Topic[] = [
       '用五個角色與一條交付鏈建立一人公司的 AI 工作系統，從盤點能力到整理出第一個可以賣的服務。',
     articleIds: [
       'one-person-company-ai-work-system',
-      'capability-inventory-workshop',
-      'turn-expertise-into-market-value',
     ],
     series: { name: '打造 AI 工作團隊', href: '/ai-work-team/' },
   },

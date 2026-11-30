@@ -42,6 +42,10 @@ const blog = defineCollection({
     crossPillars: z
       .array(z.enum(['positioning', 'ai-workflow', 'threads', 'seo', 'monetization']))
       .optional(),
+
+    // --- 系統教學系列欄位（Single Source of Truth） ---
+    series: z.string().optional(),
+    seriesOrder: z.number().int().positive().optional(),
   }),
 });
 
