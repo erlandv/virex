@@ -46,7 +46,7 @@ crossPillars:
 | 原始資料類型 | 餵給 AI 的重點動作 | 最後只留下什麼進知識庫 |
 | :--- | :--- | :--- |
 | **專案結案與複盤** | 餵「原定目標＋實際結果＋一線回饋」，拆成三段複盤 | 3～5 條具體「下次開案檢查清單」＋四欄決策脈絡 |
-| **日常會議紀錄** | 先抽決策與待辦（見[會議紀錄工作流](/blog/ai-meeting-notes-workflow-summary/)） | 只留「會影響長期做法」的結論，日常雜事不留 |
+| **日常會議紀錄** | 先抽決策與待辦（見[會議紀錄工作流](/blog/ai-work-team-workflows-meeting-notes/)） | 只留「會影響長期做法」的結論，日常雜事不留 |
 | **客戶問答與客訴** | 每月去識別化彙整，歸類高頻問題與有效回覆 | 「最常被問的 10 題＋最有效回覆寫法」，順手轉 FAQ 與文案 |
 
 ## 第一步：用 AI 把專案複盤切乾淨（不傷和氣的三段法）
@@ -97,5 +97,5 @@ crossPillars:
 
 - [AI 工作流程與工具主題總覽](/topics/ai-workflow/)
 - [我想用 AI 處理會議、週報與提案（專屬路線）](/topics/ai-workflow/ai-meetings-proposals/)
-- [AI 整理會議紀錄：從冗長逐字稿變成決策與行動清單](/blog/ai-meeting-notes-workflow-summary/)
+- [AI 整理會議紀錄：從冗長逐字稿變成決策與行動清單](/blog/ai-work-team-workflows-meeting-notes/)
 - [個人知識管理怎麼做？收集、理解到輸出的最小系統](/blog/personal-knowledge-system-minimal/)

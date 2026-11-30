@@ -26,7 +26,7 @@
 /2026/03/ai-summary-system-for-industry-reports-trends.html /ai-work-team/workflows/market-research/ 301
 /2026/03/blog-post.html /blog/ad-budget-new-vs-returning/ 301
 /2026/03/high-cac-causes-solutions-checkpoints.html /blog/cac-rising-5-checks/ 301
-/2026/04/ai-meeting-notes-workflow-summary.html /blog/ai-meeting-notes-workflow-summary/ 301
+/2026/04/ai-meeting-notes-workflow-summary.html /blog/ai-work-team-workflows-meeting-notes/ 301
 /2026/03/blog-post_20.html /blog/learn-ai-at-35-too-late-roi-metrics/ 301
 /2026/04/notebooklm-problems-solutions.html /blog/notebooklm-problems-solutions/ 301
 /2026/03/senior-employees-ai-upskilling-strategy-not-replaced.html /blog/senior-employees-ai-upskilling-strategy-not-replaced/ 301
@@ -45,7 +45,7 @@
 /2026/03/threads-follower-growth-stagnant-strategy.html /threads/nobody-sees/ 301
 /2026/03/notebooklm-3Skill.html /blog/notebooklm-complete-guide-2026/ 301
 /2026/03/Workplace-AI.html /topics/ai-workflow/ 301
-/2026/03/notebooklm-meeting-minutes.html /blog/ai-meeting-notes-workflow-summary/ 301
+/2026/03/notebooklm-meeting-minutes.html /blog/ai-work-team-workflows-meeting-notes/ 301
 /2026/03/beginner-setup-guide-2026.html /threads/rumors/ 301
 /2026/03/personal-brand-start-guide.html /blog/personal-brand-trust-not-reach/ 301
 /2026/03/2026aiclaude-chatgpt-gemini.html /ai-work-team/lesson-05/ 301
@@ -322,8 +322,8 @@
 /marketing/ad-numbers /blog/marketing-calculator/ 301
 /marketing/decisions/ /blog/marketing-metrics-2026-what-to-track/ 301
 /marketing/decisions /blog/marketing-metrics-2026-what-to-track/ 301
-/marketing/90-day-plan/ /blog/marketing-90-day-plan/ 301
-/marketing/90-day-plan /blog/marketing-90-day-plan/ 301
+/marketing/90-day-plan/ /blog/marketing-diagnosis/ 301
+/marketing/90-day-plan /blog/marketing-diagnosis/ 301
 /ai-work-team/cases/ /blog/ai-output-quality-check/ 301
 /ai-work-team/cases /blog/ai-output-quality-check/ 301
 /ai-work-team/curriculum/ /topics/ai-workflow/ 301
@@ -548,3 +548,9 @@
 /seo/ /topics/marketing/seo-from-zero/ 301
 /marketing /topics/marketing/ 301
 /marketing/ /topics/marketing/ 301
+
+# Final overlap consolidation (86 -> 84 posts)
+/blog/ai-meeting-notes-workflow-summary/ /blog/ai-work-team-workflows-meeting-notes/ 301
+/blog/ai-meeting-notes-workflow-summary /blog/ai-work-team-workflows-meeting-notes/ 301
+/blog/marketing-90-day-plan/ /blog/marketing-diagnosis/ 301
+/blog/marketing-90-day-plan /blog/marketing-diagnosis/ 301

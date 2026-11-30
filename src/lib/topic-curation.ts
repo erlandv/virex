@@ -64,7 +64,6 @@ export const articleOutcomes: Record<string, string> = {
   'ai-work-team-workflows-customer-reply': '安全可控的客戶詢問回覆、跟進郵件、客訴分類與 FAQ 生成模板。',
   'ai-work-team-workflows-market-research': '市場調查、競品掃描、客戶訪談整理到提案簡報架構的完整工作流。',
   'ai-work-team-workflows-meeting-notes': '從會前議程、會後決策紀錄、專案進度追蹤到週報與 SOP 的全週期模板。',
-  'marketing-90-day-plan': '把行銷診斷落實成 90 天三階段執行節奏與每週檢核點。',
   'marketing-positioning': '從品類與替代方案切入，找到讓顧客一眼記住的品牌與個人定位。',
   'seo-how-seo-works': '看懂搜尋引擎爬取、索引與排序原理，建立正確 SEO 地基。',
   'seo-internal-links': '用主題集群與自然內鏈把單篇文章串成互相拉抬的權重網。',
@@ -76,7 +75,6 @@ export const articleOutcomes: Record<string, string> = {
   'ai-batch-review-analysis': '怎麼把大量評論，整理成可排序的改善清單。',
   'ai-copywriting-mistakes': '從賣點提煉、餵真實受眾資料到修正 AI 長文案三大毛病的完整解法。',
   'ai-knowledge-capture-meetings-projects': '怎麼把會議與專案，沉澱成下次能用的知識。',
-  'ai-meeting-notes-workflow-summary': '怎麼把逐字稿，整理成行動清單與決策摘要。',
   'ai-output-quality-check': '交付前四道審核關卡、去 AI 味編輯三動作，以及主管週報實戰流程。',
   'analyze-company-strategy-public-info': '從收入、顧客、成本、投資、定價五條線索看策略。',
   'audience-is-not-a-label': '從情境、任務、障礙、替代方案到五個低成本市場需求實測驗證。',
@@ -214,7 +212,6 @@ export const topics: Topic[] = [
       'ai-work-team-lesson-05',
       'ai-work-team-lesson-06',
       'ai-output-quality-check',
-      'ai-meeting-notes-workflow-summary',
       'claude-vs-chatgpt-proposal',
       'google-ai-pro-vs-free-limits-family-sharing',
     ],
@@ -244,7 +241,6 @@ export const topics: Topic[] = [
     intro:
       '用 AI 處理會議記錄、主管週報、報告審核、客戶提案與簡報演練，並把會議與專案的經驗沉澱成可重複使用的知識。',
     articleIds: [
-      'ai-meeting-notes-workflow-summary',
       'ai-output-quality-check',
       'claude-vs-chatgpt-proposal',
       'claude-objection-simulation',
@@ -376,7 +372,6 @@ export const topics: Topic[] = [
       'content-channel-trust-growth',
       'marketing-team-roles',
       'traffic-pool-book-notes',
-      'marketing-90-day-plan',
     ],
   },
   {
