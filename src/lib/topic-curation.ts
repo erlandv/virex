@@ -208,19 +208,13 @@ export const topics: Topic[] = [
       '行銷不只是賣貨，也是把你的價值講清楚、讓人看懂為什麼選你。這區從需求、通路與訊息切入，帶你找出卡住轉換或信任的那一段，做出有依據的判斷。',
     articleIds: [
       'marketing-three-corners',
-      'marketing-diagnosis',
       'marketing-positioning',
       'learn-marketing-roadmap',
-      'marketing-metrics-2026-what-to-track',
-      'ad-budget-new-vs-returning',
-      'marketing-calculator',
-      'sales-forecast-4-methods',
-      'ads-not-working-diagnosis',
-      'cac-rising-5-checks',
       'audience-is-not-a-label',
       'brand-marketing-basics-for-beginners',
       'content-channel-trust-growth',
       'marketing-team-roles',
+      'marketing-metrics-2026-what-to-track',
     ],
   },
   {
@@ -230,13 +224,12 @@ export const topics: Topic[] = [
     intro:
       '沒人看、沒轉換或成效掉下來時，別急著盲目加碼或推倒重來。這區用拆解與排查順序幫你定位真正的漏水點，先修對地方再動手。',
     articleIds: [
-      'marketing-three-corners',
       'marketing-diagnosis',
       'ads-not-working-diagnosis',
       'cac-rising-5-checks',
       'ad-budget-new-vs-returning',
-      'marketing-metrics-2026-what-to-track',
       'marketing-calculator',
+      'sales-forecast-4-methods',
     ],
   },
   {
@@ -375,11 +368,7 @@ export const topics: Topic[] = [
     articleIds: [
       'personal-brand-trust-not-reach',
       'self-media-first-month-positioning-or-posting',
-      'content-to-product-knowledge-business',
-      'turn-expertise-into-market-value',
       'substack-taiwan-newsletter-guide',
-      'one-person-company-ai-work-system',
-      'threads-monetize',
       'content-channel-trust-growth',
       'laws-of-communication-book-notes',
     ],
@@ -412,7 +401,7 @@ export const topics: Topic[] = [
       'substack-taiwan-newsletter-guide',
       'one-person-company-ai-work-system',
     ],
-    series: { name: '打造 AI 工作團隊', href: '/topics/ai-workflow/' },
+    series: { name: '品牌與個人定位', href: '/topics/marketing/brand-positioning/' },
   },
   {
     slug: 'threads-growth',
