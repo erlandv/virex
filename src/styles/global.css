@@ -4,13 +4,13 @@
 
 :root {
   --bg-page: #ffffff;
-  --bg-surface: #fafafa;
-  --bg-surface-hover: #f3f4f6;
+  --bg-surface: #fbfaf7;
+  --bg-surface-hover: #f4f1ea;
   --text-primary: #111111;
   --text-secondary: #4b5563;
   --text-muted: #6b7280;
-  --border-subtle: #e5e7eb;
-  --border-strong: #d1d5db;
+  --border-subtle: #e7e4dc;
+  --border-strong: #d4cfc3;
   --accent: #f7be29;
   --accent-hover: #eec14d;
 
