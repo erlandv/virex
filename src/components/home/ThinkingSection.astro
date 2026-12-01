@@ -10,45 +10,41 @@ interface Props {
 const { posts } = Astro.props;
 ---
 
-<section id="thinking" class="bg-background py-16 md:py-24">
+<section id="thinking" class="bg-background py-16 md:py-24" aria-labelledby="thinking-title">
   <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-    <div class="flex flex-col gap-3 md:flex-row md:items-end md:justify-between" data-reveal>
-      <div class="max-w-xl">
-        <h2 class="text-2xl font-extrabold tracking-tight text-text md:text-3xl">
-          一些值得思考的事
-        </h2>
-        <p class="mt-2 text-sm font-semibold text-text">
-          從實際經驗、閱讀與觀察出發，整理值得繼續思考的問題。
-        </p>
-      </div>
-      <p class="max-w-md text-sm leading-relaxed text-text-muted md:text-right">
+    <div class="max-w-[65ch]">
+      <h2 id="thinking-title" class="text-2xl font-extrabold tracking-[-0.02em] text-text md:text-3xl">
+        一些值得思考的事
+      </h2>
+      <p class="mt-2 text-base font-semibold text-text">
+        從實際經驗、閱讀與觀察出發，整理值得繼續思考的問題。
+      </p>
+      <p class="mt-2 text-sm leading-relaxed text-text-muted md:text-base">
         這裡有一些我在工作、閱讀和生活中遇到的問題，以及持續整理的觀察。不一定每個問題都有標準答案，但或許能提供另一個理解事情的角度。
       </p>
     </div>
 
-    <div class="mt-10 grid gap-4 md:grid-cols-2">
+    <div class="mt-10 grid gap-5 md:grid-cols-3">
       {
         posts.map((post, index) => (
           <a
             href={postUrl(post.id)}
-            data-reveal
-            style={`--reveal-delay: ${index * 80}ms;`}
             class="editorial-card group flex h-full flex-col rounded-2xl border border-border bg-surface p-6"
           >
             <span class="font-mono text-sm font-medium tabular-nums text-primary">
               {String(index + 1).padStart(2, '0')}
             </span>
-            <h3 class="mt-3 text-lg font-bold leading-snug text-text transition-colors group-hover:text-primary md:text-xl">
+            <h3 class="mt-3 text-lg font-bold leading-snug tracking-[-0.015em] text-text transition-colors duration-150 group-hover:text-primary">
               {post.data.title}
             </h3>
-            <p class="mt-2 line-clamp-2 flex-1 text-sm leading-relaxed text-text-muted">
+            <p class="mt-2 line-clamp-3 flex-1 text-sm leading-relaxed text-text-muted">
               {post.data.description}
             </p>
             <span class="mt-6 inline-flex items-center gap-1 text-sm font-semibold text-primary">
               閱讀
               <Icon
                 name="lucide:arrow-right"
-                class="h-4 w-4 transition-transform group-hover:translate-x-0.5"
+                class="h-4 w-4 transition-transform duration-150 group-hover:translate-x-0.5"
               />
             </span>
           </a>
