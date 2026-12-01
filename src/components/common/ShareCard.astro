@@ -1,107 +1,188 @@
 ---
-import { Icon } from 'astro-icon/components';
-import { buildShareChannels } from '@/lib/share';
+import { SITE } from '../../config/site';
 
 interface Props {
   title: string;
   description?: string;
-  url: string;
-  eyebrow?: string;
-  heading?: string;
-  subtext?: string;
+  url?: string;
+  category?: string;
+  author?: string;
 }
 
 const {
   title,
-  description = '',
-  url,
-  eyebrow = '分享這篇文章',
-  heading = '覺得這篇有幫助嗎？',
-  subtext = '轉給正在思考這個問題的朋友，也許剛好能幫上忙。',
+  description = SITE.description,
+  url = SITE.url,
+  category = '行銷裡的路人甲',
+  author = SITE.author,
 } = Astro.props;
-
-const channels = buildShareChannels(title, url);
 ---
 
-<section
-  aria-label={eyebrow}
-  class="not-prose relative mt-12 rounded-2xl border border-border bg-gradient-to-br from-surface via-surface/75 to-background p-5 sm:p-6"
-  data-pagefind-ignore
+<div
+  id="share-card-modal"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="share-card-title"
+  data-state="closed"
+  class="share-modal fixed inset-0 z-50 hidden items-center justify-center bg-black/55 p-4 backdrop-blur-[2px]"
 >
-  {/* 柔和角落光暈（獨立裁切，避免遮擋按鈕上方的提示標籤） */}
-  <div class="pointer-events-none absolute inset-0 overflow-hidden rounded-2xl" aria-hidden="true">
-    <div class="absolute -right-12 -top-12 h-36 w-36 rounded-full bg-primary/[0.08] blur-2xl" />
-  </div>
-
-  <div class="relative flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
-    <div class="min-w-0">
-      <p class="inline-flex items-center gap-2 text-[11px] font-bold tracking-[0.14em] text-primary">
-        <span class="h-1.5 w-1.5 rounded-full bg-primary" aria-hidden="true" />
-        {eyebrow}
-      </p>
-      <h2 class="mt-1.5 text-base font-bold tracking-tight text-text sm:text-lg">
-        {heading}
-      </h2>
-      <p class="mt-1 text-xs leading-relaxed text-text-muted sm:text-sm">
-        {subtext}
-      </p>
-    </div>
-
-    <div class="flex shrink-0 flex-wrap items-center gap-2">
+  <div
+    class="share-modal-panel w-full max-w-md rounded-2xl border border-[var(--border-strong)] bg-[var(--bg-page)] p-6 shadow-2xl"
+    data-share-title={title}
+    data-share-desc={description}
+    data-share-url={url}
+    data-share-category={category}
+    data-share-author={author}
+  >
+    <div class="mb-4 flex items-center justify-between">
+      <span class="text-xs font-bold uppercase tracking-widest text-[var(--text-muted)]">
+        分享金句卡
+      </span>
       <button
         type="button"
-        class="share-copy-pill inline-flex h-10 cursor-pointer items-center gap-2 rounded-full bg-text px-4 text-xs font-semibold text-background shadow-xs transition-[color,background-color,transform,translate,scale] duration-150 hover:bg-primary hover:text-on-primary active:scale-[0.97]"
+        data-share-close
+        aria-label="關閉分享視窗"
+        class="tactile-press inline-flex h-8 w-8 items-center justify-center rounded-lg border border-[var(--border-subtle)] text-sm text-[var(--text-secondary)] hover:bg-[var(--bg-surface)] hover:text-[var(--text-primary)]"
+      >
+        ✕
+      </button>
+    </div>
+
+    <!-- Preview Card -->
+    <div
+      data-share-preview
+      class="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5"
+    >
+      <div class="mb-3 flex items-center justify-between text-xs text-[var(--text-muted)]">
+        <span class="rounded bg-[var(--accent)]/25 px-2 py-0.5 font-semibold text-[var(--text-primary)]">
+          {category}
+        </span>
+        <span>{author}</span>
+      </div>
+
+      <h3 id="share-card-title" class="text-base font-bold leading-snug text-[var(--text-primary)]">
+        {title}
+      </h3>
+
+      <p class="mt-2 line-clamp-3 text-xs leading-relaxed text-[var(--text-secondary)]">
+        {description}
+      </p>
+
+      <div class="mt-4 flex items-center justify-between border-t border-[var(--border-subtle)] pt-3 text-[11px] text-[var(--text-muted)]">
+        <span>billy4select.com</span>
+        <span class="truncate max-w-[180px]">{url}</span>
+      </div>
+    </div>
+
+    <!-- Actions -->
+    <div class="mt-5 flex flex-wrap items-center justify-end gap-2">
+      <button
+        type="button"
         data-share-copy
-        data-copied="false"
-        data-share-title={title}
-        data-share-url={url}
+        class="share-copy-btn tactile-press inline-flex items-center gap-1.5 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-3.5 py-2 text-xs font-semibold text-[var(--text-primary)] hover:border-[var(--border-strong)]"
       >
-        <Icon name="lucide:link" class="h-3.5 w-3.5" data-share-icon-default aria-hidden="true" />
-        <Icon name="lucide:check" class="hidden h-3.5 w-3.5" data-share-icon-done aria-hidden="true" />
-        <span data-share-label-default>複製連結</span>
-        <span class="hidden" data-share-label-done>已複製</span>
-      </button>
-
-      {
-        channels.map((channel) => (
-          <a
-            href={channel.href}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label={channel.ariaLabel}
-            data-share-platform={channel.id}
-            data-share-title={title}
-            data-share-url={url}
-            class="group relative inline-flex h-10 w-10 items-center justify-center rounded-full border border-border bg-background text-text-muted transition-[color,background-color,border-color,box-shadow,transform,translate,scale] duration-150 hover:-translate-y-0.5 hover:border-primary/40 hover:bg-primary/5 hover:text-primary hover:shadow-sm active:translate-y-0 active:scale-[0.95]"
+        <span class="copy-icon-swap" aria-hidden="true">
+          <svg
+            data-copy-icon
+            class="copy-icon is-active h-3.5 w-3.5"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
           >
-            <Icon name={channel.icon} class="h-4 w-4" aria-hidden="true" />
-            <span
-              class="pointer-events-none absolute -top-9 left-1/2 hidden -translate-x-1/2 whitespace-nowrap rounded-lg bg-text px-2 py-1 text-[11px] font-medium text-background opacity-0 shadow-md transition-[transform,translate,scale,opacity] duration-150 group-hover:-translate-y-1 group-hover:opacity-100 sm:block"
-              aria-hidden="true"
-            >
-              {channel.label}
-            </span>
-          </a>
-        ))
-      }
+            <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+            <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+          </svg>
+          <svg
+            data-check-icon
+            class="copy-icon h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.4"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+        </span>
+        <span data-copy-label>複製連結</span>
+      </button>
 
       <button
         type="button"
-        hidden
-        aria-label="使用系統分享選單"
-        data-share-native
-        data-share-title={title}
-        data-share-description={description}
-        data-share-url={url}
-        class="inline-flex h-10 cursor-pointer items-center gap-1.5 rounded-full border border-border bg-background px-3.5 text-xs font-semibold text-text-muted transition-[color,background-color,border-color,transform,translate,scale] duration-150 hover:border-primary/40 hover:bg-primary/5 hover:text-primary active:scale-[0.97]"
+        data-share-download
+        class="tactile-press inline-flex items-center gap-1.5 rounded-xl bg-[var(--accent)] px-4 py-2 text-xs font-bold text-[#111111] hover:bg-[var(--accent-hover)]"
       >
-        <Icon name="lucide:share" class="h-3.5 w-3.5" aria-hidden="true" />
-        <span>更多</span>
+        <span>下載分享圖</span>
       </button>
     </div>
+
+    <p data-share-status class="mt-2.5 min-h-[1.25rem] text-right text-xs text-[var(--text-muted)]" role="status" aria-live="polite"></p>
   </div>
-</section>
+</div>
+
+<style>
+  .share-modal {
+    opacity: 0;
+    transition: opacity var(--duration-exit) var(--ease-in-subtle);
+    will-change: opacity;
+  }
+
+  .share-modal.is-open {
+    opacity: 1;
+    transition: opacity 180ms var(--ease-out-quint);
+  }
+
+  .share-modal-panel {
+    opacity: 0;
+    transform: translateY(8px) scale(0.96);
+    transition:
+      opacity var(--duration-exit) var(--ease-in-subtle),
+      transform var(--duration-exit) var(--ease-in-subtle);
+    will-change: transform, opacity;
+  }
+
+  .share-modal.is-open .share-modal-panel {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    transition:
+      opacity 240ms var(--ease-out-quint),
+      transform 240ms var(--ease-out-quint);
+  }
+
+  .share-copy-btn:active {
+    transform: scale(0.96);
+    transition-duration: 90ms;
+  }
+
+  .copy-icon-swap {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 0.875rem;
+    height: 0.875rem;
+  }
+
+  .copy-icon {
+    position: absolute;
+    opacity: 0;
+    transform: scale(0.6);
+    transition:
+      opacity var(--duration-micro) var(--ease-snappy),
+      transform var(--duration-micro) var(--ease-snappy);
+    will-change: transform, opacity;
+  }
+
+  .copy-icon.is-active {
+    opacity: 1;
+    transform: scale(1);
+  }
+</style>
 
 <script>
-  import '@/scripts/share';
+  import '../../scripts/share';
 </script>
