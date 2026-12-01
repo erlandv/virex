@@ -23,24 +23,9 @@ const topicGroups = getThemeCounts(allPosts).map(({ theme, count }) => ({
 }));
 
 const otherEntries = [
-  {
-    title: '全部文章',
-    description: '如果已經有想找的文章，也可以直接瀏覽網站目前收錄的所有內容。',
-    cta: '閱讀所有文章',
-    href: '/blog/',
-  },
-  {
-    title: '免費資源',
-    description: '整理可以直接使用、下載或複製的工具、範本與提示詞。',
-    cta: '探索免費資源',
-    href: '/resources/',
-  },
-  {
-    title: '從這裡開始',
-    description: '如果還不確定想看什麼，可以從閱讀起點找到適合自己的內容。',
-    cta: '從這裡開始',
-    href: '/start-here/',
-  },
+  { title: '全部文章', href: '/blog/' },
+  { title: '免費資源', href: '/resources/' },
+  { title: '從這裡開始', href: '/start-here/' },
 ];
 ---
 
@@ -58,110 +43,76 @@ const otherEntries = [
 
   <section class="page-band">
     <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-      <p class="text-sm font-semibold tracking-[0.15em] text-primary">全站知識地圖</p>
-      <h1 class="mt-3 text-3xl font-extrabold leading-tight tracking-tight text-text md:text-4xl lg:text-5xl">
+      <h1 class="text-3xl font-extrabold leading-tight tracking-tight text-text md:text-4xl lg:text-5xl">
         知識地圖
       </h1>
-      <p class="mt-4 max-w-2xl text-base font-semibold text-text md:text-lg">
+      <p class="mt-4 max-w-2xl text-base text-text-muted md:text-lg">
         從不同主題出發，找到感興趣的知識與內容。
-      </p>
-      <p class="mt-3 max-w-3xl text-base leading-relaxed text-text-muted">
-        這裡整理了關於 AI、行銷、商業、工作、閱讀與個人成長的文章。無論是想解決眼前的問題，還是想進一步了解某個領域，都可以從感興趣的主題開始探索。
       </p>
     </div>
   </section>
 
-  <section class="bg-surface py-14 md:py-20" aria-label="四大知識主題">
-    <div class="mx-auto max-w-4xl space-y-6 px-4 sm:px-6 lg:px-8">
-      {topicGroups.map(({ theme, count, subtopics }, index) => (
+  <section class="bg-surface py-12 md:py-16" aria-label="知識主題">
+    <div class="mx-auto max-w-4xl space-y-5 px-4 sm:px-6 lg:px-8">
+      {topicGroups.map(({ theme, count, subtopics }) => (
         <article
           id={theme.slug}
-          class="rounded-2xl border border-border bg-background p-6 sm:p-8"
+          class="rounded-2xl border border-border bg-background p-6 sm:p-7"
         >
-          <div class="flex flex-wrap items-baseline justify-between gap-3 border-b border-border pb-5">
-            <div class="min-w-0">
-              <div class="flex items-center gap-2.5">
-                <span class="font-mono text-sm font-semibold tabular-nums text-primary">
-                  {String(index + 1).padStart(2, '0')}
-                </span>
-                <span class="text-border" aria-hidden="true">｜</span>
-                <h2 class="text-xl font-extrabold tracking-[-0.015em] text-text sm:text-2xl">
-                  <a
-                    href={topicUrl(theme.slug)}
-                    class="transition-colors duration-150 hover:text-primary"
-                  >
-                    {theme.name}
-                  </a>
-                </h2>
-              </div>
-              <p class="mt-3 max-w-[65ch] text-sm leading-relaxed text-text-muted sm:text-base">
-                {theme.description}
-              </p>
-            </div>
-
-            <span class="shrink-0 whitespace-nowrap rounded-full bg-surface px-3 py-1 text-xs font-medium tabular-nums text-text-muted">
-              收錄 {count} 篇
-            </span>
-          </div>
-
-          <div class="mt-5">
-            <h3 class="text-xs font-bold tracking-[0.15em] text-text-muted">主題內容</h3>
-            <div class="mt-3 flex flex-wrap gap-2">
-              {subtopics.map((sub) => (
-                <a
-                  href={sub.href}
-                  class="inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border border-border bg-surface px-3.5 py-1.5 text-xs font-medium text-text transition-[color,background-color,border-color,transform] duration-150 hover:border-primary/40 hover:bg-primary/5 hover:text-primary active:scale-[0.97] sm:text-sm"
-                >
-                  <span>{sub.name}</span>
-                  {sub.count > 0 && (
-                    <span class="text-[11px] tabular-nums text-text-muted">{sub.count}</span>
-                  )}
-                </a>
-              ))}
-            </div>
-          </div>
-
-          <div class="mt-6 flex flex-col gap-4 border-t border-border pt-5 sm:flex-row sm:items-end sm:justify-between">
-            <div class="min-w-0 max-w-[65ch]">
-              <h3 class="text-xs font-bold tracking-[0.15em] text-text-muted">文章範圍</h3>
-              <p class="mt-1.5 text-sm leading-relaxed text-text-muted">
-                {theme.articleScope}
-              </p>
-            </div>
+          <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+            <h2 class="text-xl font-extrabold tracking-[-0.015em] text-text sm:text-2xl">
+              <a
+                href={topicUrl(theme.slug)}
+                class="transition-colors duration-150 hover:text-primary"
+              >
+                {theme.name}
+              </a>
+            </h2>
             <a
               href={topicUrl(theme.slug)}
-              class="inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap text-sm font-semibold text-primary transition-[color,transform] duration-150 hover:text-primary-dark hover:underline active:scale-[0.97]"
+              class="shrink-0 whitespace-nowrap text-sm font-semibold tabular-nums text-primary transition-[color,transform] duration-150 hover:text-primary-dark hover:underline active:scale-[0.97]"
             >
-              探索{theme.name}
-              <Icon name="lucide:arrow-right" class="h-4 w-4" />
+              全部 {count} 篇
             </a>
+          </div>
+
+          <p class="mt-2 max-w-[65ch] text-sm leading-relaxed text-text-muted">
+            {theme.description}
+          </p>
+
+          <div class="mt-5 flex flex-wrap gap-2">
+            {subtopics.map((sub) => (
+              <a
+                href={sub.href}
+                class="inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border border-border bg-surface px-3.5 py-1.5 text-xs font-medium text-text transition-[color,background-color,border-color,transform] duration-150 hover:border-primary/40 hover:bg-primary/5 hover:text-primary active:scale-[0.97] sm:text-sm"
+              >
+                <span>{sub.name}</span>
+                {sub.count > 0 && (
+                  <span class="text-[11px] tabular-nums text-text-muted">{sub.count}</span>
+                )}
+              </a>
+            ))}
           </div>
         </article>
       ))}
     </div>
   </section>
 
-  <section class="border-t border-border bg-background py-14 md:py-20" aria-labelledby="other-entry-title">
+  <section class="border-t border-border bg-background py-12 md:py-16" aria-labelledby="other-entry-title">
     <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-      <h2 id="other-entry-title" class="text-xl font-extrabold tracking-[-0.02em] text-text md:text-2xl">
+      <h2 id="other-entry-title" class="text-lg font-extrabold tracking-[-0.02em] text-text md:text-xl">
         其他閱讀入口
       </h2>
 
-      <div class="mt-6 grid gap-5 md:grid-cols-3">
+      <div class="mt-5 grid gap-3 sm:grid-cols-3">
         {otherEntries.map((entry) => (
-          <div class="flex h-full flex-col rounded-2xl border border-border bg-surface p-6">
-            <h3 class="text-lg font-bold tracking-[-0.015em] text-text">{entry.title}</h3>
-            <p class="mt-2 flex-1 text-sm leading-relaxed text-text-muted">{entry.description}</p>
-            <div class="mt-6">
-              <a
-                href={entry.href}
-                class="inline-flex items-center gap-1.5 rounded-full border border-border bg-background px-4 py-2 text-sm font-semibold text-text transition-[color,border-color,background-color,transform] duration-150 hover:border-primary/40 hover:text-primary active:scale-[0.97]"
-              >
-                {entry.cta}
-                <Icon name="lucide:arrow-right" class="h-3.5 w-3.5" />
-              </a>
-            </div>
-          </div>
+          <a
+            href={entry.href}
+            class="group flex items-center justify-between rounded-xl border border-border bg-surface px-5 py-4 text-base font-bold text-text transition-[color,border-color,transform] duration-150 hover:border-primary/40 hover:text-primary active:scale-[0.98]"
+          >
+            {entry.title}
+            <Icon name="lucide:arrow-right" class="h-4 w-4 text-text-muted transition-transform duration-150 group-hover:translate-x-0.5 group-hover:text-primary" />
+          </a>
         ))}
       </div>
     </div>

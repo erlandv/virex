@@ -17,7 +17,6 @@ const {
   url,
   eyebrow = '分享這篇文章',
   heading = '覺得這篇有幫助嗎？',
-  subtext = '轉給正在思考這個問題的朋友，也許剛好能幫上忙。',
 } = Astro.props;
 
 const channels = buildShareChannels(title, url);
@@ -35,16 +34,9 @@ const channels = buildShareChannels(title, url);
 
   <div class="relative flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
     <div class="min-w-0">
-      <p class="inline-flex items-center gap-2 text-[11px] font-bold tracking-[0.14em] text-primary">
-        <span class="h-1.5 w-1.5 rounded-full bg-primary" aria-hidden="true" />
-        {eyebrow}
-      </p>
-      <h2 class="mt-1.5 text-base font-bold tracking-tight text-text sm:text-lg">
+      <h2 class="text-base font-bold tracking-tight text-text sm:text-lg">
         {heading}
       </h2>
-      <p class="mt-1 text-xs leading-relaxed text-text-muted sm:text-sm">
-        {subtext}
-      </p>
     </div>
 
     <div class="flex shrink-0 flex-wrap items-center gap-2">

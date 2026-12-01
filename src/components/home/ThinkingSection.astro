@@ -1,5 +1,4 @@
 ---
-import { Icon } from 'astro-icon/components';
 import type { CollectionEntry } from 'astro:content';
 import { postUrl } from '@/lib/blog';
 
@@ -16,37 +15,18 @@ const { posts } = Astro.props;
       <h2 id="thinking-title" class="text-2xl font-extrabold tracking-[-0.02em] text-text md:text-3xl">
         一些值得思考的事
       </h2>
-      <p class="mt-2 text-base font-semibold text-text">
-        從實際經驗、閱讀與觀察出發，整理值得繼續思考的問題。
-      </p>
-      <p class="mt-2 text-sm leading-relaxed text-text-muted md:text-base">
-        這裡有一些我在工作、閱讀和生活中遇到的問題，以及持續整理的觀察。不一定每個問題都有標準答案，但或許能提供另一個理解事情的角度。
-      </p>
     </div>
 
     <div class="mt-10 grid gap-5 md:grid-cols-3">
       {
-        posts.map((post, index) => (
+        posts.map((post) => (
           <a
             href={postUrl(post.id)}
             class="editorial-card group flex h-full flex-col rounded-2xl border border-border bg-surface p-6"
           >
-            <span class="font-mono text-sm font-medium tabular-nums text-primary">
-              {String(index + 1).padStart(2, '0')}
-            </span>
-            <h3 class="mt-3 text-lg font-bold leading-snug tracking-[-0.015em] text-text transition-colors duration-150 group-hover:text-primary">
+            <h3 class="text-lg font-bold leading-snug tracking-[-0.015em] text-text transition-colors duration-150 group-hover:text-primary">
               {post.data.title}
             </h3>
-            <p class="mt-2 line-clamp-3 flex-1 text-sm leading-relaxed text-text-muted">
-              {post.data.description}
-            </p>
-            <span class="mt-6 inline-flex items-center gap-1 text-sm font-semibold text-primary">
-              閱讀
-              <Icon
-                name="lucide:arrow-right"
-                class="h-4 w-4 transition-transform duration-150 group-hover:translate-x-0.5"
-              />
-            </span>
           </a>
         ))
       }
