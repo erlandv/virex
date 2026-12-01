@@ -3,55 +3,69 @@ import MarketingLayout from '@/layouts/MarketingLayout.astro';
 import Breadcrumbs from '@/components/Breadcrumbs.astro';
 import CTA from '@sections/marketing/CTA.astro';
 import { siteConfig } from '@/config';
-import { articleOutcomes } from '@/lib/topic-curation';
+import { getPublishedPosts, postUrl } from '@/lib/blog';
+import { blogThemes } from '@/lib/themes';
 
 const canonical = `${siteConfig.url}/start-here/`;
+const posts = await getPublishedPosts();
+const postsById = new Map(posts.map((post) => [post.id, post]));
 
-const pillars = [
+// 依照讀者常見的探索需求，提供一條短閱讀路線；文章仍以正式文章頁為唯一來源。
+const readingPaths = [
   {
-    title: '賣自己（行銷與定位）',
-    desc: '把工作與實戰經驗整理成清楚的價值主張與問題解法，讓對的人看懂你解決什麼問題。',
-    href: '/topics/marketing-brand/',
-    cta: '看定位與行銷主題',
+    theme: 'work-ai',
+    question: '想把 AI 和工具真正用進工作？',
+    intro: '從日常任務開始，逐步理解怎麼挑工具、交代工作，以及檢查 AI 的交付成果。',
+    articles: [
+      'ai-work-team-lesson-01',
+      'ai-work-team-lesson-03',
+      'ai-output-quality-check',
+    ],
   },
   {
-    title: '被看見（內容與 SEO）',
-    desc: '從搜尋意圖、標題結構、內部連結到收錄排查，讓寫出來的內容能被搜尋到、讀得下去。',
-    href: '/topics/marketing-brand/',
-    cta: '看 SEO 與內容主題',
+    theme: 'marketing-brand',
+    question: '想學行銷、經營內容或建立個人品牌？',
+    intro: '先理解受眾與需求，再思考如何定位、傳達價值，以及讓內容被需要的人看見。',
+    articles: [
+      'digital-marketing-basics',
+      'audience-is-not-a-label',
+      'personal-brand-trust-not-reach',
+    ],
   },
   {
-    title: '把帳號養起來（自媒體與節奏）',
-    desc: '在有限下班時間裡，用真實觀察與可持續節奏建立互動與信任，不靠硬撐或盲目追爆。',
-    href: '/topics/marketing-brand/',
-    cta: '看自媒體起步主題',
+    theme: 'business-thinking',
+    question: '想看懂一門生意如何運作？',
+    intro: '從需求、價值與成本開始，再練習閱讀企業資訊，理解市場與經營決策。',
+    articles: [
+      'why-business-exists-nine-questions',
+      'analyze-company-strategy-public-info',
+      'how-ai-changes-cost-and-competition',
+    ],
   },
   {
-    title: '強化內心（職涯與思考）',
-    desc: '在上班與離開之間看清籌碼與代價，累積可攜帶能力與 AI 時代的判斷力，長出選擇權。',
-    href: '/topics/learning-thinking/',
-    cta: '看職涯與思考主題',
+    theme: 'learning-thinking',
+    question: '想學習新領域，或培養自己的判斷力？',
+    intro: '從建立學習路徑、整理知識，到練習思考與表達，慢慢形成自己的理解。',
+    articles: [
+      'learn-new-field-with-ai-30-days',
+      'personal-knowledge-system-minimal',
+      'judgment-in-ai-era',
+    ],
   },
-];
-
-const starterGuides = [
-  'career-strategy-after-35',
-  'personal-brand-trust-not-reach',
-  'search-intent-guide',
-  'ai-output-quality-check',
-  'personal-knowledge-system-minimal',
-  'self-media-first-month-positioning-or-posting',
 ]
-  .map((slug) => ({
-    slug,
-    outcome: articleOutcomes[slug],
-  }))
-  .filter((item) => Boolean(item.outcome));
+  .map((path) => {
+    const theme = blogThemes.find((item) => item.slug === path.theme);
+    const articles = path.articles
+      .map((slug) => postsById.get(slug))
+      .filter((post): post is NonNullable<typeof post> => post !== undefined);
+    return { ...path, theme, articles };
+  })
+  .filter((path) => path.theme && path.articles.length > 0);
 ---
 
 <MarketingLayout
   title={`從這裡開始 - ${siteConfig.name}`}
-  description="在職者第三選擇起點指南：從強化內心、賣自己、被看見到把帳號養起來，找到適合你現在節奏的閱讀路線。"
+  description="第一次來到比利陳的個人知識與學習平台？從工作方法與 AI、行銷與個人品牌、商業與經營思考、閱讀學習與思考四個方向，找到適合自己的閱讀起點。"
   canonical={canonical}
 >
   <section class="py-12 md:py-16">
@@ -65,57 +79,64 @@ const starterGuides = [
 
       <header class="mt-6 border-b border-border pb-10">
         <p class="text-xs font-semibold uppercase tracking-[0.2em] text-primary">
-          START HERE · THIRD CHOICE
+          START HERE
         </p>
         <h1 class="mt-3 font-serif text-3xl font-bold tracking-tight text-text sm:text-4xl md:text-5xl">
-          從這裡開始：在職者的第三選擇地圖
+          從這裡開始，找到你想探索的方向
         </h1>
         <p class="mt-5 text-base leading-relaxed text-text-muted md:text-lg">
-          你不需要在「死撐現狀」與「辭職創業」之間二選一。這個網站把內容圍繞四個方向展開，幫你在工作之餘一步步累積判斷力、作品與選擇權。
+          這裡整理了工具、方法、閱讀心得，以及對工作與商業的觀察。如果還不熟悉這個網站，可以先看看自己最近想理解什麼，再從下面的閱讀路線開始。
         </p>
       </header>
 
-      <div class="mt-10 space-y-12 text-base leading-relaxed text-text">
+      <div class="mt-10 space-y-10 text-base leading-relaxed text-text">
         <section>
-          <h2 class="font-serif text-2xl font-bold text-text">四個核心方向，依你現在最卡的一塊切入</h2>
-          <div class="mt-6 grid gap-4 sm:grid-cols-2">
-            {pillars.map((pillar) => (
-              <div class="flex flex-col justify-between rounded-2xl border border-border bg-surface p-6">
-                <div>
-                  <h3 class="font-bold text-lg text-text">{pillar.title}</h3>
-                  <p class="mt-2 text-sm leading-relaxed text-text-muted">{pillar.desc}</p>
-                </div>
-                <div class="mt-5">
-                  <a href={pillar.href} class="text-sm font-semibold text-primary hover:underline">
-                    {pillar.cta} →
+          <h2 class="font-serif text-2xl font-bold text-text">你現在最想探索哪一件事？</h2>
+          <p class="mt-3 text-text-muted">
+            每個方向先挑了幾篇適合入門的文章。可以照順序閱讀，也可以直接跳到目前最需要的那一篇。
+          </p>
+
+          <div class="mt-6 space-y-5">
+            {readingPaths.map((path) => (
+              <article class="rounded-2xl border border-border bg-surface p-5 md:p-6">
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                  <p class="text-xs font-semibold tracking-wide text-primary">{path.theme?.name}</p>
+                  <a href={`/topics/${path.theme?.slug}/`} class="text-sm font-semibold text-primary hover:underline">
+                    瀏覽這個主題的所有文章 →
                   </a>
                 </div>
-              </div>
+                <h3 class="mt-2 text-lg font-bold text-text md:text-xl">{path.question}</h3>
+                <p class="mt-2 text-sm leading-relaxed text-text-muted">{path.intro}</p>
+                <ol class="mt-5 space-y-3">
+                  {path.articles.map((post, index) => (
+                    <li class="flex gap-3">
+                      <span class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-background text-xs font-semibold text-text-muted">
+                        {index + 1}
+                      </span>
+                      <div>
+                        <a href={postUrl(post.id)} class="font-semibold text-primary hover:underline">
+                          {post.data.title}
+                        </a>
+                        {post.data.description && (
+                          <p class="mt-1 text-sm leading-relaxed text-text-muted">{post.data.description}</p>
+                        )}
+                      </div>
+                    </li>
+                  ))}
+                </ol>
+              </article>
             ))}
           </div>
         </section>
 
-        <section>
-          <h2 class="font-serif text-2xl font-bold text-text">六篇建議先讀的實戰文章</h2>
+        <section class="border-t border-border pt-8">
+          <h2 class="font-serif text-2xl font-bold text-text">也可以直接從文章開始</h2>
           <p class="mt-3 text-text-muted">
-            如果你剛逛進來、不知道先看哪一篇，可以先從這六篇建立整體脈絡：
-          </p>
-          <ul class="mt-5 space-y-3">
-            {starterGuides.map((guide) => (
-              <li class="rounded-xl border border-border bg-surface p-4">
-                <a href={`/blog/${guide.slug}/`} class="font-semibold text-primary hover:underline">
-                  /blog/{guide.slug}/
-                </a>
-                <p class="mt-1 text-sm text-text-muted">{guide.outcome}</p>
-              </li>
-            ))}
-          </ul>
-          <p class="mt-6 text-text-muted">
-            想看完整的主題書櫃分類，可以前往
-            <a href="/topics/" class="font-semibold text-primary hover:underline">「知識地圖（四大主題）」</a>
-            或
-            <a href="/blog/" class="font-semibold text-primary hover:underline">「全部文章」</a>
-            。
+            如果你已經有想找的問題，可以到
+            <a href="/topics/" class="font-semibold text-primary hover:underline">知識地圖</a>
+            瀏覽四大主題，或到
+            <a href="/blog/" class="font-semibold text-primary hover:underline">全部文章</a>
+            依分類與關鍵字尋找內容。不需要照著固定順序讀，從眼前用得上的問題開始就好。
           </p>
         </section>
       </div>
