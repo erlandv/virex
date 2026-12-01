@@ -6,19 +6,19 @@ import { blogThemes, getThemePosts, topicUrl } from '@/lib/themes';
 import { topics as legacyTopics } from '@/lib/topic-curation';
 import { siteConfig } from '@/config';
 
-const getLegacyTarget = (slug: string, category?: string) => {
-  if (slug === 'book-guides') return '/topics/';
-  if (['business-model', 'investment-market'].includes(slug) || category === '商業模式與獲利') return topicUrl('business-thinking');
-  if (category === 'AI 工作流與知識管理' || ['ai-workflow', 'notebooklm', 'ai-tech', 'work-efficiency'].includes(slug)) {
-    return topicUrl('work-ai');
-  }
-  if (category === '職涯與思考' || ['career', 'learning', 'learning-capability', 'personal-development', 'ability-learning', 'personal-growth'].includes(slug)) {
-    return topicUrl('learning-thinking');
-  }
-  return topicUrl('marketing-brand');
-};
-
 export async function getStaticPaths() {
+  const getLegacyTarget = (slug: string, category?: string) => {
+    if (slug === 'book-guides') return '/topics/';
+    if (['business-model', 'investment-market'].includes(slug) || category === '商業模式與獲利') return topicUrl('business-thinking');
+    if (category === 'AI 工作流與知識管理' || ['ai-workflow', 'notebooklm', 'ai-tech', 'work-efficiency'].includes(slug)) {
+      return topicUrl('work-ai');
+    }
+    if (category === '職涯與思考' || ['career', 'learning', 'learning-capability', 'personal-development', 'ability-learning', 'personal-growth'].includes(slug)) {
+      return topicUrl('learning-thinking');
+    }
+    return topicUrl('marketing-brand');
+  };
+
   const posts = await getPublishedPosts();
   const current = blogThemes.map((theme) => ({
     params: { topic: theme.slug },
