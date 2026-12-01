@@ -1,41 +1,42 @@
 ---
-import { blogThemes } from '@/lib/themes';
+import { blogThemes, topicUrl } from '@/lib/themes';
 
 export function getStaticPaths() {
-  // 目前的文章分類（沒有自己的頁面）→ /blog/ 的篩選；舊 slug → 對應的新領域頁
   const legacyTargets: Record<string, string> = {
-    'ai-tech': '/topics/ai-workflow/',
-    'personal-brand': '/topics/personal-business/',
-    'investment-market': '/topics/',
-    // 2026-11 第一版主題 slug
-    'work-efficiency': '/topics/ai-workflow/',
-    'learning-capability': '/topics/learning/',
-    'personal-development': '/topics/career/',
-    // 更早的主題 slug
-    'ability-learning': '/topics/learning/',
-    'business-thinking': '/topics/business-model/',
-    'personal-growth': '/topics/career/',
-    'marketing-brand': '/topics/marketing/',
-    // 2026-11 舊分類（已拆成商業模式／行銷策略／廣告／SEO）
-    'business-marketing': '/blog/?theme=marketing-strategy',
+    'ai-workflow': topicUrl('work-ai'),
+    notebooklm: topicUrl('work-ai'),
+    'ai-tech': topicUrl('work-ai'),
+    'work-efficiency': topicUrl('work-ai'),
+    'business-model': topicUrl('business-thinking'),
+    'investment-market': topicUrl('business-thinking'),
+    marketing: topicUrl('marketing-brand'),
+    'marketing-strategy': topicUrl('marketing-brand'),
+    advertising: topicUrl('marketing-brand'),
+    'seo-content': topicUrl('marketing-brand'),
+    'self-media': topicUrl('marketing-brand'),
+    'personal-business': topicUrl('marketing-brand'),
+    'personal-brand': topicUrl('marketing-brand'),
+    'business-marketing': topicUrl('marketing-brand'),
+    career: topicUrl('learning-thinking'),
+    learning: topicUrl('learning-thinking'),
+    'learning-capability': topicUrl('learning-thinking'),
+    'personal-development': topicUrl('learning-thinking'),
+    'ability-learning': topicUrl('learning-thinking'),
+    'personal-growth': topicUrl('learning-thinking'),
+    'book-guides': '/topics/',
   };
 
   const current = blogThemes.map((theme) => ({
     params: { category: theme.slug },
-    props: { target: `/blog/?theme=${theme.slug}` },
+    props: { target: topicUrl(theme.slug) },
   }));
-
   const legacy = Object.entries(legacyTargets)
-    .filter(([category]) => !blogThemes.some((t) => t.slug === category))
-    .map(([category, target]) => ({
-      params: { category },
-      props: { target },
-    }));
+    .filter(([category]) => !blogThemes.some((theme) => theme.slug === category))
+    .map(([category, target]) => ({ params: { category }, props: { target } }));
 
   return [...current, ...legacy];
 }
 
 const { target } = Astro.props;
-
 return Astro.redirect(target, 301);
 ---

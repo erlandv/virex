@@ -3,7 +3,7 @@ import MarketingLayout from '@/layouts/MarketingLayout.astro';
 import Breadcrumbs from '@/components/Breadcrumbs.astro';
 import CTA from '@sections/marketing/CTA.astro';
 import { siteConfig } from '@/config';
-import { topics, articleOutcomes } from '@/lib/topic-curation';
+import { articleOutcomes } from '@/lib/topic-curation';
 
 const canonical = `${siteConfig.url}/start-here/`;
 
@@ -11,25 +11,25 @@ const pillars = [
   {
     title: '賣自己（行銷與定位）',
     desc: '把工作與實戰經驗整理成清楚的價值主張與問題解法，讓對的人看懂你解決什麼問題。',
-    href: '/topics/brand-positioning/',
+    href: '/topics/marketing-brand/',
     cta: '看定位與行銷主題',
   },
   {
     title: '被看見（內容與 SEO）',
     desc: '從搜尋意圖、標題結構、內部連結到收錄排查，讓寫出來的內容能被搜尋到、讀得下去。',
-    href: '/topics/seo-from-zero/',
+    href: '/topics/marketing-brand/',
     cta: '看 SEO 與內容主題',
   },
   {
     title: '把帳號養起來（自媒體與節奏）',
     desc: '在有限下班時間裡，用真實觀察與可持續節奏建立互動與信任，不靠硬撐或盲目追爆。',
-    href: '/topics/start-self-media/',
+    href: '/topics/marketing-brand/',
     cta: '看自媒體起步主題',
   },
   {
     title: '強化內心（職涯與思考）',
     desc: '在上班與離開之間看清籌碼與代價，累積可攜帶能力與 AI 時代的判斷力，長出選擇權。',
-    href: '/topics/career/',
+    href: '/topics/learning-thinking/',
     cta: '看職涯與思考主題',
   },
 ];
@@ -112,7 +112,7 @@ const starterGuides = [
           </ul>
           <p class="mt-6 text-text-muted">
             想看完整的主題書櫃分類，可以前往
-            <a href="/topics/" class="font-semibold text-primary hover:underline">「知識地圖（共 {topics.length} 個主題）」</a>
+            <a href="/topics/" class="font-semibold text-primary hover:underline">「知識地圖（四大主題）」</a>
             或
             <a href="/blog/" class="font-semibold text-primary hover:underline">「全部文章」</a>
             。

@@ -2,7 +2,7 @@
 /**
  * 網站地圖（HTML 版）— /site-map/
  *
- * 給人看的全站索引：主要頁面、教學專題、文章分類與全部文章。
+ * 給人看的全站索引：主要頁面、知識主題、文章分類與全部文章。
  * 給搜尋引擎的是 /sitemap-index.xml（自動產生），這頁只是輔助導覽與內鏈。
  */
 import fs from 'node:fs';
@@ -11,7 +11,7 @@ import MarketingLayout from '@/layouts/MarketingLayout.astro';
 import Breadcrumbs from '@/components/Breadcrumbs.astro';
 import { siteConfig } from '@/config';
 import { getPublishedPosts, postUrl, sortByDate } from '@/lib/blog';
-import { blogThemes, getThemePosts, themeUrl } from '@/lib/themes';
+import { blogThemes, getThemePosts, topicUrl, themeUrl } from '@/lib/themes';
 
 const xmlSitemap = `${siteConfig.url}/sitemap-index.xml`;
 
@@ -28,13 +28,6 @@ const corePages = [
   { href: '/contact/', label: '聯絡我' },
   { href: '/privacy/', label: '隱私權政策' },
   { href: '/disclaimer/', label: '免責聲明' },
-];
-
-const series = [
-  { href: "/topics/ai-workflow/", name: "打造 AI 工作團隊", desc: "角色、工具、流程與資源，把 AI 放進日常工作。", chapters: [] as { href: string; label: string }[] },
-  { href: "/topics/marketing/seo-from-zero/", name: "SEO 從零開始", desc: "從搜尋機制到 30 天計畫，系統建立自然流量。", chapters: [] as { href: string; label: string }[] },
-  { href: "/topics/marketing/", name: "行銷從診斷開始", desc: "需求、通路、訊息，加上數字與決策。", chapters: [] as { href: string; label: string }[] },
-  { href: "/topics/personal-business/threads-growth/", name: "Threads 經營教學", desc: "從心態定位、寫作公式到自然變現的實戰整理。", chapters: [] as { href: string; label: string }[] },
 ];
 
 /** 從 public/ 掃靜態專題頁，標題取自 <title>，用目錄前綴歸類 */
@@ -61,14 +54,6 @@ function scanStaticPages() {
 }
 
 const staticPages = scanStaticPages();
-const allPublishedForSeries = await getPublishedPosts();
-for (const item of series) {
-  item.chapters = allPublishedForSeries
-    .filter((p) => p.data.series === item.name)
-    .sort((a, b) => (a.data.seriesOrder ?? 999) - (b.data.seriesOrder ?? 999))
-    .map((p) => ({ href: postUrl(p.id), label: p.data.title }));
-}
-
 const soloPages = staticPages.filter((p) => p.href === '/narrative-engine/');
 
 const posts = sortByDate(await getPublishedPosts());
@@ -78,7 +63,7 @@ const byTheme = blogThemes.map((theme) => ({
 }));
 const unassigned = posts.filter((post) => !blogThemes.some((theme) => theme.name === post.data.category));
 
-const totalPages = corePages.length + series.length + staticPages.length + posts.length;
+const totalPages = corePages.length + blogThemes.length + staticPages.length + posts.length;
 
 const breadcrumbs = [
   { label: '首頁', href: '/' },
@@ -99,7 +84,7 @@ const breadcrumbs = [
         全站 {totalPages} 個頁面，一次看完
       </h1>
       <p class="mt-4 max-w-2xl text-base leading-relaxed text-text-muted md:text-lg">
-        找不到想看的東西，從這裡開始。分成四塊：主要頁面、系統教學、文章分類、其他頁面。
+        找不到想看的東西，從這裡開始。這裡整理主要頁面、四大知識主題、全部文章與其他頁面。
       </p>
       <p class="mt-5 text-sm text-text-muted">
         給 Google 的版本是 XML：<a class="font-semibold text-primary underline" href={xmlSitemap}>{xmlSitemap}</a>
@@ -124,52 +109,20 @@ const breadcrumbs = [
         </ul>
       </div>
 
-      <div>
-        <h2 class="text-xl font-extrabold tracking-tight text-text">系統教學</h2>
-        <p class="mt-2 text-sm text-text-muted">四套系統指南，各有章節順序，建議照編號讀（完整收錄於 <a class="font-semibold text-primary hover:underline" href="/topics/">知識地圖</a>）。</p>
-        <div class="mt-5 grid gap-4 md:grid-cols-2">
-          {
-            series.map((item) => (
-              <div class="rounded-2xl border border-border bg-surface p-5">
-                <a class="font-bold text-text hover:text-primary" href={item.href}>
-                  {item.name}
-                </a>
-                <p class="mt-1 text-sm leading-relaxed text-text-muted">{item.desc}</p>
-                {item.chapters.length > 0 && (
-                  <ul class="mt-3 space-y-1.5 border-t border-border pt-3 text-sm">
-                    {item.chapters.map((chapter) => (
-                      <li>
-                        <a class="text-text-muted hover:text-primary" href={chapter.href}>
-                          {chapter.label}
-                        </a>
-                      </li>
-                    ))}
-                  </ul>
-                )}
-              </div>
-            ))
-          }
-        </div>
-      </div>
 
       <div>
-        <h2 class="text-xl font-extrabold tracking-tight text-text">知識地圖（8 大主題書櫃）</h2>
-        <p class="mt-2 text-sm text-text-muted">依閱讀思考、AI 協作、個人輸出與行銷策略整理的主題書櫃。</p>
+        <h2 class="text-xl font-extrabold tracking-tight text-text">四大知識主題</h2>
+        <p class="mt-2 text-sm text-text-muted">首頁、知識地圖與文章列表共用這四個主要分類；更細的內容方向以文章標籤補充。</p>
         <ul class="mt-4 grid grid-cols-2 gap-x-6 gap-y-2 text-sm sm:grid-cols-4">
-          <li><a class="text-text-muted hover:text-primary" href="/topics/book-guides/">書籍導讀</a></li>
-          <li><a class="text-text-muted hover:text-primary" href="/topics/learning/">學習與能力</a></li>
-          <li><a class="text-text-muted hover:text-primary" href="/topics/ai-workflow/">AI 工作流程與工具</a></li>
-          <li><a class="text-text-muted hover:text-primary" href="/topics/notebooklm/">NotebookLM 實戰</a></li>
-          <li><a class="text-text-muted hover:text-primary" href="/topics/career/">職涯與轉型</a></li>
-          <li><a class="text-text-muted hover:text-primary" href="/topics/personal-business/">自媒體與個人事業</a></li>
-          <li><a class="text-text-muted hover:text-primary" href="/topics/marketing/">行銷、SEO 與廣告</a></li>
-          <li><a class="text-text-muted hover:text-primary" href="/topics/business-model/">商業模式與獲利</a></li>
+          {blogThemes.map((theme) => (
+            <li><a class="text-text-muted hover:text-primary" href={topicUrl(theme.slug)}>{theme.name}</a></li>
+          ))}
         </ul>
       </div>
 
       <div>
         <h2 class="text-xl font-extrabold tracking-tight text-text">文章分類</h2>
-        <p class="mt-2 text-sm text-text-muted">目前共有 {posts.length} 篇文章，依 {blogThemes.length} 個文章分類排列。</p>
+        <p class="mt-2 text-sm text-text-muted">目前共有 {posts.length} 篇文章，依四大知識主題排列。</p>
         <div class="mt-5 space-y-6">
           {
             byTheme

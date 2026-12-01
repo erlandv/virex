@@ -5,124 +5,14 @@ import BlogTopicNav from '@/components/blog/BlogTopicNav.astro';
 import ThemePostRow from '@/components/blog/ThemePostRow.astro';
 import BlogSearch from '@/components/blog/BlogSearch.astro';
 import { POSTS_PER_PAGE, sortByDate, getPublishedPosts } from '@/lib/blog';
-import { getThemeByName, type BlogTheme } from '@/lib/themes';
-import { getTopicsByArea } from '@/lib/topic-curation';
+import { getThemeCounts } from '@/lib/themes';
 
 const allPosts = await getPublishedPosts();
 const sortedPosts = sortByDate(allPosts);
-
-const learningPostIds = new Set(
-  getTopicsByArea('learning').flatMap((topic) => topic.articleIds)
-);
-
-/** 將 /blog/ 頂部篩選膠囊對齊「知識地圖」8 大主題（將原廣告投放＋SEO 內容整併至行銷策略與診斷） */
-const knowledgeMapFilters: {
-  theme: BlogTheme;
-  match: (post: (typeof sortedPosts)[number]) => boolean;
-}[] = [
-  {
-    theme: {
-      slug: 'book-guides',
-      name: '書籍導讀',
-      shortName: '書籍導讀',
-      readerQuestion: '',
-      description: '',
-      indexable: true,
-    },
-    match: (p) => getThemeByName(p.data.category).slug === 'book-guides',
-  },
-  {
-    theme: {
-      slug: 'learning',
-      name: '學習與能力',
-      shortName: '學習與能力',
-      readerQuestion: '',
-      description: '',
-      indexable: true,
-    },
-    match: (p) => learningPostIds.has(p.id),
-  },
-  {
-    theme: {
-      slug: 'ai-workflow',
-      name: 'AI 工作流程與工具',
-      shortName: 'AI 工作流程與工具',
-      readerQuestion: '',
-      description: '',
-      indexable: true,
-    },
-    match: (p) => getThemeByName(p.data.category).slug === 'ai-workflow',
-  },
-  {
-    theme: {
-      slug: 'notebooklm',
-      name: 'NotebookLM 實戰',
-      shortName: 'NotebookLM 實戰',
-      readerQuestion: '',
-      description: '',
-      indexable: true,
-    },
-    match: (p) => getThemeByName(p.data.category).slug === 'notebooklm',
-  },
-  {
-    theme: {
-      slug: 'career',
-      name: '職涯與轉型',
-      shortName: '職涯與轉型',
-      readerQuestion: '',
-      description: '',
-      indexable: true,
-    },
-    match: (p) => getThemeByName(p.data.category).slug === 'career',
-  },
-  {
-    theme: {
-      slug: 'self-media',
-      name: '自媒體與個人事業',
-      shortName: '自媒體與個人事業',
-      readerQuestion: '',
-      description: '',
-      indexable: true,
-    },
-    match: (p) => getThemeByName(p.data.category).slug === 'self-media',
-  },
-  {
-    theme: {
-      slug: 'marketing-strategy',
-      name: '行銷策略與診斷',
-      shortName: '行銷策略與診斷',
-      readerQuestion: '',
-      description: '',
-      indexable: true,
-    },
-    match: (p) =>
-      ['marketing-strategy', 'advertising', 'seo-content'].includes(
-        getThemeByName(p.data.category).slug
-      ),
-  },
-  {
-    theme: {
-      slug: 'business-model',
-      name: '商業模式與獲利',
-      shortName: '商業模式與獲利',
-      readerQuestion: '',
-      description: '',
-      indexable: true,
-    },
-    match: (p) => getThemeByName(p.data.category).slug === 'business-model',
-  },
-];
-
-const filterItems = knowledgeMapFilters.map(({ theme, match }) => ({
-  theme,
-  count: sortedPosts.filter(match).length,
-}));
-
-const getPostFilterSlugs = (post: (typeof sortedPosts)[number]) =>
-  knowledgeMapFilters.filter(({ match }) => match(post)).map(({ theme }) => theme.slug);
+const filterItems = getThemeCounts(sortedPosts).map(({ theme, count }) => ({ theme, count }));
 ---
 
-<MarketingLayout title="所有文章" description="比利陳的全部文章。依主題篩選，或直接搜尋想了解的問題。">
+<MarketingLayout title="所有文章" description="比利陳的全部文章。依四大知識主題篩選，或直接搜尋想了解的問題。">
   <Breadcrumbs containerClass="max-w-4xl" items={[{ label: '首頁', href: '/' }, { label: '文章' }]} />
 
   <section class="page-band">
@@ -132,9 +22,8 @@ const getPostFilterSlugs = (post: (typeof sortedPosts)[number]) =>
         所有文章
       </h1>
       <p class="mt-5 max-w-3xl text-base leading-relaxed text-text-muted md:text-lg" data-blog-description>
-        探索所有文章，依知識地圖主題篩選，或直接搜尋想了解的問題。
+        依照四個知識主題篩選文章，也可以直接搜尋想了解的問題。
       </p>
-
       <BlogSearch
         id="blog-index-search"
         wrapperClass="mt-8 mb-0 max-w-2xl"
@@ -147,7 +36,6 @@ const getPostFilterSlugs = (post: (typeof sortedPosts)[number]) =>
   <section class="bg-background pb-20 pt-12 md:pt-14" data-blog-browse>
     <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
       <BlogTopicNav items={filterItems} totalCount={sortedPosts.length} variant="pills" />
-
       <section
         id="blog-list"
         class="mt-8 border-t border-border"
@@ -155,16 +43,10 @@ const getPostFilterSlugs = (post: (typeof sortedPosts)[number]) =>
         data-page-size={POSTS_PER_PAGE}
         aria-label="所有文章"
       >
-        {sortedPosts.map((post) => <ThemePostRow post={post} filterSlugs={getPostFilterSlugs(post)} />)}
+        {sortedPosts.map((post) => <ThemePostRow post={post} />)}
       </section>
-
-      <nav
-        class="mt-10 flex flex-wrap items-center justify-center gap-2"
-        data-blog-pagination
-        aria-label="文章分頁"
-      ></nav>
+      <nav class="mt-10 flex flex-wrap items-center justify-center gap-2" data-blog-pagination aria-label="文章分頁"></nav>
     </div>
   </section>
-
   <script is:inline src="/js/blog-index.js" defer></script>
 </MarketingLayout>

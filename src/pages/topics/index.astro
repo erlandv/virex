@@ -1,88 +1,67 @@
 ---
-import { getCollection } from 'astro:content';
+import { getPublishedPosts } from '@/lib/blog';
 import MarketingLayout from '@/layouts/MarketingLayout.astro';
 import Breadcrumbs from '@/components/Breadcrumbs.astro';
-import CTA from '@sections/marketing/CTA.astro';
+import { getThemeCounts, topicUrl } from '@/lib/themes';
 import { siteConfig } from '@/config';
-import { topics } from '@/lib/topic-curation';
 
 const canonical = `${siteConfig.url}/topics/`;
-
-const allPosts = await getCollection('blog', ({ data }) => !data.draft);
-const postMap = new Map(allPosts.map((post) => [post.id, post]));
-
-const groupedCategories = Array.from(
-  topics.reduce((acc, topic) => {
-    if (!acc.has(topic.category)) {
-      acc.set(topic.category, []);
-    }
-    acc.get(topic.category)!.push(topic);
-    return acc;
-  }, new Map<string, typeof topics>())
-).map(([category, categoryTopics]) => ({
-  category,
-  topics: categoryTopics,
-}));
+const allPosts = await getPublishedPosts();
+const topicGroups = getThemeCounts(allPosts);
 ---
 
 <MarketingLayout
-  title={`知識地圖與主題書櫃 - ${siteConfig.name}`}
-  description="依讀者處境與四塊定位整理的知識地圖與主題書櫃，幫你在職涯、行銷、SEO 與自媒體之間找到清楚的閱讀順序。"
+  title={`知識地圖 - ${siteConfig.name}`}
+  description="從工作方法與 AI、行銷與個人品牌、商業與經營思考，以及閱讀、學習與思考四個方向，找到感興趣的知識與文章。"
   canonical={canonical}
 >
   <section class="py-12 md:py-16">
     <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
-      <Breadcrumbs
-        items={[
-          { label: '首頁', href: '/' },
-          { label: '知識地圖', href: '/topics/' },
-        ]}
-      />
+      <Breadcrumbs items={[{ label: '首頁', href: '/' }, { label: '知識地圖', href: '/topics/' }]} />
 
       <header class="mt-6 border-b border-border pb-10">
-        <p class="text-xs font-semibold uppercase tracking-[0.2em] text-primary">
-          TOPIC CURATION · KNOWLEDGE MAP
-        </p>
+        <p class="text-xs font-semibold uppercase tracking-[0.2em] text-primary">KNOWLEDGE MAP</p>
         <h1 class="mt-3 font-serif text-3xl font-bold tracking-tight text-text sm:text-4xl md:text-5xl">
-          知識地圖：依主題與處境整理的閱讀書櫃
+          知識地圖
         </h1>
-        <p class="mt-5 text-base leading-relaxed text-text-muted md:text-lg">
-          全站文章不必從頭到尾死讀。你可以依照目前最想解決的問題，挑一個主題書櫃順著往下看，把觀念與方法變成自己的判斷力。
+        <p class="mt-5 max-w-3xl text-base leading-relaxed text-text-muted md:text-lg">
+          從不同主題出發，找到感興趣的知識與內容。這裡整理了關於 AI、行銷、商業、工作、閱讀與個人成長的文章。無論是想解決眼前的問題，還是想進一步了解某個領域，都可以從感興趣的主題開始探索。
         </p>
       </header>
 
-      <div class="mt-10 space-y-12">
-        {groupedCategories.map((group) => (
-          <section>
-            <h2 class="font-serif text-2xl font-bold text-text">{group.category}</h2>
-            <div class="mt-5 grid gap-5 md:grid-cols-2">
-              {group.topics.map((topic) => {
-                const validCount = topic.articleIds.filter((id) => postMap.has(id)).length;
-                return (
-                  <article class="flex flex-col justify-between rounded-2xl border border-border bg-surface p-6">
-                    <div>
-                      <h3 class="text-lg font-bold text-text">
-                        <a href={`/topics/${topic.slug}/`} class="hover:text-primary">
-                          {topic.name}
-                        </a>
-                      </h3>
-                      <p class="mt-2 text-sm leading-relaxed text-text-muted">{topic.intro}</p>
-                    </div>
-                    <div class="mt-5 flex items-center justify-between text-xs text-text-muted">
-                      <span>收錄 {validCount} 篇文章</span>
-                      <a href={`/topics/${topic.slug}/`} class="font-semibold text-primary hover:underline">
-                        進入書櫃 →
-                      </a>
-                    </div>
-                  </article>
-                );
-              })}
+      <div class="mt-10 grid gap-5 md:grid-cols-2">
+        {topicGroups.map(({ theme, count }, index) => (
+          <a
+            href={topicUrl(theme.slug)}
+            class="editorial-card group flex h-full flex-col rounded-2xl border border-border bg-surface p-6 transition-colors hover:border-primary/40"
+          >
+            <div class="flex items-center justify-between gap-3">
+              <span class="font-mono text-sm font-medium tabular-nums text-primary">{String(index + 1).padStart(2, '0')}</span>
+              <span class="text-xs text-text-muted">收錄 {count} 篇文章</span>
             </div>
-          </section>
+            <h2 class="mt-4 text-xl font-bold tracking-tight text-text transition-colors group-hover:text-primary">{theme.name}</h2>
+            <p class="mt-2 text-sm leading-relaxed text-text-muted">{theme.description}</p>
+            <div class="mt-5 flex flex-wrap gap-2">
+              {theme.focusAreas.map((area) => (
+                <span class="rounded-full bg-background px-2.5 py-1 text-xs text-text-muted">{area}</span>
+              ))}
+            </div>
+            <span class="mt-6 inline-flex items-center gap-1 text-sm font-semibold text-primary">
+              瀏覽這個主題 <span aria-hidden="true">→</span>
+            </span>
+          </a>
         ))}
       </div>
+
+      <section class="mt-14 border-t border-border pt-8" aria-labelledby="other-entry-title">
+        <h2 id="other-entry-title" class="text-lg font-bold text-text">其他入口</h2>
+        <p class="mt-2 text-sm text-text-muted">如果已經有想找的內容，也可以直接瀏覽全部文章，或前往免費資源區。</p>
+        <div class="mt-5 flex flex-wrap gap-x-6 gap-y-3 text-sm font-semibold">
+          <a href="/blog/" class="text-primary hover:underline">全部文章 →</a>
+          <a href="/resources/" class="text-primary hover:underline">免費資源 →</a>
+          <a href="/start-here/" class="text-primary hover:underline">從這裡開始 →</a>
+        </div>
+      </section>
     </div>
   </section>
-
-  <CTA />
 </MarketingLayout>

@@ -1,59 +1,32 @@
 ---
-/**
- * Index Page - 比利陳｜行銷裡的路人甲
- * 個人知識平台首頁（2026-11 改版）
- */
 import { getCollection } from 'astro:content';
 import MarketingLayout from '@/layouts/MarketingLayout.astro';
 import Hero from '@sections/marketing/Hero.astro';
-import ExploreGrid from '@/components/home/ExploreGrid.astro';
+import TopicGrid from '@/components/home/TopicGrid.astro';
 import ThinkingSection from '@/components/home/ThinkingSection.astro';
-import SeriesGrid from '@/components/home/SeriesGrid.astro';
 import AboutSection from '@/components/home/AboutSection.astro';
 import ReaderFeedback from '@/components/home/ReaderFeedback.astro';
 import ThemePostRow from '@/components/blog/ThemePostRow.astro';
-import { sortByDate, postUrl, getPublishedPosts } from '@/lib/blog';
-import {
-  homeExploreEntries,
-  homeLatestExcludedCategories,
-  homeLatestExcludedSlugs,
-  homeSeries,
-  homeThinkingPosts,
-  homepageConfig,
-} from '@/lib/homepage';
+import { sortByDate, getPublishedPosts } from '@/lib/blog';
+import { getThemeCounts } from '@/lib/themes';
+import { getHomeTopics, homeLatestExcludedSlugs, homeThinkingPosts, homepageConfig } from '@/lib/homepage';
 import { siteConfig } from '@/config';
 
 const allPosts = await getPublishedPosts();
 const sortedPosts = sortByDate(allPosts);
 const latestPosts = sortedPosts
-  .filter(
-    (post) =>
-      !homeLatestExcludedCategories.has(post.data.category) &&
-      !homeLatestExcludedSlugs.has(post.id)
-  )
+  .filter((post) => !homeLatestExcludedSlugs.has(post.id))
   .slice(0, homepageConfig.latestCount);
 
-const postById = new Map(allPosts.map((p) => [p.id, p]));
+const postById = new Map(allPosts.map((post) => [post.id, post]));
 const thinkingPosts = homeThinkingPosts
   .map((id) => postById.get(id))
-  .filter((p): p is NonNullable<typeof p> => !!p)
+  .filter((post): post is NonNullable<typeof post> => Boolean(post))
   .slice(0, homepageConfig.thinkingCount);
 
-// 探索入口：直接連到對應文章；找不到文章時在建置階段就報錯，避免出現死連結
-const exploreEntries = homeExploreEntries.map((entry) => {
-  const post = postById.get(entry.articleId);
-  if (!post) {
-    throw new Error(
-      `homeExploreEntries: 找不到文章「${entry.articleId}」，請檢查 src/lib/homepage.ts`
-    );
-  }
-  return { ...entry, href: postUrl(post.id), articleTitle: post.data.title };
-});
+const homeTopics = getHomeTopics(getThemeCounts(allPosts));
 
-const allTestimonials = await getCollection(
-  'testimonials',
-  ({ data }) => !data.draft
-);
+const allTestimonials = await getCollection('testimonials', ({ data }) => !data.draft);
 const featuredTestimonials = allTestimonials.filter((item) => item.data.featured);
 const readerFeedback = (featuredTestimonials.length > 0 ? featuredTestimonials : allTestimonials)
   .sort((a, b) => a.data.order - b.data.order)
@@ -67,34 +40,19 @@ const readerFeedback = (featuredTestimonials.length > 0 ? featuredTestimonials :
   }));
 ---
 
-<MarketingLayout
-  title={`${siteConfig.name}`}
-  description={siteConfig.description}
->
+<MarketingLayout title={siteConfig.name} description={siteConfig.description}>
   <Hero
-    title={"讓工作與生活，\n多一些值得探索的可能。"}
-    subtitle="在上班與辭職創業之間，你還有第三選擇。陪你在工作之餘透過閱讀與輸出，用行銷視角與 AI 協作，為生活多長出選擇權。"
-    primaryCTA={{
-      label: '從這裡開始',
-      href: '/start-here/',
-    }}
-    secondaryCTA={{
-      label: '探索知識地圖',
-      href: '/topics/',
-    }}
+    title={'讓工作與生活，\n多一些值得探索的可能。'}
+    subtitle="這裡分享值得使用的工具、值得學習的方法，以及值得閱讀的內容。從 AI、行銷、商業，到工作、學習與個人成長，整理實際經驗、閱讀心得與觀察，希望讓每一次探索，都能帶來一些新的想法。"
+    primaryCTA={{ label: '從這裡開始', href: '/start-here/' }}
+    secondaryCTA={{ label: '探索知識地圖', href: '/topics/' }}
     minHeight="large"
   />
 
-  <!-- 01 從你感興趣的事情開始 -->
-  <ExploreGrid entries={exploreEntries} />
+  <TopicGrid topics={homeTopics} />
 
-  <!-- 02 一些值得思考的事 -->
   {thinkingPosts.length > 0 && <ThinkingSection posts={thinkingPosts} />}
 
-  <!-- 03 深入學習 -->
-  <SeriesGrid series={homeSeries} />
-
-  <!-- 04 最新文章 -->
   <section id="latest" class="bg-background py-16 md:py-24" aria-labelledby="latest-title">
     <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
       <div class="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
@@ -103,28 +61,17 @@ const readerFeedback = (featuredTestimonials.length > 0 ? featuredTestimonials :
             {homepageConfig.latestTitle}
           </h2>
         </div>
-        <a
-          href="/blog/"
-          class="inline-flex items-center gap-1 text-sm font-semibold text-primary transition-colors hover:underline"
-        >
-          查看全部文章
-          <span aria-hidden="true">→</span>
+        <a href="/blog/" class="inline-flex items-center gap-1 text-sm font-semibold text-primary transition-colors hover:underline">
+          查看全部文章 <span aria-hidden="true">→</span>
         </a>
       </div>
-
       <div class="mt-10 border-t border-border">
-        {
-          latestPosts.map((post) => (
-            <ThemePostRow post={post} />
-          ))
-        }
+        {latestPosts.map((post) => <ThemePostRow post={post} />)}
       </div>
     </div>
   </section>
 
-  <!-- 05 讀者怎麼說 -->
   {readerFeedback.length > 0 && <ReaderFeedback testimonials={readerFeedback} />}
 
-  <!-- 06 關於比利陳 + 把新文章寄給你 -->
-  <AboutSection postCount={allPosts.length} />
+  <AboutSection />
 </MarketingLayout>
