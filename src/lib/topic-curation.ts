@@ -115,7 +115,6 @@ export const articleOutcomes: Record<string, string> = {
   'threads-new': '新手踏進 Threads 的起手式與常見心態陷阱，建立輕鬆可持續的節奏。',
   'traffic-pool-book-notes': '從《流量池》理解公域流量與私域留存的差異，建立可反覆觸及的資產。',
   'turn-expertise-into-market-value': '把累積的工作經驗整理成清楚的問題解法，逐步建立市場價值。',
-  'website-speed-seo-checks': '檢查影響頁面載入與閱讀體驗的關鍵項目，守住搜尋與使用者體驗基本盤。',
   'writing-persuasion-logic': '把觀點、證據與反例串成有說服力的論述結構，讓文章更有份量。',
 };
 
