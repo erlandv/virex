@@ -3,19 +3,20 @@ import { getCollection } from 'astro:content';
 import { topics } from '@/lib/topic-curation';
 import { topicUrl } from '@/lib/themes';
 
-const getLegacyTarget = (parent: string, slug?: string) => {
-  if (parent === 'business-model' || parent === '商業模式與獲利') return topicUrl('business-thinking');
-  if (parent === 'book-guides' || slug === 'book-guides') return '/topics/';
-  if (parent === 'career' || parent === 'learning' || parent === '職涯與思考') {
-    return topicUrl('learning-thinking');
-  }
-  if (parent === 'ai-workflow' || parent === 'notebooklm' || parent === 'AI 工作流與知識管理') {
-    return topicUrl('work-ai');
-  }
-  return topicUrl('marketing-brand');
-};
-
 export async function getStaticPaths() {
+  // Astro 的 getStaticPaths 在模組層執行，路由判斷函式需定義在此作用域內。
+  const getLegacyTarget = (parent: string, slug?: string) => {
+    if (parent === 'business-model' || parent === '商業模式與獲利') return topicUrl('business-thinking');
+    if (parent === 'book-guides' || slug === 'book-guides') return '/topics/';
+    if (parent === 'career' || parent === 'learning' || parent === '職涯與思考') {
+      return topicUrl('learning-thinking');
+    }
+    if (parent === 'ai-workflow' || parent === 'notebooklm' || parent === 'AI 工作流與知識管理') {
+      return topicUrl('work-ai');
+    }
+    return topicUrl('marketing-brand');
+  };
+
   const paths = new Map<string, { topic: string; slug: string; target: string }>();
 
   // 保留舊版系統中曾產生的分類路徑，讓外部連結與文章內鏈能正確轉址。
