@@ -1,0 +1,83 @@
+---
+import { getCollection } from 'astro:content';
+
+interface Props {
+  seriesName: string;
+  currentSlug: string;
+}
+
+const { seriesName, currentSlug } = Astro.props;
+
+const SERIES_HUB_MAP: Record<string, string> = {
+  'SEO 從零開始': '/topics/marketing-brand/',
+  '行銷從診斷開始': '/topics/marketing-brand/',
+  '打造 AI 工作團隊': '/topics/work-ai/',
+  'Threads 經營教學': '/topics/marketing-brand/',
+};
+
+const now = Date.now();
+const allSeriesPosts = await getCollection(
+  'blog',
+  ({ data }) => !data.draft && data.publishedDate.getTime() <= now && data.series === seriesName
+);
+
+const sorted = allSeriesPosts.sort(
+  (a, b) => (a.data.seriesOrder ?? 999) - (b.data.seriesOrder ?? 999)
+);
+
+const currentIndex = sorted.findIndex((p) => p.id === currentSlug);
+const prevPost = currentIndex > 0 ? sorted[currentIndex - 1] : null;
+const nextPost = currentIndex >= 0 && currentIndex < sorted.length - 1 ? sorted[currentIndex + 1] : null;
+const hubUrl = SERIES_HUB_MAP[seriesName] ?? '/topics/';
+---
+
+{
+  currentIndex >= 0 && (
+    <aside
+      aria-label="系列學習導覽"
+      class="my-8 rounded-2xl border border-border bg-surface/60 p-5 sm:p-6"
+    >
+      <div class="flex flex-wrap items-center justify-between gap-2 border-b border-border pb-3">
+        <div class="flex items-center gap-2 text-sm font-semibold text-text">
+          <span class="rounded-full bg-primary/10 px-2.5 py-0.5 text-xs font-bold text-primary">
+            系列教學
+          </span>
+          <a href={hubUrl} class="hover:text-primary transition-colors">
+            {seriesName}
+          </a>
+        </div>
+        <span class="text-xs font-medium text-text-muted">
+          第 {currentIndex + 1} / {sorted.length} 篇
+        </span>
+      </div>
+
+      <div class="mt-4 grid gap-3 sm:grid-cols-2">
+        {prevPost ? (
+          <a
+            href={`/blog/${prevPost.id}/`}
+            class="group flex flex-col rounded-xl border border-border bg-background p-3.5 transition-colors hover:border-primary/50"
+          >
+            <span class="text-xs text-text-muted">← 上一篇</span>
+            <span class="mt-1 line-clamp-1 text-sm font-semibold text-text group-hover:text-primary">
+              {prevPost.data.title}
+            </span>
+          </a>
+        ) : (
+          <div class="hidden sm:block" />
+        )}
+
+        {nextPost && (
+          <a
+            href={`/blog/${nextPost.id}/`}
+            class="group flex flex-col rounded-xl border border-border bg-background p-3.5 text-right transition-colors hover:border-primary/50"
+          >
+            <span class="text-xs text-text-muted">下一篇 →</span>
+            <span class="mt-1 line-clamp-1 text-sm font-semibold text-text group-hover:text-primary">
+              {nextPost.data.title}
+            </span>
+          </a>
+        )}
+      </div>
+    </aside>
+  )
+}
