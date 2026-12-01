@@ -6,7 +6,6 @@ import { blogThemes, getThemePosts, topicUrl } from '@/lib/themes';
 import { topics as legacyTopics } from '@/lib/topic-curation';
 import { siteConfig } from '@/config';
 
-export async function getStaticPaths() {
 const getLegacyTarget = (slug: string, category?: string) => {
   if (slug === 'book-guides') return '/topics/';
   if (['business-model', 'investment-market'].includes(slug) || category === '商業模式與獲利') return topicUrl('business-thinking');
@@ -19,6 +18,7 @@ const getLegacyTarget = (slug: string, category?: string) => {
   return topicUrl('marketing-brand');
 };
 
+export async function getStaticPaths() {
   const posts = await getPublishedPosts();
   const current = blogThemes.map((theme) => ({
     params: { topic: theme.slug },
@@ -63,7 +63,7 @@ const canonical = `${siteConfig.url}${topicUrl(theme.slug)}`;
 
       <header class="mt-6 border-b border-border pb-10">
         <p class="text-xs font-semibold uppercase tracking-[0.2em] text-primary">KNOWLEDGE TOPIC</p>
-        <h1 class="mt-3 font-serif text-3xl font-bold tracking-tight text-text sm:text-4xl md:text-5xl">{theme.name}</h1>
+        <h1 class="mt-3 text-3xl font-bold tracking-tight text-text sm:text-4xl md:text-5xl">{theme.name}</h1>
         <p class="mt-5 text-base leading-relaxed text-text-muted md:text-lg">{theme.description}</p>
         <div class="mt-5 flex flex-wrap gap-2">
           {theme.focusAreas.map((area) => (
