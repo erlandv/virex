@@ -1,147 +1,316 @@
 ---
+/**
+ * 這裡開始 /start-here/
+ *
+ * 新訪客分流頁與全站內部權重中繼站：
+ * 依四種核心需求分流到全站知識地圖主題、行銷執行專區與免費工具。
+ */
 import MarketingLayout from '@/layouts/MarketingLayout.astro';
 import Breadcrumbs from '@/components/Breadcrumbs.astro';
-import CTA from '@sections/marketing/CTA.astro';
+import ArticleAuthor from '@/components/blog/ArticleAuthor.astro';
 import { siteConfig } from '@/config';
-import { getPublishedPosts, postUrl } from '@/lib/blog';
-import { blogThemes } from '@/lib/themes';
+import { entityConfig } from '@/config/entity';
+
+interface GuideItem {
+  title: string;
+  href: string;
+  summary: string;
+}
+
+interface GuideSection {
+  no: string;
+  heading: string;
+  lead: string;
+  items: GuideItem[];
+  footerLabel: string;
+  footerHref: string;
+}
+
+const sections: GuideSection[] = [
+  {
+    no: '01',
+    heading: '我想透過閱讀與整理，累積帶得走的思考能力',
+    lead: '看了很多書卻容易忘，是大多數人的困擾。這條路幫你把零散的閱讀，整理成工作與生活都用得上的判斷力。',
+    items: [
+      {
+        title: '《納瓦爾寶典》重點整理與心得：專屬知識、三種槓桿，怎麼放大個人價值？',
+        href: '/blog/almanack-of-naval-ravikant-book-notes/',
+        summary: '以這本書建立累積個人資產的底層視角。',
+      },
+      {
+        title: '個人知識管理（PKM）怎麼做？收集、理解到輸出的最小系統',
+        href: '/blog/personal-knowledge-system-minimal/',
+        summary: '讀完就忘是常態，用最小可行系統把輸入變成自己的觀點。',
+      },
+      {
+        title: '離開公司後帶得走的能力：中階主管的 5 項可攜帶資產（2027）',
+        href: '/blog/career-strategy-after-35/',
+        summary: '盤點離開組織頭銜後，真正屬於你、能帶去下一個舞台的長期資產。',
+      },
+    ],
+    footerLabel: '想看更多書單拆解與學習方法，前往知識地圖「閱讀、學習與思考」',
+    footerHref: '/topics/learning-thinking/',
+  },
+  {
+    no: '02',
+    heading: '我想在工作之餘開始輸出，卻不知道怎麼寫、寫了也沒人看',
+    lead: '不用辭職，也能在原本的日常之外建立自己的聲音。從克服「怕不夠專業」開始，找到適合自己的寫作節奏。',
+    items: [
+      {
+        title: '起步心態：不夠專業、沒人看怎麼辦',
+        href: '/blog/threads-not-pro/',
+        summary: '先處理「怕寫不好」的心理門檻，不然寫三篇就會停。',
+      },
+      {
+        title: '不知道要寫什麼：10 個起步選題',
+        href: '/blog/threads-what-to-post/',
+        summary: '從你已經會的、被問過的、踩過的坑開始，不用等靈感。',
+      },
+      {
+        title: 'Threads 140 天從 0 到 1 萬追蹤：成長過程與可複製的部分',
+        href: '/topics/personal-business/threads-growth/',
+        summary: '完整拆解在工作之餘維持更新節奏的真實紀錄。',
+      },
+    ],
+    footerLabel: '想系統化建立個人品牌與輸出節奏，前往知識地圖「行銷與個人品牌」',
+    footerHref: '/topics/marketing-brand/',
+  },
+  {
+    no: '03',
+    heading: '我有在寫東西或推專案，想用行銷思維讓對的人看見',
+    lead: '不只是賣東西才需要行銷。當內容沒人共鳴時，問題常常出在更前面的受眾定義與搜尋意圖。',
+    items: [
+      {
+        title: '行銷不是曝光：需求、通路、訊息三個角',
+        href: '/blog/digital-marketing-basics/',
+        summary: '先把三個角分清楚，才不會用錯誤的方式推廣內容。',
+      },
+      {
+        title: '個人品牌怎麼做才有效？沒流量也能讓對的人理解、信任、記得你',
+        href: '/blog/personal-brand-trust-not-reach/',
+        summary: '搞懂受眾視角與表達結構，建立真實信任。',
+      },
+      {
+        title: '搜尋意圖：同樣一句話，他可能在找定義、比較或準備行動',
+        href: '/blog/search-intent-guide/',
+        summary: '寫出能被長期搜尋到、而不是兩天就沉底的長青內容。',
+      },
+    ],
+    footerLabel: '想完整走完行銷診斷與 SEO 內容，前往知識地圖',
+    footerHref: '/topics/',
+  },
+  {
+    no: '04',
+    heading: '我想把 AI 放進日常工作與輸出流程，替自己省出時間',
+    lead: '要兼顧正職與個人累積，不能靠下班硬撐。工具每個月都在出新的，先學流程設計通常比背指令省時間。',
+    items: [
+      {
+        title: '工作盤點：哪些事真的該交給 AI',
+        href: '/blog/ai-work-team-lesson-01/',
+        summary: '先分清「可交付」與「只能自己判斷」，這一步決定後面所有設定。',
+      },
+      {
+        title: '建立 AI 員工：角色、職責與工作說明書',
+        href: '/blog/ai-work-team-lesson-03/',
+        summary: '解決每次開新視窗都要從頭交代背景的痛點。',
+      },
+      {
+        title: 'NotebookLM 教學與實測：功能解析、提問指令與知識庫指南',
+        href: '/blog/notebooklm-complete-guide-2026/',
+        summary: '把大量 PDF、書籍資料與研究報告的消化時間壓縮到最短。',
+      },
+    ],
+    footerLabel: '想看完整 AI 協作流程與工具整理，前往知識地圖「工作方法與 AI」',
+    footerHref: '/topics/work-ai/',
+  },
+];
+
+const quickPicks = [
+  { href: '/topics/', title: '知識地圖', note: '依四大主題與子題快速選路，想系統化探索特定領域從這裡進。' },
+  { href: '/resources/', title: '免費資源', note: 'Prompt 範本、SOP 模板、AI 名詞字典，直接拿走使用。' },
+  { href: '/blog/', title: '全部文章', note: '依時間排列，想看最新發佈的實戰指南從這裡進。' },
+  { href: '/site-map/', title: '網站地圖', note: '記得標題、想快速找特定一篇時用這頁。' },
+];
 
 const canonical = `${siteConfig.url}/start-here/`;
-const posts = await getPublishedPosts();
-const postsById = new Map(posts.map((post) => [post.id, post]));
+const allItems = sections.flatMap((section) => section.items);
 
-// 依照讀者常見的探索需求，提供一條短閱讀路線；文章仍以正式文章頁為唯一來源。
-const readingPaths = [
-  {
-    theme: 'work-ai',
-    question: '想把 AI 和工具真正用進工作？',
-    intro: '從日常任務開始，逐步理解怎麼挑工具、交代工作，以及檢查 AI 的交付成果。',
-    articles: [
-      'ai-work-team-lesson-01',
-      'ai-work-team-lesson-03',
-      'ai-output-quality-check',
-    ],
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  '@id': `${canonical}#collection`,
+  name: '從這裡開始：行銷裡的路人甲全站閱讀指南',
+  description:
+    '第一次來到行銷裡的路人甲？比利陳幫你依 AI 工作流、行銷診斷、職涯轉型與一人事業四種需求，整理最快上手的閱讀順序。',
+  url: canonical,
+  inLanguage: 'zh-Hant-TW',
+  author: { '@id': entityConfig.ids.person },
+  publisher: { '@id': entityConfig.ids.person },
+  isPartOf: { '@id': entityConfig.ids.website },
+  mainEntity: {
+    '@type': 'ItemList',
+    numberOfItems: allItems.length,
+    itemListElement: allItems.map((item, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: item.title,
+      url: new URL(item.href, siteConfig.url).href,
+    })),
   },
-  {
-    theme: 'marketing-brand',
-    question: '想學行銷、經營內容或建立個人品牌？',
-    intro: '先理解受眾與需求，再思考如何定位、傳達價值，以及讓內容被需要的人看見。',
-    articles: [
-      'digital-marketing-basics',
-      'audience-is-not-a-label',
-      'personal-brand-trust-not-reach',
-    ],
-  },
-  {
-    theme: 'business-thinking',
-    question: '想看懂一門生意如何運作？',
-    intro: '從需求、價值與成本開始，再練習閱讀企業資訊，理解市場與經營決策。',
-    articles: [
-      'why-business-exists-nine-questions',
-      'analyze-company-strategy-public-info',
-      'how-ai-changes-cost-and-competition',
-    ],
-  },
-  {
-    theme: 'learning-thinking',
-    question: '想學習新領域，或培養自己的判斷力？',
-    intro: '從建立學習路徑、整理知識，到練習思考與表達，慢慢形成自己的理解。',
-    articles: [
-      'learn-new-field-with-ai-30-days',
-      'personal-knowledge-system-minimal',
-      'judgment-in-ai-era',
-    ],
-  },
-]
-  .map((path) => {
-    const theme = blogThemes.find((item) => item.slug === path.theme);
-    const articles = path.articles
-      .map((slug) => postsById.get(slug))
-      .filter((post): post is NonNullable<typeof post> => post !== undefined);
-    return { ...path, theme, articles };
-  })
-  .filter((path) => path.theme && path.articles.length > 0);
+};
 ---
 
 <MarketingLayout
-  title={`從這裡開始 - ${siteConfig.name}`}
-  description="第一次來到比利陳的個人知識與學習平台？從工作方法與 AI、行銷與個人品牌、商業與經營思考、閱讀學習與思考四個方向，找到適合自己的閱讀起點。"
-  canonical={canonical}
+  title={`從這裡開始：行銷裡的路人甲全站閱讀指南 - ${siteConfig.name}`}
+  description="第一次來到行銷裡的路人甲？比利陳幫你依 AI 工作流、行銷診斷、職涯轉型與一人事業四種需求，整理最快上手的閱讀順序。"
+  structuredData={[schema]}
 >
-  <section class="py-12 md:py-16">
+  <Breadcrumbs containerClass="max-w-4xl" items={[{ label: '首頁', href: '/' }, { label: '從這裡開始', href: '/start-here/' }]} />
+
+  <section class="page-band">
     <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-      <Breadcrumbs
-        items={[
-          { label: '首頁', href: '/' },
-          { label: '從這裡開始', href: '/start-here/' },
-        ]}
-      />
-
-      <header class="mt-6 border-b border-border pb-10">
-        <p class="text-xs font-semibold uppercase tracking-[0.2em] text-primary">
-          START HERE
+      <p class="text-sm font-semibold tracking-[0.15em] text-primary">全站閱讀指南</p>
+      <h1 class="mt-3 text-3xl font-extrabold leading-tight tracking-tight text-text md:text-4xl lg:text-5xl">
+        從這裡開始
+      </h1>
+      <div class="mt-5 max-w-3xl space-y-4 text-base leading-8 text-text-muted md:text-lg">
+        <p>
+          如果你是第一次來到這裡，站上累積了數十篇深度實戰指南與多套系統化教學專題，可能會讓你有點不知道從哪一篇點起。
         </p>
-        <h1 class="mt-3 text-3xl font-bold tracking-tight text-text sm:text-4xl md:text-5xl">
-          從這裡開始，找到你想探索的方向
-        </h1>
-        <p class="mt-5 text-base leading-relaxed text-text-muted md:text-lg">
-          這裡整理了工具、方法、閱讀心得，以及對工作與商業的觀察。如果還不熟悉這個網站，可以先看看自己最近想理解什麼，再從下面的閱讀路線開始。
+        <p>
+          這個網站沒有每天追最新的 AI 新聞，也很少寫只講觀念的心靈雞湯（那種東西滑社群就看飽了）。
         </p>
-      </header>
-
-      <div class="mt-10 space-y-10 text-base leading-relaxed text-text">
-        <section>
-          <h2 class="text-2xl font-bold text-text">你現在最想探索哪一件事？</h2>
-          <p class="mt-3 text-text-muted">
-            每個方向先挑了幾篇適合入門的文章。可以照順序閱讀，也可以直接跳到目前最需要的那一篇。
-          </p>
-
-          <div class="mt-6 space-y-5">
-            {readingPaths.map((path) => (
-              <article class="rounded-2xl border border-border bg-surface p-5 md:p-6">
-                <div class="flex flex-wrap items-center justify-between gap-3">
-                  <p class="text-xs font-semibold tracking-wide text-primary">{path.theme?.name}</p>
-                  <a href={`/topics/${path.theme?.slug}/`} class="text-sm font-semibold text-primary hover:underline">
-                    瀏覽這個主題的所有文章 →
-                  </a>
-                </div>
-                <h3 class="mt-2 text-lg font-bold text-text md:text-xl">{path.question}</h3>
-                <p class="mt-2 text-sm leading-relaxed text-text-muted">{path.intro}</p>
-                <ol class="mt-5 space-y-3">
-                  {path.articles.map((post, index) => (
-                    <li class="flex gap-3">
-                      <span class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-background text-xs font-semibold text-text-muted">
-                        {index + 1}
-                      </span>
-                      <div>
-                        <a href={postUrl(post.id)} class="font-semibold text-primary hover:underline">
-                          {post.data.title}
-                        </a>
-                        {post.data.description && (
-                          <p class="mt-1 text-sm leading-relaxed text-text-muted">{post.data.description}</p>
-                        )}
-                      </div>
-                    </li>
-                  ))}
-                </ol>
-              </article>
-            ))}
-          </div>
-        </section>
-
-        <section class="border-t border-border pt-8">
-          <h2 class="text-2xl font-bold text-text">也可以直接從文章開始</h2>
-          <p class="mt-3 text-text-muted">
-            如果你已經有想找的問題，可以到
-            <a href="/topics/" class="font-semibold text-primary hover:underline">知識地圖</a>
-            瀏覽四大主題，或到
-            <a href="/blog/" class="font-semibold text-primary hover:underline">全部文章</a>
-            依分類與關鍵字尋找內容。不需要照著固定順序讀，從眼前用得上的問題開始就好。
-          </p>
-        </section>
+        <p>
+          我是比利陳，過去十年跑過 PM、品牌行銷跟廣告投放。這裡記錄的，是我實際把方法放進工作跟生意裡之後，確定真的有用、留下來繼續用的判斷邏輯。
+        </p>
+        <p>
+          如果你想先認識我的背景跟經歷，可以先看
+          <a
+            href="/about/"
+            class="font-semibold text-primary underline decoration-primary/35 underline-offset-4 transition-colors hover:text-primary-dark"
+          >
+            關於比利陳
+          </a>
+          。如果想直接找答案，可以照你現在最想解決的問題選一條路走。
+        </p>
       </div>
     </div>
   </section>
 
-  <CTA />
+  <section class="bg-background pb-14 pt-10 md:pb-20 md:pt-14">
+    <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+      <div class="space-y-12">
+        {
+          sections.map((section) => (
+            <section class="border-t border-border pt-10 first:border-t-0 first:pt-0">
+              <p class="font-mono text-xs font-bold tracking-[0.15em] text-primary">
+                路線 {section.no}
+              </p>
+              <h2 class="mt-1.5 text-xl font-extrabold tracking-tight text-text md:text-2xl">
+                {section.heading}
+              </h2>
+              <p class="mt-3 max-w-3xl text-sm leading-7 text-text-muted md:text-base">
+                {section.lead}
+              </p>
+
+              <div class="mt-6 overflow-hidden rounded-2xl border border-border bg-surface/50">
+                <ul class="list-none divide-y divide-border px-5 pl-5">
+                  {section.items.map((item, idx) => (
+                    <li class="list-none">
+                      <a
+                        href={item.href}
+                        class="group grid grid-cols-[1.75rem_minmax(0,1fr)_auto] items-start gap-x-3 py-4 transition-colors"
+                      >
+                        <span class="pt-0.5 font-mono text-xs font-bold tabular-nums text-primary">
+                          {String(idx + 1).padStart(2, '0')}
+                        </span>
+                        <div class="min-w-0">
+                          <h3 class="text-base font-bold leading-snug text-text transition-colors group-hover:text-primary">
+                            {item.title}
+                          </h3>
+                          <p class="mt-1 text-sm leading-relaxed text-text-muted">{item.summary}</p>
+                        </div>
+                        <span
+                          class="pt-0.5 text-sm font-semibold text-text-muted transition-transform group-hover:translate-x-0.5 group-hover:text-primary"
+                          aria-hidden="true"
+                        >
+                          →
+                        </span>
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+                <div class="border-t border-border bg-background/60 px-5 py-3.5">
+                  <a
+                    href={section.footerHref}
+                    class="inline-flex items-center gap-1.5 text-xs font-semibold text-text-muted transition-colors hover:text-primary sm:text-sm"
+                  >
+                    <span>{section.footerLabel}</span>
+                    <span aria-hidden="true">→</span>
+                  </a>
+                </div>
+              </div>
+            </section>
+          ))
+        }
+
+        {/* 電子報與 Portaly 入口 */}
+        <section class="border-t border-border pt-10">
+          <h2 class="text-xl font-extrabold tracking-tight text-text md:text-2xl">
+            如果想固定收到新的實測與觀察
+          </h2>
+          <p class="mt-4 max-w-3xl text-sm leading-7 text-text-muted md:text-base">
+            網站文章通常比較長，適合有空慢慢查。如果你習慣每週花五分鐘看一篇濃縮過的實戰筆記，歡迎訂閱
+            <a
+              href="https://billy4select.substack.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-conversion-cta="newsletter"
+              data-conversion-target="substack"
+              data-conversion-category="從這裡開始"
+              class="font-semibold text-primary underline decoration-primary/35 underline-offset-4 transition-colors hover:text-primary-dark"
+            >
+              比利陳 Substack 電子報
+            </a>
+            ，也可以到我的
+            <a
+              href="https://portaly.cc/billyselect4"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-conversion-cta="ebook"
+              data-conversion-target="portaly-catalog"
+              data-conversion-category="從這裡開始"
+              class="font-semibold text-primary underline decoration-primary/35 underline-offset-4 transition-colors hover:text-primary-dark"
+            >
+              Portaly 資源頁
+            </a>
+            查看完整電子書跟社群入口。
+          </p>
+
+          <ArticleAuthor />
+        </section>
+
+        {/* 快速入口 */}
+        <div class="rounded-2xl border border-border bg-surface p-6 md:p-7">
+          <h2 class="text-lg font-extrabold tracking-tight text-text">不想照順序，只想直接找工具或文章</h2>
+          <ul class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {
+              quickPicks.map((item) => (
+                <li>
+                  <a class="text-sm font-bold text-text hover:text-primary" href={item.href}>
+                    {item.title} →
+                  </a>
+                  <p class="mt-1 text-sm leading-relaxed text-text-muted">{item.note}</p>
+                </li>
+              ))
+            }
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    import '@/scripts/conversion';
+  </script>
 </MarketingLayout>

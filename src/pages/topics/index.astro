@@ -11,7 +11,6 @@ import {
 } from '@/lib/themes';
 import { siteConfig } from '@/config';
 
-const canonical = `${siteConfig.url}/topics/`;
 const allPosts = await getPublishedPosts();
 const topicGroups = getThemeCounts(allPosts).map(({ theme, count }) => ({
   theme,
@@ -48,7 +47,6 @@ const otherEntries = [
 <MarketingLayout
   title={`知識地圖 - ${siteConfig.name}`}
   description="從不同主題出發，找到感興趣的知識與內容。涵蓋工作方法與 AI、行銷與個人品牌、商業與經營思考，以及閱讀、學習與思考。"
-  canonical={canonical}
 >
   <Breadcrumbs
     containerClass="max-w-4xl"
@@ -58,16 +56,16 @@ const otherEntries = [
     ]}
   />
 
-  <section class="border-b border-border bg-background pb-12 pt-8 md:pb-14 md:pt-12">
+  <section class="page-band">
     <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-      <p class="text-xs font-semibold uppercase tracking-[0.2em] text-primary">KNOWLEDGE MAP</p>
-      <h1 class="mt-3 text-3xl font-extrabold tracking-[-0.02em] text-text sm:text-4xl md:text-5xl">
+      <p class="text-sm font-semibold tracking-[0.15em] text-primary">全站知識地圖</p>
+      <h1 class="mt-3 text-3xl font-extrabold leading-tight tracking-tight text-text md:text-4xl lg:text-5xl">
         知識地圖
       </h1>
-      <p class="mt-4 text-lg font-semibold text-text md:text-xl">
+      <p class="mt-4 max-w-2xl text-base font-semibold text-text md:text-lg">
         從不同主題出發，找到感興趣的知識與內容。
       </p>
-      <p class="mt-3 max-w-[65ch] text-base leading-relaxed text-text-muted">
+      <p class="mt-3 max-w-3xl text-base leading-relaxed text-text-muted">
         這裡整理了關於 AI、行銷、商業、工作、閱讀與個人成長的文章。無論是想解決眼前的問題，還是想進一步了解某個領域，都可以從感興趣的主題開始探索。
       </p>
     </div>
