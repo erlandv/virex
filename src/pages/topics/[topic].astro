@@ -6,6 +6,7 @@ import { blogThemes, getThemePosts, topicUrl } from '@/lib/themes';
 import { topics as legacyTopics } from '@/lib/topic-curation';
 import { siteConfig } from '@/config';
 
+export async function getStaticPaths() {
 const getLegacyTarget = (slug: string, category?: string) => {
   if (slug === 'book-guides') return '/topics/';
   if (['business-model', 'investment-market'].includes(slug) || category === '商業模式與獲利') return topicUrl('business-thinking');
@@ -18,7 +19,6 @@ const getLegacyTarget = (slug: string, category?: string) => {
   return topicUrl('marketing-brand');
 };
 
-export async function getStaticPaths() {
   const posts = await getPublishedPosts();
   const current = blogThemes.map((theme) => ({
     params: { topic: theme.slug },
