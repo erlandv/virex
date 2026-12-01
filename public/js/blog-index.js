@@ -21,8 +21,26 @@
   });
 
   var legacyThemeMap = {
-    advertising: 'marketing-strategy',
-    'seo-content': 'marketing-strategy',
+    'ai-workflow': 'work-ai',
+    notebooklm: 'work-ai',
+    'ai-tech': 'work-ai',
+    'work-efficiency': 'work-ai',
+    'business-model': 'business-thinking',
+    'investment-market': 'business-thinking',
+    marketing: 'marketing-brand',
+    'marketing-strategy': 'marketing-brand',
+    advertising: 'marketing-brand',
+    'seo-content': 'marketing-brand',
+    'self-media': 'marketing-brand',
+    'personal-business': 'marketing-brand',
+    'personal-brand': 'marketing-brand',
+    'business-marketing': 'marketing-brand',
+    career: 'learning-thinking',
+    learning: 'learning-thinking',
+    'learning-capability': 'learning-thinking',
+    'personal-development': 'learning-thinking',
+    'ability-learning': 'learning-thinking',
+    'personal-growth': 'learning-thinking',
   };
 
   var state = { theme: 'all', page: 1 };
