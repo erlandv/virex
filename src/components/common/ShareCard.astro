@@ -1,5 +1,5 @@
 ---
-import { SITE } from '../../config/site';
+import { siteConfig, author } from '../config/site';
 
 interface Props {
   title: string;
@@ -11,10 +11,10 @@ interface Props {
 
 const {
   title,
-  description = SITE.description,
-  url = SITE.url,
+  description = siteConfig.description,
+  url = siteConfig.url,
   category = '行銷裡的路人甲',
-  author = SITE.author,
+  author: cardAuthor = author.name,
 } = Astro.props;
 ---
 
@@ -32,7 +32,7 @@ const {
     data-share-desc={description}
     data-share-url={url}
     data-share-category={category}
-    data-share-author={author}
+    data-share-author={cardAuthor}
   >
     <div class="mb-4 flex items-center justify-between">
       <span class="text-xs font-bold uppercase tracking-widest text-[var(--text-muted)]">
@@ -57,7 +57,7 @@ const {
         <span class="rounded bg-[var(--accent)]/25 px-2 py-0.5 font-semibold text-[var(--text-primary)]">
           {category}
         </span>
-        <span>{author}</span>
+        <span>{cardAuthor}</span>
       </div>
 
       <h3 id="share-card-title" class="text-base font-bold leading-snug text-[var(--text-primary)]">
