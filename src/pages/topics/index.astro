@@ -23,9 +23,21 @@ const topicGroups = getThemeCounts(allPosts).map(({ theme, count }) => ({
 }));
 
 const otherEntries = [
-  { title: '全部文章', href: '/blog/' },
-  { title: '免費資源', href: '/resources/' },
-  { title: '從這裡開始', href: '/start-here/' },
+  {
+    title: '全部文章',
+    description: '如果已經有想找的文章，也可以直接瀏覽網站目前收錄的所有內容。',
+    href: '/blog/',
+  },
+  {
+    title: '免費資源',
+    description: '整理可以直接使用、下載或複製的工具、範本與提示詞。',
+    href: '/resources/',
+  },
+  {
+    title: '從這裡開始',
+    description: '如果還不確定想看什麼，可以從閱讀起點找到適合自己的內容。',
+    href: '/start-here/',
+  },
 ];
 ---
 
@@ -43,11 +55,12 @@ const otherEntries = [
 
   <section class="page-band">
     <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-      <h1 class="text-3xl font-extrabold leading-tight tracking-tight text-text md:text-4xl lg:text-5xl">
+      <p class="text-sm font-semibold tracking-[0.15em] text-primary">全站知識地圖</p>
+      <h1 class="mt-3 text-3xl font-extrabold leading-tight tracking-tight text-text md:text-4xl lg:text-5xl">
         知識地圖
       </h1>
-      <p class="mt-4 max-w-2xl text-base text-text-muted md:text-lg">
-        從不同主題出發，找到感興趣的知識與內容。
+      <p class="mt-5 max-w-3xl text-base leading-relaxed text-text-muted md:text-lg">
+        這裡整理了關於 AI、行銷、商業、工作、閱讀與個人成長的文章。無論是想解決眼前的問題，還是想進一步了解某個領域，都可以從感興趣的主題開始探索。
       </p>
     </div>
   </section>
@@ -108,10 +121,13 @@ const otherEntries = [
         {otherEntries.map((entry) => (
           <a
             href={entry.href}
-            class="group flex items-center justify-between rounded-xl border border-border bg-surface px-5 py-4 text-base font-bold text-text transition-[color,border-color,transform] duration-150 hover:border-primary/40 hover:text-primary active:scale-[0.98]"
+            class="group flex h-full flex-col rounded-xl border border-border bg-surface px-5 py-4 transition-[border-color,transform] duration-150 hover:border-primary/40 active:scale-[0.98]"
           >
-            {entry.title}
-            <Icon name="lucide:arrow-right" class="h-4 w-4 text-text-muted transition-transform duration-150 group-hover:translate-x-0.5 group-hover:text-primary" />
+            <span class="flex items-center justify-between text-base font-bold text-text transition-colors group-hover:text-primary">
+              {entry.title}
+              <Icon name="lucide:arrow-right" class="h-4 w-4 text-text-muted transition-transform duration-150 group-hover:translate-x-0.5 group-hover:text-primary" />
+            </span>
+            <span class="mt-1.5 text-sm leading-relaxed text-text-muted">{entry.description}</span>
           </a>
         ))}
       </div>

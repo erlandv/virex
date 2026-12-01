@@ -17,7 +17,9 @@ interface GuideItem {
 }
 
 interface GuideSection {
+  no: string;
   heading: string;
+  lead: string;
   items: GuideItem[];
   footerLabel: string;
   footerHref: string;
@@ -25,7 +27,9 @@ interface GuideSection {
 
 const sections: GuideSection[] = [
   {
+    no: '01',
     heading: '我想透過閱讀與整理，累積帶得走的思考能力',
+    lead: '看了很多書卻容易忘，是大多數人的困擾。這條路幫你把零散的閱讀，整理成工作與生活都用得上的判斷力。',
     items: [
       {
         title: '《納瓦爾寶典》重點整理與心得：專屬知識、三種槓桿，怎麼放大個人價值？',
@@ -44,7 +48,9 @@ const sections: GuideSection[] = [
     footerHref: '/topics/learning-thinking/',
   },
   {
+    no: '02',
     heading: '我想在工作之餘開始輸出，卻不知道怎麼寫、寫了也沒人看',
+    lead: '不用辭職，也能在原本的日常之外建立自己的聲音。從克服「怕不夠專業」開始，找到適合自己的寫作節奏。',
     items: [
       {
         title: '起步心態：不夠專業、沒人看怎麼辦',
@@ -63,7 +69,9 @@ const sections: GuideSection[] = [
     footerHref: '/topics/marketing-brand/',
   },
   {
+    no: '03',
     heading: '我有在寫東西或推專案，想用行銷思維讓對的人看見',
+    lead: '不只是賣東西才需要行銷。當內容沒人共鳴時，問題常常出在更前面的受眾定義與搜尋意圖。',
     items: [
       {
         title: '行銷不是曝光：需求、通路、訊息三個角',
@@ -82,7 +90,9 @@ const sections: GuideSection[] = [
     footerHref: '/topics/',
   },
   {
+    no: '04',
     heading: '我想把 AI 放進日常工作與輸出流程，替自己省出時間',
+    lead: '要兼顧正職與個人累積，不能靠下班硬撐。工具每個月都在出新的，先學流程設計通常比背指令省時間。',
     items: [
       {
         title: '工作盤點：哪些事真的該交給 AI',
@@ -146,11 +156,12 @@ const schema = {
 
   <section class="page-band">
     <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-      <h1 class="text-3xl font-extrabold leading-tight tracking-tight text-text md:text-4xl lg:text-5xl">
+      <p class="text-sm font-semibold tracking-[0.15em] text-primary">全站閱讀指南</p>
+      <h1 class="mt-3 text-3xl font-extrabold leading-tight tracking-tight text-text md:text-4xl lg:text-5xl">
         從這裡開始
       </h1>
-      <p class="mt-4 max-w-2xl text-base leading-8 text-text-muted md:text-lg">
-        照你現在最想解決的問題，選一條路走。想先認識我，可以看
+      <p class="mt-5 max-w-3xl text-base leading-8 text-text-muted md:text-lg">
+        如果你是第一次來到這裡，站上累積了數十篇深度實戰指南與多套系統化教學專題，可能會不知道從哪一篇點起。照你現在最想解決的問題選一條路走；想先認識我，可以看
         <a
           href="/about/"
           class="font-semibold text-primary underline decoration-primary/35 underline-offset-4 transition-colors hover:text-primary-dark"
@@ -168,11 +179,17 @@ const schema = {
         {
           sections.map((section) => (
             <section class="border-t border-border pt-10 first:border-t-0 first:pt-0">
-              <h2 class="text-xl font-extrabold tracking-tight text-text md:text-2xl">
+              <p class="font-mono text-xs font-bold tracking-[0.15em] text-primary">
+                路線 {section.no}
+              </p>
+              <h2 class="mt-1.5 text-xl font-extrabold tracking-tight text-text md:text-2xl">
                 {section.heading}
               </h2>
+              <p class="mt-3 max-w-3xl text-sm leading-7 text-text-muted md:text-base">
+                {section.lead}
+              </p>
 
-              <div class="mt-5 overflow-hidden rounded-2xl border border-border bg-surface/50">
+              <div class="mt-6 overflow-hidden rounded-2xl border border-border bg-surface/50">
                 <ul class="list-none divide-y divide-border px-5 pl-5">
                   {section.items.map((item) => (
                     <li class="list-none">
@@ -212,10 +229,10 @@ const schema = {
         {/* 電子報與 Portaly 入口 */}
         <section class="border-t border-border pt-10">
           <h2 class="text-xl font-extrabold tracking-tight text-text md:text-2xl">
-            固定收到新內容
+            如果想固定收到新的實測與觀察
           </h2>
-          <p class="mt-3 max-w-3xl text-sm leading-7 text-text-muted md:text-base">
-            每週一篇濃縮筆記：訂閱
+          <p class="mt-4 max-w-3xl text-sm leading-7 text-text-muted md:text-base">
+            網站文章通常比較長，適合有空慢慢查。如果你習慣每週花五分鐘看一篇濃縮過的實戰筆記，歡迎訂閱
             <a
               href="https://billy4select.substack.com/"
               target="_blank"
@@ -227,7 +244,7 @@ const schema = {
             >
               比利陳 Substack 電子報
             </a>
-            。電子書與社群入口在
+            ，也可以到我的
             <a
               href="https://portaly.cc/billyselect4"
               target="_blank"
@@ -239,7 +256,7 @@ const schema = {
             >
               Portaly 資源頁
             </a>
-            。
+            查看完整電子書跟社群入口。
           </p>
 
           <ArticleAuthor />
@@ -247,7 +264,7 @@ const schema = {
 
         {/* 快速入口 */}
         <div class="rounded-2xl border border-border bg-surface p-6 md:p-7">
-          <h2 class="text-lg font-extrabold tracking-tight text-text">直接前往</h2>
+          <h2 class="text-lg font-extrabold tracking-tight text-text">不想照順序，只想直接找工具或文章</h2>
           <ul class="mt-3 flex flex-wrap gap-x-6 gap-y-2">
             {
               quickPicks.map((item) => (

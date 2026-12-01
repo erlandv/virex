@@ -4,6 +4,7 @@ export interface HomeTopic {
   slug: string;
   name: string;
   description: string;
+  readerQuestion: string;
   href: string;
   articleCount: number;
   focusAreas: string[];
@@ -59,6 +60,7 @@ export const getHomeTopics = (counts: { theme: (typeof blogThemes)[number]; coun
     slug: theme.slug,
     name: theme.name,
     description: theme.description,
+    readerQuestion: theme.readerQuestion,
     href: topicUrl(theme.slug),
     articleCount: count,
     focusAreas: theme.focusAreas,

@@ -15,6 +15,9 @@ const { posts } = Astro.props;
       <h2 id="thinking-title" class="text-2xl font-extrabold tracking-[-0.02em] text-text md:text-3xl">
         一些值得思考的事
       </h2>
+      <p class="mt-2 text-sm leading-relaxed text-text-muted md:text-base">
+        從實際經驗、閱讀與觀察出發，整理值得繼續思考的問題。
+      </p>
     </div>
 
     <div class="mt-10 grid gap-5 md:grid-cols-3">
@@ -27,6 +30,9 @@ const { posts } = Astro.props;
             <h3 class="text-lg font-bold leading-snug tracking-[-0.015em] text-text transition-colors duration-150 group-hover:text-primary">
               {post.data.title}
             </h3>
+            <p class="mt-2 line-clamp-2 text-sm leading-relaxed text-text-muted">
+              {post.data.description}
+            </p>
           </a>
         ))
       }

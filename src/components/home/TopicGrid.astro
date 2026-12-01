@@ -18,7 +18,7 @@ const { topics } = Astro.props;
         href="/topics/"
         class="shrink-0 text-sm font-semibold text-primary transition-[color,transform] duration-150 hover:underline active:scale-[0.97]"
       >
-        全部主題
+        查看完整知識地圖 <span aria-hidden="true">→</span>
       </a>
     </div>
 
@@ -37,6 +37,7 @@ const { topics } = Astro.props;
                 {topic.articleCount} 篇
               </span>
             </div>
+            <p class="mt-2 text-sm leading-relaxed text-text-muted">{topic.readerQuestion}</p>
             <div class="mt-4 flex flex-wrap gap-2">
               {topic.focusAreas.map((area) => (
                 <span class="shrink-0 whitespace-nowrap rounded-full bg-surface px-2.5 py-1 text-xs text-text-muted">
