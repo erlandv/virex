@@ -9,50 +9,49 @@ interface Props {
 const { topics } = Astro.props;
 ---
 
-<section id="topics" class="bg-surface py-16 md:py-24">
-  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<section id="topics" class="bg-surface py-16 md:py-24" aria-labelledby="topics-title">
+  <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
     <div class="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
       <div class="max-w-xl">
-        <p class="text-xs font-bold tracking-[0.2em] text-primary">02</p>
-        <h2 class="mt-2 text-2xl font-extrabold tracking-tight text-text md:text-3xl">
-          探索主題
+        <h2 id="topics-title" class="text-2xl font-extrabold tracking-tight text-text md:text-3xl">
+          四個知識主題
         </h2>
       </div>
       <p class="max-w-sm text-sm leading-relaxed text-text-muted md:text-right">
-        從問題出發，找到適合的閱讀起點。
+        從感興趣的方向開始，找到相關文章與閱讀內容。
       </p>
     </div>
 
-    <div class="mt-12 space-y-0 border-t border-border">
-      {
-        topics.map((topic, index) => (
-          <a
-            href={topic.href}
-            class="group grid grid-cols-[auto_1fr_auto] items-start gap-4 border-b border-border py-7 transition-colors hover:bg-background/60 md:grid-cols-[4rem_12rem_1fr_auto] md:items-center md:gap-8 md:py-8"
-          >
+    <div class="mt-10 grid gap-5 md:grid-cols-2">
+      {topics.map((topic, index) => (
+        <a
+          href={topic.href}
+          class="editorial-card group flex h-full flex-col rounded-2xl border border-border bg-background p-6 transition-colors hover:border-primary/40"
+        >
+          <div class="flex items-center justify-between gap-3">
             <span class="font-mono text-sm font-medium tabular-nums text-primary">
               {String(index + 1).padStart(2, '0')}
             </span>
-
-            <h3 class="text-xl font-bold tracking-tight text-text transition-colors group-hover:text-primary md:text-2xl">
-              {topic.name}
-            </h3>
-
-            <div class="col-span-2 mt-1 md:col-span-1 md:mt-0">
-              <p class="text-sm font-semibold leading-relaxed text-primary md:text-base">
-                {topic.question}
-              </p>
-              <p class="mt-1.5 text-sm leading-relaxed text-text-muted">
-                {topic.description}
-              </p>
-            </div>
-
-            <span class="hidden items-center justify-center rounded-full border border-border p-2.5 text-text-muted transition-colors group-hover:border-primary/40 group-hover:bg-primary group-hover:text-on-primary md:inline-flex">
-              <Icon name="lucide:arrow-right" class="h-4 w-4" />
-            </span>
-          </a>
-        ))
-      }
+            <span class="text-xs text-text-muted">{topic.articleCount} 篇文章</span>
+          </div>
+          <h3 class="mt-4 text-xl font-bold tracking-tight text-text transition-colors group-hover:text-primary">
+            {topic.name}
+          </h3>
+          <p class="mt-2 text-sm leading-relaxed text-text-muted">{topic.description}</p>
+          <div class="mt-5 flex flex-wrap gap-2">
+            {topic.focusAreas.map((area) => (
+              <span class="rounded-full bg-surface px-2.5 py-1 text-xs text-text-muted">{area}</span>
+            ))}
+          </div>
+          <span class="mt-6 inline-flex items-center gap-1 text-sm font-semibold text-primary">
+            瀏覽相關文章
+            <Icon name="lucide:arrow-right" class="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+          </span>
+        </a>
+      ))}
+    </div>
+    <div class="mt-7 text-right">
+      <a href="/topics/" class="text-sm font-semibold text-primary hover:underline">查看完整知識地圖 →</a>
     </div>
   </div>
 </section>

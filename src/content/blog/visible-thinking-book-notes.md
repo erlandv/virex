@@ -9,7 +9,7 @@ tags:
   - 結構化思考
   - 視覺化表達
   - 內容創作
-category: 書籍導讀
+category: "閱讀、學習與思考"
 featured: false
 boost: false
 draft: false

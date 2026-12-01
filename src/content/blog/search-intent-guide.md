@@ -9,7 +9,7 @@ tags:
   - 搜尋意圖
   - 關鍵字
   - 內容策略
-category: 內容與 SEO
+category: "行銷與個人品牌"
 featured: false
 boost: false
 draft: false

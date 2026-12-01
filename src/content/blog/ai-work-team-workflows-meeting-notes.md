@@ -10,7 +10,7 @@ tags:
   - 會議記錄
   - 專案管理
   - SOP
-category: "AI 工作流程與工具"
+category: "工作方法與 AI"
 featured: false
 draft: false
 schemaType: "Article"

@@ -7,7 +7,7 @@ publishedDate: 2026-04-10T22:30:15Z
 author: 比利陳 Billy Chen
 tags:
   - 職涯與心態
-category: 職涯與轉型
+category: "閱讀、學習與思考"
 featured: true
 boost: true
 draft: false

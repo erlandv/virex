@@ -9,7 +9,7 @@ tags:
   - 故事行銷
   - 文案寫作
   - 品牌定位
-category: 書籍導讀
+category: "行銷與個人品牌"
 featured: false
 boost: false
 draft: false

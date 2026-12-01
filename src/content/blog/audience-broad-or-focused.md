@@ -9,7 +9,7 @@ tags:
   - 受眾
   - 個人品牌
   - 行銷策略
-category: 行銷策略與診斷
+category: "行銷與個人品牌"
 featured: false
 boost: false
 draft: false

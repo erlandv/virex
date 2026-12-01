@@ -1,3 +1,5 @@
+import { getThemeByName, topicUrl } from './themes';
+
 export interface Topic {
   slug: string;
   name: string;
@@ -460,11 +462,14 @@ interface MinimalPost {
     title: string;
     description: string;
     category?: string;
+    tags?: string[];
+    publishedDate?: Date;
   };
 }
 
 /**
- * 幫單篇文章找出所屬的主題書櫃與 2 篇同主題延伸文章。
+ * 文章頁的主題延伸區塊改以四大主要分類為準，
+ * 不再把舊版多層主題書櫃當成文章的主要導覽。
  */
 export function getArticleTopicCluster(
   postId: string,
@@ -472,48 +477,36 @@ export function getArticleTopicCluster(
   publishedPosts: MinimalPost[],
   excludeId?: string
 ): ArticleTopicCluster | undefined {
-  const postById = new Map(publishedPosts.map((post) => [post.id, post]));
-  const matchedTopic =
-    topics.find((topic) => topic.articleIds.includes(postId)) ??
-    topics.find((topic) => categoryName && topic.category === categoryName);
+  if (!categoryName) return undefined;
 
-  if (!matchedTopic) {
-    return undefined;
-  }
+  const theme = getThemeByName(categoryName);
+  const currentPost = publishedPosts.find((post) => post.id === postId);
+  if (!currentPost) return undefined;
 
-  const currentIndex = matchedTopic.articleIds.indexOf(postId);
-  const orderedCandidates =
-    currentIndex >= 0
-      ? [
-          ...matchedTopic.articleIds.slice(currentIndex + 1),
-          ...matchedTopic.articleIds.slice(0, currentIndex),
-        ]
-      : matchedTopic.articleIds;
-
-  const filteredCandidates = orderedCandidates.filter(
-    (id) => id !== postId && postById.has(id)
-  );
-  const preferred = filteredCandidates.filter((id) => id !== excludeId);
-  const pickedIds = (preferred.length >= 2 ? preferred : filteredCandidates).slice(0, 2);
-
-  const relatedPosts = pickedIds
-    .map((id) => {
-      const item = postById.get(id);
-      if (!item) return null;
-      return {
-        id: item.id,
-        title: item.data.title,
-        summary: articleOutcomes[item.id] || item.data.description,
-        href: `/blog/${item.id}/`,
-      };
+  const currentTags = new Set((currentPost.data.tags ?? []).map((tag) => String(tag).trim()));
+  const relatedPosts = publishedPosts
+    .filter((post) => post.id !== postId && post.id !== excludeId && post.data.category === theme.name)
+    .map((post) => {
+      const sharedTags = (post.data.tags ?? []).filter((tag) => currentTags.has(String(tag).trim())).length;
+      return { post, sharedTags };
     })
-    .filter((item): item is NonNullable<typeof item> => Boolean(item));
+    .sort((a, b) =>
+      b.sharedTags - a.sharedTags ||
+      (b.post.data.publishedDate?.getTime() ?? 0) - (a.post.data.publishedDate?.getTime() ?? 0)
+    )
+    .slice(0, 2)
+    .map(({ post }) => ({
+      id: post.id,
+      title: post.data.title,
+      summary: articleOutcomes[post.id] || post.data.description,
+      href: `/blog/${post.id}/`,
+    }));
 
   return {
-    pillarName: matchedTopic.name,
-    pillarHref: `/topics/${matchedTopic.slug}/`,
-    pillarLead: matchedTopic.intro,
-    areaName: matchedTopic.category,
+    pillarName: theme.name,
+    pillarHref: topicUrl(theme.slug),
+    pillarLead: theme.description,
+    areaName: '主要分類',
     areaHref: '/topics/',
     relatedPosts,
   };

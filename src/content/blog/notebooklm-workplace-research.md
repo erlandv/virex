@@ -8,7 +8,7 @@ author: 比利陳 Billy Chen
 tags:
   - NotebookLM教學
   - 工作方法
-category: NotebookLM 實戰
+category: "工作方法與 AI"
 featured: false
 boost: false
 draft: false

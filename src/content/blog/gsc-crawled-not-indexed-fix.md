@@ -9,7 +9,7 @@ tags:
   - SEO
   - 網站收錄
   - 技術檢查
-category: 內容與 SEO
+category: "行銷與個人品牌"
 featured: false
 boost: false
 draft: false

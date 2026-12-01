@@ -8,7 +8,7 @@ author: 比利陳 Billy Chen
 tags:
   - 工具比較評測
   - 知識管理
-category: NotebookLM 實戰
+category: "工作方法與 AI"
 featured: false
 boost: false
 draft: false

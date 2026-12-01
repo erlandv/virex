@@ -11,14 +11,14 @@ const { cluster } = Astro.props;
 {
   cluster && (
     <section
-      aria-label="同主題支柱與延伸閱讀"
+      aria-label="所屬主題與延伸閱讀"
       class="not-prose mt-10 rounded-2xl border border-border bg-surface/50 p-5 sm:p-6"
       data-pagefind-ignore
     >
       <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2">
         <div>
           <p class="text-[11px] font-bold tracking-[0.15em] text-primary">
-            主題聚焦 · {cluster.areaName}
+            文章分類 · {cluster.areaName}
           </p>
           <h2 class="mt-1 text-base font-bold tracking-tight text-text sm:text-lg">
             <a href={cluster.pillarHref} class="transition-colors hover:text-primary">
@@ -31,7 +31,7 @@ const { cluster } = Astro.props;
           href={cluster.pillarHref}
           class="inline-flex shrink-0 items-center gap-1 text-xs font-semibold text-primary transition-colors hover:text-primary-dark"
         >
-          查看完整主題路線
+          瀏覽這個主題的文章
           <span aria-hidden="true">→</span>
         </a>
       </div>

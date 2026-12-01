@@ -8,7 +8,7 @@ tags:
   - ROAS
   - 數據分析
   - 歸因
-category: 行銷策略與診斷
+category: "行銷與個人品牌"
 featured: false
 boost: false
 draft: false

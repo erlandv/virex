@@ -9,7 +9,7 @@ tags:
   - 流量池
   - 裂變行銷
   - 會員經營
-category: 書籍導讀
+category: "行銷與個人品牌"
 featured: false
 boost: false
 draft: false

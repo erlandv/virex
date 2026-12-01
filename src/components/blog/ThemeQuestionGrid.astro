@@ -1,5 +1,5 @@
 ---
-import { themeUrl, type BlogTheme } from '@/lib/themes';
+import { topicUrl, type BlogTheme } from '@/lib/themes';
 
 interface Props {
   items: { theme: BlogTheme; count: number }[];
@@ -24,7 +24,7 @@ const { items, id, eyebrow = '' } = Astro.props;
       {
         items.map(({ theme, count }, index) => (
           <a
-            href={themeUrl(theme.slug)}
+            href={topicUrl(theme.slug)}
             class:list={[
               'group flex flex-col border-b border-border py-5 transition-colors hover:bg-surface/50 last:border-b-0 sm:border-b-0',
               index % 2 === 1 && 'sm:border-l sm:pl-5',

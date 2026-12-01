@@ -7,7 +7,7 @@ tags:
   - 刻意練習
   - 知識工作
   - 作品集
-category: 職涯與轉型
+category: "閱讀、學習與思考"
 featured: false
 boost: false
 draft: false

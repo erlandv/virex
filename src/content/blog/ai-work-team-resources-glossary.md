@@ -4,7 +4,7 @@ description: "用工作情境解釋 15 個 AI 入門名詞：Prompt、System Pro
 publishedDate: 2026-11-24T00:00:00Z
 author: "比利陳 Billy Chen"
 tags: ["AI 工作流","AI 工作團隊"]
-category: "AI 工作流程與工具"
+category: "工作方法與 AI"
 featured: false
 draft: false
 schemaType: "Article"

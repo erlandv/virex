@@ -10,7 +10,7 @@ tags:
   - 筆記系統
   - AI 協作
   - 知識資產
-category: 職涯與轉型
+category: "工作方法與 AI"
 featured: false
 boost: false
 draft: false

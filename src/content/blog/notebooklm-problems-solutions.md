@@ -9,7 +9,7 @@ tags:
   - NotebookLM教學
   - OCR
   - CSV亂碼
-category: NotebookLM 實戰
+category: "工作方法與 AI"
 featured: false
 boost: false
 draft: false

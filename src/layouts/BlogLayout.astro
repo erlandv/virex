@@ -13,7 +13,7 @@ import ShareCard from '@/components/common/ShareCard.astro';
 import { Icon } from 'astro-icon/components';
 import { calculateReadingTime, formatDate } from '@/lib/utils';
 import { tagUrl } from '@/lib/blog';
-import { themeUrl, type BlogTheme } from '@/lib/themes';
+import { topicUrl, type BlogTheme } from '@/lib/themes';
 import type { ArticleTopicCluster as TopicClusterData } from '@/lib/topic-curation';
 import type { MatrixNavigation } from '@/lib/content-matrix';
 import { siteConfig } from '@/config';
@@ -127,7 +127,7 @@ const citations = sources.map((source) => source.url);
   steps={steps}
   faq={faq}
   section={category?.name}
-  sectionUrl={category ? `${siteConfig.url}${themeUrl(category.slug)}` : undefined}
+  sectionUrl={category ? `${siteConfig.url}${topicUrl(category.slug)}` : undefined}
   topicPillar={topicPillar}
   citations={citations}
 >
@@ -135,7 +135,7 @@ const citations = sources.map((source) => source.url);
     items={[
       { label: '首頁', href: '/' },
       { label: '文章', href: '/blog/' },
-      ...(category ? [{ label: category.name, href: themeUrl(category.slug) }] : []),
+      ...(category ? [{ label: category.name, href: topicUrl(category.slug) }] : []),
       { label: displayTitle },
     ]}
   />

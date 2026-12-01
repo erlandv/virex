@@ -9,7 +9,7 @@ tags:
   - AI 工作團隊
   - 客戶溝通
   - 客服模板
-category: "AI 工作流程與工具"
+category: "工作方法與 AI"
 featured: false
 draft: false
 schemaType: "Article"

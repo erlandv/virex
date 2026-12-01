@@ -11,7 +11,7 @@ tags:
   - 市場驗證
   - 需求分析
   - 行銷策略
-category: 行銷策略與診斷
+category: "行銷與個人品牌"
 featured: false
 boost: false
 draft: false

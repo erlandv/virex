@@ -8,7 +8,7 @@ tags:
   - 個人品牌
   - 內容策略
   - 專業信任
-category: 自媒體與個人事業
+category: "行銷與個人品牌"
 testedAt: "2026-11-29"
 testNotes: "依據 2027 年自媒體與專業服務實務、三層內容通路漏斗運作紀錄（社群／個人網站／Substack 電子報）及 Google Search Essentials 原創經驗指標整理。"
 sources:

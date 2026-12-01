@@ -9,7 +9,7 @@ tags:
   - 溝通的黃金法則
   - 溝通表達
   - 個人品牌
-category: 書籍導讀
+category: "閱讀、學習與思考"
 featured: false
 boost: false
 draft: false

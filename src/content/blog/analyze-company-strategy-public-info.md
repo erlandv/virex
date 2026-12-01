@@ -7,7 +7,7 @@ tags:
   - 商業策略
   - 企業分析
   - 商業思考
-category: 商業模式與獲利
+category: "商業與經營思考"
 featured: false
 boost: false
 draft: false

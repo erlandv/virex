@@ -9,7 +9,7 @@ tags:
   - 跳出率
   - 數據分析
   - 行銷指標
-category: 行銷策略與診斷
+category: "行銷與個人品牌"
 featured: false
 boost: false
 draft: false

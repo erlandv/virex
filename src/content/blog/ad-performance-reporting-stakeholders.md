@@ -10,7 +10,7 @@ tags:
   - 成效分析
   - 溝通
   - 行銷管理
-category: 廣告與投放
+category: "行銷與個人品牌"
 featured: false
 boost: false
 draft: false

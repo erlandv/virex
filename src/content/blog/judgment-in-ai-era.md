@@ -9,7 +9,7 @@ tags:
   - AI時代
   - 決策方法
   - Prompt
-category: 職涯與轉型
+category: "閱讀、學習與思考"
 featured: false
 boost: false
 draft: false

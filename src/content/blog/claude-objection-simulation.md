@@ -7,7 +7,7 @@ updatedDate: 2026-11-27T00:00:00+08:00
 author: 比利陳 Billy Chen
 tags:
   - AI工作流程
-category: AI 工作流程與工具
+category: "工作方法與 AI"
 featured: false
 boost: false
 draft: false

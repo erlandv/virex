@@ -8,7 +8,7 @@ tags:
   - 知識變現
   - 內容產品
   - 個人事業
-category: 自媒體與個人事業
+category: "行銷與個人品牌"
 testedAt: "2026-11-29"
 testNotes: "依據知識付費與數位產品市場定價結構、Substack／Stripe 數位商品與訂閱服務實務文件，以及一人事業 MVP 預售驗證經驗整理。"
 sources:

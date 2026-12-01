@@ -10,7 +10,7 @@ tags:
   - 電子報
   - 自媒體
   - 個人品牌
-category: 自媒體與個人事業
+category: "行銷與個人品牌"
 featured: false
 boost: false
 draft: false

@@ -8,7 +8,7 @@ author: 比利陳 Billy Chen
 tags:
   - 行銷文案
   - 工具比較評測
-category: 廣告與投放
+category: "工作方法與 AI"
 featured: false
 boost: false
 draft: false

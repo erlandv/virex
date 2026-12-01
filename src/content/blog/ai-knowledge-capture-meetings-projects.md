@@ -10,7 +10,7 @@ tags:
   - 專案管理
   - 專案複盤
   - 知識沉澱
-category: AI 工作流程與工具
+category: "工作方法與 AI"
 featured: false
 testedAt: "2026-11-29"
 testNotes: "依據會議記錄、專案複盤與需求訪談實務流程，搭配結構化四欄模板與 AI 摘要檢查點整理。"

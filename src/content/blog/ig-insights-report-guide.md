@@ -8,7 +8,7 @@ tags:
   - 社群數據
   - 內容優化
   - 社群經營
-category: 行銷策略與診斷
+category: "行銷與個人品牌"
 featured: false
 boost: false
 draft: false

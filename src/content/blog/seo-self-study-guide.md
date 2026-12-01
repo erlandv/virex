@@ -9,7 +9,7 @@ tags:
   - 自學
   - 學習路徑
   - 內容行銷
-category: 內容與 SEO
+category: "行銷與個人品牌"
 featured: false
 boost: false
 draft: false

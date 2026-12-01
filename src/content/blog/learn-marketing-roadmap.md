@@ -9,7 +9,7 @@ tags:
   - 自學
   - 學習路徑
   - 行銷基礎
-category: 行銷策略與診斷
+category: "行銷與個人品牌"
 featured: false
 boost: false
 draft: false

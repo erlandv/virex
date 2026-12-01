@@ -9,7 +9,7 @@ tags:
   - 商業策略
   - 行銷思維
   - 策略分析
-category: 書籍導讀
+category: "商業與經營思考"
 featured: false
 boost: false
 draft: false

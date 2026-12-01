@@ -9,7 +9,7 @@ tags:
   - 專家機密
   - 銷售漏斗
   - 知識變現
-category: 書籍導讀
+category: "行銷與個人品牌"
 featured: false
 boost: false
 draft: false

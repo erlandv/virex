@@ -8,7 +8,7 @@ tags:
   - 營收預測
   - 行銷指標
   - 商業分析
-category: 商業模式與獲利
+category: "商業與經營思考"
 featured: false
 boost: false
 draft: false

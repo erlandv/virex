@@ -7,7 +7,7 @@ author: "比利陳 Billy Chen"
 tags:
   - SEO
   - SEO 從零開始
-category: "內容與 SEO"
+category: "行銷與個人品牌"
 featured: false
 draft: false
 schemaType: "Article"

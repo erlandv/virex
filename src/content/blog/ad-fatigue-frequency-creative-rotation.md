@@ -10,7 +10,7 @@ tags:
   - 頻次
   - 素材輪替
   - 廣告投放
-category: 廣告與投放
+category: "行銷與個人品牌"
 featured: false
 boost: false
 draft: false

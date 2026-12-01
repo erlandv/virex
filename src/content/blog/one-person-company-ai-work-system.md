@@ -10,7 +10,7 @@ tags:
   - 接案與自由工作者
   - 交付流程
   - 個人品牌變現
-category: AI 工作流程與工具
+category: "工作方法與 AI"
 featured: false
 boost: false
 draft: false

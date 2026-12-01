@@ -9,7 +9,7 @@ tags:
   - 內容行銷
   - 成長策略
   - 品牌信任
-category: 行銷策略與診斷
+category: "行銷與個人品牌"
 featured: false
 boost: false
 draft: false

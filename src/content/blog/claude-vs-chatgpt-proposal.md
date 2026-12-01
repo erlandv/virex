@@ -9,7 +9,7 @@ author: 比利陳 Billy Chen
 tags:
   - 工具比較評測
   - 行銷文案
-category: AI 工作流程與工具
+category: "工作方法與 AI"
 featured: false
 boost: false
 draft: false

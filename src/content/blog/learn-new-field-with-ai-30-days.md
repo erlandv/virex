@@ -7,7 +7,7 @@ tags:
   - AI學習
   - 學習方法
   - 知識管理
-category: 職涯與轉型
+category: "閱讀、學習與思考"
 featured: false
 boost: false
 draft: false

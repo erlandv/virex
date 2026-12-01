@@ -10,7 +10,7 @@ tags:
   - 市場研究
   - 競品分析
   - 簡報提案
-category: "AI 工作流程與工具"
+category: "工作方法與 AI"
 featured: false
 draft: false
 schemaType: "Article"

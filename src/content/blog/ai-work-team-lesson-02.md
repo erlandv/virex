@@ -4,7 +4,7 @@ description: "不同 AI 工具各有專長。先弄清楚工作需要哪些能�
 publishedDate: 2026-11-24T00:00:00Z
 author: "比利陳 Billy Chen"
 tags: ["AI 工作流","AI 工作團隊"]
-category: "AI 工作流程與工具"
+category: "工作方法與 AI"
 featured: false
 draft: false
 schemaType: "Article"

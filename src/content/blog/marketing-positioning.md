@@ -8,7 +8,7 @@ tags:
   - 行銷策略
   - 品牌定位
   - 行銷從診斷開始
-category: "行銷策略與診斷"
+category: "行銷與個人品牌"
 featured: false
 draft: false
 schemaType: "Article"

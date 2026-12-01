@@ -4,7 +4,7 @@ description: "13 份不綁定特定工具的 AI 指令，涵蓋工作盤點、�
 publishedDate: 2026-11-24T00:00:00Z
 author: "比利陳 Billy Chen"
 tags: ["AI 工作流","AI 工作團隊"]
-category: "AI 工作流程與工具"
+category: "工作方法與 AI"
 featured: false
 draft: false
 schemaType: "Article"

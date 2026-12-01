@@ -8,7 +8,7 @@ tags:
   - AI轉型
   - 競爭策略
   - 成本結構
-category: 商業模式與獲利
+category: "商業與經營思考"
 featured: false
 boost: false
 draft: false

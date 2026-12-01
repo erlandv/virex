@@ -9,7 +9,7 @@ tags:
   - 自媒體
   - 帳號定位
   - 經營心態
-category: "自媒體與個人事業"
+category: "行銷與個人品牌"
 featured: false
 draft: false
 schemaType: "Article"

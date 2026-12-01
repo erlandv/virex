@@ -9,7 +9,7 @@ tags:
   - 中階主管
   - AI 工作流程
   - 管理
-category: 職涯與轉型
+category: "工作方法與 AI"
 featured: false
 boost: false
 draft: false

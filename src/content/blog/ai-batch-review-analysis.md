@@ -8,7 +8,7 @@ author: 比利陳 Billy Chen
 tags:
   - 數據與資安
   - AI工作流程
-category: AI 工作流程與工具
+category: "工作方法與 AI"
 featured: false
 boost: false
 draft: false

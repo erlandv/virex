@@ -10,7 +10,7 @@ tags:
   - 診斷
   - 轉換率
   - 投放
-category: 廣告與投放
+category: "行銷與個人品牌"
 featured: false
 boost: false
 draft: false

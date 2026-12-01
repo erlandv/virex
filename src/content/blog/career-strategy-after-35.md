@@ -9,7 +9,7 @@ tags:
   - 中年轉職
   - 經驗價值
   - 職涯規劃
-category: 職涯與轉型
+category: "閱讀、學習與思考"
 featured: false
 boost: false
 draft: false

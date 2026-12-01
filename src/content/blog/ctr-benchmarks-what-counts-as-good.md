@@ -11,7 +11,7 @@ tags:
   - AB 測試
   - 廣告指標
   - 成效診斷
-category: 廣告與投放
+category: "行銷與個人品牌"
 featured: false
 boost: false
 draft: false

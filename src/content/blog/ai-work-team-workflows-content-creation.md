@@ -10,7 +10,7 @@ tags:
   - 內容行銷
   - 電子報
   - 社群貼文
-category: "AI 工作流程與工具"
+category: "工作方法與 AI"
 featured: false
 draft: false
 schemaType: "Article"

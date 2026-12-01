@@ -9,7 +9,7 @@ tags:
   - 決策思考
   - 轉職評估
   - 機會成本
-category: 職涯與轉型
+category: "閱讀、學習與思考"
 featured: false
 boost: false
 draft: false
