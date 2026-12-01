@@ -65,12 +65,12 @@ const otherEntries = [
     </div>
   </section>
 
-  <section class="bg-surface py-12 md:py-16" aria-label="知識主題">
+  <section class="bg-background py-12 md:py-16" aria-label="知識主題">
     <div class="mx-auto max-w-4xl space-y-5 px-4 sm:px-6 lg:px-8">
       {topicGroups.map(({ theme, count, subtopics }) => (
         <article
           id={theme.slug}
-          class="rounded-2xl border border-border bg-background p-6 sm:p-7"
+          class="rounded-2xl border border-border bg-surface p-6 sm:p-7"
         >
           <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
             <h2 class="text-xl font-extrabold tracking-[-0.015em] text-text sm:text-2xl">
@@ -97,7 +97,7 @@ const otherEntries = [
             {subtopics.map((sub) => (
               <a
                 href={sub.href}
-                class="inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border border-border bg-surface px-3.5 py-1.5 text-xs font-medium text-text transition-[color,background-color,border-color,transform] duration-150 hover:border-primary/40 hover:bg-primary/5 hover:text-primary active:scale-[0.97] sm:text-sm"
+                class="inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border border-border bg-background px-3.5 py-1.5 text-xs font-medium text-text transition-[color,background-color,border-color,transform] duration-150 hover:border-primary/40 hover:bg-primary/5 hover:text-primary active:scale-[0.97] sm:text-sm"
               >
                 <span>{sub.name}</span>
                 {sub.count > 0 && (
