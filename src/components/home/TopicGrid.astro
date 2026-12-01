@@ -1,99 +1,62 @@
 ---
-import { HOME_PAGE } from '../../../homepage';
-
-interface Props {
-  postCounts?: Record<string, number>;
-}
-
-const { postCounts = {} } = Astro.props;
-const { topicMap } = HOME_PAGE;
-
-const cardCountText = (count: number) => `${count} 篇`;
+import { homepage } from '../../homepage';
 ---
 
-<section class="py-12 md:py-16" aria-labelledby="home-topic-map-heading">
+<section aria-labelledby="topic-map-heading" class="py-12 sm:py-16">
   <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-    <div class="mb-7 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+    <div class="mb-8 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
       <div>
-        <p class="text-xs font-semibold tracking-wider text-[var(--text-muted)] uppercase">
-          {topicMap.eyebrow}
+        <p class="text-xs font-bold uppercase tracking-widest text-[var(--text-muted)]">
+          {homepage.topicMap.eyebrow}
         </p>
         <h2
-          id="home-topic-map-heading"
-          class="mt-1 text-2xl font-bold tracking-tight text-[var(--text-primary)] md:text-3xl"
+          id="topic-map-heading"
+          class="mt-1.5 text-2xl font-bold tracking-tight text-[var(--text-primary)] sm:text-3xl"
         >
-          {topicMap.title}
+          {homepage.topicMap.title}
         </h2>
         <p class="mt-2 max-w-2xl text-sm leading-relaxed text-[var(--text-secondary)]">
-          {topicMap.description}
+          {homepage.topicMap.description}
         </p>
       </div>
       <a
-        href={topicMap.ctaHref}
-        class="tactile-press group inline-flex shrink-0 items-center gap-1 text-sm font-medium text-[var(--text-primary)] underline-offset-4 hover:underline"
+        href={homepage.topicMap.ctaHref}
+        class="tactile-press group inline-flex shrink-0 items-center gap-1 text-sm font-semibold text-[var(--text-primary)] hover:underline"
       >
-        <span>{topicMap.ctaLabel}</span>
+        <span>{homepage.topicMap.ctaLabel}</span>
         <span class="tactile-arrow" aria-hidden="true">→</span>
       </a>
     </div>
 
-    <div class="grid gap-5 md:grid-cols-2">
+    <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
       {
-        topicMap.pillars.map((pillar) => {
-          const count = postCounts[pillar.slug] ?? 0;
-
-          return (
-            <article class="tactile-card group flex flex-col justify-between rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)]/40 p-6 transition-colors hover:border-[var(--border-strong)] hover:bg-[var(--bg-surface)]">
-              <div>
-                <div class="flex flex-wrap items-center justify-between gap-2">
-                  <span class="rounded-full border border-[var(--border-subtle)] bg-[var(--bg-page)] px-2.5 py-0.5 text-xs font-medium text-[var(--text-secondary)]">
-                    {pillar.audience}
-                  </span>
-                  <span class="text-xs font-medium text-[var(--text-muted)]">
-                    {cardCountText(count)}
-                  </span>
-                </div>
-
-                <h3 class="mt-4 text-xl font-bold tracking-tight text-[var(--text-primary)]">
-                  <a
-                    href={pillar.href}
-                    class="group-hover:underline group-hover:decoration-[var(--accent)] group-hover:decoration-2 group-hover:underline-offset-4"
-                  >
-                    {pillar.title}
-                  </a>
-                </h3>
-
-                <p class="mt-2 text-sm leading-relaxed text-[var(--text-secondary)]">
-                  {pillar.summary}
-                </p>
-
-                <div class="mt-4 flex flex-wrap gap-1.5">
-                  {
-                    pillar.subtopics.map((subtopic) => (
-                      <a
-                        href={subtopic.href}
-                        class="tactile-press rounded-full border border-[var(--border-subtle)] bg-[var(--bg-page)] px-2.5 py-1 text-xs font-medium text-[var(--text-secondary)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--text-primary)]"
-                      >
-                        {subtopic.label}
-                      </a>
-                    ))
-                  }
-                </div>
+        homepage.topicMap.pillars.map((pillar, idx) => (
+          <a
+            href={pillar.href}
+            class="tactile-card group flex flex-col justify-between rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-page)] p-6 hover:border-[var(--border-strong)] hover:bg-[var(--bg-surface)]/60"
+          >
+            <div>
+              <div class="mb-4 flex items-center justify-between">
+                <span class="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-[var(--bg-surface)] text-xs font-bold text-[var(--text-primary)] ring-1 ring-[var(--border-subtle)] transition-colors duration-150 group-hover:bg-[var(--accent)] group-hover:text-[#111111] group-hover:ring-[var(--accent)]">
+                  0{idx + 1}
+                </span>
+                <span class="tactile-arrow text-sm text-[var(--text-muted)] group-hover:text-[var(--text-primary)]" aria-hidden="true">
+                  ↗
+                </span>
               </div>
+              <h3 class="text-lg font-bold text-[var(--text-primary)]">
+                {pillar.title}
+              </h3>
+              <p class="mt-2 text-sm leading-relaxed text-[var(--text-secondary)]">
+                {pillar.description}
+              </p>
+            </div>
 
-              <div class="mt-6 flex items-center justify-between border-t border-[var(--border-subtle)] pt-4">
-                <a
-                  href={pillar.href}
-                  class="inline-flex items-center gap-1 text-sm font-semibold text-[var(--text-primary)] transition-opacity hover:opacity-75"
-                >
-                  <span>進入 {pillar.title}</span>
-                  <span class="tactile-arrow" aria-hidden="true">→</span>
-                </a>
-                <span class="text-xs text-[var(--text-muted)]">{pillar.ctaHint}</span>
-              </div>
-            </article>
-          );
-        })
+            <div class="mt-5 border-t border-[var(--border-subtle)]/70 pt-3.5 text-xs font-medium text-[var(--text-muted)]">
+              {pillar.highlights.join(' · ')}
+            </div>
+          </a>
+        ))
       }
     </div>
   </div>
