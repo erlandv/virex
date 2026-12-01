@@ -1,254 +1,67 @@
-@import 'tailwindcss';
-@plugin "@tailwindcss/typography";
+/* Design system tokens: Tailwind v4 + Emil Kowalski motion & tactile craft */
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *, [data-theme="dark"], [data-theme="dark"] *));
 
-@theme {
-  /* 品牌顏色 - 已換成亮橘色 */
-  --color-primary: oklch(0.7 0.2 50);        /* 亮橘色 */
-  --color-primary-dark: oklch(0.6 0.2 45);   /* 深橘色（懸停） */
-  --color-on-primary: oklch(1 0 0);          /* 橘底上的文字 */
-  --color-secondary: oklch(0.85 0.15 80);    /* 輔助淺黃 */
-
-  /* 語意顏色 */
-  --color-background: oklch(1 0 0);          /* 白色底色 */
-  --color-surface: oklch(0.98 0.01 50);      /* 淺橘色表面 */
-  --color-text: oklch(0.15 0 0);
-  --color-text-muted: oklch(0.45 0 0);
-  --color-border: oklch(0.9 0 0);
-
-  /* Dashboard 狀態顏色 - 日間模式 */
-  --color-success: oklch(0.45 0.15 145);
-  --color-success-bg: oklch(0.95 0.05 145);
-  --color-warning: oklch(0.46 0.15 85);
-  --color-warning-bg: oklch(0.95 0.05 85);
-  --color-error: oklch(0.46 0.2 25);
-  --color-error-bg: oklch(0.95 0.05 25);
-  --color-info: oklch(0.45 0.15 240);
-  --color-info-bg: oklch(0.95 0.05 240);
-
-  /* 間距 */
-  --spacing-section: 6rem;
-  --spacing-content: 2rem;
-
-  /* 動態：內建 ease-out 太弱，換成更有力道的曲線，並讓所有 transition-* 預設使用 */
-  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
-  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
-  --default-transition-timing-function: cubic-bezier(0.23, 1, 0.32, 1);
-
-  /* 圓角 */
-  --radius-sm: 0.375rem;
-  --radius-md: 0.5rem;
-  --radius-lg: 1rem;
-}
-
-/* 深色模式覆寫 */
-.dark {
-  --color-background: oklch(0.15 0 0);
-  --color-surface: oklch(0.2 0 0);
-  --color-text: oklch(0.95 0 0);
-  --color-text-muted: oklch(0.65 0 0);
-  --color-border: oklch(0.3 0 0);
-
-  /* 深色模式：橘色調亮（在深底上對比 ≈ 8:1）；橘底改配深色文字，懸停時變更亮 */
-  --color-primary: oklch(0.75 0.2 55);
-  --color-primary-dark: oklch(0.82 0.17 58);
-  --color-on-primary: oklch(0.15 0 0);
-
-  /* Dashboard 狀態顏色 - 深色模式 */
-  --color-success: oklch(0.65 0.15 145);
-  --color-success-bg: oklch(0.25 0.05 145);
-  --color-warning: oklch(0.7 0.15 85);
-  --color-warning-bg: oklch(0.25 0.05 85);
-  --color-error: oklch(0.65 0.2 25);
-  --color-error-bg: oklch(0.25 0.05 25);
-  --color-info: oklch(0.65 0.15 240);
-  --color-info-bg: oklch(0.25 0.05 240);
-}
-
-/* 自訂 CSS 共用的動態曲線（與 @theme 的 --ease-out 同值，確保一定會輸出） */
 :root {
-  --ease-ui: cubic-bezier(0.23, 1, 0.32, 1);
+  --bg-page: #ffffff;
+  --bg-surface: #fafafa;
+  --bg-surface-hover: #f3f4f6;
+  --text-primary: #111111;
+  --text-secondary: #4b5563;
+  --text-muted: #6b7280;
+  --border-subtle: #e5e7eb;
+  --border-strong: #d1d5db;
+  --accent: #f7be29;
+  --accent-hover: #eec14d;
+
+  /* Emil Kowalski 物理曲線系統（毫秒與自然阻尼） */
+  --ease-out-quint: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-snappy: cubic-bezier(0.2, 0, 0, 1);
+  --ease-in-subtle: cubic-bezier(0.32, 0, 0.67, 0);
+  --duration-micro: 160ms;
+  --duration-ui: 220ms;
+  --duration-exit: 150ms;
 }
 
-/* 基礎樣式 */
-html {
-  scroll-behavior: smooth;
+.dark,
+[data-theme="dark"] {
+  --bg-page: #0b0d10;
+  --bg-surface: #12151a;
+  --bg-surface-hover: #1a1f27;
+  --text-primary: #f9fafb;
+  --text-secondary: #d1d5db;
+  --text-muted: #9ca3af;
+  --border-subtle: #232832;
+  --border-strong: #343b49;
+  --accent: #f7be29;
+  --accent-hover: #eec14d;
 }
 
-body {
-  background-color: var(--color-background);
-  color: var(--color-text);
-  font-family:
-    system-ui,
-    -apple-system,
-    BlinkMacSystemFont,
-    'Segoe UI',
-    Roboto,
-    'PingFang TC',
-    'Noto Sans TC',
-    'Microsoft JhengHei',
-    'Helvetica Neue',
-    Arial,
-    sans-serif;
+@layer base {
+  html {
+    background-color: var(--bg-page);
+    color: var(--text-primary);
+    font-family:
+      "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", -apple-system, BlinkMacSystemFont,
+      "Segoe UI", Roboto, sans-serif;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--bg-page);
+    color: var(--text-primary);
+    overflow-x: clip;
+  }
+
+  ::selection {
+    background-color: var(--accent);
+    color: #111111;
+  }
 }
 
-/* 排版自定義：拉開主標／H2／H3／正文層級 */
-.prose {
-  --tw-prose-body: var(--color-text);
-  --tw-prose-headings: var(--color-text);
-  --tw-prose-links: var(--color-primary);
-  --tw-prose-bold: var(--color-text);
-  --tw-prose-counters: var(--color-text-muted);
-  --tw-prose-bullets: var(--color-text-muted);
-  --tw-prose-hr: var(--color-border);
-  --tw-prose-quotes: var(--color-text-muted);
-  --tw-prose-quote-borders: var(--color-primary);
-  --tw-prose-captions: var(--color-text-muted);
-  --tw-prose-code: var(--color-primary);
-  --tw-prose-pre-code: oklch(0.9 0 0);
-  --tw-prose-pre-bg: oklch(0.18 0 0);
-  --tw-prose-th-borders: var(--color-border);
-  --tw-prose-td-borders: var(--color-border);
-  line-height: 1.8;
-}
-
-.prose a:hover {
-  color: var(--color-primary-dark);
-}
-
-/* 正文：固定段落節奏，避免與標題貼在一起 */
-.prose p {
-  margin-top: 1.1em;
-  margin-bottom: 1.1em;
-  line-height: 1.8;
-}
-
-/* 內文第一個元素不留上邊距，讓正文與左側目錄從同一條線開始。
-   （上面的 .prose p 會蓋過 Typography 預設的 first-child 規則，所以要明確寫出來。） */
-.prose > :first-child {
-  margin-top: 0;
-}
-
-.prose > ul,
-.prose > ol {
-  margin-top: 1em;
-  margin-bottom: 1.25em;
-}
-
-.prose li {
-  margin-top: 0.35em;
-  margin-bottom: 0.35em;
-}
-
-/* H2：章節主標，明顯大於正文 */
-.prose h2 {
-  margin-top: 2.75em;
-  margin-bottom: 0.85em;
-  font-size: 1.45em;
-  font-weight: 700;
-  line-height: 1.35;
-  letter-spacing: -0.01em;
-  padding-bottom: 0.4em;
-  border-bottom: 1px solid var(--color-border);
-  scroll-margin-top: 6rem;
-}
-
-.prose h2:first-child {
-  margin-top: 0;
-}
-
-/* H3：次層小標，介於 H2 與正文之間，略降對比避免與 H2 搶勢 */
-.prose h3 {
-  margin-top: 2em;
-  margin-bottom: 0.6em;
-  font-size: 1.15em;
-  font-weight: 600;
-  line-height: 1.4;
-  color: color-mix(in oklab, var(--color-text) 88%, var(--color-text-muted));
-  scroll-margin-top: 6rem;
-}
-
-.prose h4 {
-  margin-top: 1.6em;
-  margin-bottom: 0.5em;
-  font-size: 1.05em;
-  font-weight: 600;
-  line-height: 1.45;
-  color: var(--color-text-muted);
-  scroll-margin-top: 6rem;
-}
-
-/* 引用：與正文分開一層 */
-.prose blockquote {
-  margin-top: 1.5em;
-  margin-bottom: 1.5em;
-  padding-left: 1em;
-  font-size: 0.98em;
-  line-height: 1.75;
-  color: var(--color-text-muted);
-}
-
-.prose strong {
-  font-weight: 600;
-}
-
-.prose code:not(pre code) {
-  background-color: var(--color-surface);
-  padding: 0.2em 0.4em;
-  border-radius: var(--radius-sm);
-}
-
-.prose pre {
-  border-radius: var(--radius-md);
-}
-
-.prose img {
-  border-radius: var(--radius-md);
-  margin-top: 1.5em;
-  margin-bottom: 1.5em;
-}
-
-.prose th {
-  background-color: var(--color-surface);
-}
-
-.prose tr:nth-child(even) {
-  background-color: var(--color-surface);
-}
-
-.prose hr {
-  margin-top: 2.5em;
-  margin-bottom: 2.5em;
-}
-
-/* 焦點狀態 */
-:focus-visible {
-  outline: 2px solid var(--color-primary);
-  outline-offset: 2px;
-}
-
-:focus:not(:focus-visible) {
-  outline: none;
-}
-
-a:focus-visible {
-  outline: 2px solid var(--color-primary);
-  outline-offset: 2px;
-  border-radius: var(--radius-sm);
-}
-
-button:focus-visible {
-  outline: 2px solid var(--color-primary);
-  outline-offset: 2px;
-}
-
-input:focus-visible,
-textarea:focus-visible,
-select:focus-visible {
-  outline: 2px solid var(--color-primary);
-  outline-offset: 2px;
-}
-
-/* 減少動態效果設定：拿掉位移、縮放與循環動畫；顏色與透明度的過渡保留（幫助理解狀態變化） */
+/* 尊重系統減少動態設定 */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -259,541 +72,187 @@ select:focus-visible {
   *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
-    scroll-behavior: auto !important;
-  }
-
-  [class*='hover:-translate-y']:hover,
-  [class*='hover:scale']:hover,
-  [class*='active:scale']:active {
-    translate: none;
-    scale: none;
-  }
-
-  .share-popover,
-  .share-popover[data-open='true'] {
-    transform: none;
-  }
-
-  .share-toast,
-  .share-toast[data-visible='true'] {
-    transform: translate(-50%, 0);
-  }
-
-  .diagram-lightbox-panel {
-    transform: none;
-  }
-
-  [data-nav-dropdown-menu] > div,
-  #header-search-panel,
-  #mobile-menu-panel {
-    @starting-style {
-      transform: none;
-    }
+    transition-duration: 0.01ms !important;
   }
 }
 
-/* /blog/ 主題篩選：只顯示符合目前主題與頁碼的文章 */
-  [data-blog-post][hidden] {
-    display: none !important;
-  }
+/* Emil Kowalski Tactile Primitives：僅使用 transform 與 opacity */
+.tactile-press {
+  transition:
+    transform var(--duration-micro) var(--ease-snappy),
+    opacity var(--duration-micro) var(--ease-snappy);
+  will-change: transform;
+}
 
-/* Pagefind 部落格搜尋（Header 與 /blog/ 共用） */
-/* 讓搜尋框跟主站一致：膠囊圓角（同標籤）、一般字重、跟標籤同級的小字 */
-  .blog-search-ui .pagefind-ui {
-    --pagefind-ui-scale: 1;
-    --pagefind-ui-primary: var(--color-primary);
-    --pagefind-ui-text: var(--color-text);
-    --pagefind-ui-background: var(--color-background);
-    --pagefind-ui-border: var(--color-border);
-    --pagefind-ui-tag: var(--color-surface);
-    --pagefind-ui-border-width: 1px;
-    --pagefind-ui-border-radius: 9999px;
-    --pagefind-ui-font: inherit;
-  }
+.tactile-press:active {
+  transform: scale(0.97);
+  transition-duration: 90ms;
+}
 
-  .blog-search-ui .pagefind-ui .pagefind-ui__search-input {
-    height: 44px !important;
-    padding-left: 48px !important;
-    padding-right: 72px !important;
-    border-radius: 9999px;
-    font-size: 14px !important;
-    font-weight: 400 !important;
-    background-color: var(--color-surface) !important;
-    border: 1px solid transparent !important;
-    transition: border-color 0.2s, background-color 0.2s;
-  }
-  .blog-search-ui .pagefind-ui .pagefind-ui__search-input::placeholder {
-    font-weight: 400;
-    opacity: 0.6;
-  }
-  .blog-search-ui .pagefind-ui .pagefind-ui__search-input:focus {
-    outline: none;
-    border-color: var(--color-primary) !important;
-    background-color: var(--color-background) !important;
-  }
-  .blog-search-ui .pagefind-ui .pagefind-ui__form::before {
-    top: 14px;
-    left: 18px;
-    width: 16px;
-    height: 16px;
-    opacity: 0.5;
-  }
-  .blog-search-ui .pagefind-ui .pagefind-ui__search-clear {
-    top: 0;
-    right: 8px;
-    height: 44px;
-    padding: 0 12px;
-    font-size: 12px;
-    font-weight: 500;
-    color: var(--color-text-muted);
-    background: transparent;
-  }
+.tactile-card {
+  transition:
+    transform var(--duration-ui) var(--ease-out-quint),
+    opacity var(--duration-ui) var(--ease-out-quint);
+  will-change: transform;
+}
 
-  /* Header 搜尋面板配合 Header 原本的底色，欄位加邊框以保留輸入範圍。 */
-  #header-search-panel .blog-search-ui .pagefind-ui .pagefind-ui__search-input {
-    background-color: var(--color-background) !important;
-    border-color: var(--color-border) !important;
-  }
-  .blog-search-ui .pagefind-ui__drawer {
-    margin-top: 8px;
-  }
-  .blog-search-ui .pagefind-ui__message {
-    font-size: 12px;
-    font-weight: 500;
-    color: var(--color-text-muted);
-    height: auto;
-    padding: 16px 0 8px;
-  }
-  .blog-search-ui .pagefind-ui__result {
-    padding: 18px 0;
-    border-top: 1px solid var(--color-border);
-  }
-  .blog-search-ui .pagefind-ui__result-title {
-    font-size: 17px;
-    font-weight: 700;
-    line-height: 1.4;
-  }
-  .blog-search-ui .pagefind-ui__result-link {
-    font-weight: 700;
-  }
-  .blog-search-ui .pagefind-ui__result-link:hover {
-    color: var(--color-primary);
-  }
-  .blog-search-ui .pagefind-ui__result-excerpt {
-    font-size: 14px;
-    line-height: 1.7;
-    color: var(--color-text-muted);
-  }
-  .blog-search-ui .pagefind-ui__result-excerpt mark {
-    background: color-mix(in oklab, var(--color-primary) 12%, var(--color-background));
-    color: var(--color-primary);
-    border-radius: 3px;
-    padding: 0 2px;
-  }
-  .blog-search-ui .pagefind-ui__button {
-    height: 38px;
-    padding: 0 20px;
-    border-radius: 9999px;
-    font-size: 12px;
-    font-weight: 500;
-    border: 1px solid var(--color-border);
-    background: var(--color-surface);
-    color: var(--color-text-muted);
-  }
-  .blog-search-ui .pagefind-ui__button:hover {
-    border-color: var(--color-primary);
-    color: var(--color-primary);
-    background: var(--color-background);
-  }
+.tactile-card:hover {
+  transform: translateY(-2px);
+}
 
-  /* ── 搜尋欄統一規格（Header 面板與 /blog/ 頁面同一套）── */
-  /* 1) 關掉 Pagefind 預設會畫在欄位底部的深色線（form 與 input 都可能有一條） */
-  .blog-search-ui .pagefind-ui__form,
-  .blog-search-ui .pagefind-ui__form::after,
-  .blog-search-ui .pagefind-ui__search-input {
-    border-bottom: 0 !important;
-    box-shadow: none !important;
-  }
-  .blog-search-ui .pagefind-ui__form::after { content: none !important; display: none !important; }
+.tactile-card:active {
+  transform: scale(0.985);
+  transition-duration: 95ms;
+}
 
-  /* 2) 高度固定 40px（原本 44，跟 Header 的 36px 按鈕差太多；40 是兩邊都合的中間值） */
-  .blog-search-ui .pagefind-ui .pagefind-ui__search-input {
-    height: 40px !important;
-    border: 1px solid var(--color-border) !important;
-    border-bottom: 1px solid var(--color-border) !important;
-    border-radius: 9999px !important;
-    background-color: var(--color-background) !important;
-  }
-  .blog-search-ui .pagefind-ui .pagefind-ui__search-input:focus {
-    border-color: var(--color-primary) !important;
-    border-bottom-color: var(--color-primary) !important;
-  }
-  .blog-search-ui .pagefind-ui .pagefind-ui__form::before { top: 12px !important; }
-  .blog-search-ui .pagefind-ui .pagefind-ui__search-clear { height: 40px !important; top: 0 !important; }
+.tactile-arrow {
+  display: inline-block;
+  transition: transform var(--duration-ui) var(--ease-out-quint);
+  will-change: transform;
+}
 
-  /* 3) Header 面板內用實線邊框，跟 /blog/ 的填色欄位區分 */
-  #header-search-panel .blog-search-ui .pagefind-ui .pagefind-ui__search-input {
-    border: 1px solid var(--color-border) !important;
-    border-bottom: 1px solid var(--color-border) !important;
-  }
+.tactile-card:hover .tactile-arrow,
+.group:hover .tactile-arrow {
+  transform: translate(2px, -2px);
+}
 
-  /* ── 頁首帶（page-band）：免費資源那塊 surface 底，全站頁首共用 ── */
-  .page-band {
-    background-color: var(--color-surface);
-    padding-top: 2.5rem;
-    padding-bottom: 3rem;
-  }
-  @media (min-width: 768px) {
-    .page-band {
-      padding-top: 3.5rem;
-      padding-bottom: 4rem;
-      min-height: 19rem;
-    }
-  }
+/* Custom typography for long-form articles & editorial notes */
+.prose-editorial {
+  font-size: 1.0625rem;
+  line-height: 1.85;
+  color: var(--text-primary);
+}
 
-  /* ── 分享元件（Popover 動畫、複製成功狀態、底部 Toast）── */
-  .share-popover {
-    opacity: 0;
-    transform: translateY(-6px) scale(0.98);
-    transform-origin: top right;
-    transition: opacity 0.16s var(--ease-ui), transform 0.16s var(--ease-ui);
-  }
-  @media (max-width: 639px) {
-    .share-popover {
-      transform-origin: top left;
-    }
-  }
-  .share-popover[data-open='true'] {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-  }
+.prose-editorial h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.35;
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+  letter-spacing: -0.015em;
+  scroll-margin-top: 5.5rem;
+}
 
-  [data-share-copy][data-copied='true'] [data-share-icon-default],
-  [data-share-copy][data-copied='true'] [data-share-label-default] {
-    display: none;
-  }
-  [data-share-copy][data-copied='true'] [data-share-icon-done],
-  [data-share-copy][data-copied='true'] [data-share-label-done] {
-    display: inline-block;
-  }
+.prose-editorial h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1.45;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+  scroll-margin-top: 5.5rem;
+}
 
-  .share-copy-pill[data-copied='true'],
-  .share-copy-pill[data-copied='true']:hover {
-    background-color: var(--color-success);
-    color: #ffffff;
-  }
-  .dark .share-copy-pill[data-copied='true'],
-  .dark .share-copy-pill[data-copied='true']:hover {
-    background-color: oklch(0.52 0.15 145);
-    color: #ffffff;
-  }
-  .share-copy-row[data-copied='true'] {
-    color: var(--color-success);
-  }
-  .share-copy-row[data-copied='true'] .share-copy-icon {
-    background-color: var(--color-success-bg);
-    color: var(--color-success);
-  }
+.prose-editorial p {
+  margin-top: 0;
+  margin-bottom: 1.35rem;
+}
 
-  .share-toast {
-    position: fixed;
-    left: 50%;
-    bottom: 1.5rem;
-    z-index: 60;
-    padding: 0.625rem 1.125rem;
-    border-radius: 9999px;
-    background-color: var(--color-text);
-    color: var(--color-background);
-    font-size: 0.8125rem;
-    font-weight: 600;
-    letter-spacing: 0.01em;
-    box-shadow: 0 10px 25px -5px rgb(0 0 0 / 0.22);
-    opacity: 0;
-    transform: translate(-50%, 10px);
-    pointer-events: none;
-    transition: opacity 0.2s var(--ease-ui), transform 0.2s var(--ease-ui);
-  }
-  .share-toast[data-visible='true'] {
-    opacity: 1;
-    transform: translate(-50%, 0);
-  }
+.prose-editorial ul,
+.prose-editorial ol {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  padding-left: 1.5rem;
+}
 
-  /* ==========================================================================
-   * Editorial Motion & Micro-interactions (CLS = 0, GPU-composited)
-   * ========================================================================== */
+.prose-editorial ul {
+  list-style-type: disc;
+}
 
-  @keyframes hero-orb-drift {
-    0%, 100% {
-      transform: translate3d(0, 0, 0) scale(1);
-    }
-    50% {
-      transform: translate3d(24px, -18px, 0) scale(1.06);
-    }
-  }
+.prose-editorial ol {
+  list-style-type: decimal;
+}
 
-  @keyframes hero-orb-drift-alt {
-    0%, 100% {
-      transform: translate3d(0, 0, 0) scale(1);
-    }
-    50% {
-      transform: translate3d(-22px, 16px, 0) scale(1.08);
-    }
-  }
+.prose-editorial li {
+  margin-bottom: 0.55rem;
+  padding-left: 0.25rem;
+}
 
-  @keyframes hero-fade-up {
-    from {
-      opacity: 0;
-      transform: translate3d(0, 14px, 0);
-    }
-    to {
-      opacity: 1;
-      transform: translate3d(0, 0, 0);
-    }
-  }
+.prose-editorial li > ul,
+.prose-editorial li > ol {
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+}
 
-  .hero-orb-1 {
-    animation: hero-orb-drift 15s ease-in-out infinite;
-    will-change: transform;
-  }
+.prose-editorial blockquote {
+  margin: 1.75rem 0;
+  padding: 0.85rem 1.25rem;
+  border-left: 3px solid var(--accent);
+  background-color: var(--bg-surface);
+  color: var(--text-secondary);
+  border-radius: 0 0.5rem 0.5rem 0;
+}
 
-  .hero-orb-2 {
-    animation: hero-orb-drift-alt 18s ease-in-out infinite;
-    will-change: transform;
-  }
+.prose-editorial blockquote p:last-child {
+  margin-bottom: 0;
+}
 
-  .hero-stagger-1 {
-    animation: hero-fade-up 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
-  }
+.prose-editorial code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.88em;
+  padding: 0.15rem 0.4rem;
+  border-radius: 0.3rem;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+}
 
-  .hero-stagger-2 {
-    animation: hero-fade-up 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.1s both;
-  }
+.prose-editorial pre {
+  margin: 1.75rem 0;
+  padding: 1rem 1.25rem;
+  border-radius: 0.75rem;
+  background-color: #111318;
+  color: #f3f4f6;
+  overflow-x: auto;
+  font-size: 0.875rem;
+  line-height: 1.65;
+}
 
-  .hero-stagger-3 {
-    animation: hero-fade-up 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.2s both;
-  }
+.prose-editorial pre code {
+  background: transparent;
+  border: none;
+  padding: 0;
+  font-size: inherit;
+  color: inherit;
+}
 
-  /* Scroll Reveal: progressively enhanced only when JS sets .motion-ready */
-  .motion-ready [data-reveal] {
-    opacity: 0;
-    transform: translate3d(0, 12px, 0);
-    transition:
-      opacity 0.4s var(--ease-ui),
-      transform 0.4s var(--ease-ui);
-    transition-delay: var(--reveal-delay, 0ms);
-  }
+.prose-editorial a {
+  color: var(--text-primary);
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+  transition: opacity var(--duration-micro) var(--ease-snappy);
+}
 
-  .motion-ready [data-reveal].is-visible {
-    opacity: 1;
-    transform: translate3d(0, 0, 0);
-  }
+.prose-editorial a:hover {
+  opacity: 0.75;
+}
 
-  /* Tactile Editorial Card Hover */
-  .editorial-card {
-    transition:
-      transform 0.2s var(--ease-ui),
-      border-color 0.2s var(--ease-ui),
-      box-shadow 0.2s var(--ease-ui);
-  }
+.prose-editorial hr {
+  border: none;
+  border-top: 1px solid var(--border-subtle);
+  margin: 2.5rem 0;
+}
 
-  /* 觸控裝置點一下就會觸發 :hover，只在真的有滑鼠時才浮起 */
-  @media (hover: hover) and (pointer: fine) {
-    .editorial-card:hover {
-      transform: translate3d(0, -3px, 0);
-      border-color: color-mix(in oklab, var(--color-primary) 42%, transparent);
-      box-shadow: 0 12px 28px -12px color-mix(in oklab, var(--color-primary) 24%, rgb(0 0 0 / 0.12));
-    }
-  }
+.prose-editorial img {
+  border-radius: 0.75rem;
+  margin: 1.75rem auto;
+}
 
-  .editorial-card:active {
-    transform: scale(0.99);
-    transition-duration: 0.1s;
-  }
+.prose-editorial table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.75rem 0;
+  font-size: 0.9375rem;
+}
 
-  /* Smooth Reader Feedback Marquee */
-  @keyframes feedback-marquee {
-    from {
-      transform: translate3d(0, 0, 0);
-    }
-    to {
-      transform: translate3d(-50%, 0, 0);
-    }
-  }
+.prose-editorial th,
+.prose-editorial td {
+  border: 1px solid var(--border-subtle);
+  padding: 0.65rem 0.85rem;
+  text-align: left;
+}
 
-  .feedback-marquee-viewport {
-    position: relative;
-    overflow: hidden;
-    -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 5%, #000 95%, transparent 100%);
-    mask-image: linear-gradient(to right, transparent 0%, #000 5%, #000 95%, transparent 100%);
-  }
-
-  .feedback-marquee-track {
-    display: flex;
-    width: max-content;
-    gap: 1rem;
-    animation: feedback-marquee 38s linear infinite;
-    will-change: transform;
-  }
-
-  .feedback-marquee-viewport:hover .feedback-marquee-track,
-  .feedback-marquee-viewport:focus-within .feedback-marquee-track {
-    animation-play-state: paused;
-  }
-
-  /* Article Top Reading Progress Bar */
-  .reading-progress-track {
-    position: fixed;
-    top: 0;
-    left: 0;
-    right: 0;
-    height: 3px;
-    z-index: 70;
-    pointer-events: none;
-    background: transparent;
-  }
-
-  .reading-progress-fill {
-    height: 100%;
-    width: 100%;
-    transform-origin: left center;
-    transform: scaleX(0);
-    background: linear-gradient(90deg, var(--color-primary), oklch(0.78 0.18 70));
-    transition: transform 0.08s linear;
-  }
-
-  /* Article Inline SVG Diagram Interactive Polish & Lightbox */
-  .prose img {
-    cursor: zoom-in;
-    transition: box-shadow 0.2s var(--ease-ui);
-  }
-
-  @media (hover: hover) and (pointer: fine) {
-    .prose img:hover {
-      box-shadow: 0 10px 24px -10px rgb(0 0 0 / 0.14);
-    }
-  }
-
-  .diagram-lightbox {
-    position: fixed;
-    inset: 0;
-    z-index: 80;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 1.25rem;
-    background: rgb(24 24 27 / 0.84);
-    backdrop-filter: blur(6px);
-    opacity: 0;
-    pointer-events: none;
-    transition: opacity 0.22s var(--ease-ui);
-  }
-
-  .diagram-lightbox[data-open='true'] {
-    opacity: 1;
-    pointer-events: auto;
-  }
-
-  .diagram-lightbox-panel {
-    position: relative;
-    max-width: min(1120px, 94vw);
-    max-height: 90vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 0.75rem;
-    transform: scale(0.96);
-    transition: transform 0.22s var(--ease-ui);
-  }
-
-  .diagram-lightbox[data-open='true'] .diagram-lightbox-panel {
-    transform: scale(1);
-  }
-
-  .diagram-lightbox img {
-    max-width: 100%;
-    max-height: calc(90vh - 4rem);
-    width: auto;
-    height: auto;
-    border-radius: 0.875rem;
-    background: #fffbf5;
-    box-shadow: 0 24px 60px -12px rgb(0 0 0 / 0.45);
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    .hero-orb-1,
-    .hero-orb-2,
-    .hero-stagger-1,
-    .hero-stagger-2,
-    .hero-stagger-3,
-    .feedback-marquee-track {
-      animation: none !important;
-    }
-
-    .motion-ready [data-reveal] {
-      opacity: 1 !important;
-      transform: none !important;
-      transition: none !important;
-    }
-
-    .editorial-card:hover,
-    .editorial-card:active {
-      transform: none !important;
-    }
-
-    .feedback-marquee-viewport {
-      overflow-x: auto;
-      -webkit-mask-image: none;
-      mask-image: none;
-    }
-  }
-
-
-  /* ==========================================================================
-   * Header 浮層進場（下拉選單、搜尋面板、手機選單）
-   * 以 @starting-style 讓 hidden / display:none 切換也有進場動態；
-   * 關閉時維持瞬間消失（離場要比進場快）。不支援的瀏覽器會直接顯示，不影響功能。
-   * ========================================================================== */
-  [data-nav-dropdown-menu] > div {
-    transition:
-      opacity 0.14s var(--ease-ui),
-      transform 0.14s var(--ease-ui);
-    transform-origin: top center;
-    @starting-style {
-      opacity: 0;
-      transform: translateY(-4px) scale(0.98);
-    }
-  }
-
-  #header-search-panel {
-    transition:
-      opacity 0.18s var(--ease-ui),
-      transform 0.18s var(--ease-ui);
-    @starting-style {
-      opacity: 0;
-      transform: translateY(-8px);
-    }
-  }
-
-  #header-search-backdrop {
-    transition: opacity 0.18s var(--ease-ui);
-    @starting-style {
-      opacity: 0;
-    }
-  }
-
-  #mobile-menu-panel {
-    transition:
-      opacity 0.18s var(--ease-ui),
-      transform 0.18s var(--ease-ui);
-    @starting-style {
-      opacity: 0;
-      transform: translateY(-8px);
-    }
-  }
-
-  #mobile-menu-backdrop {
-    transition: opacity 0.18s var(--ease-ui);
-    @starting-style {
-      opacity: 0;
-    }
-  }
+.prose-editorial th {
+  background-color: var(--bg-surface);
+  font-weight: 700;
+}
