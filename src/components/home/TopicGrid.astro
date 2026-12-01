@@ -1,63 +1,101 @@
 ---
-import { homepage } from '../../homepage';
+import { Icon } from 'astro-icon/components';
+import type { HomeTopic } from '@/lib/homepage';
+
+interface Props {
+  topics: HomeTopic[];
+}
+
+const { topics } = Astro.props;
+
+const topicCopyMap: Record<string, { description: string; ctaLabel: string }> = {
+  '/topics/work-ai/': {
+    description:
+      '工作流程、AI 工具與實際應用。從任務拆解、資料整理到工作效率，探索更適合自己的工作方式。',
+    ctaLabel: '探索工作方法與 AI',
+  },
+  '/topics/marketing-brand/': {
+    description:
+      '從行銷策略、內容經營到個人品牌，理解如何找到受眾、傳達價值，以及建立自己的市場辨識度。',
+    ctaLabel: '探索行銷與個人品牌',
+  },
+  '/topics/business-thinking/': {
+    description:
+      '從商業模式、市場變化與經營案例出發，理解一門生意如何創造價值，以及背後的決策邏輯。',
+    ctaLabel: '探索商業與經營思考',
+  },
+  '/topics/learning-thinking/': {
+    description:
+      '閱讀筆記、學習方法、思考模型與職涯觀察。整理不同知識如何幫助我們理解問題、形成自己的判斷。',
+    ctaLabel: '探索閱讀、學習與思考',
+  },
+};
 ---
 
-<section aria-labelledby="topic-map-heading" class="py-12 sm:py-16">
-  <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-    <div class="mb-8 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
-      <div>
-        <p class="text-xs font-bold uppercase tracking-widest text-[var(--text-muted)]">
-          {homepage.topicMap.eyebrow}
-        </p>
-        <h2
-          id="topic-map-heading"
-          class="mt-1.5 text-2xl font-bold tracking-tight text-[var(--text-primary)] sm:text-3xl"
-        >
-          {homepage.topicMap.title}
+<section id="topics" class="bg-surface py-16 md:py-24" aria-labelledby="topics-title">
+  <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+      <div class="min-w-0 max-w-[65ch]">
+        <h2 id="topics-title" class="text-2xl font-extrabold tracking-[-0.02em] text-text md:text-3xl">
+          探索知識主題
         </h2>
-        <p class="mt-2 max-w-2xl text-sm leading-relaxed text-[var(--text-secondary)]">
-          {homepage.topicMap.description}
+        <p class="mt-2 text-base font-semibold text-text">
+          從不同主題，找到值得深入了解的事
+        </p>
+        <p class="mt-2 text-sm leading-relaxed text-text-muted md:text-base">
+          有時候是想學會一種工具，有時候是遇到工作上的問題，也可能只是想多了解一個新觀念。這裡的內容主要分成四個方向，可以依照目前感興趣的主題開始探索。
         </p>
       </div>
       <a
-        href={homepage.topicMap.ctaHref}
-        class="tactile-press group inline-flex shrink-0 items-center gap-1 text-sm font-semibold text-[var(--text-primary)] hover:underline"
+        href="/topics/"
+        class="inline-flex shrink-0 items-center gap-1.5 text-sm font-semibold text-primary transition-[color,transform] duration-150 hover:underline active:scale-[0.97]"
       >
-        <span>{homepage.topicMap.ctaLabel}</span>
-        <span class="tactile-arrow" aria-hidden="true">→</span>
+        查看完整知識地圖 <span aria-hidden="true">→</span>
       </a>
     </div>
 
-    <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-      {
-        homepage.topicMap.pillars.map((pillar, idx) => (
-          <a
-            href={pillar.href}
-            class="tactile-card group flex flex-col justify-between rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-page)] p-6 hover:border-[var(--border-strong)] hover:bg-[var(--bg-surface)]/60"
-          >
-            <div>
-              <div class="mb-4 flex items-center justify-between">
-                <span class="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-[var(--bg-surface)] text-xs font-bold text-[var(--text-primary)] ring-1 ring-[var(--border-subtle)] transition-colors duration-150 group-hover:bg-[var(--accent)] group-hover:text-[#111111] group-hover:ring-[var(--accent)]">
-                  0{idx + 1}
-                </span>
-                <span class="tactile-arrow text-sm text-[var(--text-muted)] group-hover:text-[var(--text-primary)]" aria-hidden="true">
-                  ↗
-                </span>
-              </div>
-              <h3 class="text-lg font-bold text-[var(--text-primary)]">
-                {pillar.title}
-              </h3>
-              <p class="mt-2 text-sm leading-relaxed text-[var(--text-secondary)]">
-                {pillar.description}
-              </p>
-            </div>
+    <div class="mt-10 grid gap-5 md:grid-cols-2">
+      {topics.map((topic, index) => {
+        const custom = topicCopyMap[topic.href];
+        const description = custom?.description ?? topic.description;
+        const ctaLabel = custom?.ctaLabel ?? '瀏覽相關文章';
 
-            <div class="mt-5 border-t border-[var(--border-subtle)]/70 pt-3.5 text-xs font-medium text-[var(--text-muted)]">
-              {pillar.highlights.join(' · ')}
+        return (
+          <a
+            href={topic.href}
+            class="editorial-card group flex h-full flex-col rounded-2xl border border-border bg-background p-6"
+          >
+            <div class="flex items-center justify-between gap-3">
+              <span class="font-mono text-sm font-medium tabular-nums text-primary">
+                {String(index + 1).padStart(2, '0')}
+              </span>
+              <span class="shrink-0 whitespace-nowrap text-xs tabular-nums text-text-muted">
+                {topic.articleCount} 篇文章
+              </span>
             </div>
+            <h3 class="mt-4 text-xl font-bold tracking-[-0.015em] text-text transition-colors duration-150 group-hover:text-primary">
+              {topic.name}
+            </h3>
+            <p class="mt-2 flex-1 text-sm leading-relaxed text-text-muted">
+              {description}
+            </p>
+            <div class="mt-5 flex flex-wrap gap-2">
+              {topic.focusAreas.map((area) => (
+                <span class="shrink-0 whitespace-nowrap rounded-full bg-surface px-2.5 py-1 text-xs text-text-muted">
+                  {area}
+                </span>
+              ))}
+            </div>
+            <span class="mt-6 inline-flex items-center gap-1 text-sm font-semibold text-primary">
+              {ctaLabel}
+              <Icon
+                name="lucide:arrow-right"
+                class="h-4 w-4 transition-transform duration-150 group-hover:translate-x-0.5"
+              />
+            </span>
           </a>
-        ))
-      }
+        );
+      })}
     </div>
   </div>
 </section>
