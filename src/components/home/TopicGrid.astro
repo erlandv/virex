@@ -1,9 +1,9 @@
 ---
 import { Icon } from 'astro-icon/components';
-import type { HomeTopicItem } from '@/lib/homepage';
+import type { HomeTopic } from '@/lib/homepage';
 
 interface Props {
-  topics: HomeTopicItem[];
+  topics: HomeTopic[];
 }
 
 const { topics } = Astro.props;
@@ -29,17 +29,18 @@ const topicCopyMap: Record<string, { description: string; ctaLabel: string }> = 
 ---
 
 <section id="topics" class="bg-surface py-16 md:py-24" aria-labelledby="topics-title">
-  <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-    <div class="max-w-2xl" data-reveal>
-      <h2 id="topics-title" class="text-2xl font-extrabold tracking-tight text-text md:text-3xl">
-        探索知識主題
-      </h2>
-      <p class="mt-2 text-base font-semibold text-text md:text-lg">
-        從不同主題，找到值得深入了解的事
-      </p>
-      <p class="mt-3 text-sm leading-relaxed text-text-muted md:text-base">
-        有時候是想學會一種工具，有時候是遇到工作上的問題，也可能只是想多了解一個新觀念。<br class="hidden sm:inline" />
-        這裡的內容主要分成四個方向，可以依照目前感興趣的主題開始探索。
+  <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
+      <div class="max-w-xl">
+        <h2 id="topics-title" class="text-2xl font-extrabold tracking-tight text-text md:text-3xl">
+          探索知識主題
+        </h2>
+        <p class="mt-2 text-sm font-semibold text-text">
+          從不同主題，找到值得深入了解的事
+        </p>
+      </div>
+      <p class="max-w-md text-sm leading-relaxed text-text-muted md:text-right">
+        有時候是想學會一種工具，有時候是遇到工作上的問題，也可能只是想多了解一個新觀念。這裡的內容主要分成四個方向，可以依照目前感興趣的主題開始探索。
       </p>
     </div>
 
@@ -47,13 +48,11 @@ const topicCopyMap: Record<string, { description: string; ctaLabel: string }> = 
       {topics.map((topic, index) => {
         const custom = topicCopyMap[topic.href];
         const description = custom?.description ?? topic.description;
-        const ctaLabel = custom?.ctaLabel ?? `探索${topic.name}`;
+        const ctaLabel = custom?.ctaLabel ?? '瀏覽相關文章';
 
         return (
           <a
             href={topic.href}
-            data-reveal
-            style={`--reveal-delay: ${index * 70}ms;`}
             class="editorial-card group flex h-full flex-col rounded-2xl border border-border bg-background p-6 transition-colors hover:border-primary/40"
           >
             <div class="flex items-center justify-between gap-3">
@@ -65,14 +64,22 @@ const topicCopyMap: Record<string, { description: string; ctaLabel: string }> = 
             <h3 class="mt-4 text-xl font-bold tracking-tight text-text transition-colors group-hover:text-primary">
               {topic.name}
             </h3>
-            <p class="mt-2 flex-1 text-sm leading-relaxed text-text-muted">{description}</p>
-            <span class="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-primary">
+            <p class="mt-2 text-sm leading-relaxed text-text-muted">{description}</p>
+            <div class="mt-5 flex flex-wrap gap-2">
+              {topic.focusAreas.map((area) => (
+                <span class="rounded-full bg-surface px-2.5 py-1 text-xs text-text-muted">{area}</span>
+              ))}
+            </div>
+            <span class="mt-6 inline-flex items-center gap-1 text-sm font-semibold text-primary">
               {ctaLabel}
               <Icon name="lucide:arrow-right" class="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
             </span>
           </a>
         );
       })}
+    </div>
+    <div class="mt-7 text-right">
+      <a href="/topics/" class="text-sm font-semibold text-primary hover:underline">查看完整知識地圖 →</a>
     </div>
   </div>
 </section>

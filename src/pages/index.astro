@@ -30,6 +30,7 @@ const allTestimonials = await getCollection('testimonials', ({ data }) => !data.
 const featuredTestimonials = allTestimonials.filter((item) => item.data.featured);
 const readerFeedback = (featuredTestimonials.length > 0 ? featuredTestimonials : allTestimonials)
   .sort((a, b) => a.data.order - b.data.order)
+  .slice(0, homepageConfig.feedbackCount)
   .map((item) => ({
     quote: item.data.quote,
     author: item.data.author,
@@ -54,26 +55,22 @@ const readerFeedback = (featuredTestimonials.length > 0 ? featuredTestimonials :
 
   <section id="latest" class="bg-background py-16 md:py-24" aria-labelledby="latest-title">
     <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-      <div class="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
-        <div class="max-w-2xl">
+      <div class="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
+        <div>
           <h2 id="latest-title" class="text-2xl font-extrabold tracking-tight text-text md:text-3xl">
             最新文章
           </h2>
-          <p class="mt-2 text-base font-semibold text-text">
+          <p class="mt-2 text-sm font-semibold text-text">
             最近分享的內容
           </p>
-          <p class="mt-2 text-sm leading-relaxed text-text-muted md:text-base">
+          <p class="mt-1 text-sm leading-relaxed text-text-muted">
             持續整理新的閱讀心得、工具應用、工作經驗與觀察。
           </p>
         </div>
-        <a
-          href="/blog/"
-          class="inline-flex shrink-0 items-center justify-center rounded-full border border-border bg-surface px-5 py-2.5 text-sm font-semibold text-primary transition-colors hover:border-primary/40 hover:bg-primary hover:text-on-primary"
-        >
-          閱讀所有文章
+        <a href="/blog/" class="inline-flex items-center gap-1 text-sm font-semibold text-primary transition-colors hover:underline">
+          閱讀所有文章 <span aria-hidden="true">→</span>
         </a>
       </div>
-
       <div class="mt-10 border-t border-border">
         {latestPosts.map((post) => <ThemePostRow post={post} />)}
       </div>
