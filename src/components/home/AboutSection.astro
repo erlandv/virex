@@ -1,10 +1,18 @@
 ---
 import { Icon } from 'astro-icon/components';
 import { name, social } from '@/config/site';
+import { topics } from '@/lib/topic-curation';
+
+interface Props {
+  postCount: number;
+}
+
+const { postCount } = Astro.props;
+const topicCount = topics.length;
 ---
 
-<section id="about" class="bg-background py-16 md:py-24" aria-labelledby="about-title">
-  <div class="mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
+<section id="about" class="bg-background py-16 md:py-24">
+  <div class="mx-auto max-w-3xl px-4 text-center sm:px-6 lg:px-8">
     <img
       src="/avatar.webp"
       alt={name}
@@ -13,64 +21,79 @@ import { name, social } from '@/config/site';
       class="mx-auto h-24 w-24 shrink-0 rounded-full object-cover ring-2 ring-primary/15"
       loading="lazy"
     />
-    <h2 id="about-title" class="mt-4 text-2xl font-extrabold tracking-[-0.02em] text-text md:text-3xl">
+    <h2 class="mt-4 text-2xl font-extrabold tracking-tight text-text md:text-3xl">
       關於比利陳
     </h2>
 
-    <div class="mx-auto mt-8 max-w-[65ch] space-y-4 text-left text-base leading-relaxed text-text-muted">
-      <p class="font-semibold text-text">Hi，我是比利。</p>
-      <p>
-        過去十多年，我做過產品管理、品牌與整合行銷，也持續透過閱讀、研究與實際操作，探索不同的工具、方法與商業觀察。
+    <div class="mt-8 space-y-5 text-left text-base leading-relaxed text-text-muted">
+      <p class="text-text">
+        我是比利陳，過去十年跑過 PM、品牌與整合行銷。平常除了工作，最大的習慣就是透過大量閱讀、研究與觀察，把零散的知識整理成清楚的思考框架。
       </p>
       <p>
-        這個網站是我整理知識、分享經驗與記錄想法的地方。內容涵蓋 AI、行銷、商業、工作、閱讀與個人成長。
+        這個網站記錄的，是我從好書、產業觀察與工作經驗裡梳理出來的「更好的做法」——不一定每一招都是我從零發明的，但都是經過消化、拆解後，能真正幫你在學習、輸出與日常工作上少走彎路的實用方法。
       </p>
       <p>
-        如果你也喜歡探索新事物，歡迎從感興趣的主題開始閱讀。
+        網站文章與電子報由我真人思考與AI協助產出，希望能陪你一起建立更系統化的成長節奏。
       </p>
     </div>
 
-    <div class="mt-8 flex flex-wrap items-center justify-center gap-x-5 gap-y-3 text-xs text-text-muted">
+    <p class="mt-8 text-center text-sm leading-relaxed text-text-muted">
+      目前累積 <strong class="tabular-nums text-text">{topicCount}</strong> 個主題、
+      <strong class="tabular-nums text-text">4</strong> 套教學、
+      <strong class="tabular-nums text-text">{postCount}</strong> 篇文章。
+    </p>
+
+    <div class="mt-5 flex flex-wrap items-center justify-center gap-4 text-xs text-text-muted">
       <a
-        href="/about/"
-        class="inline-flex items-center gap-1.5 rounded-full border border-border bg-surface px-4 py-2 text-sm font-semibold text-text transition-[color,border-color,transform] duration-150 hover:border-primary/40 hover:text-primary active:scale-[0.97]"
+        href={social.youtube}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-flex items-center gap-1.5 transition-colors hover:text-primary"
       >
-        認識比利
-        <Icon name="lucide:arrow-right" class="h-3.5 w-3.5" />
+        <Icon name="lucide:youtube" class="h-4 w-4" />
+        YouTube
       </a>
-      <a href={social.youtube} target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 transition-colors duration-150 hover:text-primary">
-        <Icon name="lucide:youtube" class="h-4 w-4 shrink-0" /> YouTube
+      <a
+        href={social.instagram}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-flex items-center gap-1.5 transition-colors hover:text-primary"
+      >
+        <Icon name="lucide:instagram" class="h-4 w-4" />
+        Instagram
       </a>
-      <a href={social.instagram} target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 transition-colors duration-150 hover:text-primary">
-        <Icon name="lucide:instagram" class="h-4 w-4 shrink-0" /> Instagram
-      </a>
-      <a href={social.x} target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 transition-colors duration-150 hover:text-primary">
-        <Icon name="lucide:message-circle" class="h-4 w-4 shrink-0" /> Threads
+      <a
+        href={social.x}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-flex items-center gap-1.5 transition-colors hover:text-primary"
+      >
+        <Icon name="lucide:message-circle" class="h-4 w-4" />
+        Threads
       </a>
     </div>
 
-    <div id="newsletter" class="mx-auto mt-14 max-w-3xl rounded-2xl border border-border bg-surface p-6 sm:p-8">
-      <p class="text-xs font-bold tracking-[0.2em] text-primary">電子報</p>
-      <h3 class="mt-2 text-xl font-extrabold tracking-[-0.02em] text-text md:text-2xl">
-        把值得探索與思考的事情，定期寄給你。
+    <div class="mt-14 rounded-2xl border border-border bg-surface p-6">
+      <h3 class="text-xl font-extrabold tracking-tight text-text md:text-2xl">
+        把值得探索與思考的事情，每週寄給你
       </h3>
-      <div class="mx-auto mt-3 max-w-[65ch] space-y-2 text-sm leading-relaxed text-text-muted md:text-base">
-        <p class="font-medium text-text">Hi，我是 Billy。</p>
-        <p>我會分享近期的閱讀、工具應用、工作觀察與一些還在思考中的問題。</p>
-        <p>如果你也喜歡這些內容，歡迎訂閱電子報。</p>
-      </div>
+      <p class="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-text-muted md:text-base">
+        網路上的 AI 摘要已經夠多了。這份電子報全程由我真人思考與撰寫，每週分享一則閱讀啟發、實測過的工具心得，以及在工作之餘持續輸出的真實覆盤。
+      </p>
 
       <div class="mt-6 flex flex-col items-center gap-3">
         <a
           href="https://billy4select.substack.com/"
           target="_blank"
           rel="noopener noreferrer"
-          class="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-bold text-on-primary transition-[background-color,box-shadow,transform,translate,scale] duration-150 hover:bg-primary-dark hover:shadow-md hover:shadow-primary/20 active:scale-[0.97]"
+          class="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-bold text-on-primary transition-[background-color,box-shadow,transform,translate,scale] active:scale-[0.97] hover:bg-primary-dark hover:shadow-md hover:shadow-primary/20"
         >
           訂閱電子報
           <Icon name="lucide:arrow-right" class="h-4 w-4" />
         </a>
-        <p class="text-[11px] text-text-muted">點擊後將開啟 Substack 訂閱頁面 · 可隨時取消訂閱</p>
+        <p class="text-[11px] text-text-muted">
+          點擊後將開啟 Substack 訂閱頁面 · 不發垃圾信，隨時一鍵退訂
+        </p>
       </div>
     </div>
   </div>
