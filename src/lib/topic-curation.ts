@@ -52,6 +52,7 @@ export const articleOutcomes: Record<string, string> = {
   // === 4. Threads 經營教學（10 章） ===
   'threads-not-pro': '卸下「一定要像專家才敢發」的包袱，用真實觀察與對話感開始在 Threads 輸出。',
   'threads-what-to-post': '建立日常觀察、經驗拆解與提問互動的選題庫，不再每天對著空白框發呆。',
+  'threads-no-traffic-diagnosis': '用症狀對照表判斷 Threads 卡在哪個階段，再用 5 個原因與兩週排查法逐項修正。',
   'threads-writing': '掌握短文節奏、開頭鉤子與清楚段落，讓滑手機的讀者願意停下來看完。',
   'threads-rhythm': '設計可長期維持的發文與互動節奏，不被短期流量起伏牽著鼻子走。',
   'threads-persona': '讓帳號展現一致的觀點、語氣與取捨標準，建立讓人記得住的個人辨識度。',
@@ -413,6 +414,7 @@ export const topics: Topic[] = [
     articleIds: [
       'threads-not-pro',
       'threads-what-to-post',
+      'threads-no-traffic-diagnosis',
       'threads-writing',
       'threads-rhythm',
       'threads-persona',
