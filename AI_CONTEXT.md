@@ -73,6 +73,7 @@
 
 | 日期 | 任務摘要 | 改動檔案 | 狀態 |
 | --- | --- | --- | --- |
+| 2026-12-02 | 優化知識地圖頁面（`/topics/`）UI 層次、掃讀節奏與行動端互動體驗（Hero 規模錨點、01–04 編號、按鈕化計數、子分類膠囊防溢位、整列「從這篇開始」微卡片、`hover: none` 與 `prefers-reduced-motion` 隔離） | `src/pages/topics/index.astro`, `AI_CONTEXT.md` | 已上線 |
 | 2026-12-02 | 修復 `topic-curation.ts` 被覆寫導致的 Cloudflare Pages 建置失敗（還原 `topics`、`ArticleTopicCluster`、`getArticleTopicCluster` 並登記 2 篇新文摘要）；批次修復 14 篇文章共 31 處 CommonMark 中文標點 `**` 粗體失效；修正 `check-content.mjs` 跨行誤報 | `src/lib/topic-curation.ts`, `src/content/blog/*.md` (14 篇), `tools/check-content.mjs`, `AI_CONTEXT.md` | 已上線 |
 | 2026-12-02 | 完成 P3-0 與 P3-1：登記 2 篇新文摘要、新增 P3 清單並擴充 `check-content.mjs` 孤島頁與品牌規範檢查 | `src/lib/topic-curation.ts`, `tools/check-content.mjs`, `AI_CONTEXT.md` | 已上線 (`b5e92c2`) |
 | 2026-12-02 | 新增 2 篇「商業與經營思考」基礎文（定價策略、MVP 驗證與損益兩平計算），完成四大主題閉環 | `src/content/blog/pricing-strategy-value-based-guide.md`, `src/content/blog/mvp-validation-and-break-even-guide.md` | 已上線 (`95484cb`) |
@@ -82,4 +83,3 @@
 | 2026-12-02 | 完成 P2 批次 A：為 19 篇工具／工作流／平台／數據文章補齊 E-E-A-T 實測證據欄位 | `src/content/blog/*.md` (19 篇), `AI_CONTEXT.md` | 已上線 (`838ac43`) |
 | 2026-12-01 | 建立 0.1 秒零依賴文章檢查腳本 `tools/check-content.mjs`；將省算力鐵律寫入 `AGENTS.md` 與 `AI_CONTEXT.md`，拆分 P2 批次 A–D | `tools/check-content.mjs`, `AGENTS.md`, `AI_CONTEXT.md` | 已上線 (`229f725`) |
 | 2026-12-01 | 完成 P1 全三項：統一四大主題敘事與 `llms.txt`、清理並補齊 `topic-curation.ts`（90/90）、補齊 25 篇文章 `pillar`（90/90）、釐清 5 組重疊文章角色分工 | `src/pages/about.astro`, `src/components/home/AboutSection.astro`, `src/pages/faq.astro`, `public/llms.txt`, `src/lib/topic-curation.ts`, `src/lib/themes.ts`, `src/content/blog/*.md` (29 篇), `AI_CONTEXT.md` | 已上線 (`f6a6215`) |
-| 2026-12-01 | 完成 P0 全四項：Threads 沒流量重疊整併、補齊 6 篇缺 OG 圖、補齊 2 張知識沉澱 SVG、批次清理 84 篇文章共 116 條舊 `/topics/` 內鏈 | `src/content/blog/*.md` (84 篇), `public/images/blog/ai-knowledge-capture-*.svg` (2 張), `public/og/*.png` (7 張), `tools/og-manifest.json`, `AI_CONTEXT.md` | 已上線 |
