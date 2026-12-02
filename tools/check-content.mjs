@@ -12,6 +12,8 @@
  *   3. category 不在四大核心主題內
  *   4. 全文出現已停用的 kit.com
  *   5. /images/... 圖片不存在於 public/，或 /blog/...、/topics/... 內部連結指向不存在頁面或舊版路徑
+ *   6. 正文缺少連往 /topics/.../ 四大核心主題頁的內部連結（防孤島頁）
+ *   7. NARRATIVE ENGINE 附近誤出現「免費」字樣
  *
  * 一般提醒（Exit Code 0，不阻斷）：
  *   1. 尚未生成 public/og/<slug>.png
@@ -372,6 +374,23 @@ function checkImageExists(imageUrl) {
   return fs.existsSync(fullPath);
 }
 
+/**
+ * 檢查 NARRATIVE ENGINE 附近（前後約 120 字元）是否誤出現「免費」字樣
+ */
+function hasNarrativeEngineFreeWarning(cleanedBody) {
+  const re = /NARRATIVE\s*ENGINE/gi;
+  for (const match of cleanedBody.matchAll(re)) {
+    const idx = match.index ?? 0;
+    const start = Math.max(0, idx - 120);
+    const end = Math.min(cleanedBody.length, idx + match[0].length + 120);
+    const windowText = cleanedBody.slice(start, end);
+    if (/免費/.test(windowText)) {
+      return true;
+    }
+  }
+  return false;
+}
+
 function main() {
   if (!fs.existsSync(BLOG_DIR)) {
     console.error(`❌ 找不到文章目錄：${BLOG_DIR}`);
@@ -477,8 +496,9 @@ function main() {
       fileErrors.push(`frontmatter image 圖片不存在：${data.image}`);
     }
 
-    // 8. 文內圖片與內部連結檢查
+    // 8. 文內圖片、內部連結、孤島頁與品牌規範檢查
     const { imageRefs, internalLinks } = extractLinksAndImages(body);
+    let hasTopicHubLink = false;
 
     for (const imgUrl of imageRefs) {
       if (!checkImageExists(imgUrl)) {
@@ -501,6 +521,7 @@ function main() {
       }
 
       if (cleanPath === '/topics' || cleanPath === '/topics/') {
+        hasTopicHubLink = true;
         continue;
       }
       if (cleanPath.startsWith('/topics/')) {
@@ -509,8 +530,23 @@ function main() {
           fileErrors.push(
             `無效或舊版的 /topics/ 內部連結：${linkUrl}（僅允許 work-ai / marketing-brand / business-thinking / learning-thinking）`
           );
+        } else {
+          hasTopicHubLink = true;
         }
       }
+    }
+
+    if (!hasTopicHubLink) {
+      fileErrors.push(
+        '正文缺少連往 /topics/.../ 四大核心主題頁的內部連結（防孤島頁）'
+      );
+    }
+
+    const cleanedBody = stripCodeBlocks(body);
+    if (hasNarrativeEngineFreeWarning(cleanedBody)) {
+      fileErrors.push(
+        'NARRATIVE ENGINE 附近出現「免費」字樣，請確認是否違反品牌定位規範'
+      );
     }
 
     if (fileErrors.length > 0) {
