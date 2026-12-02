@@ -6,6 +6,8 @@
  * - 新增文章時，只需在 `articleOutcomes` 補上一句「讀完這篇能帶走什麼具體成果」，並確認文章 frontmatter 已填寫 `pillar` 與 `matrixRole`。
  */
 
+import { getThemeByName, type ThemeMeta } from './themes';
+
 export type PillarId =
   | 'positioning'
   | 'ai-workflow'
@@ -108,6 +110,53 @@ export const TOPIC_CARDS: TopicCardMeta[] = [
     ],
   },
 ];
+
+/**
+ * 依據文章分類或 slug 取得所屬的主題群組資訊（供文章頁顯示所屬主題與導流）
+ */
+export function getArticleTopicCluster(category?: string, slug?: string): ThemeMeta {
+  const byCategory = getThemeByName(category);
+  if (byCategory) return byCategory;
+
+  const s = (slug || '').toLowerCase();
+  if (
+    s.startsWith('ai-') ||
+    s.includes('notebooklm') ||
+    s.includes('claude') ||
+    s.includes('chatgpt') ||
+    s.includes('judgment-in-ai-era') ||
+    s.includes('one-person-company-ai-work-system')
+  ) {
+    return getThemeByName('工作方法與 AI')!;
+  }
+
+  if (
+    s.startsWith('business-') ||
+    s.includes('why-business-exists') ||
+    s.includes('business-school') ||
+    s.includes('company-strategy') ||
+    s.includes('zero-price') ||
+    s.includes('sales-forecast') ||
+    s.includes('knowledge-business') ||
+    s.includes('pricing-strategy') ||
+    s.includes('mvp-validation')
+  ) {
+    return getThemeByName('商業與經營思考')!;
+  }
+
+  if (
+    s.includes('learning') ||
+    s.includes('knowledge-system') ||
+    s.includes('self-study') ||
+    s.includes('deliberate-practice') ||
+    s.includes('career-') ||
+    s.includes('book-notes')
+  ) {
+    return getThemeByName('閱讀、學習與思考')!;
+  }
+
+  return getThemeByName('行銷與個人品牌')!;
+}
 
 /**
  * 五大內容支柱（Pillar）設定：用於文章矩陣推薦與跨領域串聯
