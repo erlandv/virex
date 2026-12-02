@@ -11,8 +11,8 @@ const { postCount } = Astro.props;
 const themeCount = blogThemes.length;
 ---
 
-<section id="about" class="bg-background py-16 md:py-24">
-  <div class="mx-auto max-w-3xl px-4 text-center sm:px-6 lg:px-8">
+<section id="about" class="bg-background py-12 md:py-16">
+  <div class="mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
     <img
       src="/avatar.webp"
       alt={name}
@@ -21,11 +21,11 @@ const themeCount = blogThemes.length;
       class="mx-auto h-24 w-24 shrink-0 rounded-full object-cover ring-2 ring-primary/15"
       loading="lazy"
     />
-    <h2 class="mt-4 text-2xl font-extrabold tracking-tight text-text md:text-3xl">
+    <h2 class="mt-4 text-2xl font-extrabold tracking-[-0.02em] text-text md:text-3xl">
       關於比利陳
     </h2>
 
-    <div class="mt-8 space-y-5 text-left text-base leading-relaxed text-text-muted">
+    <div class="mx-auto mt-8 max-w-[65ch] space-y-5 text-left text-base leading-relaxed text-text-muted">
       <p class="text-text">
         我是比利陳，過去十年跑過 PM、品牌與整合行銷。平常除了工作，最大的習慣就是透過大量閱讀、研究與觀察，把零散的知識整理成清楚的思考框架。
       </p>
@@ -44,36 +44,36 @@ const themeCount = blogThemes.length;
         href={social.youtube}
         target="_blank"
         rel="noopener noreferrer"
-        class="inline-flex items-center gap-1.5 transition-colors hover:text-primary"
+        class="inline-flex items-center gap-1.5 transition-colors duration-150 hover:text-primary"
       >
-        <Icon name="lucide:youtube" class="h-4 w-4" />
+        <Icon name="lucide:youtube" class="h-4 w-4 shrink-0" />
         YouTube
       </a>
       <a
         href={social.instagram}
         target="_blank"
         rel="noopener noreferrer"
-        class="inline-flex items-center gap-1.5 transition-colors hover:text-primary"
+        class="inline-flex items-center gap-1.5 transition-colors duration-150 hover:text-primary"
       >
-        <Icon name="lucide:instagram" class="h-4 w-4" />
+        <Icon name="lucide:instagram" class="h-4 w-4 shrink-0" />
         Instagram
       </a>
       <a
         href={social.x}
         target="_blank"
         rel="noopener noreferrer"
-        class="inline-flex items-center gap-1.5 transition-colors hover:text-primary"
+        class="inline-flex items-center gap-1.5 transition-colors duration-150 hover:text-primary"
       >
-        <Icon name="lucide:message-circle" class="h-4 w-4" />
+        <Icon name="lucide:message-circle" class="h-4 w-4 shrink-0" />
         Threads
       </a>
     </div>
 
-    <div class="mt-14 rounded-2xl border border-border bg-surface p-6">
-      <h3 class="text-xl font-extrabold tracking-tight text-text md:text-2xl">
+    <div class="mt-12 rounded-2xl border border-border bg-surface p-6 sm:p-8">
+      <h3 class="text-xl font-extrabold tracking-[-0.02em] text-text md:text-2xl">
         把值得探索與思考的事情，每週寄給你
       </h3>
-      <p class="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-text-muted md:text-base">
+      <p class="mx-auto mt-3 max-w-[65ch] text-sm leading-relaxed text-text-muted md:text-base">
         每週一則閱讀啟發與實測過的工具心得，全程由我真人思考與撰寫。
       </p>
 
@@ -82,10 +82,14 @@ const themeCount = blogThemes.length;
           href="https://billy4select.substack.com/"
           target="_blank"
           rel="noopener noreferrer"
-          class="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-bold text-on-primary transition-[background-color,box-shadow,transform,translate,scale] active:scale-[0.97] hover:bg-primary-dark hover:shadow-md hover:shadow-primary/20"
+          class="group inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-bold text-on-primary transition-[color,background-color,border-color,transform] duration-150 hover:bg-primary-dark active:scale-[0.97]"
         >
-          訂閱電子報
-          <Icon name="lucide:arrow-right" class="h-4 w-4" />
+          <span>訂閱電子報</span>
+          <Icon
+            name="lucide:arrow-right"
+            aria-hidden="true"
+            class="h-4 w-4 shrink-0 transition-transform duration-150 group-hover:translate-x-0.5"
+          />
         </a>
         <p class="text-[11px] text-text-muted">
           在 Substack 訂閱，隨時可退訂

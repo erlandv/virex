@@ -14,9 +14,10 @@ interface Props {
 const { tags, current = 'all' } = Astro.props;
 
 const base =
-  'px-4 py-2 rounded-full text-xs font-medium transition-[color,background-color,border-color,transform,translate,scale] active:scale-[0.97] border';
-const on = 'bg-primary/10 text-primary border-primary font-semibold';
-const off = 'bg-surface text-text-muted border-transparent hover:bg-primary/10 hover:text-primary';
+  'inline-flex max-w-full items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-xs font-medium leading-snug transition-[color,background-color,border-color,transform] duration-150 active:scale-[0.97]';
+const on = 'border-primary bg-primary/10 font-semibold text-primary';
+const off =
+  'border-border bg-surface text-text-muted hover:border-primary/40 hover:bg-primary/5 hover:text-primary';
 ---
 
 <nav aria-label="文章分類" class="flex flex-wrap items-center gap-2">
@@ -25,7 +26,7 @@ const off = 'bg-surface text-text-muted border-transparent hover:bg-primary/10 h
     aria-current={current === 'all' ? 'page' : undefined}
     class:list={[base, current === 'all' ? on : off]}
   >
-    全部文章
+    <span>全部文章</span>
   </a>
 
   {
@@ -35,8 +36,8 @@ const off = 'bg-surface text-text-muted border-transparent hover:bg-primary/10 h
         aria-current={current === tag.name ? 'page' : undefined}
         class:list={[base, current === tag.name ? on : off]}
       >
-        {tag.name}
-        <span class="ml-1 opacity-50">{tag.count}</span>
+        <span>{tag.name}</span>
+        <span class="shrink-0 whitespace-nowrap tabular-nums opacity-70">{tag.count}</span>
       </a>
     ))
   }

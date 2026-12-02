@@ -141,7 +141,7 @@ const minHeightClass = {
   default: 'py-section',
   compact: 'py-10 md:py-12',
   large: 'py-20 md:py-24 lg:min-h-[600px] lg:flex lg:items-center',
-  screen: 'min-h-[80vh] flex items-center',
+  screen: 'min-h-[80dvh] flex items-center',
 }[minHeight];
 
 const contentWidthClass = minHeight === 'compact' || minHeight === 'large' ? 'max-w-4xl' : 'max-w-3xl';
@@ -228,7 +228,7 @@ const buttonAlignClass = align === 'left' ? 'justify-start' : 'justify-center';
         title.includes('\n') ? (
           <h1
             class:list={[
-              'hero-stagger-1 font-bold leading-tight tracking-tight',
+              'hero-stagger-1 font-bold leading-tight tracking-[-0.025em]',
               minHeight === 'large' || minHeight === 'screen'
                 ? 'text-[clamp(1.6rem,6.6vw,3.25rem)]'
                 : 'text-4xl sm:text-5xl lg:text-6xl',
@@ -245,7 +245,7 @@ const buttonAlignClass = align === 'left' ? 'justify-start' : 'justify-center';
         ) : (
           <h1
             class:list={[
-              'hero-stagger-1 text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight tracking-tight whitespace-pre-line',
+              'hero-stagger-1 text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight tracking-[-0.025em] whitespace-pre-line',
               textClasses.heading,
             ]}
           >
@@ -257,7 +257,8 @@ const buttonAlignClass = align === 'left' ? 'justify-start' : 'justify-center';
         subtitle.includes('\n') ? (
           <p
             class:list={[
-              'hero-stagger-2 mx-auto mt-6 max-w-2xl text-[15.5px] sm:text-xl leading-relaxed text-pretty',
+              'hero-stagger-2 mt-6 max-w-[65ch] text-[15.5px] sm:text-xl leading-relaxed text-pretty',
+              align !== 'left' && 'mx-auto',
               textClasses.body,
             ]}
           >
@@ -269,7 +270,13 @@ const buttonAlignClass = align === 'left' ? 'justify-start' : 'justify-center';
             ))}
           </p>
         ) : (
-          <p class:list={['hero-stagger-2 mt-6 text-base sm:text-xl leading-relaxed text-pretty', textClasses.body]}>
+          <p
+            class:list={[
+              'hero-stagger-2 mt-6 max-w-[65ch] text-base sm:text-xl leading-relaxed text-pretty',
+              align !== 'left' && 'mx-auto',
+              textClasses.body,
+            ]}
+          >
             {subtitle}
           </p>
         )
@@ -284,7 +291,7 @@ const buttonAlignClass = align === 'left' ? 'justify-start' : 'justify-center';
       <div class:list={['hero-stagger-3 mt-10 flex flex-col sm:flex-row items-center gap-4', buttonAlignClass]}>
         <a
           href={primaryCTA.href}
-          class="inline-flex items-center justify-center px-6 py-3 rounded-full bg-primary text-on-primary font-medium transition-[transform,translate,scale,background-color,box-shadow] duration-200 active:scale-[0.97] hover:-translate-y-0.5 hover:bg-primary-dark hover:shadow-lg hover:shadow-primary/25 w-full sm:w-auto"
+          class="inline-flex items-center justify-center px-6 py-3 rounded-full bg-primary text-on-primary font-medium transition-[color,background-color,border-color,transform] duration-150 active:scale-[0.97] hover:bg-primary-dark w-full sm:w-auto"
         >
           {primaryCTA.label}
         </a>
@@ -293,7 +300,7 @@ const buttonAlignClass = align === 'left' ? 'justify-start' : 'justify-center';
             <a
               href={secondaryCTA.href}
               class:list={[
-                'inline-flex items-center justify-center px-6 py-3 rounded-full border font-medium transition-[transform,translate,scale,background-color,box-shadow] duration-200 active:scale-[0.97] hover:-translate-y-0.5 w-full sm:w-auto',
+                'inline-flex items-center justify-center px-6 py-3 rounded-full border font-medium transition-[color,background-color,border-color,transform] duration-150 active:scale-[0.97] w-full sm:w-auto',
                 textClasses.button,
               ]}
             >

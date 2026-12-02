@@ -1,4 +1,5 @@
 ---
+import { Icon } from 'astro-icon/components';
 import { postUrl } from '@/lib/blog';
 import type { BlogPost } from '@/lib/blog';
 import { calculateReadingTime } from '@/lib/utils';
@@ -26,38 +27,42 @@ const dataThemes = filterSlugs && filterSlugs.length > 0 ? filterSlugs.join(' ')
   data-blog-post
   data-theme={theme.slug}
   data-themes={dataThemes}
-  class:list={[
-    'group grid gap-4 border-b border-border py-6 transition-colors hover:bg-surface/80 sm:items-center',
-    image ? 'sm:grid-cols-[minmax(0,1fr)_140px]' : '',
-  ]}
+  class="group flex flex-col gap-3 border-b border-border py-5 transition-[color,background-color,border-color,transform] duration-150 hover:bg-surface/60 active:scale-[0.99] sm:flex-row sm:items-start sm:justify-between sm:gap-6"
 >
-  <div class="flex min-w-0 flex-col">
-    <div class="flex flex-wrap items-center gap-2 text-[11px] font-medium text-text-muted">
-      {showCategory && (
-        <>
-          <span class="inline-flex items-center rounded-full border border-primary/20 bg-primary/5 px-2 py-0.5 text-[11px] font-semibold tracking-wide text-primary">
-            {theme.name}
-          </span>
-          <span class="h-1 w-1 rounded-full bg-border" aria-hidden="true" />
-        </>
-      )}
-      <time datetime={post.data.publishedDate.toISOString()}>
-        {publishedDate}
-      </time>
-      <span class="h-1 w-1 rounded-full bg-border" aria-hidden="true"></span>
-      <span>{readingTime} 分鐘</span>
-    </div>
-    <h3 class="mt-2 text-lg font-bold leading-snug text-text transition-colors group-hover:text-primary">
+  <div class="min-w-0 flex-1">
+    <h3 class="text-base font-bold leading-snug tracking-[-0.015em] text-text transition-colors duration-150 group-hover:text-primary sm:text-lg">
       {post.data.title}
     </h3>
-    <p class="mt-1.5 line-clamp-2 text-sm text-text-muted sm:line-clamp-1">
+    <p class="mt-1.5 max-w-[65ch] line-clamp-2 text-sm leading-relaxed text-text-muted sm:line-clamp-1">
       {post.data.description}
     </p>
   </div>
 
+  <div class="flex shrink-0 flex-wrap items-center gap-x-2.5 gap-y-1.5 sm:flex-col sm:items-end sm:gap-1.5">
+    {
+      showCategory && (
+        <span class="inline-flex max-w-full items-center rounded-full border border-border bg-surface px-2.5 py-0.5 text-[11px] font-medium leading-snug text-text-muted">
+          {theme.name}
+        </span>
+      )
+    }
+    <div class="flex shrink-0 items-center gap-2 text-xs font-medium tabular-nums text-text-muted">
+      <time datetime={post.data.publishedDate.toISOString()} class="shrink-0 whitespace-nowrap tabular-nums">
+        {publishedDate}
+      </time>
+      <span class="h-1 w-1 shrink-0 rounded-full bg-border" aria-hidden="true"></span>
+      <span class="shrink-0 whitespace-nowrap tabular-nums">{readingTime} 分鐘</span>
+      <Icon
+        name="lucide:arrow-right"
+        aria-hidden="true"
+        class="hidden h-3.5 w-3.5 shrink-0 text-text-muted transition-[color,transform] duration-150 group-hover:translate-x-0.5 group-hover:text-primary sm:inline-block"
+      />
+    </div>
+  </div>
+
   {
     image && (
-      <div class="order-first overflow-hidden rounded-xl border border-border bg-surface sm:order-none">
+      <div class="order-first w-full overflow-hidden rounded-xl border border-border bg-surface sm:order-none sm:w-32 sm:shrink-0">
         <img
           src={image}
           alt=""
@@ -65,7 +70,7 @@ const dataThemes = filterSlugs && filterSlugs.length > 0 ? filterSlugs.join(' ')
           height="158"
           loading="lazy"
           decoding="async"
-          class="aspect-[16/9] h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+          class="aspect-[16/9] h-full w-full object-cover transition-transform duration-200 group-hover:scale-[1.02]"
         />
       </div>
     )

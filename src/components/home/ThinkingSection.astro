@@ -1,4 +1,5 @@
 ---
+import { Icon } from 'astro-icon/components';
 import type { CollectionEntry } from 'astro:content';
 import { postUrl } from '@/lib/blog';
 
@@ -9,7 +10,7 @@ interface Props {
 const { posts } = Astro.props;
 ---
 
-<section id="thinking" class="bg-background py-16 md:py-24" aria-labelledby="thinking-title">
+<section id="thinking" class="bg-background py-12 md:py-16" aria-labelledby="thinking-title">
   <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
     <div class="max-w-[65ch]">
       <h2 id="thinking-title" class="text-2xl font-extrabold tracking-[-0.02em] text-text md:text-3xl">
@@ -20,7 +21,7 @@ const { posts } = Astro.props;
       </p>
     </div>
 
-    <div class="mt-10 grid gap-5 md:grid-cols-3">
+    <div class="mt-8 grid gap-4 md:grid-cols-3">
       {
         posts.map((post) => (
           <a
@@ -33,6 +34,14 @@ const { posts } = Astro.props;
             <p class="mt-2 line-clamp-2 text-sm leading-relaxed text-text-muted">
               {post.data.description}
             </p>
+            <span class="mt-auto inline-flex items-center gap-1 pt-4 text-xs font-semibold text-primary">
+              <span>閱讀這篇</span>
+              <Icon
+                name="lucide:arrow-right"
+                aria-hidden="true"
+                class="h-3.5 w-3.5 shrink-0 transition-transform duration-150 group-hover:translate-x-0.5"
+              />
+            </span>
           </a>
         ))
       }

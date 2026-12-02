@@ -29,24 +29,29 @@ const getContext = (role: string, company: string) => {
 };
 ---
 
-<section id="feedback" class="bg-surface py-16 md:py-24" aria-labelledby="feedback-title">
+<section id="feedback" class="bg-surface py-12 md:py-16" aria-labelledby="feedback-title">
   <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-    <div class="flex flex-wrap items-end justify-between gap-6" data-reveal>
-      <div class="max-w-2xl">
-        <h2 id="feedback-title" class="text-2xl font-extrabold tracking-tight text-text md:text-3xl">
+    <div class="flex flex-wrap items-end justify-between gap-4">
+      <div class="max-w-[65ch]">
+        <h2 id="feedback-title" class="text-2xl font-extrabold tracking-[-0.02em] text-text md:text-3xl">
           讀者怎麼說
         </h2>
       </div>
       <a
         href="/testimonials/"
-        class="inline-flex items-center gap-1 text-sm font-semibold text-primary underline decoration-primary/30 decoration-1 underline-offset-4 transition-colors hover:text-primary-dark hover:decoration-primary"
+        class="group inline-flex shrink-0 items-center gap-1.5 text-sm font-semibold text-primary transition-[color,transform] duration-150 hover:text-primary-dark active:scale-[0.97]"
       >
-        看更多讀者怎麼說
-        <span aria-hidden="true">→</span>
+        <span>看更多讀者怎麼說</span>
+        <span
+          aria-hidden="true"
+          class="inline-block transition-transform duration-150 group-hover:translate-x-0.5"
+        >
+          →
+        </span>
       </a>
     </div>
 
-    <div class="feedback-marquee-viewport mt-10 py-2" data-reveal style="--reveal-delay: 80ms;">
+    <div class="feedback-marquee-viewport mt-8 py-2">
       <div class="feedback-marquee-track">
         {
           [false, true].map((isDup) => (
@@ -64,15 +69,15 @@ const getContext = (role: string, company: string) => {
                       <img
                         src={item.avatar}
                         alt={isDup ? '' : item.author}
-                        class="h-10 w-10 rounded-full object-cover"
+                        class="h-10 w-10 shrink-0 rounded-full object-cover"
                         loading="lazy"
                       />
                     ) : (
-                      <span class="flex h-10 w-10 items-center justify-center rounded-full bg-primary/10 text-sm font-bold text-primary">
+                      <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-primary/10 text-sm font-bold text-primary">
                         {getInitials(item.author)}
                       </span>
                     )}
-                    <div>
+                    <div class="min-w-0">
                       <div class="text-sm font-bold text-text">{item.author}</div>
                       <div class="mt-0.5 text-xs text-text-muted">
                         {getContext(item.role, item.company)}

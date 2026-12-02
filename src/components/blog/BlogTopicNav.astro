@@ -1,4 +1,5 @@
 ---
+import { Icon } from 'astro-icon/components';
 import { themeUrl, type BlogTheme } from '@/lib/themes';
 
 interface Props {
@@ -14,30 +15,45 @@ const totalCount = explicitTotalCount ?? items.reduce((sum, item) => sum + item.
 
 {
   variant === 'cards' ? (
-    <nav aria-label="文章研究主題" class="grid grid-cols-1 gap-3 sm:grid-cols-2">
-      {items.map(({ theme, count }) => (
+    <nav aria-label="文章研究主題" class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+      {items.map(({ theme, count }, index) => (
         <a
           href={themeUrl(theme.slug)}
           aria-current={current === theme.slug ? 'page' : undefined}
           class:list={[
-            'group flex min-h-36 flex-col justify-between rounded-2xl border p-6 transition-[transform,translate,scale,border-color,background-color,box-shadow] duration-200 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md',
+            'group flex min-h-36 flex-col justify-between rounded-2xl border p-6 transition-[color,background-color,border-color,transform] duration-150 active:scale-[0.99]',
             current === theme.slug
               ? 'border-primary bg-primary/10'
               : 'border-border bg-surface hover:border-primary/40 hover:bg-primary/5',
           ]}
         >
           <div>
-            <div class="flex items-center justify-end gap-3">
-              <span class="text-[11px] font-medium text-text-muted">{count} 篇</span>
+            <div class="flex items-center justify-between gap-3">
+              <span
+                class="font-mono text-xs font-semibold tracking-widest text-primary/80 tabular-nums"
+                aria-hidden="true"
+              >
+                {String(index + 1).padStart(2, '0')}
+              </span>
+              <span class="shrink-0 whitespace-nowrap text-xs font-medium tabular-nums text-text-muted">
+                {count} 篇
+              </span>
             </div>
-            <h2 class="mt-3 text-lg font-bold tracking-tight text-text group-hover:text-primary">
+            <h2 class="mt-2 text-lg font-bold tracking-[-0.015em] text-text transition-colors duration-150 group-hover:text-primary">
               {theme.name}
             </h2>
-            <p class="mt-2 text-sm leading-relaxed text-text-muted line-clamp-3">
+            <p class="mt-2 max-w-[65ch] text-sm leading-relaxed text-text-muted line-clamp-3">
               {theme.description}
             </p>
           </div>
-          <span class="mt-4 text-xs font-semibold text-primary">看這個主題 →</span>
+          <span class="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-primary">
+            <span>看這個主題</span>
+            <Icon
+              name="lucide:arrow-right"
+              aria-hidden="true"
+              class="h-3.5 w-3.5 shrink-0 transition-transform duration-150 group-hover:translate-x-0.5"
+            />
+          </span>
         </a>
       ))}
     </nav>
@@ -48,14 +64,14 @@ const totalCount = explicitTotalCount ?? items.reduce((sum, item) => sum + item.
         data-blog-filter="all"
         aria-current={!current ? 'page' : undefined}
         class:list={[
-          'rounded-full border px-4 py-2 text-xs font-medium transition-[transform,translate,scale,color,background-color,border-color,box-shadow] duration-200 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md active:scale-[0.97]',
+          'inline-flex max-w-full items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-xs font-medium leading-snug transition-[color,background-color,border-color,transform] duration-150 active:scale-[0.97]',
           !current
             ? 'border-primary bg-primary/10 font-semibold text-primary'
-            : 'border-transparent bg-surface text-text-muted hover:bg-primary/10 hover:text-primary',
+            : 'border-border bg-surface text-text-muted hover:border-primary/40 hover:bg-primary/5 hover:text-primary',
         ]}
       >
-        全部文章
-        <span class="ml-1 opacity-50">{totalCount}</span>
+        <span>全部文章</span>
+        <span class="shrink-0 whitespace-nowrap tabular-nums opacity-70">{totalCount}</span>
       </a>
       {items.map(({ theme, count }) => (
         <a
@@ -63,14 +79,14 @@ const totalCount = explicitTotalCount ?? items.reduce((sum, item) => sum + item.
           data-blog-filter={theme.slug}
           aria-current={current === theme.slug ? 'page' : undefined}
           class:list={[
-            'rounded-full border px-4 py-2 text-xs font-medium transition-[transform,translate,scale,color,background-color,border-color,box-shadow] duration-200 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md active:scale-[0.97]',
+            'inline-flex max-w-full items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-xs font-medium leading-snug transition-[color,background-color,border-color,transform] duration-150 active:scale-[0.97]',
             current === theme.slug
               ? 'border-primary bg-primary/10 font-semibold text-primary'
-              : 'border-transparent bg-surface text-text-muted hover:bg-primary/10 hover:text-primary',
+              : 'border-border bg-surface text-text-muted hover:border-primary/40 hover:bg-primary/5 hover:text-primary',
           ]}
         >
-          {theme.shortName}
-          <span class="ml-1 opacity-50">{count}</span>
+          <span>{theme.shortName}</span>
+          <span class="shrink-0 whitespace-nowrap tabular-nums opacity-70">{count}</span>
         </a>
       ))}
     </nav>
@@ -81,16 +97,16 @@ const totalCount = explicitTotalCount ?? items.reduce((sum, item) => sum + item.
           href="/blog/"
           aria-current={!current ? 'page' : undefined}
           class:list={[
-            'inline-flex shrink-0 items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs transition-colors sm:rounded-none sm:border-x-0 sm:border-t-0 sm:border-b-2 sm:px-0 sm:pb-3.5 sm:pt-0 sm:text-sm',
+            'inline-flex max-w-full items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs leading-snug transition-[color,background-color,border-color,transform] duration-150 active:scale-[0.97] sm:shrink-0 sm:rounded-none sm:border-x-0 sm:border-t-0 sm:border-b-2 sm:px-0 sm:pb-3.5 sm:pt-0 sm:text-sm',
             !current
               ? 'border-primary bg-primary/10 font-bold text-primary sm:border-b-primary sm:bg-transparent sm:text-text'
               : 'border-border bg-surface font-medium text-text-muted hover:text-text sm:border-b-transparent sm:bg-transparent',
           ]}
         >
-          全部
+          <span>全部</span>
           <span
             class:list={[
-              'text-[11px] font-medium tabular-nums',
+              'shrink-0 whitespace-nowrap text-[11px] font-medium tabular-nums',
               !current ? 'text-primary' : 'text-text-muted',
             ]}
           >
@@ -103,16 +119,16 @@ const totalCount = explicitTotalCount ?? items.reduce((sum, item) => sum + item.
             href={themeUrl(theme.slug)}
             aria-current={current === theme.slug ? 'page' : undefined}
             class:list={[
-              'inline-flex shrink-0 items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs transition-colors sm:rounded-none sm:border-x-0 sm:border-t-0 sm:border-b-2 sm:px-0 sm:pb-3.5 sm:pt-0 sm:text-sm',
+              'inline-flex max-w-full items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs leading-snug transition-[color,background-color,border-color,transform] duration-150 active:scale-[0.97] sm:shrink-0 sm:rounded-none sm:border-x-0 sm:border-t-0 sm:border-b-2 sm:px-0 sm:pb-3.5 sm:pt-0 sm:text-sm',
               current === theme.slug
                 ? 'border-primary bg-primary/10 font-bold text-primary sm:border-b-primary sm:bg-transparent sm:text-text'
                 : 'border-border bg-surface font-medium text-text-muted hover:text-text sm:border-b-transparent sm:bg-transparent',
             ]}
           >
-            {theme.shortName}
+            <span>{theme.shortName}</span>
             <span
               class:list={[
-                'text-[11px] font-medium tabular-nums',
+                'shrink-0 whitespace-nowrap text-[11px] font-medium tabular-nums',
                 current === theme.slug ? 'text-primary' : 'text-text-muted',
               ]}
             >

@@ -1,4 +1,5 @@
 ---
+import { Icon } from 'astro-icon/components';
 import type { HomeTopic } from '@/lib/homepage';
 
 interface Props {
@@ -8,51 +9,79 @@ interface Props {
 const { topics } = Astro.props;
 ---
 
-<section id="topics" class="bg-surface py-16 md:py-24" aria-labelledby="topics-title">
+<section id="topics" class="bg-surface py-12 md:py-16" aria-labelledby="topics-title">
   <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-    <div class="flex items-end justify-between gap-4">
+    <div class="flex flex-wrap items-end justify-between gap-4">
       <h2 id="topics-title" class="text-2xl font-extrabold tracking-[-0.02em] text-text md:text-3xl">
         探索知識主題
       </h2>
       <a
         href="/topics/"
-        class="shrink-0 text-sm font-semibold text-primary transition-[color,transform] duration-150 hover:underline active:scale-[0.97]"
+        class="group inline-flex shrink-0 items-center gap-1.5 text-sm font-semibold text-primary transition-[color,transform] duration-150 hover:text-primary-dark active:scale-[0.97]"
       >
-        查看完整知識地圖 <span aria-hidden="true">→</span>
+        <span>查看完整知識地圖</span>
+        <Icon
+          name="lucide:arrow-right"
+          aria-hidden="true"
+          class="h-3.5 w-3.5 shrink-0 transition-transform duration-150 group-hover:translate-x-0.5"
+        />
       </a>
     </div>
 
     <div class="mt-8 grid gap-4 md:grid-cols-2">
       {
-        topics.map((topic) => (
+        topics.map((topic, index) => (
           <div class="editorial-card group relative flex h-full flex-col rounded-2xl border border-border bg-background p-6">
-            <div class="flex items-baseline justify-between gap-3">
-              <h3 class="text-xl font-bold tracking-[-0.015em] text-text transition-colors duration-150 group-hover:text-primary">
-                <a href={topic.href} class="after:absolute after:inset-0 after:rounded-2xl">
-                  {topic.name}
-                </a>
-              </h3>
-              <span class="shrink-0 whitespace-nowrap text-xs tabular-nums text-text-muted">
+            <div class="flex items-start justify-between gap-3">
+              <div class="min-w-0">
+                <span
+                  class="block font-mono text-xs font-semibold tracking-widest text-primary/80 tabular-nums"
+                  aria-hidden="true"
+                >
+                  {String(index + 1).padStart(2, '0')}
+                </span>
+                <h3 class="mt-1 text-xl font-bold tracking-[-0.015em] text-text transition-colors duration-150 group-hover:text-primary">
+                  <a href={topic.href} class="after:absolute after:inset-0 after:rounded-2xl">
+                    {topic.name}
+                  </a>
+                </h3>
+              </div>
+              <span class="shrink-0 whitespace-nowrap rounded-full border border-border bg-surface px-2.5 py-0.5 text-xs font-medium tabular-nums text-text-muted">
                 {topic.articleCount} 篇
               </span>
             </div>
-            <p class="mt-2 text-sm leading-relaxed text-text-muted">{topic.readerQuestion}</p>
+            <p class="mt-2.5 max-w-[65ch] text-sm leading-relaxed text-text-muted">
+              {topic.readerQuestion}
+            </p>
             <div class="mt-4 flex flex-wrap gap-2">
               {topic.focusAreas.map((area) => (
-                <span class="shrink-0 whitespace-nowrap rounded-full bg-surface px-2.5 py-1 text-xs text-text-muted">
+                <span class="rounded-full border border-border/80 bg-surface px-2.5 py-1 text-xs leading-snug text-text-muted">
                   {area}
                 </span>
               ))}
             </div>
             {topic.startGuide && (
-              <div class="mt-5 border-t border-border pt-4">
-                <p class="text-xs font-semibold tracking-[0.1em] text-primary">從這篇開始</p>
-                <a
-                  href={topic.startGuide.href}
-                  class="relative z-10 mt-1.5 inline-block text-sm font-semibold leading-snug text-text transition-colors duration-150 hover:text-primary hover:underline"
-                >
-                  {topic.startGuide.title} <span aria-hidden="true">→</span>
-                </a>
+              <div class="mt-auto pt-5">
+                <div class="border-t border-border pt-4">
+                  <a
+                    href={topic.startGuide.href}
+                    class="group/start relative z-10 flex items-center justify-between gap-3 rounded-xl border border-border/80 bg-surface/70 px-3.5 py-2.5 transition-[color,background-color,border-color,transform] duration-150 hover:border-primary/45 hover:bg-surface active:scale-[0.99]"
+                  >
+                    <div class="min-w-0">
+                      <span class="block text-[11px] font-semibold tracking-[0.1em] text-primary">
+                        從這篇開始
+                      </span>
+                      <span class="mt-0.5 block text-sm font-semibold leading-snug text-text transition-colors duration-150 group-hover/start:text-primary">
+                        {topic.startGuide.title}
+                      </span>
+                    </div>
+                    <Icon
+                      name="lucide:arrow-right"
+                      aria-hidden="true"
+                      class="h-4 w-4 shrink-0 text-text-muted transition-[color,transform] duration-150 group-hover/start:translate-x-0.5 group-hover/start:text-primary"
+                    />
+                  </a>
+                </div>
               </div>
             )}
           </div>

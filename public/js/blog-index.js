@@ -70,7 +70,7 @@
       pill.classList.toggle('bg-primary/10', active);
       pill.classList.toggle('font-semibold', active);
       pill.classList.toggle('text-primary', active);
-      pill.classList.toggle('border-transparent', !active);
+      pill.classList.toggle('border-border', !active);
       pill.classList.toggle('bg-surface', !active);
       pill.classList.toggle('text-text-muted', !active);
 

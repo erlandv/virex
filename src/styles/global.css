@@ -66,6 +66,7 @@
 
 /* 自訂 CSS 共用的動態曲線（與 @theme 的 --ease-out 同值，確保一定會輸出） */
 :root {
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --ease-ui: cubic-bezier(0.23, 1, 0.32, 1);
 }
 
@@ -263,10 +264,14 @@ select:focus-visible {
   }
 
   [class*='hover:-translate-y']:hover,
+  [class*='hover:translate-']:hover,
   [class*='hover:scale']:hover,
-  [class*='active:scale']:active {
+  [class*='active:scale']:active,
+  .group:hover [class*='group-hover:translate-'],
+  .group:hover [class*='group-hover:scale'] {
     translate: none;
     scale: none;
+    transform: none;
   }
 
   .share-popover,
@@ -289,6 +294,25 @@ select:focus-visible {
     @starting-style {
       transform: none;
     }
+  }
+}
+
+/* 觸控裝置全域保護：避免點擊後殘留按鈕、卡片或箭頭的 sticky hover 位移與縮放 */
+@media (hover: none) {
+  [class*='hover:-translate-y']:hover,
+  [class*='hover:translate-']:hover,
+  [class*='hover:scale']:hover,
+  .group:hover [class*='group-hover:translate-'],
+  .group:hover [class*='group-hover:scale'] {
+    translate: none;
+    scale: none;
+    transform: none;
+  }
+
+  .editorial-card:hover {
+    transform: none;
+    border-color: var(--color-border);
+    box-shadow: none;
   }
 }
 
@@ -591,17 +615,16 @@ select:focus-visible {
   /* Tactile Editorial Card Hover */
   .editorial-card {
     transition:
-      transform 0.2s var(--ease-ui),
-      border-color 0.2s var(--ease-ui),
-      box-shadow 0.2s var(--ease-ui);
+      transform 0.2s var(--ease-out),
+      border-color 0.2s var(--ease-out),
+      background-color 0.2s var(--ease-out);
   }
 
   /* 觸控裝置點一下就會觸發 :hover，只在真的有滑鼠時才浮起 */
   @media (hover: hover) and (pointer: fine) {
     .editorial-card:hover {
-      transform: translate3d(0, -3px, 0);
+      transform: translate3d(0, -2px, 0);
       border-color: color-mix(in oklab, var(--color-primary) 42%, transparent);
-      box-shadow: 0 12px 28px -12px color-mix(in oklab, var(--color-primary) 24%, rgb(0 0 0 / 0.12));
     }
   }
 
