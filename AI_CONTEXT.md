@@ -4,7 +4,7 @@
 > 1. **每次新對話動工前**：同步 `origin/main` 後，**優先閱讀本檔**即可掌握全站架構與最新進度，無需重掃全站檔案。
 > 2. **每次修改完成後**：**必須同步更新本檔**（更新「最後更新日期」「內容現況快照」「待辦清單狀態」與「最近修改紀錄」），確保不同 AI 對話之間進度 100% 一致。
 
-- **最後更新**：2026-12-01（基準 commit：`2093d74`）
+- **最後更新**：2026-12-01（基準 commit：`f6a6215`）
 - **專案倉庫**：`billy4select/virex1`
 - **正式網站**：`https://www.billy4select.com`（比利陳｜行銷裡的路人甲）
 - **技術棧**：Astro 5 + Tailwind CSS v4 + Cloudflare Pages（Wrangler）+ Pagefind 全文檢索 + Satori OG 圖產生器
@@ -13,11 +13,13 @@
 
 ## 1. 常用指令與驗證方式
 
+- **輕量文章檢查（首選，約 0.1 秒、零依賴）**：`node tools/check-content.mjs`
 - 開發預覽：`npm run dev`
-- 靜態檢查（Lint + Prettier + Astro Type Check）：`npm run check`
-- 正式建置（含 prebuild 轉址/OG 檢查 + Pagefind）：`npm run build`
+- 靜態檢查（Lint + Prettier + Astro Type Check，僅改程式碼時使用）：`npm run check`
+- 正式建置（含 prebuild 轉址/OG 檢查 + Pagefind，正式部署由 Cloudflare Pages 負責）：`npm run build`
 - 單獨補齊 OG 圖：`npm run og`
 
+> **省算力鐵律**：凡「僅修改 Markdown 文章、圖片/SVG、內鏈或文件」的任務，一律**只執行 `node tools/check-content.mjs`** 驗證，**嚴禁無故執行 `npm install`、`npm ci`、`npm run check` 與 `npm run build`**；單次修改超過 3 個檔案一律寫臨時腳本批次處理並於執行後刪除。
 > **上線鐵律**：未經使用者明確回覆「可以上線」，**禁止** `git push`、`npm run deploy`、`wrangler deploy`。
 > **禁區檔案**：`astro.config.mjs`、`src/config/site.ts`（`url`）、`wrangler.jsonc`、`src/pages/robots.txt.ts`、`public/_redirects`、`tools/check-redirects.mjs`、`public/ads.txt`、`googlec0026ef1195a0d98.html`（含 `public/`）、`BaseLayout.astro` 的 GTM／廣告碼一律禁止更動。
 
@@ -78,11 +80,11 @@
   - **受眾分析**：`audience-broad-or-focused` 補「利基 vs 大眾」3 秒決策表，並於首段標明與 `audience-is-not-a-label` 的分工。
   - **中階主管／資深員工 AI 轉型**：`middle-manager-transition-to-ai-curator-3-stages` 補三階段速查表，並於首段與文末明確區隔並互連 `senior-employees-ai-upskilling-strategy-not-replaced`。
 
-### P2｜長期優化：薄內容深化、分類平衡與模板清理
-- [ ] **15 篇偏短文章（< 1,500 字）批次深化**：優先挑搜尋價值高者補實測案例與表格（如 `free-seo-tools`、`ig-insights-report-guide`、`website-speed-seo-checks`、`ad-fatigue-frequency-creative-rotation`、`sales-forecast-4-methods`、`analyze-company-strategy-public-info`、`personal-knowledge-system-minimal`）。
-- [ ] **補齊實測證據與來源（E-E-A-T）**：目前 41/90 篇缺 `testedAt`、45/90 篇缺 `sources`，工具／平台／SEO／廣告類優先補上。
-- [ ] **平衡四大主題內容厚度**：「商業與經營思考」目前僅 7 篇（遠少於行銷 42 篇、AI 29 篇），後續新文可優先補此區。
-- [x] **清理第 1–3 類無效／孤兒檔與 Virex 原生 SaaS 模板殘留**（共清理 116 個檔案，並移除 `src/content.config.ts` 未使用的 `changelog` 集合）。
+### P2｜長期優化：分批深化與收尾
+- [ ] **批次 A（E-E-A-T 實測證據補齊）**：目前 41/90 篇缺 `testedAt`、45/90 篇缺 `sources`；優先為工具／平台／SEO／廣告類文章補齊 `testedAt`、`testNotes` 與官方 `sources`（以臨時批次腳本處理，跑 `node tools/check-content.mjs` 驗證）。
+- [ ] **批次 B（行銷/SEO 薄內容 4 篇深化）**：優先深化搜尋價值高的行銷／SEO 偏短文章（< 1,500 字）共 4 篇：`free-seo-tools`、`ig-insights-report-guide`、`website-speed-seo-checks`、`ad-fatigue-frequency-creative-rotation`（補實測案例、3 秒速查表與檢核清單）。
+- [ ] **批次 C（商業/知識管理薄內容 3 篇深化）**：深化商業與知識管理偏短文章共 3 篇：`sales-forecast-4-methods`、`analyze-company-strategy-public-info`、`personal-knowledge-system-minimal`（並同步補足「商業與經營思考」目前僅 7 篇的厚度差距）。
+- [x] **批次 D（SaaS 模板殘留清理）**：已完成第 1–3 類無效／孤兒檔與 Virex 原生 SaaS 模板殘留清理（共 116 個檔案，並移除 `src/content.config.ts` 未使用的 `changelog` 集合）；後續若再發現零星殘留可於此批次收尾。
 
 ---
 
@@ -90,7 +92,8 @@
 
 | 日期 | 任務摘要 | 改動檔案 | 狀態 |
 | --- | --- | --- | --- |
-| 2026-12-01 | 完成 P1 全三項：統一四大主題敘事與 `llms.txt`、清理並補齊 `topic-curation.ts`（90/90）、補齊 25 篇文章 `pillar`（90/90）、釐清 5 組中度重疊文章角色分工與雙向導流 | `src/pages/about.astro`, `src/components/home/AboutSection.astro`, `src/pages/faq.astro`, `public/llms.txt`, `src/lib/topic-curation.ts`, `src/lib/themes.ts`, `src/content/blog/*.md` (29 篇), `AI_CONTEXT.md` | 已上線 |
+| 2026-12-01 | 建立 0.1 秒零依賴文章檢查腳本 `tools/check-content.mjs`（90 篇全數通過、0 致命錯誤）；將省算力鐵律寫入 `AGENTS.md` 與 `AI_CONTEXT.md`，並將 P2 待辦拆分為批次 A–D | `tools/check-content.mjs`, `AGENTS.md`, `AI_CONTEXT.md` | 已上線 |
+| 2026-12-01 | 完成 P1 全三項：統一四大主題敘事與 `llms.txt`、清理並補齊 `topic-curation.ts`（90/90）、補齊 25 篇文章 `pillar`（90/90）、釐清 5 組中度重疊文章角色分工與雙向導流 | `src/pages/about.astro`, `src/components/home/AboutSection.astro`, `src/pages/faq.astro`, `public/llms.txt`, `src/lib/topic-curation.ts`, `src/lib/themes.ts`, `src/content/blog/*.md` (29 篇), `AI_CONTEXT.md` | 已上線 (`f6a6215`) |
 | 2026-12-01 | 完成 P0 全四項：Threads 沒流量重疊整併、補齊 6 篇缺 OG 圖、補齊 2 張知識沉澱 SVG、批次清理 84 篇文章共 116 條舊 `/topics/` 內鏈 | `src/content/blog/*.md` (84 篇), `public/images/blog/ai-knowledge-capture-*.svg` (2 張), `public/og/*.png` (7 張), `tools/og-manifest.json`, `AI_CONTEXT.md` | 已上線 |
 | 2026-12-01 | 首頁 Hero 主視覺標題上方新增眉標小字「一個十年行銷人的經驗與思考」（`Hero.astro` 新增 `eyebrow` prop） | `src/components/sections/marketing/Hero.astro`, `src/pages/index.astro`, `AI_CONTEXT.md` | 已上線 |
 | 2026-12-01 | 修復 `tools/sync-series-chrome.mjs` 刪除舊版靜態系列目錄後 `walk()` 找不到目錄的 prebuild 報錯 | `tools/sync-series-chrome.mjs`, `AI_CONTEXT.md` | 已上線 (`2093d74`) |
