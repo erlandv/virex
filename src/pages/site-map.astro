@@ -80,27 +80,30 @@ const breadcrumbs = [
   <section class="page-band">
     <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
       <p class="text-sm font-semibold tracking-[0.15em] text-primary">網站地圖</p>
-      <h1 class="mt-3 text-3xl font-extrabold leading-tight tracking-tight text-text md:text-4xl">
+      <h1 class="mt-3 text-3xl font-extrabold leading-tight tracking-[-0.025em] tabular-nums text-text md:text-4xl">
         全站 {totalPages} 個頁面，一次看完
       </h1>
-      <p class="mt-4 max-w-2xl text-base leading-relaxed text-text-muted md:text-lg">
+      <p class="mt-4 max-w-[65ch] text-base leading-relaxed text-text-muted md:text-lg">
         找不到想看的東西，從這裡開始。這裡整理主要頁面、四大知識主題、全部文章與其他頁面。
       </p>
       <p class="mt-5 text-sm text-text-muted">
-        給 Google 的版本是 XML：<a class="font-semibold text-primary underline" href={xmlSitemap}>{xmlSitemap}</a>
+        給 Google 的版本是 XML：<a class="font-semibold text-primary underline transition-colors duration-150 hover:text-primary-dark" href={xmlSitemap}>{xmlSitemap}</a>
       </p>
     </div>
   </section>
 
-  <section class="bg-background pb-14 pt-10 md:pt-12">
-    <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 space-y-12">
+  <section class="bg-background py-12 md:py-16">
+    <div class="mx-auto max-w-4xl space-y-12 px-4 sm:px-6 lg:px-8">
       <div>
-        <h2 class="text-xl font-extrabold tracking-tight text-text">主要頁面</h2>
+        <div class="flex items-baseline gap-2.5 border-b border-border pb-3">
+          <span class="shrink-0 font-mono text-xs font-semibold tracking-widest tabular-nums text-primary/80" aria-hidden="true">01</span>
+          <h2 class="text-xl font-extrabold tracking-[-0.02em] text-text">主要頁面</h2>
+        </div>
         <ul class="mt-4 grid grid-cols-2 gap-x-6 gap-y-2 text-sm sm:grid-cols-3">
           {
             corePages.map((page) => (
               <li>
-                <a class="text-text-muted transition-colors hover:text-primary" href={page.href}>
+                <a class="text-text-muted transition-colors duration-150 hover:text-primary" href={page.href}>
                   {page.label}
                 </a>
               </li>
@@ -109,36 +112,42 @@ const breadcrumbs = [
         </ul>
       </div>
 
-
       <div>
-        <h2 class="text-xl font-extrabold tracking-tight text-text">四大知識主題</h2>
-        <p class="mt-2 text-sm text-text-muted">首頁、知識地圖與文章列表共用這四個主要分類；更細的內容方向以文章標籤補充。</p>
+        <div class="flex items-baseline gap-2.5 border-b border-border pb-3">
+          <span class="shrink-0 font-mono text-xs font-semibold tracking-widest tabular-nums text-primary/80" aria-hidden="true">02</span>
+          <h2 class="text-xl font-extrabold tracking-[-0.02em] text-text">四大知識主題</h2>
+        </div>
+        <p class="mt-3 max-w-[65ch] text-sm text-text-muted">首頁、知識地圖與文章列表共用這四個主要分類；更細的內容方向以文章標籤補充。</p>
         <ul class="mt-4 grid grid-cols-2 gap-x-6 gap-y-2 text-sm sm:grid-cols-4">
           {blogThemes.map((theme) => (
-            <li><a class="text-text-muted hover:text-primary" href={topicUrl(theme.slug)}>{theme.name}</a></li>
+            <li><a class="text-text-muted transition-colors duration-150 hover:text-primary" href={topicUrl(theme.slug)}>{theme.name}</a></li>
           ))}
         </ul>
       </div>
 
       <div>
-        <h2 class="text-xl font-extrabold tracking-tight text-text">文章分類</h2>
-        <p class="mt-2 text-sm text-text-muted">目前共有 {posts.length} 篇文章，依四大知識主題排列。</p>
+        <div class="flex items-baseline gap-2.5 border-b border-border pb-3">
+          <span class="shrink-0 font-mono text-xs font-semibold tracking-widest tabular-nums text-primary/80" aria-hidden="true">03</span>
+          <h2 class="text-xl font-extrabold tracking-[-0.02em] text-text">文章分類</h2>
+        </div>
+        <p class="mt-3 max-w-[65ch] text-sm tabular-nums text-text-muted">目前共有 {posts.length} 篇文章，依四大知識主題排列。</p>
         <div class="mt-5 space-y-6">
           {
             byTheme
               .filter((group) => group.posts.length > 0)
               .map((group) => (
-                <div>
+                <div class="rounded-2xl border border-border bg-surface p-5">
                   <div class="flex items-baseline justify-between gap-3">
                     <h3 class="text-base font-bold text-text">{group.theme.name}</h3>
-                    <a class="text-xs text-text-muted hover:text-primary" href={themeUrl(group.theme.slug)}>
-                      {group.posts.length} 篇 →
+                    <a class="group inline-flex shrink-0 items-center gap-1 whitespace-nowrap text-xs font-semibold tabular-nums text-text-muted transition-colors duration-150 hover:text-primary" href={themeUrl(group.theme.slug)}>
+                      <span>{group.posts.length} 篇</span>
+                      <span aria-hidden="true" class="inline-block transition-transform duration-150 group-hover:translate-x-0.5">→</span>
                     </a>
                   </div>
-                  <ul class="mt-2 grid gap-x-6 gap-y-1.5 text-sm sm:grid-cols-2">
+                  <ul class="mt-3 grid gap-x-6 gap-y-1.5 text-sm sm:grid-cols-2">
                     {group.posts.map((post) => (
                       <li>
-                        <a class="text-text-muted hover:text-primary" href={postUrl(post.id)}>
+                        <a class="text-text-muted transition-colors duration-150 hover:text-primary" href={postUrl(post.id)}>
                           {post.data.title}
                         </a>
                       </li>
@@ -148,12 +157,12 @@ const breadcrumbs = [
               ))
           }
           {unassigned.length > 0 && (
-            <div>
+            <div class="rounded-2xl border border-border bg-surface p-5">
               <h3 class="text-base font-bold text-text">未分類</h3>
-              <ul class="mt-2 grid gap-x-6 gap-y-1.5 text-sm sm:grid-cols-2">
+              <ul class="mt-3 grid gap-x-6 gap-y-1.5 text-sm sm:grid-cols-2">
                 {unassigned.map((post) => (
                   <li>
-                    <a class="text-text-muted hover:text-primary" href={postUrl(post.id)}>
+                    <a class="text-text-muted transition-colors duration-150 hover:text-primary" href={postUrl(post.id)}>
                       {post.data.title}
                     </a>
                   </li>
@@ -165,22 +174,25 @@ const breadcrumbs = [
       </div>
 
       <div>
-        <h2 class="text-xl font-extrabold tracking-tight text-text">其他頁面</h2>
+        <div class="flex items-baseline gap-2.5 border-b border-border pb-3">
+          <span class="shrink-0 font-mono text-xs font-semibold tracking-widest tabular-nums text-primary/80" aria-hidden="true">04</span>
+          <h2 class="text-xl font-extrabold tracking-[-0.02em] text-text">其他頁面</h2>
+        </div>
         <ul class="mt-4 grid gap-x-6 gap-y-2 text-sm sm:grid-cols-2">
           {
             soloPages.map((page) => (
               <li>
-                <a class="text-text-muted hover:text-primary" href={page.href}>
+                <a class="text-text-muted transition-colors duration-150 hover:text-primary" href={page.href}>
                   {page.label}
                 </a>
               </li>
             ))
           }
           <li>
-            <a class="text-text-muted hover:text-primary" href="/rss.xml">RSS 訂閱</a>
+            <a class="text-text-muted transition-colors duration-150 hover:text-primary" href="/rss.xml">RSS 訂閱</a>
           </li>
           <li>
-            <a class="text-text-muted hover:text-primary" href={xmlSitemap}>XML Sitemap（給搜尋引擎）</a>
+            <a class="text-text-muted transition-colors duration-150 hover:text-primary" href={xmlSitemap}>XML Sitemap（給搜尋引擎）</a>
           </li>
         </ul>
       </div>

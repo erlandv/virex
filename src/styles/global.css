@@ -102,7 +102,7 @@ body {
   --tw-prose-bullets: var(--color-text-muted);
   --tw-prose-hr: var(--color-border);
   --tw-prose-quotes: var(--color-text-muted);
-  --tw-prose-quote-borders: var(--color-primary);
+  --tw-prose-quote-borders: var(--color-border);
   --tw-prose-captions: var(--color-text-muted);
   --tw-prose-code: var(--color-primary);
   --tw-prose-pre-code: oklch(0.9 0 0);
@@ -147,7 +147,7 @@ body {
   font-size: 1.45em;
   font-weight: 700;
   line-height: 1.35;
-  letter-spacing: -0.01em;
+  letter-spacing: -0.02em;
   padding-bottom: 0.4em;
   border-bottom: 1px solid var(--color-border);
   scroll-margin-top: 6rem;
@@ -164,6 +164,7 @@ body {
   font-size: 1.15em;
   font-weight: 600;
   line-height: 1.4;
+  letter-spacing: -0.015em;
   color: color-mix(in oklab, var(--color-text) 88%, var(--color-text-muted));
   scroll-margin-top: 6rem;
 }
@@ -178,12 +179,16 @@ body {
   scroll-margin-top: 6rem;
 }
 
-/* 引用：與正文分開一層 */
+/* 引用：遵循 DESIGN.md §2，採安靜純上下 1px 細線，禁用橘色粗左線或橘色陰影 */
 .prose blockquote {
   margin-top: 1.5em;
   margin-bottom: 1.5em;
-  padding-left: 1em;
+  padding: 1rem 0;
+  border-left: none;
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
   font-size: 0.98em;
+  font-style: normal;
   line-height: 1.75;
   color: var(--color-text-muted);
 }

@@ -216,37 +216,37 @@ const schema = {
   <section class="page-band">
     <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
       <p class="text-sm font-semibold tracking-[0.15em] text-primary">全站閱讀指南</p>
-      <h1 class="mt-3 text-3xl font-extrabold leading-tight tracking-tight text-text md:text-4xl lg:text-5xl">
+      <h1 class="mt-3 text-3xl font-extrabold leading-tight tracking-[-0.025em] text-text md:text-4xl lg:text-5xl">
         開始這裡
       </h1>
-      <p class="mt-3 text-xl font-bold tracking-tight text-text/90 md:text-2xl">
+      <p class="mt-3 text-xl font-bold tracking-[-0.02em] text-text/90 md:text-2xl">
         別從全部文章開始，先選一條路
       </p>
-      <p class="mt-5 max-w-3xl text-base leading-8 text-text-muted md:text-lg">
+      <p class="mt-5 max-w-[65ch] text-base leading-8 text-text-muted md:text-lg">
         這裡有近百篇實戰文章。第一次來，最有效的方式不是從最新文章往下滑，而是挑一條你現在最想解決的問題，依序走完三個起點——大約半小時，你就能看懂這件事的底層邏輯，並知道下一步該做什麼。
       </p>
-      <p class="mt-4 font-mono text-xs font-semibold tracking-[0.12em] text-primary sm:text-sm">
+      <p class="mt-4 font-mono text-xs font-semibold tracking-[0.12em] tabular-nums text-primary sm:text-sm">
         5 條路徑 · 15 個起點 · 每篇 6–10 分鐘
       </p>
     </div>
   </section>
 
-  <section class="bg-background pb-14 pt-10 md:pb-20 md:pt-14">
+  <section class="bg-background py-12 md:py-16">
     <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
       <div class="space-y-12">
         {
           sections.map((section) => (
             <section class="border-t border-border pt-10 first:border-t-0 first:pt-0">
-              <p class="font-mono text-xs font-bold tracking-[0.15em] text-primary">
+              <p class="font-mono text-xs font-bold tracking-[0.15em] tabular-nums text-primary">
                 路徑 {section.no}
               </p>
-              <h2 class="mt-1.5 text-xl font-extrabold tracking-tight text-text md:text-2xl">
+              <h2 class="mt-1.5 text-xl font-extrabold tracking-[-0.02em] text-text md:text-2xl">
                 {section.heading}
               </h2>
               <p class="mt-2 inline-block rounded-full border border-border bg-surface px-3 py-1 text-xs font-medium text-text-muted sm:text-sm">
                 {section.audience}
               </p>
-              <p class="mt-3 max-w-3xl text-sm leading-7 text-text-muted md:text-base">
+              <p class="mt-3 max-w-[65ch] text-sm leading-7 text-text-muted md:text-base">
                 {section.lead}
               </p>
 
@@ -256,18 +256,18 @@ const schema = {
                     <li class="list-none">
                       <a
                         href={item.href}
-                        class="group grid grid-cols-[minmax(0,1fr)_auto] items-start gap-x-3 py-3.5 transition-colors"
+                        class="group grid grid-cols-[minmax(0,1fr)_auto] items-start gap-x-3 py-3.5 transition-[color,transform] duration-150 active:scale-[0.99]"
                       >
                         <div class="min-w-0">
-                          <h3 class="text-base font-bold leading-snug text-text transition-colors group-hover:text-primary">
+                          <h3 class="text-base font-bold leading-snug text-text transition-colors duration-150 group-hover:text-primary">
                             {item.title}
                           </h3>
-                          <p class="mt-1 text-sm leading-6 text-text-muted">
+                          <p class="mt-1 max-w-[65ch] text-sm leading-6 text-text-muted">
                             {item.note}
                           </p>
                         </div>
                         <span
-                          class="pt-0.5 text-sm font-semibold text-text-muted transition-transform group-hover:translate-x-0.5 group-hover:text-primary"
+                          class="shrink-0 pt-0.5 text-sm font-semibold text-text-muted transition-[color,transform] duration-150 group-hover:translate-x-0.5 group-hover:text-primary"
                           aria-hidden="true"
                         >
                           →
@@ -279,10 +279,10 @@ const schema = {
                 <div class="border-t border-border bg-background/60 px-5 py-3.5">
                   <a
                     href={section.footerHref}
-                    class="inline-flex items-center gap-1.5 text-xs font-semibold text-text-muted transition-colors hover:text-primary sm:text-sm"
+                    class="group inline-flex items-center gap-1.5 text-xs font-semibold text-text-muted transition-colors duration-150 hover:text-primary sm:text-sm"
                   >
                     <span>{section.footerLabel}</span>
-                    <span aria-hidden="true">→</span>
+                    <span aria-hidden="true" class="inline-block transition-transform duration-150 group-hover:translate-x-0.5">→</span>
                   </a>
                 </div>
               </div>
@@ -292,10 +292,10 @@ const schema = {
 
         {/* 電子報與 Portaly 入口 */}
         <section class="border-t border-border pt-10">
-          <h2 class="text-xl font-extrabold tracking-tight text-text md:text-2xl">
+          <h2 class="text-xl font-extrabold tracking-[-0.02em] text-text md:text-2xl">
             如果想固定收到新的實測與觀察
           </h2>
-          <p class="mt-4 max-w-3xl text-sm leading-7 text-text-muted md:text-base">
+          <p class="mt-4 max-w-[65ch] text-sm leading-7 text-text-muted md:text-base">
             網站文章通常比較長，適合有空慢慢查。如果你習慣每週花五分鐘看一篇濃縮過的實戰筆記，歡迎訂閱
             <a
               href="https://billy4select.substack.com/"
@@ -304,7 +304,7 @@ const schema = {
               data-conversion-cta="newsletter"
               data-conversion-target="substack"
               data-conversion-category="從這裡開始"
-              class="font-semibold text-primary underline decoration-primary/35 underline-offset-4 transition-colors hover:text-primary-dark"
+              class="font-semibold text-primary underline decoration-primary/35 underline-offset-4 transition-colors duration-150 hover:text-primary-dark"
             >
               比利陳 Substack 電子報
             </a>
@@ -316,7 +316,7 @@ const schema = {
               data-conversion-cta="ebook"
               data-conversion-target="portaly-catalog"
               data-conversion-category="從這裡開始"
-              class="font-semibold text-primary underline decoration-primary/35 underline-offset-4 transition-colors hover:text-primary-dark"
+              class="font-semibold text-primary underline decoration-primary/35 underline-offset-4 transition-colors duration-150 hover:text-primary-dark"
             >
               Portaly 資源頁
             </a>
@@ -328,7 +328,7 @@ const schema = {
 
         {/* 快速入口 */}
         <div class="rounded-2xl border border-border bg-surface p-6 md:p-7">
-          <h2 class="text-lg font-extrabold tracking-tight text-text">
+          <h2 class="text-lg font-extrabold tracking-[-0.02em] text-text">
             不想照順序，只想直接找工具或特定主題？
           </h2>
           <ul class="mt-4 grid list-none gap-4 pl-0 sm:grid-cols-2">
@@ -336,11 +336,12 @@ const schema = {
               quickPicks.map((item) => (
                 <li class="list-none">
                   <a
-                    class="block rounded-xl border border-border bg-background/60 p-4 transition-colors hover:border-primary/40"
+                    class="group block rounded-xl border border-border bg-background/70 p-4 transition-[color,background-color,border-color,transform] duration-150 hover:border-primary/40 hover:bg-background active:scale-[0.99]"
                     href={item.href}
                   >
-                    <span class="text-sm font-bold text-text hover:text-primary">
-                      {item.title} →
+                    <span class="inline-flex items-center gap-1 text-sm font-bold text-text transition-colors duration-150 group-hover:text-primary">
+                      <span>{item.title}</span>
+                      <span aria-hidden="true" class="inline-block transition-transform duration-150 group-hover:translate-x-0.5">→</span>
                     </span>
                     <p class="mt-1 text-xs leading-6 text-text-muted sm:text-sm">
                       {item.description}
@@ -350,11 +351,11 @@ const schema = {
               ))
             }
           </ul>
-          <p class="mt-5 border-t border-border pt-4 text-xs leading-6 text-text-muted sm:text-sm">
+          <p class="mt-5 max-w-[65ch] border-t border-border pt-4 text-xs leading-6 text-text-muted sm:text-sm">
             這一頁是幫你省時間的「分流入口」，不是完整目錄。如果你想先認識我為什麼寫這些、我的背景與經歷，歡迎先看
             <a
               href="/about/"
-              class="font-semibold text-primary underline decoration-primary/35 underline-offset-4 transition-colors hover:text-primary-dark"
+              class="font-semibold text-primary underline decoration-primary/35 underline-offset-4 transition-colors duration-150 hover:text-primary-dark"
             >
               關於我
             </a>

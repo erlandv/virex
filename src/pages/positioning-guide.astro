@@ -83,19 +83,19 @@ const faqSchema = {
   <section class="page-band">
     <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
       <p class="text-sm font-semibold tracking-[0.15em] text-primary">完整指南 · 定位與職涯破局</p>
-      <h1 class="mt-3 text-3xl font-extrabold leading-tight tracking-tight text-text md:text-4xl lg:text-5xl">
+      <h1 class="mt-3 text-3xl font-extrabold leading-tight tracking-[-0.025em] text-text md:text-4xl lg:text-5xl">
         上班族個人定位與能力盤點指南：不辭職也能長出可攜帶的第二曲線
       </h1>
 
       <!-- 首屏核心摘要框 -->
-      <div class="mt-6 rounded-2xl border border-primary/25 bg-surface/80 p-5 md:p-6">
+      <div class="mt-6 rounded-2xl border border-border bg-background/80 p-5 md:p-6">
         <p class="text-xs font-bold tracking-[0.14em] text-primary">先說結論：這套指南在解決什麼</p>
-        <p class="mt-2 text-sm leading-relaxed text-text md:text-base">
+        <p class="mt-2 max-w-[65ch] text-sm leading-relaxed text-text md:text-base">
           個人定位不是憑空想一個響亮的頭銜，而是從你過去累積的職場經驗中，找出「別人覺得痛苦、但你已經解決過」的具體問題。透過系統化的 T 型能力盤點、個人知識管理（PKM）與鎖定受眾的痛點時刻，30 到 45 歲的上班族不需要離職創業，就能在工作之餘找出具備差異化的個人資產起點。
         </p>
       </div>
 
-      <p class="mt-5 text-sm text-text-muted">
+      <p class="mt-5 text-sm tabular-nums text-text-muted">
         收錄 {positioningPosts.length} 篇深度實戰與書單拆解 · 涵蓋職涯轉型、能力盤點、PKM 與閱讀思考
       </p>
     </div>
@@ -109,23 +109,24 @@ const faqSchema = {
   />
 
   <!-- 專屬電子報誘因與 FAQ -->
-  <section class="bg-background pb-20 pt-6">
+  <section class="bg-background pb-16 pt-6">
     <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-      <div class="rounded-2xl border border-primary/25 bg-gradient-to-br from-primary/10 via-surface to-background p-6 md:p-8">
+      <div class="rounded-2xl border border-border bg-surface p-6 md:p-8">
         <p class="text-xs font-bold tracking-[0.15em] text-primary">每週一封 · 真人撰寫電子報</p>
-        <h2 class="mt-2 text-xl font-extrabold tracking-tight text-text md:text-2xl">
+        <h2 class="mt-2 text-xl font-extrabold tracking-[-0.02em] text-text md:text-2xl">
           把十年職場經驗整理成帶得走的思考框架
         </h2>
-        <p class="mt-2 max-w-2xl text-sm leading-relaxed text-text-muted md:text-base">
+        <p class="mt-2 max-w-[65ch] text-sm leading-relaxed text-text-muted md:text-base">
           訂閱 Substack 電子報，每週收到比利陳親自撰寫的閱讀拆解、職涯觀察與 AI 協作實測筆記，陪你在工作之餘穩定累積選擇權。
         </p>
         <a
           href="https://billy4select.substack.com/"
           target="_blank"
           rel="noopener noreferrer"
-          class="mt-5 inline-flex items-center gap-2 rounded-full bg-primary px-6 py-2.5 text-sm font-bold text-on-primary transition-colors hover:bg-primary-dark"
+          class="group mt-5 inline-flex items-center gap-2 rounded-full bg-primary px-6 py-2.5 text-sm font-bold text-on-primary transition-[color,background-color,border-color,transform] duration-150 hover:bg-primary-dark active:scale-[0.97]"
         >
-          免費訂閱 Substack 電子報 <span aria-hidden="true">↗</span>
+          <span>免費訂閱 Substack 電子報</span>
+          <span aria-hidden="true" class="shrink-0">↗</span>
         </a>
       </div>
 

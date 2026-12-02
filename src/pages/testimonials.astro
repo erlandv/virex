@@ -79,10 +79,10 @@ const schema = {
   <section class="page-band">
     <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
       <p class="text-sm font-semibold tracking-[0.15em] text-primary">真實評價</p>
-      <h1 class="mt-3 text-3xl font-extrabold leading-tight tracking-tight text-text md:text-4xl lg:text-5xl">
+      <h1 class="mt-3 text-3xl font-extrabold leading-tight tracking-[-0.025em] text-text md:text-4xl lg:text-5xl">
         讀者的真實回饋
       </h1>
-      <div class="mt-5 max-w-3xl space-y-4 text-base leading-8 text-text-muted md:text-lg">
+      <div class="mt-5 max-w-[65ch] space-y-4 text-base leading-8 text-text-muted md:text-lg">
         <p>自己說自己的東西有多實用，聽起來通常都很像在寫廣告文案。</p>
         <p>
           對我來說，一篇教學或一本電子書有沒有價值，還是要看讀者真的拿去照著做完之後，到底有沒有解決手邊的問題（哪怕只是少走一點冤枉路）。
@@ -95,26 +95,26 @@ const schema = {
   <section class="bg-background py-12 md:py-16" aria-labelledby="feedback-list-title">
     <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
       <p class="text-xs font-bold tracking-[0.15em] text-primary">讀者回饋</p>
-      <h2 id="feedback-list-title" class="mt-1.5 text-2xl font-extrabold tracking-tight text-text md:text-3xl">
+      <h2 id="feedback-list-title" class="mt-1.5 text-2xl font-extrabold tracking-[-0.02em] text-text md:text-3xl">
         大家實際用完之後怎麼說
       </h2>
 
       {
         sortedTestimonials.length > 0 ? (
-          <div class="mt-8 grid gap-5 md:grid-cols-2">
+          <div class="mt-8 grid gap-4 md:grid-cols-2">
             {sortedTestimonials.map((item: TestimonialEntry, index: number) => {
               const meta = sourceMetaByAuthor[item.data.author] ?? {
                 label: item.data.company || item.data.role || '讀者',
               };
 
               return (
-                <figure class="flex flex-col justify-between rounded-2xl border border-border bg-surface p-6 transition-colors hover:border-primary/40 md:p-7">
+                <figure class="flex flex-col justify-between rounded-2xl border border-border bg-surface p-6 transition-[border-color] duration-150 hover:border-primary/40 md:p-7">
                   <div>
                     <div class="flex items-center justify-between gap-2">
-                      <span class="font-mono text-xs font-bold tracking-[0.14em] text-primary">
+                      <span class="font-mono text-xs font-semibold tracking-widest tabular-nums text-primary/80">
                         {String(index + 1).padStart(2, '0')}
                       </span>
-                      <span class="rounded-full border border-border bg-background px-3 py-1 text-xs font-medium text-text-muted">
+                      <span class="rounded-full border border-border bg-background px-3 py-1 text-xs font-medium leading-snug text-text-muted">
                         {meta.label}
                       </span>
                     </div>
@@ -134,9 +134,12 @@ const schema = {
                         data-conversion-cta={meta.external ? 'ebook' : undefined}
                         data-conversion-target={meta.external ? 'portaly-catalog' : undefined}
                         data-conversion-category={meta.external ? '讀者回饋' : undefined}
-                        class="text-xs font-semibold text-primary underline decoration-primary/35 underline-offset-4 transition-colors hover:text-primary-dark"
+                        class="group inline-flex items-center gap-1 text-xs font-semibold text-primary underline decoration-primary/35 underline-offset-4 transition-colors duration-150 hover:text-primary-dark"
                       >
-                        {meta.linkLabel} {meta.external ? '↗' : '→'}
+                        <span>{meta.linkLabel}</span>
+                        <span aria-hidden="true" class="inline-block transition-transform duration-150 group-hover:translate-x-0.5">
+                          {meta.external ? '↗' : '→'}
+                        </span>
                       </a>
                     )}
                   </figcaption>
@@ -150,11 +153,11 @@ const schema = {
       }
 
       {/* 接下來你想先看看哪一塊 */}
-      <div class="mt-14 border-t border-border pt-10">
-        <h2 class="text-xl font-extrabold tracking-tight text-text md:text-2xl">
+      <div class="mt-12 border-t border-border pt-10">
+        <h2 class="text-xl font-extrabold tracking-[-0.02em] text-text md:text-2xl">
           接下來你想先看看哪一塊
         </h2>
-        <div class="mt-4 max-w-3xl space-y-4 text-sm leading-7 text-text-muted md:text-base">
+        <div class="mt-4 max-w-[65ch] space-y-4 text-sm leading-7 text-text-muted md:text-base">
           <p>
             如果你也是第一次來到這個網站，想先看看我平常怎麼拆解行銷跟 AI 工作流程，可以從
             <a

@@ -28,9 +28,10 @@ const horizontalPick = matrix?.horizontalItems[0];
         <p class="text-xs font-bold tracking-[0.14em] text-primary">還沒看夠？下一步可以這樣走</p>
         <a
           href="/topics/"
-          class="text-xs font-medium text-text-muted transition-colors hover:text-primary"
+          class="group inline-flex items-center gap-1 text-xs font-medium text-text-muted transition-colors duration-150 hover:text-primary"
         >
-          逛完整知識地圖 →
+          <span>逛完整知識地圖</span>
+          <span aria-hidden="true" class="inline-block transition-transform duration-150 group-hover:translate-x-0.5">→</span>
         </a>
       </div>
 
@@ -38,13 +39,16 @@ const horizontalPick = matrix?.horizontalItems[0];
         <!-- 1. 往上走 1 步：完整指南 -->
         <a
           href={matrix.pillar.hubHref}
-          class="group flex flex-col justify-between rounded-xl border border-primary/25 bg-primary/5 p-4 transition-colors hover:border-primary/50 hover:bg-primary/10"
+          class="group flex flex-col justify-between rounded-xl border border-border bg-surface p-4 transition-[color,background-color,border-color,transform] duration-150 hover:border-primary/40 active:scale-[0.99]"
         >
           <div>
-            <span class="text-[11px] font-bold tracking-wider text-primary">
-              看完整指南
-            </span>
-            <h3 class="mt-1.5 text-sm font-bold leading-snug text-text transition-colors group-hover:text-primary">
+            <div class="flex items-center gap-2">
+              <span class="font-mono text-[11px] font-semibold tabular-nums text-primary/80" aria-hidden="true">01</span>
+              <span class="text-[11px] font-bold tracking-wider text-primary">
+                看完整指南
+              </span>
+            </div>
+            <h3 class="mt-1.5 text-sm font-bold leading-snug text-text transition-colors duration-150 group-hover:text-primary">
               《{matrix.pillar.name}》總覽
             </h3>
             <p class="mt-1.5 line-clamp-2 text-xs leading-relaxed text-text-muted">
@@ -52,7 +56,7 @@ const horizontalPick = matrix?.horizontalItems[0];
             </p>
           </div>
           <span class="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-primary">
-            進入指南 <span aria-hidden="true" class="transition-transform group-hover:translate-x-0.5">→</span>
+            進入指南 <span aria-hidden="true" class="inline-block transition-transform duration-150 group-hover:translate-x-0.5">→</span>
           </span>
         </a>
 
@@ -60,18 +64,21 @@ const horizontalPick = matrix?.horizontalItems[0];
         {verticalPick && (
           <a
             href={verticalPick.href}
-            class="group flex flex-col justify-between rounded-xl border border-border bg-surface p-4 transition-colors hover:border-primary/40 hover:bg-primary/5"
+            class="group flex flex-col justify-between rounded-xl border border-border bg-surface p-4 transition-[color,background-color,border-color,transform] duration-150 hover:border-primary/40 active:scale-[0.99]"
           >
             <div>
-              <span class="text-[11px] font-bold tracking-wider text-text-muted">
-                同主題繼續看 · {verticalPick.roleLabel}
-              </span>
-              <h3 class="mt-1.5 text-sm font-bold leading-snug text-text transition-colors group-hover:text-primary">
+              <div class="flex items-center gap-2">
+                <span class="font-mono text-[11px] font-semibold tabular-nums text-primary/80" aria-hidden="true">02</span>
+                <span class="text-[11px] font-bold tracking-wider text-text-muted">
+                  同主題繼續看 · {verticalPick.roleLabel}
+                </span>
+              </div>
+              <h3 class="mt-1.5 text-sm font-bold leading-snug text-text transition-colors duration-150 group-hover:text-primary">
                 {verticalPick.title}
               </h3>
             </div>
             <span class="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-primary">
-              繼續閱讀 <span aria-hidden="true" class="transition-transform group-hover:translate-x-0.5">→</span>
+              繼續閱讀 <span aria-hidden="true" class="inline-block transition-transform duration-150 group-hover:translate-x-0.5">→</span>
             </span>
           </a>
         )}
@@ -80,18 +87,21 @@ const horizontalPick = matrix?.horizontalItems[0];
         {horizontalPick && (
           <a
             href={horizontalPick.href}
-            class="group flex flex-col justify-between rounded-xl border border-border bg-surface p-4 transition-colors hover:border-primary/40 hover:bg-primary/5"
+            class="group flex flex-col justify-between rounded-xl border border-border bg-surface p-4 transition-[color,background-color,border-color,transform] duration-150 hover:border-primary/40 active:scale-[0.99]"
           >
             <div>
-              <span class="text-[11px] font-bold tracking-wider text-text-muted">
-                下一步接著看 · {horizontalPick.pillarName}
-              </span>
-              <h3 class="mt-1.5 text-sm font-bold leading-snug text-text transition-colors group-hover:text-primary">
+              <div class="flex items-center gap-2">
+                <span class="font-mono text-[11px] font-semibold tabular-nums text-primary/80" aria-hidden="true">03</span>
+                <span class="text-[11px] font-bold tracking-wider text-text-muted">
+                  下一步接著看 · {horizontalPick.pillarName}
+                </span>
+              </div>
+              <h3 class="mt-1.5 text-sm font-bold leading-snug text-text transition-colors duration-150 group-hover:text-primary">
                 {horizontalPick.title}
               </h3>
             </div>
             <span class="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-primary">
-              延伸閱讀 <span aria-hidden="true" class="transition-transform group-hover:translate-x-0.5">→</span>
+              延伸閱讀 <span aria-hidden="true" class="inline-block transition-transform duration-150 group-hover:translate-x-0.5">→</span>
             </span>
           </a>
         )}

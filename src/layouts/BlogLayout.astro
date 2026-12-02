@@ -145,31 +145,31 @@ const citations = sources.map((source) => source.url);
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
       <div class={articleGridClass}>
         <header class="min-w-0 max-w-3xl lg:col-start-2 lg:max-w-none">
-          <h1 class="mb-4 text-3xl font-extrabold leading-tight tracking-tight text-text md:text-4xl">
+          <h1 class="mb-4 text-3xl font-extrabold leading-tight tracking-[-0.025em] text-text md:text-4xl">
             {displayTitle}
           </h1>
 
           {
             description && (
-              <p class="mb-6 text-base leading-relaxed text-text-muted md:text-lg">
+              <p class="mb-6 max-w-[65ch] text-base leading-relaxed text-text-muted md:text-lg">
                 {description}
               </p>
             )
           }
 
           <div class="flex flex-wrap items-center justify-between gap-x-5 gap-y-3 text-xs font-medium text-text-muted md:text-sm">
-            <div class="flex flex-wrap items-center gap-x-4 gap-y-2">
+            <div class="flex flex-wrap items-center gap-x-4 gap-y-2 tabular-nums">
               <a
                 href="/about/"
                 rel="author"
-                class="group inline-flex items-center gap-2 text-text transition-colors hover:text-primary"
+                class="group inline-flex items-center gap-2 text-text transition-colors duration-150 hover:text-primary"
               >
                 <img
                   src={siteConfig.logo}
                   alt={entityConfig.personName}
                   width="24"
                   height="24"
-                  class="h-6 w-6 rounded-full border border-border object-cover"
+                  class="h-6 w-6 shrink-0 rounded-full border border-border object-cover"
                 />
                 <span class="font-semibold">{entityConfig.personName}</span>
               </a>
@@ -177,21 +177,21 @@ const citations = sources.map((source) => source.url);
               <span class="text-border" aria-hidden="true">·</span>
 
               <span class="flex items-center gap-1.5">
-                <Icon name="lucide:calendar" class="h-4 w-4" />
+                <Icon name="lucide:calendar" class="h-4 w-4 shrink-0" />
                 {formattedDate}
               </span>
 
               {
                 hasUpdate && (
                   <span class="flex items-center gap-1.5">
-                    <Icon name="lucide:refresh-cw" class="h-4 w-4" />
+                    <Icon name="lucide:refresh-cw" class="h-4 w-4 shrink-0" />
                     最後更新 {formattedUpdated}
                   </span>
                 )
               }
 
               <span class="flex items-center gap-1.5">
-                <Icon name="lucide:clock" class="h-4 w-4" />
+                <Icon name="lucide:clock" class="h-4 w-4 shrink-0" />
                 閱讀約 {readingTime} 分鐘
               </span>
             </div>
@@ -210,7 +210,7 @@ const citations = sources.map((source) => source.url);
                 {tags.map((tag) => (
                   <a
                     href={tagUrl(tag)}
-                    class="text-xs text-text-muted/75 transition-colors hover:text-primary"
+                    class="text-xs text-text-muted/75 transition-colors duration-150 hover:text-primary"
                   >
                     #{tag}
                   </a>
@@ -266,7 +266,7 @@ const citations = sources.map((source) => source.url);
               <aside
                 aria-label="給上班族的閱讀視角"
                 data-pagefind-ignore
-                class="mb-8 rounded-r-xl border-l-2 border-primary/50 bg-surface/60 px-5 py-4 text-sm leading-relaxed text-text-muted"
+                class="mb-8 rounded-xl bg-surface px-5 py-4 text-sm leading-relaxed text-text-muted"
               >
                 <p class="text-[11px] font-bold tracking-[0.14em] text-primary">給上班族的閱讀視角</p>
                 <p class="mt-1.5">

@@ -9,14 +9,14 @@ const quickProfiles = entityConfig.externalProfiles.filter((item) =>
 
 <section
   aria-label="關於作者"
-  class="not-prose mt-8 rounded-2xl border border-border bg-surface/60 p-6"
+  class="not-prose mt-8 rounded-2xl border border-border bg-surface p-6"
 >
   <div class="flex flex-col gap-4 sm:flex-row sm:items-start">
     <a href="/about/" rel="author" class="shrink-0">
       <img
         src={logo}
         alt={entityConfig.canonicalBrand}
-        class="h-16 w-16 rounded-full border border-border object-cover transition-opacity hover:opacity-90"
+        class="h-16 w-16 shrink-0 rounded-full border border-border object-cover transition-opacity duration-150 hover:opacity-90"
         loading="lazy"
         width="64"
         height="64"
@@ -25,15 +25,15 @@ const quickProfiles = entityConfig.externalProfiles.filter((item) =>
 
     <div class="min-w-0 flex-1">
       <p class="text-[11px] font-bold tracking-[0.14em] text-primary">關於作者</p>
-      <h2 class="mt-1 text-base font-bold tracking-tight text-text sm:text-lg">
-        <a href="/about/" rel="author" class="transition-colors hover:text-primary">
+      <h2 class="mt-1 text-base font-bold tracking-[-0.02em] text-text sm:text-lg">
+        <a href="/about/" rel="author" class="transition-colors duration-150 hover:text-primary">
           {entityConfig.canonicalBrand}
         </a>
       </h2>
       <p class="mt-1 text-xs font-medium text-text/80">
         {entityConfig.shortCredentials}
       </p>
-      <p class="mt-2.5 max-w-2xl text-sm leading-relaxed text-text-muted">
+      <p class="mt-2.5 max-w-[65ch] text-sm leading-relaxed text-text-muted">
         {entityConfig.bio}
       </p>
 
@@ -41,9 +41,10 @@ const quickProfiles = entityConfig.externalProfiles.filter((item) =>
         <a
           href="/about/"
           rel="author"
-          class="font-semibold text-primary underline decoration-primary/30 underline-offset-4 transition-colors hover:text-primary-dark"
+          class="group inline-flex items-center gap-1 font-semibold text-primary underline decoration-primary/30 underline-offset-4 transition-colors duration-150 hover:text-primary-dark"
         >
-          完整經歷、五本著作與查核原則 →
+          <span>完整經歷、五本著作與查核原則</span>
+          <span aria-hidden="true" class="inline-block transition-transform duration-150 group-hover:translate-x-0.5">→</span>
         </a>
 
         <span class="hidden text-border sm:inline" aria-hidden="true">|</span>
@@ -55,7 +56,7 @@ const quickProfiles = entityConfig.externalProfiles.filter((item) =>
                 href={profile.href}
                 target="_blank"
                 rel="me noopener noreferrer"
-                class="transition-colors hover:text-primary"
+                class="transition-colors duration-150 hover:text-primary"
               >
                 {profile.id === 'portaly' ? 'Portaly' : profile.id === 'substack' ? 'Substack' : profile.name}
               </a>

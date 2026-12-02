@@ -18,7 +18,7 @@ const { faqs = [] } = Astro.props;
       class="not-prose mt-14 scroll-mt-24 border-t border-border pt-8"
       aria-labelledby="faq-title"
     >
-      <h2 id="faq-title" class="text-2xl font-bold tracking-tight text-text">
+      <h2 id="faq-title" class="text-2xl font-bold tracking-[-0.02em] text-text">
         常見問題
       </h2>
 
@@ -27,11 +27,14 @@ const { faqs = [] } = Astro.props;
           <div class="py-5 first:pt-0 last:pb-0">
             <h3
               id={`faq-${index + 1}`}
-              class="scroll-mt-24 text-base font-bold leading-relaxed text-text"
+              class="flex scroll-mt-24 items-baseline gap-2.5 text-base font-bold leading-relaxed text-text"
             >
-              {item.q}
+              <span class="shrink-0 font-mono text-xs font-semibold tabular-nums text-primary/80" aria-hidden="true">
+                {String(index + 1).padStart(2, '0')}
+              </span>
+              <span>{item.q}</span>
             </h3>
-            <p class="mt-2 text-sm leading-relaxed text-text-muted">{item.a}</p>
+            <p class="mt-2 max-w-[65ch] pl-6 text-sm leading-relaxed text-text-muted">{item.a}</p>
           </div>
         ))}
       </div>

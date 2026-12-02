@@ -75,13 +75,13 @@ const hasHeading = title || subtitle;
 const hasCategories = categories.length > 0;
 ---
 
-<section class:list={['py-section', bgClass]}>
-  <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+<section class:list={['py-12 md:py-16', bgClass]}>
+  <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
     {
       hasHeading && (
-        <div class="text-center mb-12">
-          {title && <h2 class="text-2xl sm:text-3xl font-bold text-text">{title}</h2>}
-          {subtitle && <p class="mt-4 text-lg text-text-muted">{subtitle}</p>}
+        <div class="mb-10 max-w-[65ch]">
+          {title && <h2 class="text-2xl font-bold tracking-[-0.02em] text-text sm:text-3xl">{title}</h2>}
+          {subtitle && <p class="mt-3 text-base leading-relaxed text-text-muted md:text-lg">{subtitle}</p>}
         </div>
       )
     }
@@ -89,23 +89,25 @@ const hasCategories = categories.length > 0;
     {/* Simple FAQ list (no categories) */}
     {
       !hasCategories && faqs.length > 0 && (
-        <div class="space-y-6">
+        <div class="space-y-3">
           {variant === 'accordion'
             ? faqs.map((faq) => (
-                <details class="group">
-                  <summary class="flex items-center justify-between cursor-pointer list-none p-4 rounded-lg bg-surface hover:bg-surface/80 transition-colors">
-                    <span class="font-medium text-text pr-4">{faq.question}</span>
-                    <span class="flex-shrink-0 text-text-muted group-open:rotate-180 transition-transform">
-                      <Icon name="lucide:chevron-down" class="w-5 h-5" />
+                <details class="group overflow-hidden rounded-xl border border-border bg-surface transition-[border-color] duration-150 open:border-primary/40">
+                  <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 transition-[color,background-color,transform] duration-150 hover:bg-surface/80 active:scale-[0.99] [&::-webkit-details-marker]:hidden">
+                    <span class="font-semibold text-text">{faq.question}</span>
+                    <span class="shrink-0 text-text-muted transition-transform duration-150 ease-out group-open:rotate-180">
+                      <Icon name="lucide:chevron-down" class="h-5 w-5" />
                     </span>
                   </summary>
-                  <div class="px-4 pt-4 pb-2 text-text-muted leading-relaxed">{faq.answer}</div>
+                  <div class="max-w-[65ch] px-5 pb-4 pt-1 text-sm leading-relaxed text-text-muted md:text-base">
+                    {faq.answer}
+                  </div>
                 </details>
               ))
             : faqs.map((faq) => (
-                <div class="border-b border-border pb-8 last:border-0">
+                <div class="border-b border-border pb-6 last:border-0">
                   <h3 class="text-lg font-semibold text-text">{faq.question}</h3>
-                  <p class="mt-3 text-text-muted leading-relaxed">{faq.answer}</p>
+                  <p class="mt-2 max-w-[65ch] leading-relaxed text-text-muted">{faq.answer}</p>
                 </div>
               ))}
         </div>
@@ -118,20 +120,25 @@ const hasCategories = categories.length > 0;
         <div class="space-y-12">
           {categories.map((category, categoryIndex) => (
             <div class:list={[categoryIndex === categories.length - 1 && 'mb-0']}>
-              <h2 class="text-xl font-bold text-text mb-6 pb-2 border-b border-border">
-                {category.name}
-              </h2>
-              <div class="space-y-6">
+              <div class="mb-5 flex items-baseline gap-2.5 border-b border-border pb-3">
+                <span class="shrink-0 font-mono text-xs font-semibold tracking-widest tabular-nums text-primary/80" aria-hidden="true">
+                  {String(categoryIndex + 1).padStart(2, '0')}
+                </span>
+                <h2 class="text-xl font-bold tracking-[-0.02em] text-text">
+                  {category.name}
+                </h2>
+              </div>
+              <div class="space-y-3">
                 {variant === 'accordion'
                   ? category.faqs.map((faq) => (
-                      <details class="group">
-                        <summary class="flex items-center justify-between cursor-pointer list-none p-4 rounded-lg bg-surface hover:bg-surface/80 transition-colors">
-                          <span class="font-medium text-text pr-4">{faq.question}</span>
-                          <span class="flex-shrink-0 text-text-muted group-open:rotate-180 transition-transform">
-                            <Icon name="lucide:chevron-down" class="w-5 h-5" />
+                      <details class="group overflow-hidden rounded-xl border border-border bg-surface transition-[border-color] duration-150 open:border-primary/40">
+                        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 transition-[color,background-color,transform] duration-150 hover:bg-surface/80 active:scale-[0.99] [&::-webkit-details-marker]:hidden">
+                          <span class="font-semibold text-text">{faq.question}</span>
+                          <span class="shrink-0 text-text-muted transition-transform duration-150 ease-out group-open:rotate-180">
+                            <Icon name="lucide:chevron-down" class="h-5 w-5" />
                           </span>
                         </summary>
-                        <div class="px-4 pt-4 pb-2 text-text-muted leading-relaxed">
+                        <div class="max-w-[65ch] px-5 pb-4 pt-1 text-sm leading-relaxed text-text-muted md:text-base">
                           {faq.answer}
                         </div>
                       </details>
@@ -139,7 +146,7 @@ const hasCategories = categories.length > 0;
                   : category.faqs.map((faq) => (
                       <div class="border-b border-border pb-6 last:border-0">
                         <h3 class="text-lg font-semibold text-text">{faq.question}</h3>
-                        <p class="mt-3 text-text-muted leading-relaxed">{faq.answer}</p>
+                        <p class="mt-2 max-w-[65ch] leading-relaxed text-text-muted">{faq.answer}</p>
                       </div>
                     ))}
               </div>
