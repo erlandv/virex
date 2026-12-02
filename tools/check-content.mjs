@@ -15,6 +15,7 @@
  *   6. 正文缺少連往 /topics/.../ 四大核心主題頁的內部連結（防孤島頁）
  *   7. NARRATIVE ENGINE 附近誤出現「免費」字樣
  *   8. 標題、description、內文標題行（#）或 src/lib/ 主題與矩陣設定檔出現全形數字（０–９）
+ *   9. 內文殘留未渲染的 LaTeX 公式（$$ 或 \frac、\text、\mathbf、\times、\div、\sum、\sqrt 等指令）
  *
  * 一般提醒（Exit Code 0，不阻斷）：
  *   1. 尚未生成 public/og/<slug>.png
@@ -33,6 +34,8 @@ const LIB_DIR = path.join(ROOT_DIR, 'src', 'lib');
 const PUBLIC_DIR = path.join(ROOT_DIR, 'public');
 const OG_DIR = path.join(PUBLIC_DIR, 'og');
 const FULLWIDTH_DIGIT_RE = /[０-９]/;
+const LATEX_BLOCK_RE = /\$\$/;
+const LATEX_CMD_RE = /\\(frac|text|mathbf|times|div|sum|sqrt)\b/;
 
 const REQUIRED_FIELDS = [
   'title',
@@ -469,6 +472,77 @@ function findFullwidthDigitsInBlog(content, relPath) {
 }
 
 /**
+ * 移除行內反引號程式碼（`...` 或 ``...``），避免程式碼片段造成誤報
+ */
+function stripInlineCode(line) {
+  return line.replace(/(`+)[^`]*?\1/g, '');
+}
+
+/**
+ * 檢查文章內文是否殘留未渲染的 LaTeX 公式（$$ 或 \frac、\text 等數學指令）
+ * 自動跳過 YAML frontmatter、fenced code blocks（``` / ~~~）與行內反引號程式碼
+ */
+function findUnrenderedLatexInBlog(content, relPath) {
+  const hits = [];
+  const lines = content.split(/\r?\n/);
+
+  let inFrontmatter = false;
+  let frontmatterClosed = false;
+  let inCodeFence = false;
+  let fenceMarker = '';
+
+  for (let i = 0; i < lines.length; i++) {
+    const lineNo = i + 1;
+    const line = lines[i];
+
+    if (i === 0 && line.trim() === '---') {
+      inFrontmatter = true;
+      continue;
+    }
+
+    if (inFrontmatter) {
+      if (line.trim() === '---') {
+        inFrontmatter = false;
+        frontmatterClosed = true;
+      }
+      continue;
+    }
+
+    if (frontmatterClosed || i > 0) {
+      const fenceMatch = line.match(/^\s*(```+|~~~+)/);
+      if (fenceMatch) {
+        const marker = fenceMatch[1][0];
+        if (!inCodeFence) {
+          inCodeFence = true;
+          fenceMarker = marker;
+        } else if (marker === fenceMarker) {
+          inCodeFence = false;
+          fenceMarker = '';
+        }
+        continue;
+      }
+
+      if (inCodeFence) continue;
+
+      const cleanedLine = stripInlineCode(line);
+      const hasBlockMath = LATEX_BLOCK_RE.test(cleanedLine);
+      const cmdMatch = cleanedLine.match(LATEX_CMD_RE);
+
+      if (hasBlockMath || cmdMatch) {
+        const reason = hasBlockMath
+          ? '殘留未渲染的區塊公式標記（$$）'
+          : `殘留未渲染的 LaTeX 數學指令（${cmdMatch[0]}）`;
+        hits.push(
+          `${relPath}:${lineNo} 內文${reason}（請改寫為純文字或語意 HTML 算式）：「${line.trim()}」`
+        );
+      }
+    }
+  }
+
+  return hits;
+}
+
+/**
  * 檢查 src/lib/ 下的主題與矩陣設定檔是否出現全形數字（０–９）
  */
 function scanLibFullwidthDigits() {
@@ -666,6 +740,12 @@ function main() {
     // 9. 全形數字檢查（frontmatter title / description 與內文標題行）
     const fullwidthHits = findFullwidthDigitsInBlog(content, relPath);
     for (const hit of fullwidthHits) {
+      fileErrors.push(hit);
+    }
+
+    // 10. 未渲染 LaTeX 公式檢查（排除 fenced code blocks 與行內反引號）
+    const latexHits = findUnrenderedLatexInBlog(content, relPath);
+    for (const hit of latexHits) {
       fileErrors.push(hit);
     }
 

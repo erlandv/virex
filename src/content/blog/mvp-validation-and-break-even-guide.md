@@ -82,18 +82,23 @@ crossPillars:
 2. **單筆變動成本（Variable Cost per Unit）**：每多賣出一份才會產生的成本（例如：金流與平台抽成 5%～10%、實體印刷與運費、單筆廣告獲客成本）。
 3. **單位邊際貢獻（Contribution Margin）**：**售價 － 單筆變動成本 ＝ 每賣出一份真正留下來幫你攤提固定成本的錢**。
 
-> **損益兩平銷售量公式**：
-> $$\text{損益兩平份數} = \frac{\text{總固定成本}}{\text{單筆售價} - \text{單筆變動成本}}$$
+<div class="my-4 rounded-xl border border-border bg-surface px-4 py-3 font-mono text-sm tabular-nums text-text">
+  <div class="mb-1 text-xs text-text-muted">損益兩平銷售量公式</div>
+  <div><strong>損益兩平份數</strong> = 總固定成本 ÷ (單筆售價 - 單筆變動成本)</div>
+</div>
 
 ### 實戰數字試算範例：一套定價 1,500 元的數位模板包
 
 假設你打算製作一套「一人事業接案與報價管理工具包」，定價 **1,500 元**，各項成本如下：
 * **固定成本**：你花 20 小時製作（自估時薪 500 元 ＝ 10,000 元）＋ 頁面與工具訂閱費 2,000 元 ＝ **12,000 元**。
 * **單筆變動成本**：金流與銷售平台抽成（約 8% ＝ 120 元）＋ 預計單筆廣告導流成本（380 元）＝ **500 元**。
-* **單位邊際貢獻**：$1,500 - 500 = \mathbf{1,000\text{ 元}}$（毛利率 66.7%）。
+* **單位邊際貢獻**：1,500 - 500 = **1,000 元**（毛利率 66.7%）。
 
 套入公式一算：
-$$\text{損益兩平份數} = \frac{12,000}{1,000} = \mathbf{12\text{ 份}}$$
+
+<div class="my-4 rounded-xl border border-border bg-surface px-4 py-3 font-mono text-sm tabular-nums text-text">
+  損益兩平份數 = 12,000 ÷ 1,000 = <strong>12 份</strong>
+</div>
 
 這代表**只要賣出第 13 份開始，每一筆成交都在幫你淨賺 1,000 元**。反過來說，如果你把售價砍到 690 元、廣告費又壓不下來，單位邊際貢獻只剩 100 元，你就要賣到 120 份才能回本，這就是一門風險極高的生意。至於該怎麼把售價定在既有競爭力又能守住 60% 以上毛利，可以對照 [產品與服務定價怎麼訂？別再用成本加價，三種價值定價法與價格錨點設計](/blog/pricing-strategy-value-based-guide/)。
 
