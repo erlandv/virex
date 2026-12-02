@@ -10,6 +10,11 @@ draft: false
 schemaType: "Article"
 series: "打造 AI 工作團隊"
 seriesOrder: 11
+pillar: ai-workflow
+matrixRole: tool
+crossPillars:
+  - threads
+  - seo
 ---
 
 ## 13 份指令

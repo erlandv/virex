@@ -39,14 +39,13 @@
 ### 2.2 關鍵資料與設定檔
 - `src/lib/themes.ts`：四大主題、子題關鍵字動態歸類、`startGuide`、`themeLearningPaths`（1-2-3-4 學習路徑）。
 - `src/lib/content-matrix.ts`：文章底部「同支柱深化／跨支柱連動」矩陣導覽（5 支柱：`positioning` / `ai-workflow` / `threads` / `seo` / `monetization`）。
-- `src/lib/topic-curation.ts`：**舊版遺留檔**（原 19 個小主題書櫃），目前仍被用於：
-  - `articleOutcomes`（文章頁延伸區塊的一句話摘要）
+- `src/lib/topic-curation.ts`：**舊版轉址與摘要對照檔**，目前用於：
+  - `articleOutcomes`（文章頁延伸區塊的一句話摘要，已與 90 篇文章 100% 對齊、0 dead slug）
   - `getArticleTopicCluster()`（已改為依四大主分類運作）
-  - `src/pages/topics/[topic].astro` 與 `[topic]/[slug].astro`（舊網址 301 轉址來源）
-  - `src/pages/about.astro`、`src/components/home/AboutSection.astro`（⚠️ 仍讀取 `topics.length`，需改對齊四大主題）
+  - `src/pages/topics/[topic].astro` 與 `[topic]/[slug].astro`（舊網址 301 轉址來源，已清掉 17 個 dead `articleIds`）
 - `src/config/navigation.ts`：Header／Footer 導覽（Substack 電子報：`https://billy4select.substack.com/`；NARRATIVE ENGINE 為付費工具 `/narrative-engine/`）。
 - `src/pages/` 核心頁面：`/`、`/start-here/`、`/topics/`、`/topics/[topic]/`、`/blog/`、`/blog/[...slug]/`、`/resources/`、`/positioning-guide/`、`/about/`、`/testimonials/`、`/faq/`、`/contact/`、`/site-map/`、`/privacy/`、`/disclaimer/`。
-- `public/narrative-engine/index.html`：付費工具靜態頁；`public/llms.txt`：AI 檢索說明檔。
+- `public/narrative-engine/index.html`：付費工具靜態頁；`public/llms.txt`：AI 檢索說明檔（已對齊四大主題與直連網址）。
 
 ### 2.3 品牌與寫作規範速記
 - 品牌稱呼統一：**「比利陳｜行銷裡的路人甲」**
@@ -67,17 +66,17 @@
 - [x] **清理文章內的舊版 `/topics/...` 內鏈**：批次更新 84 篇文章共 116 條舊路徑（含 `threads-not-pro.md` 共 118 條），全部直連四大主題 `/topics/work-ai/`、`/topics/marketing-brand/`、`/topics/business-thinking/`、`/topics/learning-thinking/`。
 
 ### P1｜中優先：新舊架構對齊與 SEO 補強
-- [ ] **統一「四大主題」敘事，淘汰舊版「8 主題／19 小主題」殘留**：
-  - `src/pages/about.astro`（L252 仍顯示 `{topicList.length} 個主題`）與 `src/components/home/AboutSection.astro` 改讀 `blogThemes`。
-  - `public/llms.txt` 仍寫「8 大主題書櫃」且含大量舊 `/topics/` 連結，需更新為四大主題架構。
-  - `src/lib/topic-curation.ts` 清理 22 個已不存在的 dead slug（`articleOutcomes` 22 筆、`topics[*].articleIds` 17 筆），並補齊 28 篇新文章的 `articleOutcomes`（讓文章底部延伸推薦有一句話摘要）。
-- [ ] **補齊 25 篇缺少 `pillar` 的文章**：目前 90 篇中有 25 篇未設定 `pillar`（導致文章底部 `MatrixNavFooter` 矩陣導覽不會出現）。
-- [ ] **釐清並區隔中度重疊文章的角色定位**：
-  - **AI 入門**：`ai-work-start-guide`（總覽入口）vs `ai-work-team-lesson-01` / `lesson-04`（單步深入）— 確保標題與首段清楚分工、互相導流。
-  - **AI 會議與知識沉澱**：`ai-work-team-workflows-meeting-notes` vs `ai-knowledge-capture-meetings-projects` — 明確區分「會議當下流程模板」vs「會後知識庫沉澱」。
-  - **新手學行銷**：`marketing-personal-brand-start-guide` vs `learn-marketing-roadmap`（僅 1306 字）vs `digital-marketing-basics` — 評估是否把 `learn-marketing-roadmap` 深化或與入門指南分工。
-  - **受眾分析**：`audience-is-not-a-label`（4060 字）vs `audience-broad-or-focused`（1527 字）— 明確互鏈與切角分工。
-  - **中階主管／資深員工 AI 轉型**：`senior-employees-ai-upskilling-strategy-not-replaced`（5502 字）vs `middle-manager-transition-to-ai-curator-3-stages`（僅 1297 字）— 評估深化或整併。
+- [x] **統一「四大主題」敘事，淘汰舊版「8 主題／19 小主題」殘留**：
+  - `src/pages/about.astro`、`src/components/home/AboutSection.astro` 改讀 `blogThemes`，並同步更新 `src/pages/faq.astro` 與 `src/lib/themes.ts`（同步 `threads-not-pro` 新標題）。
+  - `public/llms.txt` 全面更新為四大核心主題與直連網址。
+  - `src/lib/topic-curation.ts` 清理 `articleOutcomes` 22 筆與 `topics[*].articleIds` 19 筆（17 個不重複）dead slug，並補齊 28 篇新文章的 `articleOutcomes`（90/90 完整對齊）。
+- [x] **補齊 25 篇缺少 `pillar` 的文章**：全部 90 篇文章均已設定 `pillar`、`matrixRole` 與 `crossPillars`（文章底部 `MatrixNavFooter` 矩陣導覽全面啟用）。
+- [x] **釐清並區隔 5 組中度重疊文章的角色定位與雙向導流**：
+  - **AI 入門**：`ai-work-team-lesson-01` / `lesson-04` 開頭補角色定位與回連 `ai-work-start-guide`。
+  - **AI 會議與知識沉澱**：`ai-work-team-workflows-meeting-notes` vs `ai-knowledge-capture-meetings-projects` 雙向標明「會議當下模板 vs 會後知識庫沉澱」分工。
+  - **新手學行銷**：`learn-marketing-roadmap` 補 5 階段速查檢核表，並明確區隔並互連 `marketing-personal-brand-start-guide` 與 `digital-marketing-basics`。
+  - **受眾分析**：`audience-broad-or-focused` 補「利基 vs 大眾」3 秒決策表，並於首段標明與 `audience-is-not-a-label` 的分工。
+  - **中階主管／資深員工 AI 轉型**：`middle-manager-transition-to-ai-curator-3-stages` 補三階段速查表，並於首段與文末明確區隔並互連 `senior-employees-ai-upskilling-strategy-not-replaced`。
 
 ### P2｜長期優化：薄內容深化、分類平衡與模板清理
 - [ ] **15 篇偏短文章（< 1,500 字）批次深化**：優先挑搜尋價值高者補實測案例與表格（如 `free-seo-tools`、`ig-insights-report-guide`、`website-speed-seo-checks`、`ad-fatigue-frequency-creative-rotation`、`sales-forecast-4-methods`、`analyze-company-strategy-public-info`、`personal-knowledge-system-minimal`）。
@@ -91,6 +90,7 @@
 
 | 日期 | 任務摘要 | 改動檔案 | 狀態 |
 | --- | --- | --- | --- |
+| 2026-12-01 | 完成 P1 全三項：統一四大主題敘事與 `llms.txt`、清理並補齊 `topic-curation.ts`（90/90）、補齊 25 篇文章 `pillar`（90/90）、釐清 5 組中度重疊文章角色分工與雙向導流 | `src/pages/about.astro`, `src/components/home/AboutSection.astro`, `src/pages/faq.astro`, `public/llms.txt`, `src/lib/topic-curation.ts`, `src/lib/themes.ts`, `src/content/blog/*.md` (29 篇), `AI_CONTEXT.md` | 已上線 |
 | 2026-12-01 | 完成 P0 全四項：Threads 沒流量重疊整併、補齊 6 篇缺 OG 圖、補齊 2 張知識沉澱 SVG、批次清理 84 篇文章共 116 條舊 `/topics/` 內鏈 | `src/content/blog/*.md` (84 篇), `public/images/blog/ai-knowledge-capture-*.svg` (2 張), `public/og/*.png` (7 張), `tools/og-manifest.json`, `AI_CONTEXT.md` | 已上線 |
 | 2026-12-01 | 首頁 Hero 主視覺標題上方新增眉標小字「一個十年行銷人的經驗與思考」（`Hero.astro` 新增 `eyebrow` prop） | `src/components/sections/marketing/Hero.astro`, `src/pages/index.astro`, `AI_CONTEXT.md` | 已上線 |
 | 2026-12-01 | 修復 `tools/sync-series-chrome.mjs` 刪除舊版靜態系列目錄後 `walk()` 找不到目錄的 prebuild 報錯 | `tools/sync-series-chrome.mjs`, `AI_CONTEXT.md` | 已上線 (`2093d74`) |

@@ -27,6 +27,11 @@ sources:
     url: https://developers.google.com/search/docs/fundamentals/how-search-works?hl=zh-tw
   - label: Google Search Central：SEO 入門指南
     url: https://developers.google.com/search/docs/fundamentals/seo-starter-guide?hl=zh-tw
+pillar: seo
+matrixRole: hub
+crossPillars:
+  - ai-workflow
+  - monetization
 ---
 
 **先說結論**：SEO（搜尋引擎優化）不是到處塞關鍵字，也不是討好演算法，而是讓 Google 順利走完 **爬取 → 索引 → 排序 → 呈現** 四道關卡。多數新手學 SEO 卡在第三個月，都是因為**分不清問題出在哪一段**——拿技術手段去修內容問題，或拿寫新文去救還沒被索引的網站。

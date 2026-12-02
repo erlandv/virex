@@ -2,6 +2,7 @@
 title: "怎麼開始用 AI 工作？先盤點最值得交給 AI 的 3 類日常任務"
 description: "不急著找工具。從最近兩週的工作開始，用 A／B／C 分類盤點，找出第一個值得交給 AI、又容易驗收的任務；閱讀約 8 分鐘。"
 publishedDate: 2026-11-24T00:00:00Z
+updatedDate: 2026-12-01T00:00:00+08:00
 author: "比利陳 Billy Chen"
 tags: ["AI 工作流","AI 工作團隊"]
 category: "工作方法與 AI"
@@ -10,7 +11,13 @@ draft: false
 schemaType: "Article"
 series: "打造 AI 工作團隊"
 seriesOrder: 1
+pillar: ai-workflow
+matrixRole: diagnosis
+crossPillars:
+  - positioning
 ---
+
+> **這篇在學習路線中的位置**：本篇聚焦「用 AI 工作的第一步——盤點並挑出第一個適合交給 AI 的日常任務」。如果你想先看完整 4 步驟全景，請先讀總覽入口 [上班族 AI 入門（2027）：4 步驟把 AI 用進日常工作](/blog/ai-work-start-guide/)；已經選好第一個任務、想解決 AI 回答太空泛的問題，則可直接跳到 [AI 背景說明書怎麼寫？](/blog/ai-work-team-lesson-04/)。
 
 ## PART 01｜先理解這件事
 

@@ -28,6 +28,11 @@ sources:
     url: https://support.google.com/webmasters/answer/7576553?hl=zh-Hant
   - label: Google Ads 關鍵字規劃工具說明
     url: https://support.google.com/google-ads/answer/7337243?hl=zh-Hant
+pillar: seo
+matrixRole: howto
+crossPillars:
+  - positioning
+  - monetization
 ---
 
 **先說結論**：關鍵字工具只會丟給你一堆字，不會告訴你**哪些詞真的能帶來會買單的讀者**。新站與中小品牌找關鍵字最穩的做法，是**先從顧客購買前的真實煩惱出發**，用「主體 × 情境 × 限制」組出高轉換長尾詞，再用免費工具驗證、一頁只扛一種搜尋意圖。

@@ -2,6 +2,7 @@
 title: "AI 背景說明書怎麼寫？一次設定角色與脈絡，不用每次重頭交代"
 description: "把個人背景、工作偏好、判斷原則與品質標準整理成 1–2 頁個人工作說明書，讓不同 AI 工具都用同一套標準與你合作；閱讀約 10 分鐘。"
 publishedDate: 2026-11-24T00:00:00Z
+updatedDate: 2026-12-01T00:00:00+08:00
 author: "比利陳 Billy Chen"
 tags: ["AI 工作流","AI 工作團隊"]
 category: "工作方法與 AI"
@@ -10,7 +11,13 @@ draft: false
 schemaType: "Article"
 series: "打造 AI 工作團隊"
 seriesOrder: 4
+pillar: ai-workflow
+matrixRole: howto
+crossPillars:
+  - positioning
 ---
+
+> **這篇在學習路線中的位置**：本篇聚焦「把個人脈絡與標準一次寫成背景檔」，屬於單步深入操作。如果你還在找全局步驟，建議先看 [上班族 AI 入門（2027）：4 步驟把 AI 用進日常工作](/blog/ai-work-start-guide/)；還沒決定第一個要交給 AI 的任務，可先從 [盤點最值得交給 AI 的 3 類日常任務](/blog/ai-work-team-lesson-01/) 開始。
 
 ## PART 01｜先理解這件事
 

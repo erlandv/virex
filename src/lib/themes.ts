@@ -523,7 +523,7 @@ export const themeLearningPaths: Record<string, ThemeLearningPath[]> = {
         {
           slug: 'threads-not-pro',
           stage: '建立視角',
-          title: 'Threads 新手入門與定位指南：不靠專家頭銜也能開始（含沒流量排查與 IG 分工）',
+          title: 'Threads 新手入門與定位指南：不靠專家頭銜也能開始（含人設與 IG 分工）',
           outcome: '卸下說教包袱，用真實觀察與對話感建立帳號辨識度。',
         },
         {

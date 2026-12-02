@@ -10,6 +10,11 @@ draft: false
 schemaType: "Article"
 series: "打造 AI 工作團隊"
 seriesOrder: 12
+pillar: ai-workflow
+matrixRole: tool
+crossPillars:
+  - positioning
+  - monetization
 ---
 
 ## 四份基礎模板

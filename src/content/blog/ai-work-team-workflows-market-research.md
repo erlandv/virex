@@ -30,6 +30,11 @@ sources:
     url: https://docs.anthropic.com/
   - label: Google NotebookLM 官方說明中心（附原文引用之研究工具）
     url: https://support.google.com/notebooklm/?hl=zh-Hant
+pillar: ai-workflow
+matrixRole: tool
+crossPillars:
+  - monetization
+  - positioning
 ---
 
 **先說結論**：用 AI 做市場研究與提案，最忌諱一句「幫我做一份 XX 市場報告」就想一步到位。正確做法是**把「找證據（研究員）」「抓差異（分析師）」「排說服順序（簡報企劃）」三個階段切開**，每條資料強制附來源與日期，最後再收斂成能讓老闆或客戶拍板的提案。

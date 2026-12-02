@@ -22,101 +22,111 @@ export interface CategoryGroup {
  * 每篇文章「讀完能帶走什麼」（一句話成果定位）
  */
 export const articleOutcomes: Record<string, string> = {
-  // === 1. 打造 AI 工作團隊（6 章） ===
+  // === 1. 四大核心主題入門指南（4 篇） ===
+  'ai-work-start-guide': '用「選任務、給背景、設分工、查產出」四步驟建立可重複使用的日常 AI 工作法。',
+  'marketing-personal-brand-start-guide': '先判斷自己在哪個階段，再照 3 階段閱讀順序系統性建立行銷與個人品牌基礎。',
+  'business-thinking-start-guide': '用四個核心問題看懂一門生意如何成立，也看懂怎麼替自己建立市場定位。',
+  'learning-thinking-start-guide': '用「輸入、整理、輸出、判斷」四步驟，把讀過的書與筆記轉化為帶得走的能力。',
+
+  // === 2. 打造 AI 工作團隊與工作流（14 篇） ===
   'ai-work-team-lesson-01': '用「花時間／可標準化／錯誤可承受」三指標挑出最適合先交給 AI 的工作。',
   'ai-work-team-lesson-02': '依任務需求與風險等級挑選免費 AI 工具，不盲目訂閱多套重疊方案。',
   'ai-work-team-lesson-03': '替單一 AI 任務寫出角色、邊界與交付格式，讓輸出穩定可預期。',
   'ai-work-team-lesson-04': '把個人脈絡、偏好與禁忌整理成工作背景檔，減少每次重下指令的成本。',
   'ai-work-team-lesson-05': '把多個 AI 步驟串成可交接的流程，並清楚標記每個節點的人工檢查點。',
   'ai-work-team-lesson-06': '用試跑紀錄與退回原因持續微調流程，建立真正能長期運作的 AI 工作習慣。',
-
-  // === 2. 行銷從診斷開始（8 章） ===
-  'marketing-three-corners': '用「需求、通路、訊息」三個角快速定位行銷卡點，避免盲目換工具或加預算。',
-  'marketing-diagnosis-intro': '用「流量 × 轉換率 × 客單價 × 回購」四段乘法找出掉最多的一段並排出修復順序。',
-  'marketing-value-and-offer': '把功能清單改寫成對客戶有感的價值承諾與清楚的方案邊界。',
-  'marketing-positioning': '從品類與替代方案切入，找到讓顧客一眼記住的品牌與個人定位。',
-  'marketing-channels': '依團隊資源與受眾習慣挑選主戰通路，不把力氣撒在無法持續的平台。',
-  'marketing-content-and-trust': '用真實案例、清楚證據與一致觀點累積信任，讓內容自然帶動詢問。',
-  'marketing-metrics-and-experiments': '設定可追蹤的關鍵指標與小規模實驗，用數據驗證假設而不是憑感覺猜。',
-  'marketing-diagnosis': '把業績下滑拆解成四段乘法並搭配 90 天三階段修復節奏，找出真正掉的那一段。',
-
-  // === 3. SEO 從零開始（7 章） ===
-  'seo-how-seo-works': '看懂搜尋引擎爬取、索引、排序與呈現四階段，分清技術問題與內容問題。',
-  'search-intent-guide': '判斷搜尋者背後的真實任務與頁面型態，避免寫出沒人想點的文章。',
-  'seo-keywords': '從受眾問題與長尾情境出發建立關鍵字清單，而不是只盯著工具搜尋量數字。',
-  'seo-on-page': '掌握標題前 30 字、首段承諾、H2 架構與內外鏈配置，讓文章結構清楚好讀。',
-  'seo-internal-links': '用主題集群與自然內鏈把單篇文章串成互相拉抬權重的內容網絡。',
-  'gsc-crawled-not-indexed-fix': '排查「已探索未建立索引」與「已檢索未建立索引」常見原因並排出修復順序。',
-  'website-speed-seo-checks': '用行動版體驗、載入效能與基礎技術檢核排除拖累搜尋表現的瓶頸。',
-
-  // === 4. Threads 經營教學（10 章） ===
-  'threads-not-pro': '卸下「一定要像專家才敢發」的包袱，用真實觀察與對話感開始在 Threads 輸出。',
-  'threads-what-to-post': '建立日常觀察、經驗拆解與提問互動的選題庫，不再每天對著空白框發呆。',
-  'threads-no-traffic-diagnosis': '用症狀對照表判斷 Threads 卡在哪個階段，再用 5 個原因與兩週排查法逐項修正。',
-  'threads-writing': '掌握短文節奏、開頭鉤子與清楚段落，讓滑手機的讀者願意停下來看完。',
-  'threads-rhythm': '設計可長期維持的發文與互動節奏，不被短期流量起伏牽著鼻子走。',
-  'threads-persona': '讓帳號展現一致的觀點、語氣與取捨標準，建立讓人記得住的個人辨識度。',
-  'threads-stage-vs-chat': '分清「對外分享觀點」與「一對一深度交流」的差異，自然拉近讀者距離。',
-  'threads-monetize': '在建立足夠信任與真實需求後，把內容互動順理成章接上電子報、諮詢或產品。',
-  'threads-about': '看懂 Threads 的平台特性與使用邊界，把它放進整體內容與信任累積的位置。',
-  'threads-formula': '拆解高互動短文的結構邏輯，學會改寫成自己的觀點而不是生硬套公式。',
-  'threads-frequency': '在產能與品質之間找到可持續的發文頻率，避免為了衝量而犧牲內容品質。',
-
-  // === 5. AI 工作流程專區（5 篇） ===
   'ai-work-team-workflows-content-creation': '從選題、大綱、初稿到社群改寫的內容產製工作流與人工審稿清單。',
   'ai-work-team-workflows-customer-reply': '安全可控的客戶詢問回覆、跟進郵件、客訴分類與 FAQ 生成模板。',
   'ai-work-team-workflows-market-research': '市場調查、競品掃描、客戶訪談整理到提案簡報架構的完整工作流。',
   'ai-work-team-workflows-meeting-notes': '從會前議程、會後決策紀錄、專案進度追蹤到週報與 SOP 的全週期模板。',
   'ai-work-team-resources-prompts': '可直接複製調整的日常研究、寫作、會議與整理提示詞範本庫。',
+  'ai-work-team-resources-glossary': '用日常工作情境白話看懂 Prompt、幻覺、上下文視窗、Agent 等 15 個常用 AI 名詞。',
+  'ai-work-team-resources-templates': '取得 13 份可直接複製的背景說明書、七欄位交接摘要與交付品質檢查空白模板。',
 
-  // === 6. 單篇實戰與深度指南（其餘已發布文章） ===
+  // === 3. SEO 與數據分析（10 篇） ===
+  'seo-how-seo-works': '看懂搜尋引擎爬取、索引、排序與呈現四階段，分清技術問題與內容問題。',
+  'search-intent-guide': '判斷搜尋者背後的真實任務與頁面型態，避免寫出沒人想點的文章。',
+  'seo-keywords': '從受眾問題與長尾情境出發建立關鍵字清單，而不是只盯著工具搜尋量數字。',
+  'seo-on-page': '掌握標題前 30 字、首段承諾、H2 架構與內外鏈配置，讓文章結構清楚好讀。',
+  'seo-internal-links': '用主題集群與自然內鏈把單篇文章串成互相拉抬權重的內容網絡。',
+  'seo-self-study-guide': '依 5 階段順序與 30 天四週行動表，從零系統性自學 SEO 並盯住每週 3 個關鍵指標。',
+  'gsc-crawled-not-indexed-fix': '排查「已探索未建立索引」與「已檢索未建立索引」常見原因並排出修復順序。',
+  'website-speed-seo-checks': '用行動版體驗、載入效能與基礎技術檢核排除拖累搜尋表現的瓶頸。',
+  'domain-authority-guide': '理解網域權重與搜尋排名的真實關聯，不被第三方分數誤導優化方向。',
+  'free-seo-tools': '用 Search Console、GA4 與免費工具建立日常搜尋與流量檢核習慣。',
+  'ga4-bounce-rate-key-events-guide': '用每週 10 分鐘 GA4 診斷流程，靠跳出率與重要事件交叉比對找出流量或頁面瓶頸。',
+
+  // === 4. Threads 與社群經營（5 篇） ===
+  'threads-not-pro': '卸下「一定要像專家才敢發」的包袱，用真實觀察與對話感開始在 Threads 輸出。',
+  'threads-what-to-post': '建立日常觀察、經驗拆解與提問互動的選題庫，不再每天對著空白框發呆。',
+  'threads-no-traffic-diagnosis': '用症狀對照表判斷 Threads 卡在哪個階段，再用 5 個原因與兩週排查法逐項修正。',
+  'threads-monetize': '在建立足夠信任與真實需求後，把內容互動順理成章接上電子報、諮詢或產品。',
+  'ig-insights-report-guide': '聚焦 IG 洞察後台真正影響決策的 6 個指標與 3 步驟診斷順序，避開誤讀陷阱。',
+
+  // === 5. 行銷策略、定位與廣告投放 ===
   'ad-budget-new-vs-returning': '區分新客獲取與舊客回購的預算邏輯，避免把回購紅利誤判成投放成效。',
-  'ads-not-working-diagnosis': '廣告有花錢卻沒轉換時，依受眾、素材、到達頁與商品offer依序排查。',
+  'ad-fatigue-frequency-creative-rotation': '看懂 Meta 廣告頻次與受眾飽和訊號，建立有依據的素材輪替與止血節奏。',
+  'ad-performance-reporting-stakeholders': '把複雜廣告報表整理成主管看得懂的週報，直接聚焦轉換率、瓶頸與下一步。',
+  'ads-not-working-diagnosis': '廣告有花錢卻沒轉換時，依受眾、素材、到達頁與商品 offer 依序排查。',
+  'audience-broad-or-focused': '從市場需求、競爭差異與資源三維度，判斷目標客群該收斂在利基還是擴大。',
+  'audience-is-not-a-label': '從情境、任務、障礙、替代方案到五個低成本市場需求實測驗證。',
+  'content-channel-trust-growth': '把單篇內容、社群互動與長期通路串起來，讓信任隨時間複利。',
+  'content-to-product-knowledge-business': '從真實被反覆問到的問題出發，把經驗整理成可交付的知識產品或服務。',
+  'ctr-benchmarks-what-counts-as-good': '拆解 CTR、ROAS 基準該怎麼比，並用 A/B 測試邏輯判斷數據是否真的有效。',
+  'digital-marketing-basics': '從消費者發現需求、比較選項到下單的決策路徑，理解數位行銷的通路與資源分配。',
+  'facebook-ads-cost-rising': '拆解 FB／Meta 廣告成本上升的結構原因，排出從素材、受眾到頁面轉換的改善順序。',
+  'influencer-marketing-next-step': '區分曝光型與導購型 KOL 的任務目標，避免用錯指標評估網紅合作成效。',
+  'learn-marketing-roadmap': '零基礎自學行銷的五階段順序，先打底層判斷再學工具與投放。',
+  'marketing-calculator': '快速試算轉換率、客單價與獲客成本對營收的影響，看清數字背後的槓桿。',
+  'marketing-diagnosis': '把業績下滑拆解成四段乘法並搭配 90 天三階段修復節奏，找出真正掉的那一段。',
+  'marketing-metrics-2026-what-to-track': '挑出真正能指導決策的指標，避免在虛榮數字與複雜報表裡迷失。',
+  'marketing-positioning': '從品類與替代方案切入，找到讓顧客一眼記住的品牌與個人定位。',
+  'marketing-team-roles': '看懂行銷團隊常見角色分工與協作介面，一人做事也能借鏡清楚的職責切分。',
+  'personal-brand-trust-not-reach': '在工作之餘靠一致觀點與真實經驗累積信任，比盲目追求單篇觸及更長久。',
+  'self-media-first-month-positioning-or-posting': '自媒體第一個月先求穩定輸出還是先打磨定位？給出務實的起步順序。',
+  'substack-taiwan-newsletter-guide': '了解 Substack 經營與電子報留存做法，把公域讀者慢慢接進私域關係。',
+  'writing-persuasion-logic': '把觀點、證據與反例串成有說服力的論述結構，讓文章更有份量。',
+
+  // === 6. AI 工具、NotebookLM 與知識工作 ===
   'ai-batch-review-analysis': '怎麼把大量評論，整理成可排序的改善清單。',
   'ai-copywriting-mistakes': '從賣點提煉、餵真實受眾資料到修正 AI 長文案三大毛病的完整解法。',
   'ai-knowledge-capture-meetings-projects': '用四欄沉澱模板與三步 AI 整理流程，把會議與專案討論留成可查閱的脈絡。',
   'ai-output-quality-check': '交付前四道審核關卡、去 AI 味編輯三動作，以及主管週報實戰流程。',
-  'analyze-company-strategy-public-info': '從收入、顧客、成本、投資、定價五條線索看策略。',
-  'audience-is-not-a-label': '從情境、任務、障礙、替代方案到五個低成本市場需求實測驗證。',
-  'brand-marketing-basics-for-beginners': '看懂品牌與成效行銷的互補關係，建立不被短期數據綁架的品牌地基。',
-  'cac-rising-5-checks': '獲客成本變高時，從素材疲勞、轉換率、新舊客口徑、競價與商品五點排查。',
-  'career-strategy-after-35': '35 歲後盤點可攜帶能力與職涯選項，在變動中保留主動權與安全邊際。',
   'claude-objection-simulation': '用 AI 模擬客戶或利害關係人的反對意見，提前補齊提案盲點與證據。',
   'claude-vs-chatgpt-proposal': '比較 Claude 與 ChatGPT 在長文梳理、結構拆解與提案草擬上的實際差異。',
-  'content-channel-trust-growth': '把單篇內容、社群互動與長期通路串起來，讓信任隨時間複利。',
-  'content-to-product-knowledge-business': '從真實被反覆問到的問題出發，把經驗整理成可交付的知識產品或服務。',
-  'domain-authority-guide': '理解網域權重與搜尋排名的真實關聯，不被第三方分數誤導優化方向。',
-  'free-seo-tools': '用 Search Console、GA4 與免費工具建立日常搜尋與流量檢核習慣。',
-  'free-zero-price-business-models': '拆解免費策略背後的商業邏輯與邊界，避免免費用戶拖垮成本結構。',
   'google-ai-pro-vs-free-limits-family-sharing': '對照免費版與付費方案的額度、模型能力與使用場景，決定該不該升級。',
-  'growth-hacking-book-notes': '提煉成長實驗的核心思維：先找瓶頸與留存，再做小步快跑的驗證。',
-  'how-to-write-compelling-copy-guide': '掌握說服文案的結構與切角，把產品好處翻譯成讀者願意行動的理由。',
-  'laws-of-communication-book-notes': '把溝通與說服的底層原則轉化為日常提案、彙報與對話技巧。',
-  'learn-marketing-roadmap': '零基礎自學行銷的五階段順序，先打底層判斷再學工具與投放。',
-  'learn-new-field-with-ai-30-days': '用 30 天節奏搭配 AI 拆解陌生領域，從看懂名詞走到能做出小成果。',
-  'marketing-calculator': '快速試算轉換率、客單價與獲客成本對營收的影響，看清數字背後的槓桿。',
-  'marketing-metrics-2026-what-to-track': '挑出真正能指導決策的指標，避免在虛榮數字與複雜報表裡迷失。',
-  'marketing-team-roles': '看懂行銷團隊常見角色分工與協作介面，一人做事也能借鏡清楚的職責切分。',
-  'mid-career-portable-assets': '盤點離開職位後仍能帶走的能力、作品與人脈信任，降低單一雇主依賴。',
-  'middle-manager-transition-to-ai-curator-3-stages': '從個人省時、團隊標準到資訊策展的三個階段，把經驗轉化為判斷與決策槓桿。',
-  'naval-almanack-key-takeaways': '整理《納瓦爾寶典》關於專屬知識、槓桿與長期複利的重點與實踐提醒。',
   'notebooklm-complete-guide-2026': '掌握 NotebookLM 的來源管理、引用查核與研究整理做法，避免變成剪藏倉庫。',
   'notebooklm-problems-solutions': '針對 NotebookLM 常見的來源限制、摘要失真與整理卡點提供解法。',
+  'notebooklm-vs-claude-internal-docs': '比較 NotebookLM 與 Claude 處理內部文件與報告的強項，建立跨工具分工流程。',
   'notebooklm-vs-notion-ai-knowledge-base': '釐清 NotebookLM（研究消化）與 Notion（結構沉澱）的分工與搭配方式。',
   'notebooklm-workplace-research': '把會議逐字稿、報告與參考資料放進 NotebookLM 做快速交叉比對與研究。',
   'one-person-company-ai-work-system': '用角色分工、時間切塊與清楚交付邊界，建立可穩定運作的一人工作系統。',
-  'personal-brand-trust-not-reach': '在工作之餘靠一致觀點與真實經驗累積信任，比盲目追求單篇觸及更長久。',
   'personal-knowledge-system-minimal': '用「收集、理解、輸出」最小可行系統把閱讀與筆記變成可用資產。',
+
+  // === 7. 商業思考與經營決策 ===
+  'analyze-company-strategy-public-info': '從收入、顧客、成本、投資、定價五條線索看策略。',
+  'free-zero-price-business-models': '拆解免費策略背後的商業邏輯與邊界，避免免費用戶拖垮成本結構。',
+  'how-ai-changes-cost-and-competition': '看懂 AI 如何壓低產製成本、推升信任成本，幫中小企業重新配置資源與優勢。',
   'sales-forecast-4-methods': '認識四種常見業績預估方法與假設條件，讓目標設定更有根據。',
-  'self-media-first-month-positioning-or-posting': '自媒體第一個月先求穩定輸出還是先打磨定位？給出務實的起步順序。',
+  'why-business-exists-nine-questions': '從需求、價值創造與成本結構拆解商業模式，看懂一門生意為什麼能長期成立。',
+
+  // === 8. 閱讀、學習、職涯與書籍導讀 ===
+  'almanack-of-naval-ravikant-book-notes': '提煉《納瓦爾寶典》專屬知識、三種槓桿與產品化自己，思考 AI 時代的個人複利。',
+  'career-opportunity-cost-decision': '用 6 個評估維度、隱形成本試算與可逆性測試，理性判斷新 Offer 值不值得轉職。',
+  'career-strategy-after-35': '35 歲後盤點可攜帶能力與職涯選項，在變動中保留主動權與安全邊際。',
+  'deliberate-practice-knowledge-work': '把寫作、分析與提案拆成可重複練習的子技能，用回饋迴路與作品集累積實力。',
+  'expert-secrets-book-notes': '拆解《專家機密》的新機會、頓悟橋、銷售漏斗與價值階梯，打通知識變現路徑。',
+  'judgment-in-ai-era': '避開 AI 迎合偏誤並核對證據與代價，用 4 行字決策紀錄表鍛鍊獨立判斷力。',
+  'laws-of-communication-book-notes': '把溝通與說服的底層原則轉化為日常提案、彙報與對話技巧。',
+  'learn-new-field-with-ai-30-days': '用 30 天節奏搭配 AI 拆解陌生領域，從看懂名詞走到能做出小成果。',
+  'middle-manager-transition-to-ai-curator-3-stages': '從個人省時、團隊標準到資訊策展的三個階段，把經驗轉化為判斷與決策槓桿。',
   'senior-employees-ai-upskilling-strategy-not-replaced': '資深工作者面對 AI 變化時，把經驗轉化為問題定義與品質把關優勢。',
+  'seven-habits-book-notes': '整理《與成功有約》七個習慣、四象限與情感帳戶，放進行銷與自媒體日常決策。',
   'storytelling-marketing-book-notes': '從《故事行銷》提煉情境、轉折與意義連結，讓訊息更容易被記住。',
-  'substack-taiwan-newsletter-guide': '了解 Substack 經營與電子報留存做法，把公域讀者慢慢接進私域關係。',
-  'threads-follower-growth-stagnant-strategy': 'Threads 漲粉卡關時，從選題切角、互動頻率與帳號定位排查原因。',
-  'threads-new': '新手踏進 Threads 的起手式與常見心態陷阱，建立輕鬆可持續的節奏。',
   'traffic-pool-book-notes': '從《流量池》理解公域流量與私域留存的差異，建立可反覆觸及的資產。',
-  'turn-expertise-into-market-value': '把累積的工作經驗整理成清楚的問題解法，逐步建立市場價值。',
-  'writing-persuasion-logic': '把觀點、證據與反例串成有說服力的論述結構，讓文章更有份量。',
+  'visible-thinking-book-notes': '拆解《看得見的高效思考》結構化與圖解方法，把腦中想法轉成好懂的視覺表達。',
+  'what-i-didnt-learn-in-business-school': '從《不只是件白襯衫》提煉組織、五力分析、VRIO 與綜效，補足行銷人的策略視野。',
+  'working-professional-self-study-guide': '依時間長短切分通勤、零碎與下班時段，建立上班族不用硬撐也能持續的自學節奏。',
 };
 
 export const topics: Topic[] = [
@@ -180,7 +190,6 @@ export const topics: Topic[] = [
     articleIds: [
       'ai-copywriting-mistakes',
       'ai-work-team-workflows-content-creation',
-      'how-to-write-compelling-copy-guide',
       'writing-persuasion-logic',
       'ai-work-team-resources-prompts',
     ],
@@ -209,11 +218,9 @@ export const topics: Topic[] = [
     intro:
       '行銷不只是賣貨，也是把你的價值講清楚、讓人看懂為什麼選你。這區從需求、通路與訊息切入，帶你找出卡住轉換或信任的那一段，做出有依據的判斷。',
     articleIds: [
-      'marketing-three-corners',
       'marketing-positioning',
       'learn-marketing-roadmap',
       'audience-is-not-a-label',
-      'brand-marketing-basics-for-beginners',
       'content-channel-trust-growth',
       'marketing-team-roles',
       'marketing-metrics-2026-what-to-track',
@@ -228,7 +235,6 @@ export const topics: Topic[] = [
     articleIds: [
       'marketing-diagnosis',
       'ads-not-working-diagnosis',
-      'cac-rising-5-checks',
       'ad-budget-new-vs-returning',
       'marketing-calculator',
       'sales-forecast-4-methods',
@@ -243,7 +249,6 @@ export const topics: Topic[] = [
     articleIds: [
       'marketing-positioning',
       'audience-is-not-a-label',
-      'brand-marketing-basics-for-beginners',
       'personal-brand-trust-not-reach',
       'content-to-product-knowledge-business',
     ],
@@ -323,7 +328,6 @@ export const topics: Topic[] = [
       '在上班與離開之間，先看清自己手上的籌碼與代價。這區整理 35 歲後的市場價值盤點、可攜帶能力與決策判斷，幫你在職場變化裡穩住節奏、長出選擇權。',
     articleIds: [
       'career-strategy-after-35',
-      'mid-career-portable-assets',
       'middle-manager-transition-to-ai-curator-3-stages',
       'senior-employees-ai-upskilling-strategy-not-replaced',
       'learn-new-field-with-ai-30-days',
@@ -350,11 +354,9 @@ export const topics: Topic[] = [
     intro:
       '把商業、行銷、溝通與個人成長的好書，拆成在職者看得懂、用得上的觀念與行動線索。不用整本死啃，先挑一本對你現在最有啟發的開始。',
     articleIds: [
-      'naval-almanack-key-takeaways',
       'storytelling-marketing-book-notes',
       'traffic-pool-book-notes',
       'laws-of-communication-book-notes',
-      'growth-hacking-book-notes',
     ],
   },
 
@@ -385,7 +387,6 @@ export const topics: Topic[] = [
       'personal-brand-trust-not-reach',
       'self-media-first-month-positioning-or-posting',
       'threads-not-pro',
-      'threads-new',
       'threads-what-to-post',
       'substack-taiwan-newsletter-guide',
     ],
@@ -398,7 +399,6 @@ export const topics: Topic[] = [
       '當你開始在工作之外整理觀點與經驗，怎麼把專業轉成有價值的服務、諮詢或電子報與產品？這區從真實問題與信任基礎出發，提供穩健而不是硬銷的思路。',
     articleIds: [
       'content-to-product-knowledge-business',
-      'turn-expertise-into-market-value',
       'threads-monetize',
       'substack-taiwan-newsletter-guide',
       'one-person-company-ai-work-system',
@@ -415,16 +415,7 @@ export const topics: Topic[] = [
       'threads-not-pro',
       'threads-what-to-post',
       'threads-no-traffic-diagnosis',
-      'threads-writing',
-      'threads-rhythm',
-      'threads-persona',
-      'threads-stage-vs-chat',
       'threads-monetize',
-      'threads-about',
-      'threads-formula',
-      'threads-frequency',
-      'threads-follower-growth-stagnant-strategy',
-      'threads-new',
       'content-channel-trust-growth',
       'laws-of-communication-book-notes',
     ],
@@ -482,7 +473,7 @@ export function getArticleTopicCluster(
 
   const theme = getThemeByName(categoryName);
   const currentPost = publishedPosts.find((post) => post.id === postId);
-  if (!currentPost) return undefined;
+  if (!theme || !currentPost) return undefined;
 
   const currentTags = new Set((currentPost.data.tags ?? []).map((tag) => String(tag).trim()));
   const relatedPosts = publishedPosts

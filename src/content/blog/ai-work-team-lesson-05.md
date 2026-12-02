@@ -10,6 +10,11 @@ draft: false
 schemaType: "Article"
 series: "打造 AI 工作團隊"
 seriesOrder: 5
+pillar: ai-workflow
+matrixRole: howto
+crossPillars:
+  - seo
+  - threads
 ---
 
 ## PART 01｜先理解這件事

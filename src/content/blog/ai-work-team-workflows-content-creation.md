@@ -30,6 +30,11 @@ sources:
     url: https://docs.anthropic.com/
   - label: Google Search Central：建立實用且以使用者為優先的內容
     url: https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=zh-tw
+pillar: ai-workflow
+matrixRole: tool
+crossPillars:
+  - seo
+  - threads
 ---
 
 **先說結論**：用 AI 產製內容最常犯的錯，是「先叫它寫全文，再回頭想這篇給誰看」。把順序反過來——**先定內容規格（讀者／目的／禁用詞）→ 企劃選角度 → 研究員補案例與反例 → 分段寫初稿**，寫完長文後再依固定模板一魚多吃拆成**社群貼文、電子報與視覺配圖**，才能又快又不像機器稿。

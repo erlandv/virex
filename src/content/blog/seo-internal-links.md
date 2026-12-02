@@ -26,6 +26,10 @@ testNotes: 整合 84 篇文章與 8 大主題書櫃的實際內鏈配置經驗�
 sources:
   - label: Google Search Central：讓 Google 可檢索您的連結（連結最佳實務）
     url: https://developers.google.com/search/docs/crawling-indexing/links-crawlable?hl=zh-tw
+pillar: seo
+matrixRole: howto
+crossPillars:
+  - monetization
 ---
 
 **先說結論**：內部連結是你唯一能 **100% 自己控制、今天改完立刻生效**的 SEO 權重訊號。網站寫了幾十篇卻拉不起排名，多半不是寫得不好，而是文章各自散落、沒有主從結構。用 **三層主題集群（支柱頁 ↔ 支撐文 ↔ 工具／案例）** 把權重集中到核心頁面，Google 才會看懂你在哪個領域最專業。

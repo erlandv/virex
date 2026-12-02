@@ -1,14 +1,14 @@
 ---
 import { Icon } from 'astro-icon/components';
 import { name, social } from '@/config/site';
-import { topics } from '@/lib/topic-curation';
+import { blogThemes } from '@/lib/themes';
 
 interface Props {
   postCount: number;
 }
 
 const { postCount } = Astro.props;
-const topicCount = topics.length;
+const themeCount = blogThemes.length;
 ---
 
 <section id="about" class="bg-background py-16 md:py-24">
@@ -35,9 +35,8 @@ const topicCount = topics.length;
     </div>
 
     <p class="mt-8 text-center text-sm leading-relaxed text-text-muted">
-      目前累積 <strong class="tabular-nums text-text">{topicCount}</strong> 個主題、
-      <strong class="tabular-nums text-text">4</strong> 套教學、
-      <strong class="tabular-nums text-text">{postCount}</strong> 篇文章。
+      目前整理為 <strong class="tabular-nums text-text">{themeCount}</strong> 大核心主題、
+      累積 <strong class="tabular-nums text-text">{postCount}</strong> 篇深度文章。
     </p>
 
     <div class="mt-5 flex flex-wrap items-center justify-center gap-4 text-xs text-text-muted">

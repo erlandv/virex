@@ -2,7 +2,7 @@
 title: "AI 會議與專案管理工作流：議程、會議紀錄、進度追蹤、週報與 SOP 模板"
 description: "會議開完沒人記得結論、每週整理週報與專案進度耗掉半天？這篇整合一套可重複使用的 AI 會議與專案管理工作流，附會議紀錄核心 Prompt，以及會前議程、進度追蹤、每週整理與 SOP 撰寫四組精簡模板。"
 publishedDate: 2026-11-24T00:00:00Z
-updatedDate: 2026-11-30T00:00:00+08:00
+updatedDate: 2026-12-01T00:00:00+08:00
 author: "比利陳 Billy Chen"
 tags:
   - AI 工作流
@@ -30,9 +30,15 @@ sources:
     url: https://docs.anthropic.com/
   - label: Notion 官方說明中心：會議與專案文件管理
     url: https://www.notion.com/help
+pillar: ai-workflow
+matrixRole: tool
+crossPillars:
+  - positioning
 ---
 
 **先說結論**：會議紀錄跟專案追蹤之所以沒人想看，是因為它們常常只是「冗長的流水帳」，看不出**誰決定了什麼、誰要在哪天前交出什麼**。把 AI 放進專案節奏裡，從**會前議程 → 會後紀錄 → 進度追蹤與週報 → 穩定後寫成 SOP** 全部固定欄位，就能把討論真正變成可執行的進度。
+
+> **與知識沉澱篇的分工**：本篇專注於**會議當下與專案進行中的即時模板**（開會前、開會後、每週追蹤與 SOP 起草）。如果你要解決的是「會議與專案結束後，怎麼把決策脈絡長期收進個人或團隊知識庫」，請接著看 [會議與專案資料怎麼沉澱成知識庫？四欄模板與 AI 整理法](/blog/ai-knowledge-capture-meetings-projects/)。
 
 ### 3 秒速查：專案各階段對應的 AI 模板
 

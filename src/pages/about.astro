@@ -1,6 +1,6 @@
 ---
 import MarketingLayout from '@/layouts/MarketingLayout.astro';
-import { topics as topicList } from '@/lib/topic-curation';
+import { blogThemes, topicUrl } from '@/lib/themes';
 import Breadcrumbs from '@/components/Breadcrumbs.astro';
 import CTA from '@sections/marketing/CTA.astro';
 import { siteConfig } from '@/config';
@@ -17,48 +17,12 @@ const experience = [
   '數位產品：App 相關專案',
 ];
 
-const topicAreas = [
-  {
-    name: 'AI 工作流程與工具',
-    href: '/topics/ai-workflow/',
-    description: '任務拆解、工具搭配、會議提案、資料分析與資安。',
-  },
-  {
-    name: 'NotebookLM 實戰',
-    href: '/topics/notebooklm/',
-    description: '入門、上傳準備、提問方式、疑難排解與工具比較。',
-  },
-  {
-    name: '商業模式與獲利',
-    href: '/topics/business-model/',
-    description: '需求驗證、獲利結構、定價與公司分析。',
-  },
-  {
-    name: '行銷、SEO 與廣告',
-    href: '/topics/marketing/',
-    description: '行銷診斷、受眾、SEO 內容、廣告數據與預算分配。',
-  },
-  {
-    name: '職涯與 AI 時代',
-    href: '/topics/career/',
-    description: '能力盤點、轉型決策與 AI 時代的判斷力。',
-  },
-  {
-    name: '學習與知識管理',
-    href: '/topics/learning/',
-    description: '學習方法、知識系統、思考表達與讀書心得。',
-  },
-  {
-    name: '書籍導讀',
-    href: '/topics/book-guides/',
-    description: '以完整讀書心得帶你理解一本書的核心觀念，並思考如何應用在工作與生活。',
-  },
-  {
-    name: '自媒體與個人事業',
-    href: '/topics/personal-business/',
-    description: '自媒體起步、Threads 經營、一人公司與知識變現。',
-  },
-];
+const topicAreas = blogThemes.map((theme) => ({
+  name: theme.name,
+  href: topicUrl(theme.slug),
+  description: theme.description,
+  focusAreas: theme.focusAreas,
+}));
 
 const sources = [
   {
@@ -249,7 +213,7 @@ const booksSchema = {
         </h2>
 
         <p class="mt-4 max-w-3xl text-text-muted leading-relaxed">
-          目前整理了 {topicList.length} 個主題，分成 {topicAreas.length} 個領域，每個主題都是一條照順序讀的路線。
+          網站內容整理成 {topicAreas.length} 大核心主題，每個主題都有起始入門指南與照順序讀的學習路線。
         </p>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mt-8">
@@ -260,6 +224,9 @@ const booksSchema = {
             >
               <h3 class="font-semibold text-text group-hover:text-primary">{topic.name}</h3>
               <p class="mt-3 text-sm text-text-muted leading-relaxed">{topic.description}</p>
+              <p class="mt-3 text-xs text-text-muted/80 leading-relaxed">
+                {topic.focusAreas.join('・')}
+              </p>
             </a>
           ))}
         </div>

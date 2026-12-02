@@ -29,6 +29,10 @@ sources:
     url: https://docs.anthropic.com/
   - label: OpenAI 說明中心：商業溝通提示詞最佳實務
     url: https://help.openai.com/
+pillar: ai-workflow
+matrixRole: tool
+crossPillars:
+  - monetization
 ---
 
 **先說結論**：用 AI 處理客戶溝通，核心不是追求「全自動秒回」，而是**把 80% 的整理與起草交給 AI，把 100% 的價格、交期與承諾核准權留在人手上**。只要先設好禁止承諾邊界，詢問回覆、跟進信、客訴分級與 FAQ 生成都能用同一套框架安全提速。
