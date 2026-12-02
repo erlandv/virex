@@ -10,7 +10,7 @@ tags:
   - 帳號診斷
 category: "行銷與個人品牌"
 featured: false
-draft: true
+draft: false
 schemaType: "FAQ"
 pillar: threads
 matrixRole: diagnosis
