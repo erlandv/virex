@@ -135,16 +135,15 @@ export async function getStaticPaths() {
 }
 
 const props = Astro.props;
-if ('target' in props) return Astro.redirect(props.target, 301);
+if ('target' in props && typeof props.target === 'string') return Astro.redirect(props.target, 301);
+if (!('theme' in props) || !props.theme) return Astro.redirect('/topics/', 301);
 
 const { theme, primaryCount, subtopics, items, learningPaths } = props;
-const canonical = `${siteConfig.url}${topicUrl(theme.slug)}`;
 ---
 
 <MarketingLayout
   title={`${theme.name} - ${siteConfig.name}`}
   description={theme.description}
-  canonical={canonical}
 >
   <Breadcrumbs
     containerClass="max-w-4xl"

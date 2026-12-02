@@ -14,7 +14,7 @@ export async function getStaticPaths() {
     params: { tag: name },
     props: {
       posts: sortByDate(
-        posts.filter((p) => (p.data.tags || []).map((t) => String(t).trim()).includes(name))
+        posts.filter((p) => (p.data.tags || []).map((t: string) => String(t).trim()).includes(name))
       ),
       tags,
     },

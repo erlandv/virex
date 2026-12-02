@@ -14,7 +14,7 @@ export async function getPublishedPosts(): Promise<BlogPost[]> {
   const now = Date.now();
   return getCollection(
     'blog',
-    ({ data }) => !data.draft && data.publishedDate.getTime() <= now
+    ({ data }: BlogPost) => !data.draft && data.publishedDate.getTime() <= now
   );
 }
 
@@ -71,11 +71,11 @@ export function getNextPost(post: BlogPost, all: BlogPost[]): BlogPost | undefin
  * 結果是固定的，不會每次 build 都不一樣。
  */
 export function getRelated(post: BlogPost, all: BlogPost[], limit = 3): BlogPost[] {
-  const mine = new Set((post.data.tags || []).map((t) => String(t).trim()));
+  const mine = new Set((post.data.tags || []).map((t: string) => String(t).trim()));
   return all
     .filter((p) => p.id !== post.id)
     .map((p) => {
-      const shared = (p.data.tags || []).filter((t) => mine.has(String(t).trim())).length;
+      const shared = (p.data.tags || []).filter((t: string) => mine.has(String(t).trim())).length;
       const sameCategory = p.data.category === post.data.category ? 1 : 0;
       return { p, score: shared * 10 + sameCategory };
     })

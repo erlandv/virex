@@ -54,6 +54,7 @@ interface Props {
   testedAt?: string;
   testNotes?: string;
   sources?: ArticleSource[];
+  series?: string;
 }
 
 const {
@@ -72,7 +73,6 @@ const {
   headings = [],
   category,
   postId,
-  nextPost,
   topicCluster,
   matrixNav,
   testedAt,

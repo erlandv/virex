@@ -102,7 +102,7 @@ const schema = {
       {
         sortedTestimonials.length > 0 ? (
           <div class="mt-8 grid gap-5 md:grid-cols-2">
-            {sortedTestimonials.map((item, index) => {
+            {sortedTestimonials.map((item: TestimonialEntry, index: number) => {
               const meta = sourceMetaByAuthor[item.data.author] ?? {
                 label: item.data.company || item.data.role || '讀者',
               };

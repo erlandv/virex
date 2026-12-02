@@ -26,12 +26,17 @@ const thinkingPosts = homeThinkingPosts
 
 const homeTopics = getHomeTopics(getThemeCounts(allPosts));
 
-const allTestimonials = await getCollection('testimonials', ({ data }) => !data.draft);
-const featuredTestimonials = allTestimonials.filter((item) => item.data.featured);
+type TestimonialEntry = import('astro:content').CollectionEntry<'testimonials'>;
+
+const allTestimonials: TestimonialEntry[] = await getCollection(
+  'testimonials',
+  ({ data }: TestimonialEntry) => !data.draft
+);
+const featuredTestimonials = allTestimonials.filter((item: TestimonialEntry) => item.data.featured);
 const readerFeedback = (featuredTestimonials.length > 0 ? featuredTestimonials : allTestimonials)
-  .sort((a, b) => a.data.order - b.data.order)
+  .sort((a: TestimonialEntry, b: TestimonialEntry) => a.data.order - b.data.order)
   .slice(0, homepageConfig.feedbackCount)
-  .map((item) => ({
+  .map((item: TestimonialEntry) => ({
     quote: item.data.quote,
     author: item.data.author,
     role: item.data.role,

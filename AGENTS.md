@@ -63,5 +63,28 @@
 - **內容／文件類任務一律只跑輕量檢查**：凡是「僅修改 Markdown 文章、圖片/SVG、內鏈或文件（如 `AGENTS.md`、`AI_CONTEXT.md`、`public/llms.txt`）」的任務，一律**只執行 `node tools/check-content.mjs`** 驗證，**嚴禁無故執行 `npm install`、`npm ci`、`npm run check` 與 `npm run build`**。
 - **修改超過 3 個檔案一律寫臨時腳本批次處理**：凡單次任務需修改超過 3 個檔案（例如批次補齊 frontmatter、批次替換內鏈），一律撰寫臨時 Node.js 腳本一次完成批次處理，並於驗證後**立即刪除臨時腳本**，禁止逐檔反覆編輯。
 
+## 7. UI & Layout Guardrails（前端改版邊界與對齊鎖定規則）
+
+所有前端頁面、版面與共用元件的修改，一律遵守以下設計系統基準線，不可破壞既有對齊與無障礙／深色模式相容性：
+
+- **雙層對齊基準線（鎖定不可破壞）**：
+  - **全站外殼層**（`Header`、`Footer`、`AnnouncementBar`）固定為 `max-w-7xl mx-auto px-4 sm:px-6 lg:px-8`，且 **Header 高度固定 `h-16`（64px）**，確保與 `public/series-assets/series-shell.css` 像素對齊。
+  - **標準內容與索引層**（`Breadcrumbs`、`.page-band` 頁首帶、內頁區塊）統一對齊 **`max-w-4xl mx-auto px-4 sm:px-6 lg:px-8`**（長文閱讀頁 `BlogLayout` 維持雙欄 `220px + 760px`）。
+- **強制使用語意色票（`src/styles/global.css`）**：
+  - 全面使用 `bg-background`、`bg-surface`、`text-text`、`text-text-muted`、`text-primary`、`text-on-primary`、`border-border` 與狀態色（`success` / `warning` / `error` / `info` 及對應 `-bg`）。
+  - 嚴禁寫死 `bg-white`、`text-white`、`text-gray-*` 或 `red-*` / `green-*` 等 Tailwind 固定色階，確保 `.dark` 深色模式對比正常。
+- **結構與動態底線**：
+  - 保留 `data-pagefind-ignore`、`#site-header`、`#main-content` 與每頁單一 `<h1>` 結構。
+  - 數字與計數一律加上 `tabular-nums`；禁用 `transition-all`，僅允許明確屬性的 `transition-[...]`（或 `transition-colors` / `transition-transform` 等單一屬性）；保留 `@media (hover: none)` 與 `prefers-reduced-motion` 相容性。
+
+### 視覺設計語言規範（風格 B：俐落工具書／現代知識庫）
+
+1. **對比（Contrast）**：全站維持「90% 黑白灰表面 + 10% 品牌橘強調」的克制比例（`--color-primary` 僅用於眉標、主要按鈕與選中狀態）；標題字重加粗並收緊負字距，數據與日期縮小降灰；卡片靠 `1px` 細線邊框（`border-border`）與微幅明度差區隔，禁用厚重陰影。
+2. **對齊（Alignment）**：內容區（`max-w-4xl`）所有元素切齊同一條左垂直基準線；列表與索引卡片內部統一「標題與摘要靠左、數據與箭頭靠右」的兩端對齊掃描軸。
+3. **重複（Repetition）**：重點分類與步驟模組統一使用等寬兩位數編號（`01`、`02`、`03`）；全站圓角階層統一（大卡片 `rounded-2xl`、內嵌框與按鈕 `rounded-xl`、篩選標籤 `rounded-full`）；統一懸停邊框微亮與箭頭右移微互動。
+4. **親密性（Proximity）**：組內元素緊湊（`8px–12px`）、獨立區塊拉開呼吸感（`32px–48px`）；卡片內部優先用垂直留白與 `1px` 細分隔線分組，減少層層套框。
+
+
+
 
 

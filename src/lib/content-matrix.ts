@@ -87,11 +87,11 @@ export function getMatrixNavigation(
   allPosts: BlogPost[],
   excludeIds: string[] = []
 ): MatrixNavigation | undefined {
-  const pillarId = currentPost.data.pillar;
+  const pillarId = currentPost.data.pillar as MatrixPillar | undefined;
   if (!pillarId) return undefined;
 
   const pillar = MATRIX_PILLARS[pillarId];
-  const currentRole = currentPost.data.matrixRole ?? 'howto';
+  const currentRole = (currentPost.data.matrixRole ?? 'howto') as MatrixRole;
   const excluded = new Set([currentPost.id, ...excludeIds]);
 
   const sortedPool = [...allPosts]
@@ -107,7 +107,7 @@ export function getMatrixNavigation(
   for (const item of verticalSelected) excluded.add(item.id);
 
   // 2. 跨支柱場景連動（Horizontal）：依 crossPillars 依序各挑 1 篇最具代表性的文章，最多 2 篇
-  const crossPillars = currentPost.data.crossPillars ?? [];
+  const crossPillars = (currentPost.data.crossPillars ?? []) as MatrixPillar[];
   const horizontalSelected: BlogPost[] = [];
 
   for (const targetPillar of crossPillars) {
@@ -126,8 +126,8 @@ export function getMatrixNavigation(
     id: p.id,
     title: p.data.title,
     href: postUrl(p.id),
-    pillarName: MATRIX_PILLARS[p.data.pillar!].shortName,
-    roleLabel: MATRIX_ROLE_LABELS[p.data.matrixRole ?? 'howto'],
+    pillarName: MATRIX_PILLARS[p.data.pillar as MatrixPillar].shortName,
+    roleLabel: MATRIX_ROLE_LABELS[(p.data.matrixRole ?? 'howto') as MatrixRole],
   });
 
   if (verticalSelected.length === 0 && horizontalSelected.length === 0) {

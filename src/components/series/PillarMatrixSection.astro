@@ -35,21 +35,21 @@ const roleGroups: {
   posts: typeof pillarPosts;
 }[] = [
   {
-    role: 'diagnosis',
+    role: 'diagnosis' as const,
     badge: '痛點診斷',
     title: '痛點診斷與觀念校準',
     hint: '先搞懂問題卡在哪、避開常見誤區',
     posts: pillarPosts.filter((p) => p.data.matrixRole === 'diagnosis'),
   },
   {
-    role: 'howto',
+    role: 'howto' as const,
     badge: '實戰操作',
     title: '實戰操作與系統方法',
     hint: '照著框架與步驟一步步落地執行',
     posts: pillarPosts.filter((p) => (p.data.matrixRole ?? 'howto') === 'howto'),
   },
   {
-    role: 'tool',
+    role: 'tool' as const,
     badge: '工具模板',
     title: '工具、試算與實戰模板',
     hint: '可以直接套用或拿來檢查的實用工具',

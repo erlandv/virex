@@ -12,7 +12,10 @@ interface Props {
 
 const { post, showCategory = true, filterSlugs } = Astro.props;
 const readingTime = calculateReadingTime(post.body || '');
-const theme = getThemeByName(post.data.category);
+const theme = getThemeByName(post.data.category) ?? {
+  slug: 'uncategorized',
+  name: post.data.category,
+};
 const publishedDate = post.data.publishedDate.toISOString().slice(0, 10).replaceAll('-', '.');
 const image = post.data.image;
 const dataThemes = filterSlugs && filterSlugs.length > 0 ? filterSlugs.join(' ') : theme.slug;

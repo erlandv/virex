@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
+import type { BlogPost } from '@/lib/blog';
 
 interface Props {
   seriesName: string;
@@ -16,16 +17,16 @@ const SERIES_HUB_MAP: Record<string, string> = {
 };
 
 const now = Date.now();
-const allSeriesPosts = await getCollection(
+const allSeriesPosts: BlogPost[] = await getCollection(
   'blog',
-  ({ data }) => !data.draft && data.publishedDate.getTime() <= now && data.series === seriesName
+  ({ data }: BlogPost) => !data.draft && data.publishedDate.getTime() <= now && data.series === seriesName
 );
 
 const sorted = allSeriesPosts.sort(
-  (a, b) => (a.data.seriesOrder ?? 999) - (b.data.seriesOrder ?? 999)
+  (a: BlogPost, b: BlogPost) => (a.data.seriesOrder ?? 999) - (b.data.seriesOrder ?? 999)
 );
 
-const currentIndex = sorted.findIndex((p) => p.id === currentSlug);
+const currentIndex = sorted.findIndex((p: BlogPost) => p.id === currentSlug);
 const prevPost = currentIndex > 0 ? sorted[currentIndex - 1] : null;
 const nextPost = currentIndex >= 0 && currentIndex < sorted.length - 1 ? sorted[currentIndex + 1] : null;
 const hubUrl = SERIES_HUB_MAP[seriesName] ?? '/topics/';
