@@ -571,4 +571,4 @@ seriesOrder: 12
 
 > **想看完整示範？**
 >
-> 工作流程專區有 3 套完整流程與 3 條日常流程：[市場研究](/blog/ai-work-team-workflows-market-research/)、[內容製作](/blog/ai-work-team-workflows-content-creation/)、[簡報製作](/blog/ai-work-team-workflows-market-research/)、[客戶詢問回覆](/blog/ai-work-team-workflows-customer-reply/)、[會議記錄](/blog/ai-work-team-workflows-meeting-notes/)、[每週工作整理](/blog/ai-work-team-workflows-meeting-notes/)。另外有 [單一 AI 員工反覆交付案例](/blog/ai-work-team-workflows-market-research/)，可以看到同一份職務卡連續跑兩次；需要單一角色完成的工作，請打開 [任務庫](/topics/ai-workflow/)。完整 Prompt、交接與品質檢查都放在那裡，不在這頁重複。
+> 工作流程專區有 3 套完整流程與 3 條日常流程：[市場研究](/blog/ai-work-team-workflows-market-research/)、[內容製作](/blog/ai-work-team-workflows-content-creation/)、[簡報製作](/blog/ai-work-team-workflows-market-research/)、[客戶詢問回覆](/blog/ai-work-team-workflows-customer-reply/)、[會議記錄](/blog/ai-work-team-workflows-meeting-notes/)、[每週工作整理](/blog/ai-work-team-workflows-meeting-notes/)。另外有 [單一 AI 員工反覆交付案例](/blog/ai-work-team-workflows-market-research/)，可以看到同一份職務卡連續跑兩次；需要單一角色完成的工作，請打開 [任務庫](/topics/work-ai/)。完整 Prompt、交接與品質檢查都放在那裡，不在這頁重複。

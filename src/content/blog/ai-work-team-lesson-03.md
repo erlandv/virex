@@ -129,4 +129,4 @@ seriesOrder: 3
 
 上一個主題認識免費 AI 工具下一個主題讓 AI 了解你
 
-[← 回到開始探索，查看 6 個主題](/topics/ai-workflow/)
+[← 回到開始探索，查看 6 個主題](/topics/work-ai/)

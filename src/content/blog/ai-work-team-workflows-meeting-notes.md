@@ -132,7 +132,7 @@ sources:
 
 ## 延伸閱讀
 
-- [AI 工作流程與工具主題總覽](/topics/ai-workflow/)
-- [我想用 AI 處理會議、週報與提案（專屬路線）](/topics/ai-workflow/ai-meetings-proposals/)
+- [AI 工作流程與工具主題總覽](/topics/work-ai/)
+- [我想用 AI 處理會議、週報與提案（專屬路線）](/topics/work-ai/)
 - [AI 專案複盤與知識沉澱怎麼做？三段複盤法＋四欄知識庫模板](/blog/ai-knowledge-capture-meetings-projects/)
 - [AI 產出怎麼檢查才不出包？交付四道關卡與資安 5 底線](/blog/ai-output-quality-check/)

@@ -76,4 +76,4 @@ crossPillars:
 
 * [會議與專案資料怎麼沉澱成知識庫？四欄模板與 AI 整理法](/blog/ai-knowledge-capture-meetings-projects/)
 * [一人公司怎麼運作？用 AI 建立可穩定交付的工作系統（2027）](/blog/one-person-company-ai-work-system/)
-* [學習與能力主題總覽](/topics/learning/)
+* [學習與能力主題總覽](/topics/learning-thinking/)

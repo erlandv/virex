@@ -140,7 +140,7 @@ Substack 允許你一次性支付 50 美金，把 `yourname.substack.com` 綁到
 電子報本身幾乎不會憑空長出流量，我自己的做法是把「**部落格長文（SEO）**」＋「**Threads／Notes（公域觸及）**」＋「**Substack（私域留存）**」接成同一條線：
 
 1. **一魚三吃的內容拆解節奏**：每當我在官網寫完一篇深度長文（例如 NotebookLM 排錯或行銷數據診斷），我會把裡面**最有反差感的一個現場盲點**抽出來，改寫成 5–8 行的短文同步發到 **Threads** 與 **Substack Notes**。
-2. **Threads 主文講透觀點，留言區自然接住導流**：實測下來，在 Threads 主文直接貼一條外部網址，觸及跟互動往往明顯偏低；因此我習慣先在主文把核心想法寫完整，特別是「實測踩雷」「工具取捨」或「職場反常識判斷」這三類最容易引發討論的貼文，等有人開始回覆或收藏，再在**第一則留言**自然補上完整部落格長文或電子報入口（更多細節可見 [Threads（脆）經營入門與起步心態指南](/topics/personal-business/threads-growth/)）。
+2. **Threads 主文講透觀點，留言區自然接住導流**：實測下來，在 Threads 主文直接貼一條外部網址，觸及跟互動往往明顯偏低；因此我習慣先在主文把核心想法寫完整，特別是「實測踩雷」「工具取捨」或「職場反常識判斷」這三類最容易引發討論的貼文，等有人開始回覆或收藏，再在**第一則留言**自然補上完整部落格長文或電子報入口（更多細節可見 [Threads（脆）經營入門與起步心態指南](/topics/marketing-brand/)）。
 3. **官網每篇文章頁尾固定承接**：從 Google 搜尋進來、願意把三四千字長文讀到最後的人，轉換訂閱率是所有通路裡最穩的。在頁尾講清楚「訂閱後會收到什麼」，比放一個孤零零的圖示有效十倍。
 4. **善用 Substack 跨作者 Recommendations**：找 3–5 位領域互補、調性相近的繁中 Substack 作者互相加入推薦清單，這是 Substack 獨有的免費自然漲粉通道。
 
@@ -149,5 +149,5 @@ Substack 允許你一次性支付 50 美金，把 `yourname.substack.com` 綁到
 - [個人品牌怎麼做才有效？沒流量也能讓對的人理解、信任、記得你](/blog/personal-brand-trust-not-reach/)
 - [自媒體第一個月做什麼？新手該先定位還是先發文](/blog/self-media-first-month-positioning-or-posting/)
 - [知識變現怎麼做？先從一個有人願意付費解決的問題開始](/blog/content-to-product-knowledge-business/)
-- 回到 [自媒體與一人公司實戰總覽](/topics/personal-business/) 看完整自媒體與變現路線。
+- 回到 [自媒體與一人公司實戰總覽](/topics/marketing-brand/) 看完整自媒體與變現路線。
 - 想直接看實際運作中的繁中版面與發信風格，歡迎訂閱：[比利陳｜行銷裡的路人甲 Substack](https://billy4select.substack.com/)。

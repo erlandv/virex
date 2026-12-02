@@ -245,4 +245,4 @@ crossPillars:
 
 - 想把專業變成第一個付費服務，可以看[如何把專業變成市場價值？從能力盤點到第一個付費 offer](/blog/content-to-product-knowledge-business/)。
 - 同教學的書籍閱讀：[《免費！揭開零定價的獲利祕密》](/blog/free-zero-price-business-models/)、[《流量池》](/blog/traffic-pool-book-notes/)、[《看得見的高效思考》](/blog/visible-thinking-book-notes/)
-- [商業與成長書單主題總覽](/topics/book-guides/)
+- [商業與成長書單主題總覽](/topics/learning-thinking/)

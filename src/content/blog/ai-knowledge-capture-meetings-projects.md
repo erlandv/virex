@@ -137,5 +137,5 @@ AI 產出草稿後，自己快速對照一次：決策有沒有寫反？待辦�
 * [個人知識管理（PKM）怎麼做？收集、理解到輸出的最小系統（2026）](/blog/personal-knowledge-system-minimal/)
 * [一人公司怎麼運作？用 AI 建立可穩定交付的工作系統（2027）](/blog/one-person-company-ai-work-system/)
 * [AI 輸出品質怎麼把關？避免幻覺、空話與失真的五道檢查關卡](/blog/ai-output-quality-check/)
-* [AI 工作流與知識管理主題總覽](/topics/ai-workflow/)
-* **延伸起點**：如果你正在建立個人或團隊的 AI 協作流程，可以先看 [打造 AI 工作團隊](/topics/ai-workflow/)；若想把日常觀察轉成對外內容，可接著看 [自媒體第一個月做什麼（2027）？新手該先定位還是先發文](/blog/self-media-first-month-positioning-or-posting/)。
+* [AI 工作流與知識管理主題總覽](/topics/work-ai/)
+* **延伸起點**：如果你正在建立個人或團隊的 AI 協作流程，可以先看 [打造 AI 工作團隊](/topics/work-ai/)；若想把日常觀察轉成對外內容，可接著看 [自媒體第一個月做什麼（2027）？新手該先定位還是先發文](/blog/self-media-first-month-positioning-or-posting/)。

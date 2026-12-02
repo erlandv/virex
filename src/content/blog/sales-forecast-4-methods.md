@@ -85,4 +85,4 @@ crossPillars:
 ## 延伸閱讀
 
 - [一門生意為什麼成立？商業模式九大問題與獲利結構完整指南](/blog/why-business-exists-nine-questions/)
-- [商業模式與獲利主題總覽](/topics/business-model/)
+- [商業模式與獲利主題總覽](/topics/business-thinking/)

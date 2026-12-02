@@ -244,4 +244,4 @@ crossPillars:
 ## 延伸閱讀
 
 - 同教學的書籍閱讀：[《免費！揭開零定價的獲利祕密》](/blog/free-zero-price-business-models/)、[《不只是件白襯衫》](/blog/what-i-didnt-learn-in-business-school/)、[《流量池》](/blog/traffic-pool-book-notes/)
-- [商業與成長書單主題總覽](/topics/book-guides/)
+- [商業與成長書單主題總覽](/topics/learning-thinking/)

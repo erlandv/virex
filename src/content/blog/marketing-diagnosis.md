@@ -77,7 +77,7 @@ faq:
 
 ## 延伸閱讀
 
-- [行銷成效不好怎麼查？行銷診斷路線總覽](/topics/marketing/marketing-diagnosis/)
+- [行銷成效不好怎麼查？行銷診斷路線總覽](/topics/marketing-brand/)
 - [廣告沒效果、有流量沒轉單怎麼辦？用轉換率與 GA4 跳出率排查卡點](/blog/ads-not-working-diagnosis/)
 - [業績預估怎麼做？4 種營收預估方法與試算範例](/blog/sales-forecast-4-methods/)
 - [AI 分析客戶評論與留言：從上百則評論抓出真正值得改的方向](/blog/ai-batch-review-analysis/)

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-label="會議與專案資料是否值得沉澱的三個判斷標準與整理流程圖">
+  <defs>
+    <style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/>
+    </marker>
+    <marker id="arrow-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#EA580C"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="360" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="26" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="46" class="font" fill="#18181B" font-size="18" font-weight="800">會議與專案結束後，先篩選再沉澱：三標準 × 三步 AI 整理流程</text>
+
+  <!-- Step 1: 3 criteria -->
+  <rect x="36" y="80" width="290" height="244" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2"/>
+  <text x="56" y="110" class="font" fill="#EA580C" font-size="12" font-weight="800">STEP 1｜3 個判斷標準（符合任一項）</text>
+
+  <rect x="54" y="126" width="254" height="54" rx="8" fill="#FFF3EB"/>
+  <text x="68" y="149" class="font" fill="#18181B" font-size="13.5" font-weight="800">1. 產生新決策或方向調整</text>
+  <text x="68" y="169" class="font" fill="#52525B" font-size="11.5">定受眾、砍功能、改預算或時程</text>
+
+  <rect x="54" y="190" width="254" height="54" rx="8" fill="#FFF3EB"/>
+  <text x="68" y="213" class="font" fill="#18181B" font-size="13.5" font-weight="800">2. 未來會被重複查閱或交接</text>
+  <text x="68" y="233" class="font" fill="#52525B" font-size="11.5">客戶訪談、專案複盤、踩坑紀錄</text>
+
+  <rect x="54" y="254" width="254" height="54" rx="8" fill="#FFF3EB"/>
+  <text x="68" y="277" class="font" fill="#18181B" font-size="13.5" font-weight="800">3. 留下具體依據、數據或反例</text>
+  <text x="68" y="297" class="font" fill="#52525B" font-size="11.5">實測結果、被推翻的假設與限制</text>
+
+  <!-- Arrows from Step 1 -->
+  <line x1="326" y1="168" x2="380" y2="168" stroke="#EA580C" stroke-width="2.5" marker-end="url(#arrow-orange)"/>
+  <text x="333" y="158" class="font" fill="#EA580C" font-size="11.5" font-weight="800">符合</text>
+
+  <line x1="326" y1="286" x2="380" y2="286" stroke="#18181B" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
+  <text x="331" y="276" class="font" fill="#52525B" font-size="11.5" font-weight="700">不符合</text>
+
+  <!-- Step 2: 3-step AI workflow -->
+  <rect x="388" y="80" width="320" height="170" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2"/>
+  <text x="408" y="110" class="font" fill="#EA580C" font-size="12" font-weight="800">STEP 2｜花 10–15 分鐘用 AI 三步整理</text>
+  <text x="408" y="140" class="font" fill="#18181B" font-size="14" font-weight="800">① 人工標記關鍵段落（2–3 分鐘）</text>
+  <text x="424" y="159" class="font" fill="#52525B" font-size="12">先圈出拍板決定、爭點與客戶限制</text>
+  <text x="408" y="187" class="font" fill="#18181B" font-size="14" font-weight="800">② 套四欄指令請 AI 萃取草稿</text>
+  <text x="424" y="206" class="font" fill="#52525B" font-size="12">脈絡背景／核心決策／待辦行動／關鍵依據</text>
+  <text x="408" y="234" class="font" fill="#18181B" font-size="14" font-weight="800">③ 人工 3 分鐘核對與去識別化</text>
+
+  <!-- Not matching branch -->
+  <rect x="388" y="264" width="536" height="60" rx="10" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1.5"/>
+  <text x="408" y="290" class="font" fill="#18181B" font-size="13.5" font-weight="800">例行報進度、無新決定 → 只記 3 行待辦行動即可，不硬寫長筆記</text>
+  <text x="408" y="311" class="font" fill="#52525B" font-size="12">避免把整理會議記錄變成另一份負擔，讓沉澱機制能長期跑下去</text>
+
+  <!-- Arrow Step 2 to Step 3 -->
+  <line x1="708" y1="168" x2="744" y2="168" stroke="#18181B" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Step 3: Output -->
+  <rect x="752" y="80" width="172" height="170" rx="12" fill="#18181B"/>
+  <text x="770" y="110" class="font" fill="#FBBF24" font-size="12" font-weight="800">STEP 3｜沉澱入庫</text>
+  <text x="770" y="142" class="font" fill="#FFFFFF" font-size="15" font-weight="800">固定四欄資產</text>
+  <text x="770" y="170" class="font" fill="#D4D4D8" font-size="12">• 寫提案直接調用</text>
+  <text x="770" y="192" class="font" fill="#D4D4D8" font-size="12">• 新人交接有脈絡</text>
+  <text x="770" y="214" class="font" fill="#D4D4D8" font-size="12">• 專案複盤查依據</text>
+  <text x="770" y="236" class="font" fill="#FDBA74" font-size="12" font-weight="700">3 分鐘內可掃描</text>
+</svg>

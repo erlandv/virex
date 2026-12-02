@@ -129,11 +129,11 @@ seriesOrder: 6
 到這裡，6 個主題形成一個循環：盤點、選工具、建立角色、寫下你的標準、串成流程，再用真實成果調整。可以回頭看：
 
 - [主題 05：讓不同 AI 員工一起工作](/blog/ai-work-team-lesson-05/)——先看懂流程與交接，再來談優化。
-- [工作流程](/topics/ai-workflow/)——直接用任務分類找可執行的做法。
-- [實用資源](/topics/ai-workflow/)——Prompt、工作流程模板與 AI 名詞字典。
+- [工作流程](/topics/work-ai/)——直接用任務分類找可執行的做法。
+- [實用資源](/topics/work-ai/)——Prompt、工作流程模板與 AI 名詞字典。
 - [AI 產出品質檢查：事實、邏輯、語氣與責任的四道關卡](/blog/ai-output-quality-check/)——事實、邏輯、語氣與責任四道關卡。
 - [AI 專案複盤與知識庫：如何讓一次專案的經驗，變成下一次能直接用的知識？](/blog/ai-knowledge-capture-meetings-projects/)——把一次專案的經驗變成下一次能直接用的知識。
 
 上一個主題讓不同 AI 員工一起工作回到開始探索6 個主題的閱讀地圖
 
-[← 回到開始探索，查看 6 個主題](/topics/ai-workflow/)
+[← 回到開始探索，查看 6 個主題](/topics/work-ai/)

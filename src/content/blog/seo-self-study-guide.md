@@ -132,7 +132,7 @@ SEO 的教學、工具與演算法消息每天都在增加，新手最容易一�
 
 ## 延伸閱讀
 
-- [SEO 教學：從零開始的完整實戰路線](/topics/marketing/seo-from-zero/)
+- [SEO 教學：從零開始的完整實戰路線](/topics/marketing-brand/)
 - [SEO 文章發布前怎麼檢查？On-Page 優化清單](/blog/seo-on-page/)
 - [免費 SEO 工具推薦：GSC、GA4 先用熟就夠（2027）](/blog/free-seo-tools/)
 - [自學行銷的順序：五個階段打通底層邏輯](/blog/learn-marketing-roadmap/)

@@ -4,7 +4,7 @@
 > 1. **每次新對話動工前**：同步 `origin/main` 後，**優先閱讀本檔**即可掌握全站架構與最新進度，無需重掃全站檔案。
 > 2. **每次修改完成後**：**必須同步更新本檔**（更新「最後更新日期」「內容現況快照」「待辦清單狀態」與「最近修改紀錄」），確保不同 AI 對話之間進度 100% 一致。
 
-- **最後更新**：2026-12-01（基準 commit：`8333b9f`）
+- **最後更新**：2026-12-01（基準 commit：`2093d74`）
 - **專案倉庫**：`billy4select/virex1`
 - **正式網站**：`https://www.billy4select.com`（比利陳｜行銷裡的路人甲）
 - **技術棧**：Astro 5 + Tailwind CSS v4 + Cloudflare Pages（Wrangler）+ Pagefind 全文檢索 + Satori OG 圖產生器
@@ -61,17 +61,17 @@
 > 下次對話可直接從此清單挑選項目執行；完成後請打勾 `[x]` 並記錄到第 4 節。
 
 ### P0｜高優先：明顯內容重疊與壞連結／缺圖修復
-- [ ] **Threads 沒流量重疊整併**：`threads-not-pro.md`（第四節「發文沒人看怎麼辦：前 30 篇 vs 30 篇後 5 大原因」）與 `threads-no-traffic-diagnosis.md` 幾乎重複。建議：`threads-not-pro` 聚焦新手起步／心態／IG 分工，精簡第四節並導流到 `threads-no-traffic-diagnosis` 專攻「沒流量排查」。
-- [ ] **補齊 6 篇缺失的 OG 預覽圖**（執行 `npm run og` 驗證）：`ai-work-start-guide`、`business-thinking-start-guide`、`learning-thinking-start-guide`、`marketing-personal-brand-start-guide`、`threads-no-traffic-diagnosis`、`working-professional-self-study-guide`。（`public/og/txt` 與 6 張孤兒 OG 圖已清理）
-- [ ] **修復既有文章缺圖（2 張）**：`src/content/blog/ai-knowledge-capture-meetings-projects.md` 引用的 `/images/blog/ai-knowledge-capture-3-traps.svg` 與 `/images/blog/ai-knowledge-capture-flow.svg` 不存在，需補圖或更正路徑。
-- [ ] **清理 109 條文章內的舊版 `/topics/...` 內鏈**：許多文章正文仍連結 `/topics/ai-workflow/`、`/topics/marketing/ads-numbers/`、`/topics/personal-business/` 等舊路徑（雖會 301 轉址，但造成內鏈跳轉損耗），建議批次改直連四大主題 `/topics/work-ai/`、`/topics/marketing-brand/`、`/topics/business-thinking/`、`/topics/learning-thinking/`。
+- [x] **Threads 沒流量重疊整併**：精簡 `threads-not-pro.md` 第四節與標題／摘要（聚焦新手起步、人設與 IG 分工，並補 `pillar: threads`），導流至 `threads-no-traffic-diagnosis.md` 專攻沒流量排查。
+- [x] **補齊 6 篇缺失的 OG 預覽圖**（並同步更新 `threads-not-pro.png` 與 `tools/og-manifest.json`）：`ai-work-start-guide`、`business-thinking-start-guide`、`learning-thinking-start-guide`、`marketing-personal-brand-start-guide`、`threads-no-traffic-diagnosis`、`working-professional-self-study-guide`。
+- [x] **修復既有文章缺圖（2 張）**：補齊 `public/images/blog/ai-knowledge-capture-flow.svg` 與 `public/images/blog/ai-knowledge-capture-3-traps.svg`（對齊全站暖色卡片 SVG 風格）。
+- [x] **清理文章內的舊版 `/topics/...` 內鏈**：批次更新 84 篇文章共 116 條舊路徑（含 `threads-not-pro.md` 共 118 條），全部直連四大主題 `/topics/work-ai/`、`/topics/marketing-brand/`、`/topics/business-thinking/`、`/topics/learning-thinking/`。
 
 ### P1｜中優先：新舊架構對齊與 SEO 補強
 - [ ] **統一「四大主題」敘事，淘汰舊版「8 主題／19 小主題」殘留**：
   - `src/pages/about.astro`（L252 仍顯示 `{topicList.length} 個主題`）與 `src/components/home/AboutSection.astro` 改讀 `blogThemes`。
   - `public/llms.txt` 仍寫「8 大主題書櫃」且含大量舊 `/topics/` 連結，需更新為四大主題架構。
   - `src/lib/topic-curation.ts` 清理 22 個已不存在的 dead slug（`articleOutcomes` 22 筆、`topics[*].articleIds` 17 筆），並補齊 28 篇新文章的 `articleOutcomes`（讓文章底部延伸推薦有一句話摘要）。
-- [ ] **補齊 26 篇缺少 `pillar` 的文章**：目前 90 篇中有 26 篇未設定 `pillar`（導致文章底部 `MatrixNavFooter` 矩陣導覽不會出現）。
+- [ ] **補齊 25 篇缺少 `pillar` 的文章**：目前 90 篇中有 25 篇未設定 `pillar`（導致文章底部 `MatrixNavFooter` 矩陣導覽不會出現）。
 - [ ] **釐清並區隔中度重疊文章的角色定位**：
   - **AI 入門**：`ai-work-start-guide`（總覽入口）vs `ai-work-team-lesson-01` / `lesson-04`（單步深入）— 確保標題與首段清楚分工、互相導流。
   - **AI 會議與知識沉澱**：`ai-work-team-workflows-meeting-notes` vs `ai-knowledge-capture-meetings-projects` — 明確區分「會議當下流程模板」vs「會後知識庫沉澱」。
@@ -91,7 +91,9 @@
 
 | 日期 | 任務摘要 | 改動檔案 | 狀態 |
 | --- | --- | --- | --- |
-| 2026-12-01 | 修復 `tools/sync-series-chrome.mjs` 刪除舊版靜態系列目錄後 `walk()` 找不到目錄的 prebuild 報錯 | `tools/sync-series-chrome.mjs`, `AI_CONTEXT.md` | 已上線 |
+| 2026-12-01 | 完成 P0 全四項：Threads 沒流量重疊整併、補齊 6 篇缺 OG 圖、補齊 2 張知識沉澱 SVG、批次清理 84 篇文章共 116 條舊 `/topics/` 內鏈 | `src/content/blog/*.md` (84 篇), `public/images/blog/ai-knowledge-capture-*.svg` (2 張), `public/og/*.png` (7 張), `tools/og-manifest.json`, `AI_CONTEXT.md` | 已上線 |
+| 2026-12-01 | 首頁 Hero 主視覺標題上方新增眉標小字「一個十年行銷人的經驗與思考」（`Hero.astro` 新增 `eyebrow` prop） | `src/components/sections/marketing/Hero.astro`, `src/pages/index.astro`, `AI_CONTEXT.md` | 已上線 |
+| 2026-12-01 | 修復 `tools/sync-series-chrome.mjs` 刪除舊版靜態系列目錄後 `walk()` 找不到目錄的 prebuild 報錯 | `tools/sync-series-chrome.mjs`, `AI_CONTEXT.md` | 已上線 (`2093d74`) |
 | 2026-12-01 | 清理第 1–3 類無效檔案（孤兒圖、舊版架構元件、Virex SaaS 模板殘留共 116 檔），並移除 `changelog` 集合定義 | `src/content.config.ts`, `AI_CONTEXT.md` 及刪除 116 檔 | 已上線 (`28750ae`) |
 | 2026-12-01 | 完成全站文章與架構盤點；建立 `AI_CONTEXT.md` 並在 `AGENTS.md` 加入強制讀寫規範 | `AI_CONTEXT.md`, `AGENTS.md` | 已上線 (`8333b9f`) |
 | 2026-12-01 | 深化四大主題入門指南（`business-thinking`、`learning-thinking`、`marketing-personal-brand`、`ai-work`）並在主題頁加入 1-2-3-4 學習路徑 | `src/content/blog/*-start-guide.md`, `src/lib/themes.ts`, `src/pages/topics/[topic].astro` | 已上線 (`cacc850`) |

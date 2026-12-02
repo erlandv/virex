@@ -232,9 +232,9 @@ AI 可以幫你列出十種執行選項，但它不知道你們公司這季的�
 
 ## 延伸閱讀
 
-- [職涯與 AI 轉型主題總覽](/topics/career/)
+- [職涯與 AI 轉型主題總覽](/topics/learning-thinking/)
 - [如何用 AI 學新領域？從陌生到能交付的 30 天路徑](/blog/learn-new-field-with-ai-30-days/)
 - [怎麼做能力盤點？寫出 T 型能力與可遷移技能的工作坊](/blog/career-strategy-after-35/)
 - [AI 時代如何培養判斷力？從問題、證據到後果的決策訓練](/blog/judgment-in-ai-era/)
-- [AI 時代判斷力主題總覽](/topics/career/ai-judgment/)
+- [AI 時代判斷力主題總覽](/topics/learning-thinking/)
 - [定位與職涯破局完整指南](/positioning-guide/)

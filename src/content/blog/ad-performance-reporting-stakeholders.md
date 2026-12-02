@@ -92,6 +92,6 @@ crossPillars:
 
 ## 延伸閱讀
 
-- [廣告數據與預算主題總覽](/topics/marketing/ads-numbers/)
+- [廣告數據與預算主題總覽](/topics/marketing-brand/)
 - [AI 產出怎麼檢查？交付前四道關卡與主管週會報告實戰](/blog/ai-output-quality-check/)
 - [行銷計算機：CPC、CTR、CPM、CPA、ROAS、ROI 公式與損益平衡表](/blog/marketing-calculator/)

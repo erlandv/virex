@@ -57,4 +57,4 @@ AI 讓產出變便宜之後，真正稀缺的變成判斷力與編輯眼光：�
 
 * [AI 輸出品質怎麼把關？避免幻覺、空話與失真的五道檢查關卡](/blog/ai-output-quality-check/)
 * [離開公司後帶得走的能力：中階主管的 5 項可攜帶資產（2027）](/blog/career-strategy-after-35/)
-* [職涯與 AI 轉型主題總覽](/topics/career/)
+* [職涯與 AI 轉型主題總覽](/topics/learning-thinking/)

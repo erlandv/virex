@@ -174,4 +174,4 @@ seriesOrder: 5
 
 上一個主題讓 AI 了解你下一個主題持續調整你的 AI 工作團隊
 
-[← 回到開始探索，查看 6 個主題](/topics/ai-workflow/)
+[← 回到開始探索，查看 6 個主題](/topics/work-ai/)

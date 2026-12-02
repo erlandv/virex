@@ -554,7 +554,7 @@ C. 暫時由我自己處理。
 
 ## 延伸閱讀
 
-- [AI 工作流程與工具主題總覽](/topics/ai-workflow/)
+- [AI 工作流程與工具主題總覽](/topics/work-ai/)
 - [AI 內容與行銷產製工作流：長文大綱、社群貼文與電子報模板](/blog/ai-work-team-workflows-content-creation/)
 - [AI 市場研究、訪談整理與簡報提案工作流](/blog/ai-work-team-workflows-market-research/)
 - [AI 客戶溝通與客服工作流：詢問回覆、跟進郵件與客訴模板](/blog/ai-work-team-workflows-customer-reply/)

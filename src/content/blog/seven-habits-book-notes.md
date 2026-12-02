@@ -308,4 +308,4 @@ crossPillars:
 
 - 想把方向、能力和判斷放在 AI 時代一起想，可以看[AI 時代如何培養判斷力？從提問、證據到後果，重新看待判斷](/blog/judgment-in-ai-era/)。
 - 同教學的書籍閱讀：[《納瓦爾寶典》](/blog/almanack-of-naval-ravikant-book-notes/)、[《溝通的黃金法則》](/blog/laws-of-communication-book-notes/)、[《專家機密》](/blog/expert-secrets-book-notes/)
-- [商業與成長書單主題總覽](/topics/book-guides/)
+- [商業與成長書單主題總覽](/topics/learning-thinking/)

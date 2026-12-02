@@ -215,4 +215,4 @@ crossPillars:
 
 ## 延伸閱讀
 
-- [商業與成長書單主題總覽](/topics/book-guides/)
+- [商業與成長書單主題總覽](/topics/learning-thinking/)

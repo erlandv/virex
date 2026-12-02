@@ -79,6 +79,6 @@ GSC 是 Google 官方直接給你的第一手數據，沒有任何第三方工�
 
 ## 延伸閱讀
 
-- [SEO 與內容策略主題總覽](/topics/marketing/seo-from-zero/)
+- [SEO 與內容策略主題總覽](/topics/marketing-brand/)
 - [SEO 自學怎麼開始？別先急著調版型，照這四步把流量跑起來](/blog/seo-self-study-guide/)
 - [網站權重是什麼？別把第三方分數當成 Google 的評分](/blog/domain-authority-guide/)

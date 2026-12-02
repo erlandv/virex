@@ -173,7 +173,7 @@ crossPillars:
 
 ## 延伸閱讀
 
-- [NotebookLM 實戰主題總覽](/topics/notebooklm/)
+- [NotebookLM 實戰主題總覽](/topics/work-ai/)
 - [NotebookLM 教學：2026 最新功能實測、提問指令與知識庫建立完整指南](/blog/notebooklm-complete-guide-2026/)
 - [NotebookLM vs Notion AI：研究資料與工作知識庫怎麼選？](/blog/notebooklm-vs-notion-ai-knowledge-base/)
 - [NotebookLM vs Claude：讀文件、查來源與整理報告怎麼分工？](/blog/notebooklm-vs-claude-internal-docs/)

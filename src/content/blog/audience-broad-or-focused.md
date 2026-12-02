@@ -93,4 +93,4 @@ crossPillars:
 
 ## 延伸閱讀
 
-- [行銷策略與診斷主題總覽](/topics/marketing/)
+- [行銷策略與診斷主題總覽](/topics/marketing-brand/)

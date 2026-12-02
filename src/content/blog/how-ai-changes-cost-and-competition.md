@@ -76,4 +76,4 @@ crossPillars:
 
 ## 延伸閱讀
 
-- [商業模式與獲利主題總覽](/topics/business-model/)
+- [商業模式與獲利主題總覽](/topics/business-thinking/)

@@ -95,7 +95,7 @@ crossPillars:
 假設你這個月想靠知識產品賺 **39,000 元**：
 
 * **方案 A（低價電子書／入門包，售價 399 元）**：得成交 **98 筆訂單**。以 2% 轉換率來算，你得先吸引 **4,900 位精準潛在買家** 看見銷售頁。剛起步的自媒體每個月要生出近五千次精準觸及，流量壓力非常高；而且花 399 元買的人通常不會認真執行，也很難留下好評見證。
-* **方案 B（90 分鐘問題診斷＋模板包，售價 3,900 元）**：只要成交 **10 位客戶**。這 10 個人可能就來自你平常在電子報、長文或 [Threads](/topics/personal-business/threads-growth/) 互動最深的幾十位讀者。不僅更容易達標，還能實際幫他們做出成果，累積出下一波口碑案例。
+* **方案 B（90 分鐘問題診斷＋模板包，售價 3,900 元）**：只要成交 **10 位客戶**。這 10 個人可能就來自你平常在電子報、長文或 [Threads](/topics/marketing-brand/) 互動最深的幾十位讀者。不僅更容易達標，還能實際幫他們做出成果，累積出下一波口碑案例。
 
 在還沒養出龐大免費流量池之前，拉高單品交付價值跟單價，比壓低價格衝銷量安全得多。
 
@@ -109,7 +109,7 @@ crossPillars:
 2. **設最低開團門檻**：例如至少 5 人付費報名才開班。連 5 個人都湊不齊，代表痛點不夠痛或切角沒打中，你只花一篇文章的成本就避開了三個月白工。
 3. **邊交付邊補齊 SOP**：收下第一批早鳥客戶後全力幫他們拿到結果，順手把過程中重複回答的問題、重複使用的表格存下來，這就會變成下一版產品的骨架。
 
-如果你還在自媒體起步前 30 天、正在累積第一批能幫你測假設的讀者，可以先看[自媒體第一個月做什麼（2027）？新手該先定位還是先發文](/blog/self-media-first-month-positioning-or-posting/)；想看完整變現路徑，可以回到[一人事業與自媒體變現主題總覽](/topics/personal-business/)。
+如果你還在自媒體起步前 30 天、正在累積第一批能幫你測假設的讀者，可以先看[自媒體第一個月做什麼（2027）？新手該先定位還是先發文](/blog/self-media-first-month-positioning-or-posting/)；想看完整變現路徑，可以回到[一人事業與自媒體變現主題總覽](/topics/marketing-brand/)。
 
 ![知識產品低成本驗證三步驟：先賣最小版本、收集真實卡點再擴充成完整產品](/images/blog/knowledge-product-mvp-flow.svg)
 
@@ -171,6 +171,6 @@ crossPillars:
 
 - [一人公司怎麼運作？用 AI 建立可穩定交付的工作系統（2027）](/blog/one-person-company-ai-work-system/)
 - [個人品牌怎麼做才有效（2027）？沒流量也能讓對的人理解、信任、記得你](/blog/personal-brand-trust-not-reach/)
-- [Threads 經營實戰教學專題：從起步心態到自然導流變現](/topics/personal-business/threads-growth/)
+- [Threads 經營實戰教學專題：從起步心態到自然導流變現](/topics/marketing-brand/)
 - [怎麼做能力盤點？寫出 T 型能力與可遷移技能的工作坊](/blog/career-strategy-after-35/)
-- [專業變現主題總覽](/topics/personal-business/monetize-expertise/)
+- [專業變現主題總覽](/topics/marketing-brand/)

@@ -82,4 +82,4 @@ AI 列出的清單只是起點。重要概念要回到官方文件、原始資�
 
 ## 延伸閱讀
 
-- [職涯與 AI 轉型主題總覽](/topics/career/)
+- [職涯與 AI 轉型主題總覽](/topics/learning-thinking/)

@@ -80,6 +80,6 @@ crossPillars:
 
 ## 延伸閱讀
 
-- [SEO 與內容策略主題總覽](/topics/marketing/seo-from-zero/)
+- [SEO 與內容策略主題總覽](/topics/marketing-brand/)
 - [SEO 自學怎麼開始？別先急著調版型，照這四步把流量跑起來](/blog/seo-self-study-guide/)
 - [SEO 從零開始｜第 5 章：內部連結與主題集群規劃](/blog/seo-internal-links/)

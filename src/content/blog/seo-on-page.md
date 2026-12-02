@@ -64,7 +64,7 @@ sources:
 
 ## 延伸閱讀
 
-- [SEO 從零開始：完整 7 章實戰路線總覽](/topics/marketing/seo-from-zero/)
+- [SEO 從零開始：完整 7 章實戰路線總覽](/topics/marketing-brand/)
 - [上一章｜關鍵字怎麼找？從購買前的煩惱挖，不要從工具清單挑](/blog/seo-keywords/)
 - [下一章｜SEO 內部連結怎麼做？用主題集群把網站權重集中到核心頁面](/blog/seo-internal-links/)
 - [SEO 沒收錄、沒排名怎麼辦？GSC 已檢索未建立索引 5 步排查清單](/blog/gsc-crawled-not-indexed-fix/)

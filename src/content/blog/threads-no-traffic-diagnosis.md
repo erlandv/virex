@@ -118,4 +118,4 @@ faq:
 - [Threads 新手入門與定位指南：不靠專家頭銜也能開始](/blog/threads-not-pro/)
 - [Threads 要發什麼？10 個選題切入點、對話感寫法與三步互動公式](/blog/threads-what-to-post/)
 - [Threads 發文頻率、留言互動與自然變現](/blog/threads-monetize/)
-- [Threads 經營實戰路線總覽](/topics/personal-business/threads-growth/)
+- [Threads 經營實戰路線總覽](/topics/marketing-brand/)

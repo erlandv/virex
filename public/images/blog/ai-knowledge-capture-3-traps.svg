@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" width="960" height="330" role="img" aria-label="會議與專案知識沉澱最常踩的三個坑與修正做法">
+  <defs>
+    <style>.font{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  </defs>
+
+  <rect width="960" height="330" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="26" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="46" class="font" fill="#18181B" font-size="18" font-weight="800">建了模板卻沒持續用？知識沉澱最常踩的 3 個坑與修正做法</text>
+
+  <!-- Trap 1 -->
+  <rect x="36" y="80" width="282" height="218" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2"/>
+  <rect x="54" y="96" width="76" height="24" rx="6" fill="#FEE2E2"/>
+  <text x="66" y="113" class="font" fill="#B91C1C" font-size="12" font-weight="800">踩坑 1</text>
+  <text x="54" y="148" class="font" fill="#18181B" font-size="15.5" font-weight="800">把整理筆記當大專案</text>
+  <text x="54" y="172" class="font" fill="#52525B" font-size="12.5">開完會花 1 小時潤飾排版、</text>
+  <text x="54" y="191" class="font" fill="#52525B" font-size="12.5">建複雜標籤，一忙就直接放棄。</text>
+  <line x1="54" y1="212" x2="300" y2="212" stroke="#E4E4E7" stroke-width="1.5"/>
+  <text x="54" y="236" class="font" fill="#EA580C" font-size="12" font-weight="800">修正做法</text>
+  <text x="54" y="258" class="font" fill="#18181B" font-size="12.5" font-weight="700">只求快速填完固定四欄，</text>
+  <text x="54" y="277" class="font" fill="#18181B" font-size="12.5" font-weight="700">把單次整理控制在 15 分鐘內。</text>
+
+  <!-- Trap 2 -->
+  <rect x="339" y="80" width="282" height="218" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2"/>
+  <rect x="357" y="96" width="76" height="24" rx="6" fill="#FEE2E2"/>
+  <text x="369" y="113" class="font" fill="#B91C1C" font-size="12" font-weight="800">踩坑 2</text>
+  <text x="357" y="148" class="font" fill="#18181B" font-size="15.5" font-weight="800">過度追求完美格式</text>
+  <text x="357" y="172" class="font" fill="#52525B" font-size="12.5">糾結欄位夠不夠漂亮、每場</text>
+  <text x="357" y="191" class="font" fill="#52525B" font-size="12.5">都要花 40 分鐘寫到面面俱到。</text>
+  <line x1="357" y1="212" x2="603" y2="212" stroke="#E4E4E7" stroke-width="1.5"/>
+  <text x="357" y="236" class="font" fill="#EA580C" font-size="12" font-weight="800">修正做法</text>
+  <text x="357" y="258" class="font" fill="#18181B" font-size="12.5" font-weight="700">先求有、求準，再求完整；</text>
+  <text x="357" y="277" class="font" fill="#18181B" font-size="12.5" font-weight="700">順手能持續，勝過漂亮但停更。</text>
+
+  <!-- Trap 3 -->
+  <rect x="642" y="80" width="282" height="218" rx="12" fill="#18181B" stroke="#18181B" stroke-width="2"/>
+  <rect x="660" y="96" width="76" height="24" rx="6" fill="#7F1D1D"/>
+  <text x="672" y="113" class="font" fill="#FCA5A5" font-size="12" font-weight="800">踩坑 3</text>
+  <text x="660" y="148" class="font" fill="#FFFFFF" font-size="15.5" font-weight="800">只存資料，從不回頭看</text>
+  <text x="660" y="172" class="font" fill="#D4D4D8" font-size="12.5">寫完就丟進資料夾吃灰，</text>
+  <text x="660" y="191" class="font" fill="#D4D4D8" font-size="12.5">寫提案或複盤時沒拿出來用。</text>
+  <line x1="660" y1="212" x2="906" y2="212" stroke="#3F3F46" stroke-width="1.5"/>
+  <text x="660" y="236" class="font" fill="#FBBF24" font-size="12" font-weight="800">修正做法</text>
+  <text x="660" y="258" class="font" fill="#FFFFFF" font-size="12.5" font-weight="700">綁定「專案看板」與「複盤清單」，</text>
+  <text x="660" y="277" class="font" fill="#FFFFFF" font-size="12.5" font-weight="700">在關鍵節點主動叫出來參考。</text>
+</svg>

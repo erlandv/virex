@@ -131,4 +131,4 @@ GA4 有幾十個指標，廣告後台有幾十個，社群平台又有幾十個�
 ## 延伸閱讀
 
 - [IG 洞察報告怎麼看？六個數字、三個診斷順序，別再只看觸及](/blog/ig-insights-report-guide/)
-- [行銷策略與診斷主題總覽](/topics/marketing/)
+- [行銷策略與診斷主題總覽](/topics/marketing-brand/)

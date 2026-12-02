@@ -125,7 +125,7 @@ sources:
 
 ## 延伸閱讀
 
-- [AI 工作流程與工具主題總覽](/topics/ai-workflow/)
-- [打造 AI 工作團隊起步路線](/topics/ai-workflow/start-with-ai/)
+- [AI 工作流程與工具主題總覽](/topics/work-ai/)
+- [打造 AI 工作團隊起步路線](/topics/work-ai/)
 - [AI 產出怎麼檢查才不出包？交付四道關卡與資安 5 底線](/blog/ai-output-quality-check/)
 - [AI 會議與專案管理工作流：議程、紀錄、進度追蹤與 SOP](/blog/ai-work-team-workflows-meeting-notes/)

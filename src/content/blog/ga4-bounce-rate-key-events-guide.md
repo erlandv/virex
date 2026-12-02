@@ -163,4 +163,4 @@ Google 已將 GA4 裡的「轉換（Conversions）」正式改名為「重要事
 - [Search Console 沒收錄怎麼辦？「已檢索未建立索引」5 步排查](/blog/gsc-crawled-not-indexed-fix/)
 - [免費 SEO 工具推薦：GSC、GA4 先用熟就夠，新手怎麼選（2026）](/blog/free-seo-tools/)
 - [ROAS 計算公式與行銷計算機：損益平衡與 6 大指標換算](/blog/marketing-calculator/)
-- 回到 [行銷策略與診斷實戰總覽](/topics/marketing/) 照順序打通你的數據診斷流程。
+- 回到 [行銷策略與診斷實戰總覽](/topics/marketing-brand/) 照順序打通你的數據診斷流程。

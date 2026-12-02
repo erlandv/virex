@@ -55,6 +55,8 @@
  */
 
 interface Props {
+  /** Optional eyebrow label displayed above the main headline */
+  eyebrow?: string;
   /** Main headline text displayed prominently */
   title: string;
   /** Supporting text that appears below the headline */
@@ -90,6 +92,7 @@ interface Props {
 }
 
 const {
+  eyebrow,
   title,
   subtitle,
   trustLine,
@@ -214,6 +217,13 @@ const buttonAlignClass = align === 'left' ? 'justify-start' : 'justify-center';
     ]}
   >
     <div class:list={[contentWidthClass, alignClass]}>
+      {
+        eyebrow && (
+          <p class="hero-stagger-1 mb-3 text-xs font-semibold tracking-[0.14em] text-primary sm:text-sm">
+            {eyebrow}
+          </p>
+        )
+      }
       {
         title.includes('\n') ? (
           <h1
