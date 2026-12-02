@@ -91,6 +91,7 @@
 
 | 日期 | 任務摘要 | 改動檔案 | 狀態 |
 | --- | --- | --- | --- |
-| 2026-12-01 | 清理第 1–3 類無效檔案（孤兒圖、舊版架構元件、Virex SaaS 模板殘留共 116 檔），並移除 `changelog` 集合定義 | `src/content.config.ts`, `AI_CONTEXT.md` 及刪除 116 檔 | 已上線 |
+| 2026-12-01 | 修復 `tools/sync-series-chrome.mjs` 刪除舊版靜態系列目錄後 `walk()` 找不到目錄的 prebuild 報錯 | `tools/sync-series-chrome.mjs`, `AI_CONTEXT.md` | 已上線 |
+| 2026-12-01 | 清理第 1–3 類無效檔案（孤兒圖、舊版架構元件、Virex SaaS 模板殘留共 116 檔），並移除 `changelog` 集合定義 | `src/content.config.ts`, `AI_CONTEXT.md` 及刪除 116 檔 | 已上線 (`28750ae`) |
 | 2026-12-01 | 完成全站文章與架構盤點；建立 `AI_CONTEXT.md` 並在 `AGENTS.md` 加入強制讀寫規範 | `AI_CONTEXT.md`, `AGENTS.md` | 已上線 (`8333b9f`) |
 | 2026-12-01 | 深化四大主題入門指南（`business-thinking`、`learning-thinking`、`marketing-personal-brand`、`ai-work`）並在主題頁加入 1-2-3-4 學習路徑 | `src/content/blog/*-start-guide.md`, `src/lib/themes.ts`, `src/pages/topics/[topic].astro` | 已上線 (`cacc850`) |
