@@ -15,6 +15,13 @@ pillar: ai-workflow
 matrixRole: diagnosis
 crossPillars:
   - positioning
+testedAt: "2026 年以日常行銷專案、週報整理與資料初篩流程實測整理"
+testNotes: "盤點實際職場任務耗時與重複性，驗證哪 3 類日常工作最適合優先交給 AI 協作，避開高風險決策誤區。"
+sources:
+  - label: "OpenAI 官方說明中心：ChatGPT 日常工作應用指引"
+    url: "https://help.openai.com/"
+  - label: "Anthropic 官方文件：Claude 使用情境與最佳實務"
+    url: "https://docs.anthropic.com/"
 ---
 
 > **這篇在學習路線中的位置**：本篇聚焦「用 AI 工作的第一步——盤點並挑出第一個適合交給 AI 的日常任務」。如果你想先看完整 4 步驟全景，請先讀總覽入口 [上班族 AI 入門（2027）：4 步驟把 AI 用進日常工作](/blog/ai-work-start-guide/)；已經選好第一個任務、想解決 AI 回答太空泛的問題，則可直接跳到 [AI 背景說明書怎麼寫？](/blog/ai-work-team-lesson-04/)。

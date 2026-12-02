@@ -15,6 +15,15 @@ matrixRole: howto
 crossPillars:
   - seo
   - threads
+testedAt: "2026 年跨 Perplexity、Claude 與 ChatGPT 實測多工具接力與七欄位交接摘要"
+testNotes: "在實際研究、長文撰寫與事實審核流程中，驗證以固定七欄位摘要交接脈絡，降低跨工具失真與漏資訊機率。"
+sources:
+  - label: "Anthropic 官方文件：多步驟提示鏈（Prompt Chaining）指南"
+    url: "https://docs.anthropic.com/"
+  - label: "OpenAI 官方說明中心：對話整理與檔案匯入指南"
+    url: "https://help.openai.com/"
+  - label: "Perplexity 官方資源中心（Hub）"
+    url: "https://www.perplexity.ai/hub"
 ---
 
 ## PART 01｜先理解這件事

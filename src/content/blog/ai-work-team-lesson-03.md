@@ -14,6 +14,13 @@ pillar: ai-workflow
 matrixRole: howto
 crossPillars:
   - positioning
+testedAt: "2026 年於 ChatGPT、Claude 與 Gemini 實測多角色分工與任務拆分流程"
+testNotes: "比較「單一對話包辦全部」與「研究／起草／審核三角色拆分」的產出穩定度，歸納 3 步驟角色設定法。"
+sources:
+  - label: "Anthropic 官方文件：System Prompts 與角色設定指南"
+    url: "https://docs.anthropic.com/"
+  - label: "OpenAI 官方說明中心：自訂指令與專案工作區說明"
+    url: "https://help.openai.com/"
 ---
 
 ## PART 01｜先理解這件事

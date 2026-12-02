@@ -20,6 +20,13 @@ matrixRole: howto
 crossPillars:
   - ai-workflow
   - threads
+testedAt: "2026 年以 Notion、NotebookLM 與大型語言模型實測極簡三步驟個人知識庫流程"
+testNotes: "驗證「收集箱 → 理解卡片 → 產出草稿」三層極簡架構，搭配 AI 摘要與檢索，避免過度分類導致系統棄用。"
+sources:
+  - label: "Notion 官方說明中心：知識庫與文件整理指南"
+    url: "https://www.notion.com/help"
+  - label: "Google NotebookLM 官方說明中心"
+    url: "https://support.google.com/notebooklm/?hl=zh-Hant"
 ---
 
 很多人在整理筆記時，很容易陷入同一個陷阱：花了大量時間研究資料夾怎麼分、標籤怎麼下、模板怎麼做，結果系統越做越重，真正寫文章或做專案時卻還是不知道從哪裡下手。

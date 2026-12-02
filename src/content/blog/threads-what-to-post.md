@@ -27,6 +27,13 @@ matrixRole: howto
 crossPillars:
   - ai-workflow
   - positioning
+testedAt: "2026 年依個人 Threads 帳號破百篇貼文互動率、留言數與轉發表現實測整理"
+testNotes: "對照乾貨教學型與對話切入型貼文的留言深度，歸納 10 個可重複使用的選題入口與三步互動骨架。"
+sources:
+  - label: "Meta Threads 說明中心：發文與建立對話指南"
+    url: "https://help.instagram.com/788669719351544"
+  - label: "Meta Transparency Center：內容排序與推薦系統說明"
+    url: "https://transparency.meta.com/features/explaining-ranking/"
 ---
 
 **先說結論**：打開 Threads 寫不出來，通常不是沒靈感，而是把「寫一篇貼文」當成了「寫一份正確的報告」。選對入口、用說的起頭，套進「**停下來 → 共鳴感 → 留下來**」三步骨架，15 分鐘就能寫出一篇像真人在說話、又讓人想回的貼文。

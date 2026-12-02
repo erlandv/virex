@@ -32,6 +32,13 @@ matrixRole: hub
 crossPillars:
   - positioning
   - seo
+sources:
+  - label: "OpenAI 官方說明中心：ChatGPT 功能與使用指南"
+    url: "https://help.openai.com/"
+  - label: "Anthropic 官方文件：Claude 提示詞工程與工作流指南"
+    url: "https://docs.anthropic.com/"
+  - label: "Google Gemini 官方生產力說明"
+    url: "https://gemini.google/tw/overview/productivity/?hl=zh-TW"
 ---
 
 **先說結論**：上班族要把 AI 用進日常工作，關鍵不是追最新的工具清單，而是把一件事穩定跑通的四個動作：**選對任務、說清楚背景、交給固定流程、保留人工檢查**。

@@ -26,6 +26,15 @@ matrixRole: diagnosis
 crossPillars:
   - seo
   - positioning
+testedAt: "2026 年結合電商與內容品牌 GA4 流量、轉換漏斗與 90 天修復專案實務整理"
+testNotes: "以「流量 × 轉換率 × 客單價 × 回購」四段乘法拆分業績下滑原因，驗證先修最大斷點再調廣告預算的排查順序。"
+sources:
+  - label: "Google Analytics (GA4) 官方說明中心"
+    url: "https://support.google.com/analytics/?hl=zh-Hant"
+  - label: "Google Analytics 官方說明：使用自訂網址（UTM）收集廣告活動資料"
+    url: "https://support.google.com/analytics/answer/10917952?hl=zh-Hant"
+  - label: "Meta 企業商家使用說明：廣告成效疑難排解"
+    url: "https://www.facebook.com/business/help/1690837864463765"
 ---
 
 **先說結論**：業績不好時，最常犯的錯是直接加廣告預算——但那永遠是最後一步，不是第一步。先把業績拆成 **流量 × 轉換率 × 客單價 × 回購** 四段，抓出變動最大的那一段，再用 **90 天三階段節奏（4 週診斷 → 4 週只修一段 → 4 週放大或止損）** 驗證，才不會花錢買焦慮。

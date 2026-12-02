@@ -30,6 +30,15 @@ crossPillars:
   - seo
 series: "行銷從診斷開始"
 seriesOrder: 7
+testedAt: "2026 年依 GA4、Meta Ads 與 Google Ads 跨平台週報與商業儀表板實務整理"
+testNotes: "對照平台歸因報表與實際營收口徑落差，篩選出 5 個每週真正影響預算與優化決策的核心指標。"
+sources:
+  - label: "Google Analytics (GA4) 官方說明：關於重要事件（Key events）"
+    url: "https://support.google.com/analytics/answer/9267568?hl=zh-Hant"
+  - label: "Meta 企業商家使用說明：廣告投資報酬率（ROAS）定義"
+    url: "https://www.facebook.com/business/help/1735705093365807"
+  - label: "Google Ads 官方說明：瞭解廣告活動效能指標"
+    url: "https://support.google.com/google-ads/answer/2454065?hl=zh-Hant"
 ---
 
 行銷數據的問題從來不是太少，而是太多。

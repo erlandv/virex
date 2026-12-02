@@ -14,6 +14,13 @@ pillar: ai-workflow
 matrixRole: tool
 crossPillars:
   - positioning
+testedAt: "2026 年彙整大型語言模型官方技術文件與職場導入實務常見名詞"
+testNotes: "對照 OpenAI、Anthropic 與 Google 官方術語定義，將 Prompt、幻覺、上下文視窗等概念轉譯為職場白話與實務影響。"
+sources:
+  - label: "Anthropic 官方文件：Claude 核心概念與詞彙說明"
+    url: "https://docs.anthropic.com/"
+  - label: "OpenAI 官方說明中心：ChatGPT 基礎概念與常見問題"
+    url: "https://help.openai.com/"
 ---
 
 15 個入門會遇到的名詞，按使用情境分成四組。先理解工作裡什麼時候會用到，再決定要不要往下查。

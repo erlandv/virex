@@ -24,6 +24,13 @@ matrixRole: howto
 crossPillars:
   - positioning
   - seo
+testedAt: "2026 年以公開財報、年報與法說會簡報分析多家上市櫃與美股企業實務整理"
+testNotes: "透過收入組合、毛利結構、資本支出與產品線取捨等公開數據，建立可驗證的企業策略分析框架。"
+sources:
+  - label: "台灣證券交易所：公開資訊觀測站（MOPS）"
+    url: "https://mops.twse.com.tw/"
+  - label: "美國證券交易委員會：SEC EDGAR 企業公開申報查詢系統"
+    url: "https://www.sec.gov/edgar"
 ---
 
 公司談策略時，常會使用「以客戶為中心」、「投入新市場」或「加速數位轉型」這類說法。這些話可以說明方向，卻還不足以讓外部的人理解公司實際做了什麼。

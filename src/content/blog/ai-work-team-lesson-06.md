@@ -14,6 +14,15 @@ pillar: ai-workflow
 matrixRole: diagnosis
 crossPillars:
   - positioning
+testedAt: "2026 年於實際行銷企劃與團隊交付流程中實測 AI 工作流抽查與迭代機制"
+testNotes: "比對初版與修正後 Prompt 產出品質，建立事實核對、語氣校準、資安邊界與範本回寫四個檢查點。"
+sources:
+  - label: "NIST 官方文件：AI Risk Management Framework (AI RMF)"
+    url: "https://www.nist.gov/itl/ai-risk-management-framework"
+  - label: "Anthropic 官方文件：減少幻覺與輸出評估建議"
+    url: "https://docs.anthropic.com/"
+  - label: "OpenAI 官方說明中心：企業隱私與資料驗證指引"
+    url: "https://openai.com/enterprise-privacy/"
 ---
 
 ## PART 01｜先理解這件事

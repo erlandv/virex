@@ -28,6 +28,13 @@ matrixRole: tool
 crossPillars:
   - positioning
   - seo
+testedAt: "2026 年依品牌年度預算編列、銷售漏斗轉換率與歷史營收試算實務整理"
+testNotes: "比較由上而下、由下而上、漏斗拆解與歷史資料四種預估模型，驗證交叉對撞與保守／基準／樂觀區間的實用性。"
+sources:
+  - label: "Google Analytics (GA4) 官方說明：關於重要事件（Key events）"
+    url: "https://support.google.com/analytics/answer/9267568?hl=zh-Hant"
+  - label: "Google Ads 官方說明：轉換追蹤簡介"
+    url: "https://support.google.com/google-ads/answer/1722022?hl=zh-Hant"
 ---
 
 業績預估常見的問題，是先拿到年度目標，再把數字平均分配到每個月。這樣可以做出一張表，卻不一定能回答目標為什麼可行。

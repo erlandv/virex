@@ -15,6 +15,15 @@ pillar: ai-workflow
 matrixRole: howto
 crossPillars:
   - positioning
+testedAt: "2026 年於 ChatGPT Projects、Claude Projects 與 Gemini Gems 實測背景說明書設定"
+testNotes: "測試固定脈絡、目標受眾與輸出格式寫入背景說明書後，對減少重複交代與維持品牌語氣一致性的效果。"
+sources:
+  - label: "OpenAI 官方說明中心：ChatGPT 自訂指令與 Projects 指南"
+    url: "https://help.openai.com/"
+  - label: "Anthropic 官方文件：Claude Projects 與長脈絡提示技巧"
+    url: "https://docs.anthropic.com/"
+  - label: "Google Gemini 官方生產力說明"
+    url: "https://gemini.google/tw/overview/productivity/?hl=zh-TW"
 ---
 
 > **這篇在學習路線中的位置**：本篇聚焦「把個人脈絡與標準一次寫成背景檔」，屬於單步深入操作。如果你還在找全局步驟，建議先看 [上班族 AI 入門（2027）：4 步驟把 AI 用進日常工作](/blog/ai-work-start-guide/)；還沒決定第一個要交給 AI 的任務，可先從 [盤點最值得交給 AI 的 3 類日常任務](/blog/ai-work-team-lesson-01/) 開始。

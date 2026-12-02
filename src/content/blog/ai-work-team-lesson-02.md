@@ -14,6 +14,17 @@ pillar: ai-workflow
 matrixRole: tool
 crossPillars:
   - positioning
+testedAt: "2026 年同步實測 ChatGPT、Claude、Gemini、Perplexity 免費版方案與日常任務分工"
+testNotes: "以相同研究、長文寫作、摘要與查證任務交叉測試四大免費 AI 工具，整理各自強項與使用限制對照。"
+sources:
+  - label: "OpenAI 官方說明中心：ChatGPT 方案與功能說明"
+    url: "https://help.openai.com/"
+  - label: "Anthropic 官方文件：Claude 模型能力與使用指南"
+    url: "https://docs.anthropic.com/"
+  - label: "Google Gemini 官方生產力說明"
+    url: "https://gemini.google/tw/overview/productivity/?hl=zh-TW"
+  - label: "Perplexity 官方資源中心（Hub）"
+    url: "https://www.perplexity.ai/hub"
 ---
 
 ## PART 01｜先理解這件事

@@ -15,6 +15,13 @@ matrixRole: tool
 crossPillars:
   - positioning
   - monetization
+testedAt: "2026 年於個人與跨部門協作專案中實測背景說明書、七欄位交接與品質檢查表模板"
+testNotes: "透過實際交付案例迭代欄位設計，確保模板在 Notion、Google Docs 與各家 AI 對話視窗皆可直接貼上使用。"
+sources:
+  - label: "Notion 官方說明中心：專案與文件模板實務"
+    url: "https://www.notion.com/help"
+  - label: "Anthropic 官方文件：結構化輸出與工作流設計指南"
+    url: "https://docs.anthropic.com/"
 ---
 
 ## 四份基礎模板

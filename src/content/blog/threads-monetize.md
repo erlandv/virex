@@ -27,6 +27,13 @@ matrixRole: howto
 crossPillars:
   - monetization
   - positioning
+testedAt: "2026 年以自營 Threads 帳號導流至官網（www.billy4select.com）與 Substack 電子報實測整理"
+testNotes: "實測不同發文頻率、留言區互動與 4 種導流連結位置的點擊表現，驗證低壓自然導流與不推銷轉化節奏。"
+sources:
+  - label: "Meta Threads 說明中心：發文與建立對話指南"
+    url: "https://help.instagram.com/788669719351544"
+  - label: "Substack 官方指南：建立讀者關係與電子報成長"
+    url: "https://support.substack.com/hc/en-us/sections/360008340011-Building-an-audience"
 ---
 
 **先說結論**：Threads 變現失敗，九成不是產品不好，而是順序反了。正確節奏只有一條：**先靠低標頻率穩定出現 → 用聊天室態度把留言區養熱 → 靠公開內容建立信任 → 最後用低門檻邀請自然導流**。急著推銷，只會把人推遠。
