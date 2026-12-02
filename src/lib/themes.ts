@@ -6,6 +6,21 @@ export interface ThemeSubtopic {
   keywords: string[];
 }
 
+export interface ThemeLearningStep {
+  slug: string;
+  stage: string;
+  title: string;
+  outcome: string;
+}
+
+export interface ThemeLearningPath {
+  id: string;
+  label: string;
+  title: string;
+  description: string;
+  steps: ThemeLearningStep[];
+}
+
 export interface BlogTheme {
   slug: string;
   name: string;
@@ -394,6 +409,247 @@ export const blogThemes: BlogTheme[] = [
   },
 ];
 
+/** 四大主題頂部的「有序學習路線」（每條 3–4 篇，照順序學、單篇也能獨立完成閉環）。 */
+export const themeLearningPaths: Record<string, ThemeLearningPath[]> = {
+  'work-ai': [
+    {
+      id: 'ai-daily-workflow',
+      label: '日常工作流入門',
+      title: '把 AI 變成穩定工作夥伴的 4 步路線',
+      description:
+        '不從背指令開始，照「選任務 → 給背景 → 設分工 → 查品質」走完一輪，每篇都能單獨落地。',
+      steps: [
+        {
+          slug: 'ai-work-team-lesson-01',
+          stage: '選對題目',
+          title: '怎麼開始用 AI 工作？先盤點最值得交給 AI 的 3 類日常任務',
+          outcome: '用 A／B／C 分類法盤點手邊工作，找出第一個容易驗收的切入點。',
+        },
+        {
+          slug: 'ai-work-team-lesson-04',
+          stage: '餵入脈絡',
+          title: 'AI 背景說明書怎麼寫？一次設定角色與脈絡，不用每次重頭交代',
+          outcome: '整理出 1–2 頁個人工作說明書，解決 AI 回答太空泛的問題。',
+        },
+        {
+          slug: 'ai-work-team-lesson-03',
+          stage: '建立分工',
+          title: 'AI 角色分工怎麼設？把 AI 從問答機器變成穩定工作夥伴的 3 步驟',
+          outcome: '學會寫出可重複使用、跨工具通用的任務規格書。',
+        },
+        {
+          slug: 'ai-output-quality-check',
+          stage: '交付把關',
+          title: 'AI 產出怎麼檢查才不出包？交付四道關卡、資安 5 底線與數據防誤判清單',
+          outcome: '建立交付前審核標準，安心把 AI 協作成果交給主管或客戶。',
+        },
+      ],
+    },
+    {
+      id: 'notebooklm-pkm',
+      label: 'NotebookLM 與知識庫',
+      title: '用 AI 讀透資料並沉澱成個人資產',
+      description:
+        '適合經常要看大量報告、財報或書籍筆記的工作者，從原始資料一路整理到自己的判斷。',
+      steps: [
+        {
+          slug: 'notebooklm-complete-guide-2026',
+          stage: '工具上手',
+          title: 'NotebookLM 教學（2027）：功能實測、提問指令與知識庫',
+          outcome: '掌握上傳準備、高精準提問指令與語音摘要的完整操作。',
+        },
+        {
+          slug: 'notebooklm-workplace-research',
+          stage: '職場研究',
+          title: 'NotebookLM 職場應用：做研究、讀財報，把資料拆成自己的判斷',
+          outcome: '學會「先問架構、逐點追問為什麼」的研究拆解順序。',
+        },
+        {
+          slug: 'personal-knowledge-system-minimal',
+          stage: '知識沉澱',
+          title: '極簡個人知識管理系統：別再讓筆記變成數位垃圾場，用 3 個步驟建立會產出的第二大腦',
+          outcome: '建立不靠複雜軟體、能持續產出作品的極簡知識整理流程。',
+        },
+      ],
+    },
+  ],
+  'marketing-brand': [
+    {
+      id: 'marketing-foundation',
+      label: '行銷與定位底層',
+      title: '從看懂受眾到設計變現的 4 步基礎',
+      description:
+        '不先追流量技巧，把「誰買單、為什麼選你、怎麼變成收入」四個底層問題一次想通。',
+      steps: [
+        {
+          slug: 'digital-marketing-basics',
+          stage: '理解決策',
+          title: '數位行銷是什麼？入門先從消費者決策理解需求、通路與訊息',
+          outcome: '建立消費者從產生需求到下單的完整決策地圖。',
+        },
+        {
+          slug: 'audience-is-not-a-label',
+          stage: '鎖定受眾',
+          title: '目標客群 TA 怎麼找？受眾分析從情境、任務與替代方案開始',
+          outcome: '跳脫年齡性別標籤，找出真正驅動購買的具體情境。',
+        },
+        {
+          slug: 'marketing-positioning',
+          stage: '建立差異',
+          title: '品牌定位怎麼做？從品類與競品比較，找到顧客記住你的理由',
+          outcome: '釐清競爭座標，寫出讓人一眼看懂的差異化價值主張。',
+        },
+        {
+          slug: 'content-to-product-knowledge-business',
+          stage: '價值變現',
+          title: '知識變現怎麼做（2027）？先從一個有人願意付費解決的問題開始',
+          outcome: '區分免費內容與付費產品的分工，避開低價定價陷阱。',
+        },
+      ],
+    },
+    {
+      id: 'threads-growth',
+      label: 'Threads 與個人品牌',
+      title: '不靠專家頭銜的 Threads 從零實戰路線',
+      description:
+        '給想在工作之餘開始輸出的人，從心態破局、日常選題一路走到不推銷自然導流。',
+      steps: [
+        {
+          slug: 'self-media-first-month-positioning-or-posting',
+          stage: '起步取捨',
+          title: '自媒體第一個月做什麼（2027）？新手該先定位還是先發文',
+          outcome: '排定前 30 天的行動優先順序，不在起步階段原地空轉。',
+        },
+        {
+          slug: 'threads-not-pro',
+          stage: '建立視角',
+          title: 'Threads 新手入門與定位指南：不靠專家頭銜也能開始（含沒流量排查與 IG 分工）',
+          outcome: '卸下說教包袱，用真實觀察與對話感建立帳號辨識度。',
+        },
+        {
+          slug: 'threads-what-to-post',
+          stage: '穩定選題',
+          title: 'Threads 要發什麼？10 個選題切入點、對話感寫法與三步互動公式',
+          outcome: '取得 10 種可直接套用的日常選題框架與互動寫法。',
+        },
+        {
+          slug: 'threads-monetize',
+          stage: '節奏與導流',
+          title: 'Threads 發文頻率、留言互動與自然變現：從穩定更新到不推銷導流',
+          outcome: '建立可長期維持的更新節奏，把公開互動自然轉化為深度信任。',
+        },
+      ],
+    },
+    {
+      id: 'seo-long-term',
+      label: 'SEO 長青流量',
+      title: '讓文章被長期搜尋到的 SEO 4 步實戰',
+      description:
+        '不背艱澀技術名詞，照搜尋引擎運作邏輯，從挑題目到寫出高排名文章結構。',
+      steps: [
+        {
+          slug: 'seo-how-seo-works',
+          stage: '看懂原理',
+          title: 'SEO 是什麼？先搞懂爬取、索引、排序、呈現四件事',
+          outcome: '理解 Google 處理網頁的四個關卡，知道問題出在哪一段。',
+        },
+        {
+          slug: 'search-intent-guide',
+          stage: '判讀需求',
+          title: '搜尋意圖是什麼？4 種類型與判斷方法，先看搜尋者要完成什麼事',
+          outcome: '學會從搜尋結果反推讀者真正想解決的任務。',
+        },
+        {
+          slug: 'seo-keywords',
+          stage: '挖掘選題',
+          title: '關鍵字怎麼找？從購買前的煩惱挖，不要從工具清單挑',
+          outcome: '建立貼近真實需求的長尾關鍵字清單。',
+        },
+        {
+          slug: 'seo-on-page',
+          stage: '結構落地',
+          title: 'SEO 文章結構怎麼寫？標題、首段、H2、圖片與 On-Page 六項檢查',
+          outcome: '拿到寫作與上架前的六項頁面優化檢查表。',
+        },
+      ],
+    },
+  ],
+  'business-thinking': [
+    {
+      id: 'business-analysis',
+      label: '看懂一門生意',
+      title: '從零看懂一門生意的 4 步思考路線',
+      description:
+        '用四個漸進視角拆解商業運作，從直覺問題走到企業策略與營收數字預估。',
+      steps: [
+        {
+          slug: 'business-thinking-start-guide',
+          stage: '建立全景',
+          title: '商業思考入門：用 4 個問題看懂一門生意，也看懂怎麼行銷自己',
+          outcome: '掌握檢視任何商業模式與個人定位的四個核心問題。',
+        },
+        {
+          slug: 'why-business-exists-nine-questions',
+          stage: '拆解結構',
+          title: '商業模式怎麼分析？從需求、價值與成本看一門生意為什麼成立',
+          outcome: '看懂價值創造與成本結構之間的獲利引擎。',
+        },
+        {
+          slug: 'analyze-company-strategy-public-info',
+          stage: '外部研究',
+          title: '如何分析一家公司？用公開資訊看懂商業策略與企業的選擇',
+          outcome: '學會用財報與公開資訊判讀一家企業的取捨與護城河。',
+        },
+        {
+          slug: 'sales-forecast-4-methods',
+          stage: '數字落地',
+          title: '業績預估怎麼做？4 種營收預估方法、公式與可直接套用的試算範例',
+          outcome: '取得四種可直接套用的營收預估公式與試算邏輯。',
+        },
+      ],
+    },
+  ],
+  'learning-thinking': [
+    {
+      id: 'learning-to-judgment',
+      label: '輸入到判斷力',
+      title: '把閱讀與經驗變成帶得走的能力',
+      description:
+        '給忙碌上班族的成長閉環：從擠出時間、消化輸出、刻意練習到建立獨立判斷力。',
+      steps: [
+        {
+          slug: 'working-professional-self-study-guide',
+          stage: '擠出時間',
+          title: '上班族自學怎麼安排？下班學習、通勤閱讀與零碎時間的 4 個做法（2027）',
+          outcome: '建立不靠意志力、能嵌進日常作息的學習節奏。',
+        },
+        {
+          slug: 'learning-thinking-start-guide',
+          stage: '內化輸出',
+          title: '讀書總是記不住？用輸入、整理、輸出、判斷 4 步驟，把閱讀變成自己的能力',
+          outcome: '用四步驟框架把看過的書轉化成可提取的觀點。',
+        },
+        {
+          slug: 'deliberate-practice-knowledge-work',
+          stage: '刻意練習',
+          title: '知識工作如何刻意練習？寫作與提案從回饋迴路到作品集',
+          outcome: '把抽象的寫作與分析拆成可反覆練習的子技能。',
+        },
+        {
+          slug: 'judgment-in-ai-era',
+          stage: '獨立判斷',
+          title: 'AI 時代如何培養判斷力？從問題、證據到後果的決策訓練',
+          outcome: '取得 4 行字決策紀錄模板，在資訊過載下守住決策品質。',
+        },
+      ],
+    },
+  ],
+};
+
+export function getThemeLearningPaths(themeSlug: string): ThemeLearningPath[] {
+  return themeLearningPaths[themeSlug] ?? [];
+}
+
 /** 文章列表篩選、四大知識主題頁與子題篩選網址。 */
 export const themeUrl = (slug: string) => `/blog/?theme=${slug}`;
 export const topicUrl = (slug: string) => `/topics/${slug}/`;
@@ -404,8 +660,8 @@ export function getThemeBySlug(slug: string): BlogTheme | undefined {
   return blogThemes.find((theme) => theme.slug === slug);
 }
 
-export function getThemeByName(name: string | undefined): BlogTheme {
-  return blogThemes.find((theme) => theme.name === name) ?? blogThemes[0];
+export function getThemeByName(name: string): BlogTheme | undefined {
+  return blogThemes.find((theme) => theme.name === name);
 }
 
 export function getThemePosts(posts: BlogPost[], theme: BlogTheme): BlogPost[] {
