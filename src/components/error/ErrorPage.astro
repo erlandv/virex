@@ -14,40 +14,41 @@ interface Props {
 const { code, title, message, showHomeButton = true, showContactButton = true } = Astro.props;
 ---
 
-<div class="container mx-auto px-6 text-center py-20">
-  <div class="max-w-md mx-auto">
-    <div class="mb-8">
-      <p class="text-[10rem] md:text-[12rem] font-black text-primary opacity-10 select-none leading-none">
+<main class="min-h-[100dvh] w-full flex items-center justify-center px-4 sm:px-6 lg:px-8 py-16">
+  <div class="w-full max-w-4xl mx-auto">
+    <div class="mx-auto max-w-xl rounded-2xl border border-border bg-surface p-8 sm:p-12 text-center">
+      <p class="font-mono text-6xl sm:text-7xl font-bold tracking-[-0.03em] tabular-nums text-primary select-none leading-none">
         {code}
       </p>
-    </div>
 
-    <h1 class="text-3xl md:text-4xl font-extrabold text-text mb-6">
-      {title}
-    </h1>
+      <h1 class="mt-6 text-2xl sm:text-3xl font-extrabold tracking-[-0.025em] text-text">
+        {title}
+      </h1>
 
-    <p class="text-base text-text-muted mb-12 leading-relaxed max-w-sm mx-auto">
-      {message}
-    </p>
+      <p class="mt-3 text-base leading-relaxed text-text-muted max-w-[65ch] mx-auto">
+        {message}
+      </p>
 
-    <div class="flex flex-col sm:flex-row gap-4 justify-center">
-      {showHomeButton && (
-        <a 
-          href="/" 
-          class="inline-flex items-center justify-center px-10 py-3.5 bg-primary text-on-primary font-bold rounded-full hover:shadow-lg hover:shadow-primary/20 transition-all active:scale-95"
-        >
-          返回首頁
-        </a>
-      )}
-      {showContactButton && (
-        <a 
-          href="https://portaly.cc/billyselect4" 
-          target="_blank"
-          class="inline-flex items-center justify-center px-10 py-3.5 border border-border text-text-muted font-bold rounded-full hover:bg-surface transition-all active:scale-95"
-        >
-          聯絡我們
-        </a>
-      )}
+      <div class="mt-8 flex flex-col sm:flex-row gap-3 justify-center">
+        {showHomeButton && (
+          <a
+            href="/"
+            class="inline-flex items-center justify-center px-7 py-3 rounded-xl bg-primary text-on-primary text-sm sm:text-base font-semibold hover:bg-primary-dark transition-[color,background-color,border-color,transform] duration-150 active:scale-[0.97]"
+          >
+            返回首頁
+          </a>
+        )}
+        {showContactButton && (
+          <a
+            href="https://portaly.cc/billyselect4"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center px-7 py-3 rounded-xl border border-border bg-background text-text text-sm sm:text-base font-semibold hover:border-primary/40 hover:text-primary transition-[color,background-color,border-color,transform] duration-150 active:scale-[0.97]"
+          >
+            聯絡我們
+          </a>
+        )}
+      </div>
     </div>
   </div>
-</div>
+</main>

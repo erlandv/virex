@@ -14,6 +14,7 @@
  *   5. /images/... 圖片不存在於 public/，或 /blog/...、/topics/... 內部連結指向不存在頁面或舊版路徑
  *   6. 正文缺少連往 /topics/.../ 四大核心主題頁的內部連結（防孤島頁）
  *   7. NARRATIVE ENGINE 附近誤出現「免費」字樣
+ *   8. 標題、description、內文標題行（#）或 src/lib/ 主題與矩陣設定檔出現全形數字（０–９）
  *
  * 一般提醒（Exit Code 0，不阻斷）：
  *   1. 尚未生成 public/og/<slug>.png
@@ -28,8 +29,10 @@ const startTime = performance.now();
 
 const ROOT_DIR = process.cwd();
 const BLOG_DIR = path.join(ROOT_DIR, 'src', 'content', 'blog');
+const LIB_DIR = path.join(ROOT_DIR, 'src', 'lib');
 const PUBLIC_DIR = path.join(ROOT_DIR, 'public');
 const OG_DIR = path.join(PUBLIC_DIR, 'og');
+const FULLWIDTH_DIGIT_RE = /[０-９]/;
 
 const REQUIRED_FIELDS = [
   'title',
@@ -393,6 +396,114 @@ function hasNarrativeEngineFreeWarning(cleanedBody) {
   return false;
 }
 
+/**
+ * 檢查文章 frontmatter（title / description）與內文標題行（# 開頭）是否出現全形數字（０–９）
+ */
+function findFullwidthDigitsInBlog(content, relPath) {
+  const hits = [];
+  const lines = content.split(/\r?\n/);
+
+  let inFrontmatter = false;
+  let frontmatterClosed = false;
+  let currentTopKey = null;
+  let inCodeFence = false;
+  let fenceMarker = '';
+
+  for (let i = 0; i < lines.length; i++) {
+    const lineNo = i + 1;
+    const line = lines[i];
+
+    if (i === 0 && line.trim() === '---') {
+      inFrontmatter = true;
+      continue;
+    }
+
+    if (inFrontmatter) {
+      if (line.trim() === '---') {
+        inFrontmatter = false;
+        frontmatterClosed = true;
+        currentTopKey = null;
+        continue;
+      }
+
+      if (!/^\s+/.test(line)) {
+        const keyMatch = line.match(/^([A-Za-z0-9_-]+)\s*:/);
+        currentTopKey = keyMatch ? keyMatch[1] : null;
+      }
+
+      if (
+        (currentTopKey === 'title' || currentTopKey === 'description') &&
+        FULLWIDTH_DIGIT_RE.test(line)
+      ) {
+        hits.push(
+          `${relPath}:${lineNo} frontmatter ${currentTopKey} 出現全形數字（請改為半形 0-9）：「${line.trim()}」`
+        );
+      }
+      continue;
+    }
+
+    // 內文區段（略過 fenced code blocks）
+    if (frontmatterClosed || i > 0) {
+      const fenceMatch = line.match(/^\s*(```+|~~~+)/);
+      if (fenceMatch) {
+        const marker = fenceMatch[1][0];
+        if (!inCodeFence) {
+          inCodeFence = true;
+          fenceMarker = marker;
+        } else if (marker === fenceMarker) {
+          inCodeFence = false;
+          fenceMarker = '';
+        }
+        continue;
+      }
+
+      if (!inCodeFence && /^\s*#{1,6}\s/.test(line) && FULLWIDTH_DIGIT_RE.test(line)) {
+        hits.push(
+          `${relPath}:${lineNo} 內文標題出現全形數字（請改為半形 0-9）：「${line.trim()}」`
+        );
+      }
+    }
+  }
+
+  return hits;
+}
+
+/**
+ * 檢查 src/lib/ 下的主題與矩陣設定檔是否出現全形數字（０–９）
+ */
+function scanLibFullwidthDigits() {
+  const results = [];
+  if (!fs.existsSync(LIB_DIR)) return results;
+
+  const libFiles = fs
+    .readdirSync(LIB_DIR)
+    .filter((f) => f.endsWith('.ts') || f.endsWith('.js') || f.endsWith('.mjs'))
+    .sort();
+
+  for (const filename of libFiles) {
+    const fullPath = path.join(LIB_DIR, filename);
+    const relPath = path.posix.join('src', 'lib', filename);
+    const content = fs.readFileSync(fullPath, 'utf8');
+    const lines = content.split(/\r?\n/);
+    const messages = [];
+
+    for (let i = 0; i < lines.length; i++) {
+      const line = lines[i];
+      if (FULLWIDTH_DIGIT_RE.test(line)) {
+        messages.push(
+          `${relPath}:${i + 1} 設定檔出現全形數字（請改為半形 0-9）：「${line.trim()}」`
+        );
+      }
+    }
+
+    if (messages.length > 0) {
+      results.push({ file: relPath, messages });
+    }
+  }
+
+  return results;
+}
+
 function main() {
   if (!fs.existsSync(BLOG_DIR)) {
     console.error(`❌ 找不到文章目錄：${BLOG_DIR}`);
@@ -415,6 +526,7 @@ function main() {
   for (const filename of files) {
     const slug = filename.replace(/\.(md|mdx)$/i, '');
     const fullPath = path.join(BLOG_DIR, filename);
+    const relPath = path.posix.join('src', 'content', 'blog', filename);
     const content = fs.readFileSync(fullPath, 'utf8');
     const fileErrors = [];
 
@@ -551,8 +663,14 @@ function main() {
       );
     }
 
+    // 9. 全形數字檢查（frontmatter title / description 與內文標題行）
+    const fullwidthHits = findFullwidthDigitsInBlog(content, relPath);
+    for (const hit of fullwidthHits) {
+      fileErrors.push(hit);
+    }
+
     if (fileErrors.length > 0) {
-      fatalErrors.push({ file: filename, messages: fileErrors });
+      fatalErrors.push({ file: relPath, messages: fileErrors });
     }
 
     // 一般提醒（不阻斷）
@@ -565,10 +683,16 @@ function main() {
     }
   }
 
+  // 10. 檢查 src/lib/ 主題與矩陣設定檔全形數字
+  const libFullwidthErrors = scanLibFullwidthDigits();
+  for (const item of libFullwidthErrors) {
+    fatalErrors.push(item);
+  }
+
   const elapsedMs = (performance.now() - startTime).toFixed(1);
 
   console.log(
-    `🔍 輕量文章檢查完成：共掃描 ${files.length} 篇文章（耗時 ${elapsedMs} ms）`
+    `🔍 輕量文章檢查完成：共掃描 ${files.length} 篇文章與 src/lib/ 設定檔（耗時 ${elapsedMs} ms）`
   );
 
   // 輸出一般提醒
@@ -593,7 +717,7 @@ function main() {
       0
     );
     console.error(
-      `\n❌ 發現 ${totalErrorCount} 個致命錯誤（分佈於 ${fatalErrors.length} 篇文章）：`
+      `\n❌ 發現 ${totalErrorCount} 個致命錯誤（分佈於 ${fatalErrors.length} 個檔案）：`
     );
     for (const item of fatalErrors) {
       console.error(`\n  📄 ${item.file}`);
