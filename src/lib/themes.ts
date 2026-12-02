@@ -10,6 +10,8 @@ export interface BlogTheme {
   slug: string;
   name: string;
   shortName: string;
+  /** 主題的「從這篇開始」入門文章（網站各處的引導閱讀入口） */
+  startGuide?: { slug: string; title: string; summary: string };
   readerQuestion: string;
   description: string;
   articleScope: string;
@@ -27,6 +29,11 @@ export const blogThemes: BlogTheme[] = [
     slug: 'work-ai',
     name: '工作方法與 AI',
     shortName: '工作方法與 AI',
+    startGuide: {
+      slug: 'ai-work-start-guide',
+      title: '上班族 AI 入門：4 步驟把 AI 用進日常工作',
+      summary: '從選任務到檢查產出，先建立一套可以重複使用的做法。',
+    },
     readerQuestion: '如何運用工具與方法，改善日常工作？',
     description:
       '從 AI 工具、工作流程到知識管理，探索如何運用工具與方法，改善日常工作與學習。',
@@ -113,6 +120,11 @@ export const blogThemes: BlogTheme[] = [
     slug: 'marketing-brand',
     name: '行銷與個人品牌',
     shortName: '行銷與個人品牌',
+    startGuide: {
+      slug: 'marketing-personal-brand-start-guide',
+      title: '行銷與個人品牌新手入門：3 個階段與閱讀順序',
+      summary: '先判斷自己在哪個階段，再決定該先讀哪一篇。',
+    },
     readerQuestion: '如何找到受眾、傳達價值，建立自己的市場辨識度？',
     description:
       '從行銷策略、內容經營到個人品牌，理解如何找到受眾、傳達價值，以及建立自己的市場辨識度。',
@@ -212,6 +224,11 @@ export const blogThemes: BlogTheme[] = [
     slug: 'business-thinking',
     name: '商業與經營思考',
     shortName: '商業與經營思考',
+    startGuide: {
+      slug: 'business-thinking-start-guide',
+      title: '商業思考入門：用 4 個問題看懂一門生意',
+      summary: '同一套問題，也能拿來看懂怎麼行銷自己。',
+    },
     readerQuestion: '一門生意如何創造價值，又如何做出經營決策？',
     description:
       '從商業模式、市場變化與經營案例出發，理解一門生意如何創造價值，以及背後的決策邏輯。',
@@ -288,6 +305,11 @@ export const blogThemes: BlogTheme[] = [
     slug: 'learning-thinking',
     name: '閱讀、學習與思考',
     shortName: '閱讀、學習與思考',
+    startGuide: {
+      slug: 'learning-thinking-start-guide',
+      title: '讀書記不住？用 4 步驟把閱讀變成自己的能力',
+      summary: '從輸入、整理、輸出到判斷，把讀過的東西用出來。',
+    },
     readerQuestion: '如何理解問題、培養能力，形成自己的判斷？',
     description:
       '從書籍、學習方法與不同領域的知識出發，整理值得閱讀的內容，探索如何理解問題、培養能力與形成自己的判斷。',

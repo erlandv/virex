@@ -8,6 +8,7 @@ export interface HomeTopic {
   href: string;
   articleCount: number;
   focusAreas: string[];
+  startGuide?: { href: string; title: string };
 }
 
 // 以下型別保留給目前尚未移除的舊首頁元件，避免未使用元件的型別引用失效。
@@ -64,4 +65,7 @@ export const getHomeTopics = (counts: { theme: (typeof blogThemes)[number]; coun
     href: topicUrl(theme.slug),
     articleCount: count,
     focusAreas: theme.focusAreas,
+    startGuide: theme.startGuide
+      ? { href: `/blog/${theme.startGuide.slug}/`, title: theme.startGuide.title }
+      : undefined,
   }));

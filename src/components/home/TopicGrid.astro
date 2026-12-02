@@ -25,13 +25,12 @@ const { topics } = Astro.props;
     <div class="mt-8 grid gap-4 md:grid-cols-2">
       {
         topics.map((topic) => (
-          <a
-            href={topic.href}
-            class="editorial-card group flex h-full flex-col rounded-2xl border border-border bg-background p-6"
-          >
+          <div class="editorial-card group relative flex h-full flex-col rounded-2xl border border-border bg-background p-6">
             <div class="flex items-baseline justify-between gap-3">
               <h3 class="text-xl font-bold tracking-[-0.015em] text-text transition-colors duration-150 group-hover:text-primary">
-                {topic.name}
+                <a href={topic.href} class="after:absolute after:inset-0 after:rounded-2xl">
+                  {topic.name}
+                </a>
               </h3>
               <span class="shrink-0 whitespace-nowrap text-xs tabular-nums text-text-muted">
                 {topic.articleCount} 篇
@@ -45,7 +44,18 @@ const { topics } = Astro.props;
                 </span>
               ))}
             </div>
-          </a>
+            {topic.startGuide && (
+              <div class="mt-5 border-t border-border pt-4">
+                <p class="text-xs font-semibold tracking-[0.1em] text-primary">從這篇開始</p>
+                <a
+                  href={topic.startGuide.href}
+                  class="relative z-10 mt-1.5 inline-block text-sm font-semibold leading-snug text-text transition-colors duration-150 hover:text-primary hover:underline"
+                >
+                  {topic.startGuide.title} <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            )}
+          </div>
         ))
       }
     </div>

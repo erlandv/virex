@@ -106,6 +106,18 @@ const otherEntries = [
               </a>
             ))}
           </div>
+
+          {theme.startGuide && (
+            <div class="mt-5 border-t border-border pt-4">
+              <p class="text-xs font-semibold tracking-[0.1em] text-primary">從這篇開始</p>
+              <a
+                href={`/blog/${theme.startGuide.slug}/`}
+                class="mt-1.5 inline-block text-sm font-semibold leading-snug text-text transition-colors duration-150 hover:text-primary hover:underline"
+              >
+                {theme.startGuide.title} <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          )}
         </article>
       ))}
     </div>

@@ -168,6 +168,18 @@ const { theme, primaryCount, subtopics, items } = props;
 
   <section class="bg-background py-10 md:py-14">
     <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+      {theme.startGuide && (
+        <a
+          href={`/blog/${theme.startGuide.slug}/`}
+          class="group mb-8 block rounded-2xl border border-border bg-surface p-5 transition-[border-color,transform] duration-150 hover:border-primary/40 active:scale-[0.99] sm:p-6"
+        >
+          <p class="text-xs font-semibold tracking-[0.1em] text-primary">新手從這篇開始</p>
+          <p class="mt-1.5 text-lg font-bold leading-snug text-text transition-colors duration-150 group-hover:text-primary">
+            {theme.startGuide.title} <span aria-hidden="true">→</span>
+          </p>
+          <p class="mt-1 text-sm leading-relaxed text-text-muted">{theme.startGuide.summary}</p>
+        </a>
+      )}
       <div class="divide-y divide-border border-t border-border" data-topic-list>
         {items.map(({ post, isPrimary, subtopicSlugs, minutes }, index) => (
           <article
