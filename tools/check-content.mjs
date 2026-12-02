@@ -375,17 +375,19 @@ function checkImageExists(imageUrl) {
 }
 
 /**
- * 檢查 NARRATIVE ENGINE 附近（前後約 120 字元）是否誤出現「免費」字樣
+ * 檢查 NARRATIVE ENGINE 同行附近（前後約 60 字元）是否誤出現「免費」字樣
  */
 function hasNarrativeEngineFreeWarning(cleanedBody) {
   const re = /NARRATIVE\s*ENGINE/gi;
-  for (const match of cleanedBody.matchAll(re)) {
-    const idx = match.index ?? 0;
-    const start = Math.max(0, idx - 120);
-    const end = Math.min(cleanedBody.length, idx + match[0].length + 120);
-    const windowText = cleanedBody.slice(start, end);
-    if (/免費/.test(windowText)) {
-      return true;
+  for (const line of cleanedBody.split('\n')) {
+    for (const match of line.matchAll(re)) {
+      const idx = match.index ?? 0;
+      const start = Math.max(0, idx - 60);
+      const end = Math.min(line.length, idx + match[0].length + 60);
+      const windowText = line.slice(start, end);
+      if (/免費/.test(windowText)) {
+        return true;
+      }
     }
   }
   return false;

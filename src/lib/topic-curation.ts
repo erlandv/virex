@@ -1,391 +1,507 @@
-/**
- * 網站四大核心主題與「文章矩陣」推薦配置（單一真實來源）
- *
- * 維護規則：
- * - 所有主題色、首頁精選與文章頁「延伸閱讀／下一步」皆從此檔或 themes.ts 讀取，嚴禁在各頁面散落硬編碼色票。
- * - 新增文章時，只需在 `articleOutcomes` 補上一句「讀完這篇能帶走什麼具體成果」，並確認文章 frontmatter 已填寫 `pillar` 與 `matrixRole`。
- */
+import { getThemeByName, topicUrl } from './themes';
 
-import { getThemeByName, type ThemeMeta } from './themes';
-
-export type PillarId =
-  | 'positioning'
-  | 'ai-workflow'
-  | 'threads'
-  | 'seo'
-  | 'monetization';
-
-export type MatrixRole = 'hub' | 'diagnosis' | 'howto' | 'tool';
-
-export interface TopicCardMeta {
+export interface Topic {
   slug: string;
-  title: string;
-  shortTitle: string;
-  tagline: string;
-  description: string;
-  /** Tailwind 漸層與邊框強調色（與 themes.ts 主題色系呼應） */
-  accentClass: string;
-  badgeClass: string;
-  /** 該主題代表性核心文章 slug（用於知識地圖快速起點） */
-  featuredSlugs: string[];
+  name: string;
+  category: string;
+  intro: string;
+  articleIds: string[];
+  series?: {
+    name: string;
+    href: string;
+  };
 }
 
-export interface PillarMeta {
-  id: PillarId;
-  label: string;
-  shortLabel: string;
+export interface CategoryGroup {
+  category: string;
   description: string;
-  /** 該 Pillar 預設的 Hub 總覽文章 slug */
-  hubSlug: string;
-  /** 對應的主題分類頁路徑 */
-  topicHref: string;
+  topics: Topic[];
 }
 
 /**
- * 首頁「知識地圖 / 四大核心主題」卡片設定（與 themes.ts 四大主題一一對應）
+ * 每篇文章「讀完能帶走什麼」（一句話成果定位）
  */
-export const TOPIC_CARDS: TopicCardMeta[] = [
+export const articleOutcomes: Record<string, string> = {
+  // === 1. 四大核心主題入門指南（4 篇） ===
+  'ai-work-start-guide': '用「選任務、給背景、設分工、查產出」四步驟建立可重複使用的日常 AI 工作法。',
+  'marketing-personal-brand-start-guide': '先判斷自己在哪個階段，再照 3 階段閱讀順序系統性建立行銷與個人品牌基礎。',
+  'business-thinking-start-guide': '用四個核心問題看懂一門生意如何成立，也看懂怎麼替自己建立市場定位。',
+  'learning-thinking-start-guide': '用「輸入、整理、輸出、判斷」四步驟，把讀過的書與筆記轉化為帶得走的能力。',
+
+  // === 2. 打造 AI 工作團隊與工作流（14 篇） ===
+  'ai-work-team-lesson-01': '用「花時間／可標準化／錯誤可承受」三指標挑出最適合先交給 AI 的工作。',
+  'ai-work-team-lesson-02': '依任務需求與風險等級挑選免費 AI 工具，不盲目訂閱多套重疊方案。',
+  'ai-work-team-lesson-03': '替單一 AI 任務寫出角色、邊界與交付格式，讓輸出穩定可預期。',
+  'ai-work-team-lesson-04': '把個人脈絡、偏好與禁忌整理成工作背景檔，減少每次重下指令的成本。',
+  'ai-work-team-lesson-05': '把多個 AI 步驟串成可交接的流程，並清楚標記每個節點的人工檢查點。',
+  'ai-work-team-lesson-06': '用試跑紀錄與退回原因持續微調流程，建立真正能長期運作的 AI 工作習慣。',
+  'ai-work-team-workflows-content-creation': '從選題、大綱、初稿到社群改寫的內容產製工作流與人工審稿清單。',
+  'ai-work-team-workflows-customer-reply': '安全可控的客戶詢問回覆、跟進郵件、客訴分類與 FAQ 生成模板。',
+  'ai-work-team-workflows-market-research': '市場調查、競品掃描、客戶訪談整理到提案簡報架構的完整工作流。',
+  'ai-work-team-workflows-meeting-notes': '從會前議程、會後決策紀錄、專案進度追蹤到週報與 SOP 的全週期模板。',
+  'ai-work-team-resources-prompts': '可直接複製調整的日常研究、寫作、會議與整理提示詞範本庫。',
+  'ai-work-team-resources-glossary': '用日常工作情境白話看懂 Prompt、幻覺、上下文視窗、Agent 等 15 個常用 AI 名詞。',
+  'ai-work-team-resources-templates': '取得 13 份可直接複製的背景說明書、七欄位交接摘要與交付品質檢查空白模板。',
+
+  // === 3. SEO 與數據分析（10 篇） ===
+  'seo-how-seo-works': '看懂搜尋引擎爬取、索引、排序與呈現四階段，分清技術問題與內容問題。',
+  'search-intent-guide': '判斷搜尋者背後的真實任務與頁面型態，避免寫出沒人想點的文章。',
+  'seo-keywords': '從受眾問題與長尾情境出發建立關鍵字清單，而不是只盯著工具搜尋量數字。',
+  'seo-on-page': '掌握標題前 30 字、首段承諾、H2 架構與內外鏈配置，讓文章結構清楚好讀。',
+  'seo-internal-links': '用主題集群與自然內鏈把單篇文章串成互相拉抬權重的內容網絡。',
+  'seo-self-study-guide': '依 5 階段順序與 30 天四週行動表，從零系統性自學 SEO 並盯住每週 3 個關鍵指標。',
+  'gsc-crawled-not-indexed-fix': '排查「已探索未建立索引」與「已檢索未建立索引」常見原因並排出修復順序。',
+  'website-speed-seo-checks': '用行動版體驗、載入效能與基礎技術檢核排除拖累搜尋表現的瓶頸。',
+  'domain-authority-guide': '理解網域權重與搜尋排名的真實關聯，不被第三方分數誤導優化方向。',
+  'free-seo-tools': '用 Search Console、GA4 與免費工具建立日常搜尋與流量檢核習慣。',
+  'ga4-bounce-rate-key-events-guide': '用每週 10 分鐘 GA4 診斷流程，靠跳出率與重要事件交叉比對找出流量或頁面瓶頸。',
+
+  // === 4. Threads 與社群經營（5 篇） ===
+  'threads-not-pro': '卸下「一定要像專家才敢發」的包袱，用真實觀察與對話感開始在 Threads 輸出。',
+  'threads-what-to-post': '建立日常觀察、經驗拆解與提問互動的選題庫，不再每天對著空白框發呆。',
+  'threads-no-traffic-diagnosis': '用症狀對照表判斷 Threads 卡在哪個階段，再用 5 個原因與兩週排查法逐項修正。',
+  'threads-monetize': '在建立足夠信任與真實需求後，把內容互動順理成章接上電子報、諮詢或產品。',
+  'ig-insights-report-guide': '聚焦 IG 洞察後台真正影響決策的 6 個指標與 3 步驟診斷順序，避開誤讀陷阱。',
+
+  // === 5. 行銷策略、定位與廣告投放 ===
+  'ad-budget-new-vs-returning': '區分新客獲取與舊客回購的預算邏輯，避免把回購紅利誤判成投放成效。',
+  'ad-fatigue-frequency-creative-rotation': '看懂 Meta 廣告頻次與受眾飽和訊號，建立有依據的素材輪替與止血節奏。',
+  'ad-performance-reporting-stakeholders': '把複雜廣告報表整理成主管看得懂的週報，直接聚焦轉換率、瓶頸與下一步。',
+  'ads-not-working-diagnosis': '廣告有花錢卻沒轉換時，依受眾、素材、到達頁與商品 offer 依序排查。',
+  'audience-broad-or-focused': '從市場需求、競爭差異與資源三維度，判斷目標客群該收斂在利基還是擴大。',
+  'audience-is-not-a-label': '從情境、任務、障礙、替代方案到五個低成本市場需求實測驗證。',
+  'content-channel-trust-growth': '把單篇內容、社群互動與長期通路串起來，讓信任隨時間複利。',
+  'content-to-product-knowledge-business': '從真實被反覆問到的問題出發，把經驗整理成可交付的知識產品或服務。',
+  'ctr-benchmarks-what-counts-as-good': '拆解 CTR、ROAS 基準該怎麼比，並用 A/B 測試邏輯判斷數據是否真的有效。',
+  'digital-marketing-basics': '從消費者發現需求、比較選項到下單的決策路徑，理解數位行銷的通路與資源分配。',
+  'facebook-ads-cost-rising': '拆解 FB／Meta 廣告成本上升的結構原因，排出從素材、受眾到頁面轉換的改善順序。',
+  'influencer-marketing-next-step': '區分曝光型與導購型 KOL 的任務目標，避免用錯指標評估網紅合作成效。',
+  'learn-marketing-roadmap': '零基礎自學行銷的五階段順序，先打底層判斷再學工具與投放。',
+  'marketing-calculator': '快速試算轉換率、客單價與獲客成本對營收的影響，看清數字背後的槓桿。',
+  'marketing-diagnosis': '把業績下滑拆解成四段乘法並搭配 90 天三階段修復節奏，找出真正掉的那一段。',
+  'marketing-metrics-2026-what-to-track': '挑出真正能指導決策的指標，避免在虛榮數字與複雜報表裡迷失。',
+  'marketing-positioning': '從品類與替代方案切入，找到讓顧客一眼記住的品牌與個人定位。',
+  'marketing-team-roles': '看懂行銷團隊常見角色分工與協作介面，一人做事也能借鏡清楚的職責切分。',
+  'personal-brand-trust-not-reach': '在工作之餘靠一致觀點與真實經驗累積信任，比盲目追求單篇觸及更長久。',
+  'self-media-first-month-positioning-or-posting': '自媒體第一個月先求穩定輸出還是先打磨定位？給出務實的起步順序。',
+  'substack-taiwan-newsletter-guide': '了解 Substack 經營與電子報留存做法，把公域讀者慢慢接進私域關係。',
+  'writing-persuasion-logic': '把觀點、證據與反例串成有說服力的論述結構，讓文章更有份量。',
+
+  // === 6. AI 工具、NotebookLM 與知識工作 ===
+  'ai-batch-review-analysis': '怎麼把大量評論，整理成可排序的改善清單。',
+  'ai-copywriting-mistakes': '從賣點提煉、餵真實受眾資料到修正 AI 長文案三大毛病的完整解法。',
+  'ai-knowledge-capture-meetings-projects': '用四欄沉澱模板與三步 AI 整理流程，把會議與專案討論留成可查閱的脈絡。',
+  'ai-output-quality-check': '交付前四道審核關卡、去 AI 味編輯三動作，以及主管週報實戰流程。',
+  'claude-objection-simulation': '用 AI 模擬客戶或利害關係人的反對意見，提前補齊提案盲點與證據。',
+  'claude-vs-chatgpt-proposal': '比較 Claude 與 ChatGPT 在長文梳理、結構拆解與提案草擬上的實際差異。',
+  'google-ai-pro-vs-free-limits-family-sharing': '對照免費版與付費方案的額度、模型能力與使用場景，決定該不該升級。',
+  'notebooklm-complete-guide-2026': '掌握 NotebookLM 的來源管理、引用查核與研究整理做法，避免變成剪藏倉庫。',
+  'notebooklm-problems-solutions': '針對 NotebookLM 常見的來源限制、摘要失真與整理卡點提供解法。',
+  'notebooklm-vs-claude-internal-docs': '比較 NotebookLM 與 Claude 處理內部文件與報告的強項，建立跨工具分工流程。',
+  'notebooklm-vs-notion-ai-knowledge-base': '釐清 NotebookLM（研究消化）與 Notion（結構沉澱）的分工與搭配方式。',
+  'notebooklm-workplace-research': '把會議逐字稿、報告與參考資料放進 NotebookLM 做快速交叉比對與研究。',
+  'one-person-company-ai-work-system': '用角色分工、時間切塊與清楚交付邊界，建立可穩定運作的一人工作系統。',
+  'personal-knowledge-system-minimal': '用「收集、理解、輸出」最小可行系統把閱讀與筆記變成可用資產。',
+
+  // === 7. 商業思考與經營決策 ===
+  'analyze-company-strategy-public-info': '從收入、顧客、成本、投資、定價五條線索看策略。',
+  'free-zero-price-business-models': '拆解免費策略背後的商業邏輯與邊界，避免免費用戶拖垮成本結構。',
+  'how-ai-changes-cost-and-competition': '看懂 AI 如何壓低產製成本、推升信任成本，幫中小企業重新配置資源與優勢。',
+  'mvp-validation-and-break-even-guide': '先用 3 個低成本付費訊號驗證需求，再用損益兩平公式算出打平門檻，避免白忙三個月。',
+  'pricing-strategy-value-based-guide': '跳脫成本加價陷阱，用價值定價三法與三層價格錨點設計，守住 60% 以上毛利空間。',
+  'sales-forecast-4-methods': '認識四種常見業績預估方法與假設條件，讓目標設定更有根據。',
+  'why-business-exists-nine-questions': '從需求、價值創造與成本結構拆解商業模式，看懂一門生意為什麼能長期成立。',
+
+  // === 8. 閱讀、學習、職涯與書籍導讀 ===
+  'almanack-of-naval-ravikant-book-notes': '提煉《納瓦爾寶典》專屬知識、三種槓桿與產品化自己，思考 AI 時代的個人複利。',
+  'career-opportunity-cost-decision': '用 6 個評估維度、隱形成本試算與可逆性測試，理性判斷新 Offer 值不值得轉職。',
+  'career-strategy-after-35': '35 歲後盤點可攜帶能力與職涯選項，在變動中保留主動權與安全邊際。',
+  'deliberate-practice-knowledge-work': '把寫作、分析與提案拆成可重複練習的子技能，用回饋迴路與作品集累積實力。',
+  'expert-secrets-book-notes': '拆解《專家機密》的新機會、頓悟橋、銷售漏斗與價值階梯，打通知識變現路徑。',
+  'judgment-in-ai-era': '避開 AI 迎合偏誤並核對證據與代價，用 4 行字決策紀錄表鍛鍊獨立判斷力。',
+  'laws-of-communication-book-notes': '把溝通與說服的底層原則轉化為日常提案、彙報與對話技巧。',
+  'learn-new-field-with-ai-30-days': '用 30 天節奏搭配 AI 拆解陌生領域，從看懂名詞走到能做出小成果。',
+  'middle-manager-transition-to-ai-curator-3-stages': '從個人省時、團隊標準到資訊策展的三個階段，把經驗轉化為判斷與決策槓桿。',
+  'senior-employees-ai-upskilling-strategy-not-replaced': '資深工作者面對 AI 變化時，把經驗轉化為問題定義與品質把關優勢。',
+  'seven-habits-book-notes': '整理《與成功有約》七個習慣、四象限與情感帳戶，放進行銷與自媒體日常決策。',
+  'storytelling-marketing-book-notes': '從《故事行銷》提煉情境、轉折與意義連結，讓訊息更容易被記住。',
+  'traffic-pool-book-notes': '從《流量池》理解公域流量與私域留存的差異，建立可反覆觸及的資產。',
+  'visible-thinking-book-notes': '拆解《看得見的高效思考》結構化與圖解方法，把腦中想法轉成好懂的視覺表達。',
+  'what-i-didnt-learn-in-business-school': '從《不只是件白襯衫》提煉組織、五力分析、VRIO 與綜效，補足行銷人的策略視野。',
+  'working-professional-self-study-guide': '依時間長短切分通勤、零碎與下班時段，建立上班族不用硬撐也能持續的自學節奏。',
+};
+
+export const topics: Topic[] = [
+  // =========================================================================
+  // 類別 A：AI 工作流與知識管理（5 個主題）
+  // =========================================================================
   {
-    slug: 'work-ai',
-    title: '工作方法與 AI',
-    shortTitle: '工作與 AI',
-    tagline: '把 AI 變成穩定工作夥伴，而不是只會陪聊的玩具',
-    description:
-      '涵蓋 AI 工作流起手式、角色分工與提示詞設計、NotebookLM 知識整理、簡報與內容產出實戰，以及 AI 產出品質與資安把關。',
-    accentClass: 'border-sky-500/30 hover:border-sky-400/60',
-    badgeClass: 'bg-sky-500/15 text-sky-300 border-sky-500/30',
-    featuredSlugs: [
-      'ai-work-start-guide',
+    slug: 'ai-workflow',
+    name: 'AI 工作流程與工具',
+    category: 'AI 工作流與知識管理',
+    intro:
+      '兼顧正職與個人輸出，靠的是把重複整理交給 AI、把判斷留給自己。這區整理研究、寫作、會議與品質檢查流程，幫你在有限時間裡省下內耗。',
+    articleIds: [
       'ai-work-team-lesson-01',
-      'notebooklm-complete-guide-2026',
+      'ai-work-team-lesson-02',
+      'ai-work-team-lesson-03',
+      'ai-work-team-lesson-04',
+      'ai-work-team-lesson-05',
+      'ai-work-team-lesson-06',
       'ai-output-quality-check',
+      'claude-vs-chatgpt-proposal',
+      'google-ai-pro-vs-free-limits-family-sharing',
+    ],
+    series: { name: '打造 AI 工作團隊', href: '/topics/ai-workflow/' },
+  },
+  {
+    slug: 'ai-tool-stack',
+    name: 'AI 工具實測與選型',
+    category: 'AI 工作流與知識管理',
+    intro:
+      '不用急著把所有 AI 工具都訂閱一遍。這區從實際工作任務出發，比較不同工具與方案的強項、限制與使用邊界，幫你挑出真正順手的一套。',
+    articleIds: [
+      'ai-work-team-lesson-02',
+      'claude-vs-chatgpt-proposal',
+      'google-ai-pro-vs-free-limits-family-sharing',
+      'ai-work-team-resources-prompts',
     ],
   },
   {
-    slug: 'marketing-brand',
-    title: '行銷與個人品牌',
-    shortTitle: '行銷與品牌',
-    tagline: '先看懂需求與漏斗，再談流量放大與自然變現',
-    description:
-      '涵蓋數位行銷基礎、受眾與定位、Threads 實戰與不靠專家頭銜起號、SEO 搜尋意圖與站內結構、廣告成效診斷與 GA4 關鍵指標。',
-    accentClass: 'border-amber-500/30 hover:border-amber-400/60',
-    badgeClass: 'bg-amber-500/15 text-amber-300 border-amber-500/30',
-    featuredSlugs: [
-      'marketing-personal-brand-start-guide',
-      'threads-not-pro',
-      'seo-self-study-guide',
+    slug: 'ai-meetings-proposals',
+    name: 'AI 會議、週報與提案',
+    category: 'AI 工作流與知識管理',
+    intro:
+      '在上班與個人專案之間，怎麼用 AI 處理會議紀錄、週報整理、提案與知識沉澱？這區提供清楚的拆解與檢查點，讓日常雜務更快收尾、留下可用脈絡。',
+    articleIds: [
+      'ai-output-quality-check',
+      'claude-vs-chatgpt-proposal',
+      'claude-objection-simulation',
+      'ai-knowledge-capture-meetings-projects',
+      'ai-work-team-workflows-meeting-notes',
+      'ai-work-team-workflows-market-research',
+      'ai-work-team-workflows-customer-reply',
+    ],
+  },
+  {
+    slug: 'ai-copywriting',
+    name: 'AI 文案與內容產製',
+    category: 'AI 工作流與知識管理',
+    intro:
+      '下班後想寫文章、貼文或電子報，卻怕寫出滿篇 AI 腔？這區整理選題、大綱、初稿與改寫流程，幫你保留自己的觀點與語氣，而不是只產出看起來很順的空話。',
+    articleIds: [
+      'ai-copywriting-mistakes',
+      'ai-work-team-workflows-content-creation',
+      'writing-persuasion-logic',
+      'ai-work-team-resources-prompts',
+    ],
+  },
+  {
+    slug: 'notebooklm',
+    name: 'NotebookLM 實戰',
+    category: 'AI 工作流與知識管理',
+    intro:
+      '閱讀與研究資料一多就容易淹沒在筆記裡。這區整理 NotebookLM 的來源管理、交叉比對與排錯方法，幫你在有限時間裡更快消化資料、抽出自己的觀點。',
+    articleIds: [
+      'notebooklm-complete-guide-2026',
+      'notebooklm-workplace-research',
+      'notebooklm-problems-solutions',
+      'notebooklm-vs-notion-ai-knowledge-base',
+    ],
+  },
+
+  // =========================================================================
+  // 類別 B：行銷策略與診斷（4 個主題）
+  // =========================================================================
+  {
+    slug: 'marketing',
+    name: '行銷策略與診斷',
+    category: '行銷策略與診斷',
+    intro:
+      '行銷不只是賣貨，也是把你的價值講清楚、讓人看懂為什麼選你。這區從需求、通路與訊息切入，帶你找出卡住轉換或信任的那一段，做出有依據的判斷。',
+    articleIds: [
+      'marketing-positioning',
+      'learn-marketing-roadmap',
+      'audience-is-not-a-label',
+      'content-channel-trust-growth',
+      'marketing-team-roles',
+      'marketing-metrics-2026-what-to-track',
+    ],
+  },
+  {
+    slug: 'marketing-diagnosis',
+    name: '行銷成效不好怎麼查',
+    category: '行銷策略與診斷',
+    intro:
+      '沒人看、沒轉換或成效掉下來時，別急著盲目加碼或推倒重來。這區用拆解與排查順序幫你定位真正的漏水點，先修對地方再動手。',
+    articleIds: [
       'marketing-diagnosis',
+      'ads-not-working-diagnosis',
+      'ad-budget-new-vs-returning',
+      'marketing-calculator',
+      'sales-forecast-4-methods',
     ],
   },
   {
-    slug: 'business-thinking',
-    title: '商業與經營思考',
-    shortTitle: '商業經營',
-    tagline: '用第一性原理拆解生意本質、定價與資源配置',
-    description:
-      '從商學院沒教的實戰視角切入，拆解商業模式、公開資訊策略解讀、免費模式與定價邏輯、營收預估方法與知識產品化。',
-    accentClass: 'border-emerald-500/30 hover:border-emerald-400/60',
-    badgeClass: 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30',
-    featuredSlugs: [
-      'business-thinking-start-guide',
-      'why-business-exists-nine-questions',
-      'analyze-company-strategy-public-info',
+    slug: 'brand-positioning',
+    name: '品牌與個人定位',
+    category: '行銷策略與診斷',
+    intro:
+      '在別人眼裡，你代表什麼、適合解決哪種問題？這區陪你從真實替代方案與取捨出發，寫出站得住腳的定位，不再靠空泛形容詞賣自己。',
+    articleIds: [
+      'marketing-positioning',
+      'audience-is-not-a-label',
+      'personal-brand-trust-not-reach',
       'content-to-product-knowledge-business',
     ],
   },
   {
-    slug: 'learning-thinking',
-    title: '閱讀、學習與思考',
-    shortTitle: '學習思考',
-    tagline: '建立可攜帶的思考與決策系統，不被資訊雜訊淹沒',
-    description:
-      '涵蓋自學路線與刻意練習、最小個人知識管理、商業與心理經典拆解，以及 AI 時代的判斷力、溝通邏輯與 35 歲後職涯策略。',
-    accentClass: 'border-violet-500/30 hover:border-violet-400/60',
-    badgeClass: 'bg-violet-500/15 text-violet-300 border-violet-500/30',
-    featuredSlugs: [
-      'learning-thinking-start-guide',
-      'personal-knowledge-system-minimal',
-      'judgment-in-ai-era',
-      'career-strategy-after-35',
+    slug: 'growth-metrics',
+    name: '數據指標、預算與商業模式',
+    category: '行銷策略與診斷',
+    intro:
+      '看懂數字背後的商業邏輯，才不會被短期波動或表象指標牽著走。這區整理指標挑選、預算分配、營收預估與商業模式拆解，幫你把決策建立在清楚的假設上。',
+    articleIds: [
+      'marketing-metrics-2026-what-to-track',
+      'marketing-calculator',
+      'sales-forecast-4-methods',
+      'ad-budget-new-vs-returning',
+      'free-zero-price-business-models',
+      'analyze-company-strategy-public-info',
     ],
+  },
+
+  // =========================================================================
+  // 類別 C：內容與 SEO（3 個主題）
+  // =========================================================================
+  {
+    slug: 'seo-from-zero',
+    name: 'SEO 從零開始',
+    category: '內容與 SEO',
+    intro:
+      '在工作之餘花時間寫出來的文章，不該發完就沉入大海。這區從搜尋原理、搜尋意圖、文章結構到收錄排查，帶你一步步把內容變成能被看見的長青資產。',
+    articleIds: [
+      'seo-how-seo-works',
+      'search-intent-guide',
+      'seo-keywords',
+      'seo-on-page',
+      'seo-internal-links',
+      'gsc-crawled-not-indexed-fix',
+      'website-speed-seo-checks',
+    ],
+    series: { name: 'SEO 從零開始（完整 7 章教學）', href: '/topics/marketing/seo-from-zero/' },
+  },
+  {
+    slug: 'seo-content-structure',
+    name: '搜尋意圖、關鍵字與文章結構',
+    category: '內容與 SEO',
+    intro:
+      '寫作前先想清楚誰在找這個答案、卡在什麼情境，文章才不會自說自話。這區聚焦搜尋意圖、長尾選題、標題與段落結構，讓好內容更容易被讀懂與看見。',
+    articleIds: [
+      'search-intent-guide',
+      'seo-keywords',
+      'seo-on-page',
+      'seo-internal-links',
+      'writing-persuasion-logic',
+    ],
+  },
+  {
+    slug: 'seo-authority-tools',
+    name: 'SEO 權重與工具',
+    category: '內容與 SEO',
+    intro:
+      '不用被複雜報表與工具數字綁架。這區幫你看懂權重訊號、免費工具用法與技術地雷，把心力留在真正影響被搜尋與被點擊的關鍵環節。',
+    articleIds: [
+      'free-seo-tools',
+      'domain-authority-guide',
+      'gsc-crawled-not-indexed-fix',
+      'website-speed-seo-checks',
+    ],
+  },
+
+  // =========================================================================
+  // 類別 D：職涯與思考（3 個主題）
+  // =========================================================================
+  {
+    slug: 'career',
+    name: '職涯與 AI 轉型',
+    category: '職涯與思考',
+    intro:
+      '在上班與離開之間，先看清自己手上的籌碼與代價。這區整理 35 歲後的市場價值盤點、可攜帶能力與決策判斷，幫你在職場變化裡穩住節奏、長出選擇權。',
+    articleIds: [
+      'career-strategy-after-35',
+      'middle-manager-transition-to-ai-curator-3-stages',
+      'senior-employees-ai-upskilling-strategy-not-replaced',
+      'learn-new-field-with-ai-30-days',
+    ],
+  },
+  {
+    slug: 'learning',
+    name: '學習與能力',
+    category: '職涯與思考',
+    intro:
+      '下班時間有限，學東西不能只靠硬撐。這區把閱讀拆解、知識整理與 AI 輔助學習串起來，幫你把零散資訊變成真正用得上的思考與輸出能力。',
+    articleIds: [
+      'personal-knowledge-system-minimal',
+      'ai-knowledge-capture-meetings-projects',
+      'learn-new-field-with-ai-30-days',
+      'learn-marketing-roadmap',
+      'notebooklm-vs-notion-ai-knowledge-base',
+    ],
+  },
+  {
+    slug: 'book-guides',
+    name: '書籍導讀',
+    category: '職涯與思考',
+    intro:
+      '把商業、行銷、溝通與個人成長的好書，拆成在職者看得懂、用得上的觀念與行動線索。不用整本死啃，先挑一本對你現在最有啟發的開始。',
+    articleIds: [
+      'storytelling-marketing-book-notes',
+      'traffic-pool-book-notes',
+      'laws-of-communication-book-notes',
+    ],
+  },
+
+  // =========================================================================
+  // 類別 E：自媒體與個人事業（3 個主題）
+  // =========================================================================
+  {
+    slug: 'personal-business',
+    name: '自媒體與個人事業',
+    category: '自媒體與個人事業',
+    intro:
+      '不一定要辭職創業，也能在工作之餘把經驗慢慢寫出來、累積信任。這區整理自媒體起步、內容節奏、知識變現與一人工作系統，陪你走出可持續的第三條路。',
+    articleIds: [
+      'personal-brand-trust-not-reach',
+      'self-media-first-month-positioning-or-posting',
+      'substack-taiwan-newsletter-guide',
+      'content-channel-trust-growth',
+      'laws-of-communication-book-notes',
+    ],
+  },
+  {
+    slug: 'start-self-media',
+    name: '開始經營自媒體',
+    category: '自媒體與個人事業',
+    intro:
+      '剛想在工作之外開始經營自媒體，最怕卡在『不知道寫什麼、怕沒人看』。這區陪你先選對起點、建立低負擔節奏，把第一批內容穩穩發出來。',
+    articleIds: [
+      'personal-brand-trust-not-reach',
+      'self-media-first-month-positioning-or-posting',
+      'threads-not-pro',
+      'threads-what-to-post',
+      'substack-taiwan-newsletter-guide',
+    ],
+  },
+  {
+    slug: 'monetize-expertise',
+    name: '專業變現與知識產品',
+    category: '自媒體與個人事業',
+    intro:
+      '當你開始在工作之外整理觀點與經驗，怎麼把專業轉成有價值的服務、諮詢或電子報與產品？這區從真實問題與信任基礎出發，提供穩健而不是硬銷的思路。',
+    articleIds: [
+      'content-to-product-knowledge-business',
+      'threads-monetize',
+      'substack-taiwan-newsletter-guide',
+      'one-person-company-ai-work-system',
+    ],
+    series: { name: '品牌與個人定位', href: '/topics/marketing/brand-positioning/' },
+  },
+  {
+    slug: 'threads-growth',
+    name: 'Threads 經營實戰',
+    category: '自媒體與個人事業',
+    intro:
+      '從零開始把帳號養起來，重點不在追爆文，而在找到同頻的人並建立對話感。這區整理起號心態、貼文切角與互動節奏，讓你在下班後也能穩定輸出。',
+    articleIds: [
+      'threads-not-pro',
+      'threads-what-to-post',
+      'threads-no-traffic-diagnosis',
+      'threads-monetize',
+      'content-channel-trust-growth',
+      'laws-of-communication-book-notes',
+    ],
+    series: { name: 'Threads 經營教學', href: '/topics/personal-business/threads-growth/' },
   },
 ];
 
-/**
- * 依據文章分類或 slug 取得所屬的主題群組資訊（供文章頁顯示所屬主題與導流）
- */
-export function getArticleTopicCluster(category?: string, slug?: string): ThemeMeta {
-  const byCategory = getThemeByName(category);
-  if (byCategory) return byCategory;
+export function getTopicsByArea(areaSlug: string): Topic[] {
+  const normalized = areaSlug.toLowerCase();
+  return topics.filter((topic) => {
+    const categorySlug = topic.category
+      .toLowerCase()
+      .replace(/\s+/g, '-')
+      .replace(/[^\w\u4e00-\u9fa5-]/g, '');
+    return categorySlug === normalized || topic.slug.toLowerCase() === normalized;
+  });
+}
 
-  const s = (slug || '').toLowerCase();
-  if (
-    s.startsWith('ai-') ||
-    s.includes('notebooklm') ||
-    s.includes('claude') ||
-    s.includes('chatgpt') ||
-    s.includes('judgment-in-ai-era') ||
-    s.includes('one-person-company-ai-work-system')
-  ) {
-    return getThemeByName('工作方法與 AI')!;
-  }
+export interface ArticleTopicCluster {
+  pillarName: string;
+  pillarHref: string;
+  pillarLead: string;
+  areaName: string;
+  areaHref: string;
+  relatedPosts: Array<{
+    id: string;
+    title: string;
+    summary: string;
+    href: string;
+  }>;
+}
 
-  if (
-    s.startsWith('business-') ||
-    s.includes('why-business-exists') ||
-    s.includes('business-school') ||
-    s.includes('company-strategy') ||
-    s.includes('zero-price') ||
-    s.includes('sales-forecast') ||
-    s.includes('knowledge-business') ||
-    s.includes('pricing-strategy') ||
-    s.includes('mvp-validation')
-  ) {
-    return getThemeByName('商業與經營思考')!;
-  }
-
-  if (
-    s.includes('learning') ||
-    s.includes('knowledge-system') ||
-    s.includes('self-study') ||
-    s.includes('deliberate-practice') ||
-    s.includes('career-') ||
-    s.includes('book-notes')
-  ) {
-    return getThemeByName('閱讀、學習與思考')!;
-  }
-
-  return getThemeByName('行銷與個人品牌')!;
+interface MinimalPost {
+  id: string;
+  data: {
+    title: string;
+    description: string;
+    category?: string;
+    tags?: string[];
+    publishedDate?: Date;
+  };
 }
 
 /**
- * 五大內容支柱（Pillar）設定：用於文章矩陣推薦與跨領域串聯
+ * 文章頁的主題延伸區塊改以四大主要分類為準，
+ * 不再把舊版多層主題書櫃當成文章的主要導覽。
  */
-export const PILLARS: Record<PillarId, PillarMeta> = {
-  positioning: {
-    id: 'positioning',
-    label: '定位與商業切角',
-    shortLabel: '定位切角',
-    description: '先想清楚為誰解決什麼問題、憑什麼被選擇，再決定內容與產品怎麼做。',
-    hubSlug: 'business-thinking-start-guide',
-    topicHref: '/topics/business-thinking/',
-  },
-  'ai-workflow': {
-    id: 'ai-workflow',
-    label: 'AI 工作流與系統',
-    shortLabel: 'AI 工作流',
-    description: '用可重複的角色設定、提示詞與檢查清單，把 AI 放進日常工作流。',
-    hubSlug: 'ai-work-start-guide',
-    topicHref: '/topics/work-ai/',
-  },
-  threads: {
-    id: 'threads',
-    label: 'Threads 與社群內容',
-    shortLabel: 'Threads 內容',
-    description: '從真實經驗與切角出發，建立穩定發文節奏、互動對話與自然導流。',
-    hubSlug: 'threads-not-pro',
-    topicHref: '/topics/marketing-brand/',
-  },
-  seo: {
-    id: 'seo',
-    label: 'SEO 與搜尋資產',
-    shortLabel: 'SEO 資產',
-    description: '對齊搜尋意圖與頁面結構，讓高品質內容在搜尋引擎累積長期複利。',
-    hubSlug: 'seo-self-study-guide',
-    topicHref: '/topics/marketing-brand/',
-  },
-  monetization: {
-    id: 'monetization',
-    label: '漏斗轉換與知識變現',
-    shortLabel: '轉換變現',
-    description: '從需求診斷、關鍵指標到知識產品設計，把注意力轉化為實質信任與營收。',
-    hubSlug: 'marketing-personal-brand-start-guide',
-    topicHref: '/topics/marketing-brand/',
-  },
-};
+export function getArticleTopicCluster(
+  postId: string,
+  categoryName: string | undefined,
+  publishedPosts: MinimalPost[],
+  excludeId?: string
+): ArticleTopicCluster | undefined {
+  if (!categoryName) return undefined;
 
-export const MATRIX_ROLE_LABELS: Record<MatrixRole, string> = {
-  hub: '總覽指南',
-  diagnosis: '問題診斷',
-  howto: '實戰步驟',
-  tool: '範本與工具',
-};
+  const theme = getThemeByName(categoryName);
+  const currentPost = publishedPosts.find((post) => post.id === postId);
+  if (!theme || !currentPost) return undefined;
 
-/**
- * 每篇文章的「一句話成果摘要」：用於文章頁延伸閱讀與下一步卡片，讓讀者一眼知道點進去能獲得什麼
- */
-export const ARTICLE_OUTCOMES: Record<string, string> = {
-  'ai-work-start-guide': '掌握把 AI 導入日常工作的完整起手式與 4 階段學習地圖',
-  'ai-work-team-lesson-01': '學會盤點最適合交給 AI 的日常任務，避免一開始就用錯場景',
-  'ai-work-team-lesson-02': '建立可重複使用的 AI 角色設定與任務說明書，讓產出更穩定',
-  'ai-work-team-lesson-03': '用實戰工作流把零散指令串成每天都能跑的自動化流程',
-  'ai-work-team-lesson-04': '掌握用 AI 整理資料、做研究與摘要的提問與交叉驗證技巧',
-  'ai-work-team-lesson-05': '把 AI 融入寫作、企劃與簡報草稿產出，保留個人觀點不變味',
-  'ai-work-team-lesson-06': '建立 AI 產出驗收、資安底線與持續迭代的團隊協作習慣',
-  'ai-work-team-resources-glossary': '快速查懂 AI 工作流常見專有名詞，不再被技術黑話嚇住',
-  'ai-work-team-resources-prompts': '直接套用經過實測的提示詞範本，減少從零下指令的摸索時間',
-  'ai-work-team-resources-templates': '拿現成 AI 工作說明書與檢核表模板，快速建立自己的工作流',
-  'ai-work-team-workflows-content-creation': '看懂從選題、蒐集、起草到潤稿的 AI 內容創作協作流程',
-  'ai-work-team-workflows-customer-reply': '建立兼顧效率與溫度的 AI 客服與常見問題回覆工作流',
-  'ai-work-team-workflows-market-research': '用 AI 加速競品與市場資料蒐集、分類與重點摘要',
-  'ai-work-team-workflows-meeting-notes': '把冗長會議逐字稿快速轉成決策重點、待辦事項與行動負責人',
-  'ai-output-quality-check': '建立 AI 產出品質與資安檢查清單，降低幻覺、錯誤與外洩風險',
-  'ai-batch-review-analysis': '學會用 AI 批次檢視與歸納大量回饋、留言或資料的實用方法',
-  'ai-copywriting-mistakes': '避開 AI 寫作最常見的腔調與空泛句型，讓文字更有真人感',
-  'ai-knowledge-capture-meetings-projects': '把會議與專案過程中的零散討論，沉澱成可複用的知識庫',
-  'claude-vs-chatgpt-proposal': '比較不同 AI 模型在提案、結構發想與長文協作上的實戰差異',
-  'claude-objection-simulation': '用 AI 模擬客戶反對意見與提問，提前演練簡報與銷售話術',
-  'google-ai-pro-vs-free-limits-family-sharing': '搞懂免費與付費方案額度差異與共用規則，把預算花在刀口上',
-  'how-ai-changes-cost-and-competition': '從成本結構與競爭門檻視角，看懂 AI 正在改變哪些工作與生意',
-  'judgment-in-ai-era': '在 AI 產出變快變多的時代，守住提問、取捨與最終拍板判斷力',
-  'middle-manager-transition-to-ai-curator-3-stages': '看懂中階主管從盯進度轉向 AI 工作流策展人的三階段轉型',
-  'notebooklm-complete-guide-2026': '完整掌握 NotebookLM 以來源為本的筆記整理、研究與內容產出用法',
-  'notebooklm-problems-solutions': '排查 NotebookLM 常見匯入、引用與回答偏差問題並找到解法',
-  'notebooklm-vs-claude-internal-docs': '釐清 NotebookLM 與 Claude 在處理內部文件與知識庫時的分工',
-  'notebooklm-vs-notion-ai-knowledge-base': '比較 NotebookLM 與 Notion AI 在個人知識管理與專案庫的定位',
-  'notebooklm-workplace-research': '用 NotebookLM 加速職場專題研究、報告彙整與多份文件比對',
-  'one-person-company-ai-work-system': '用輕量 AI 工具組合打造一人公司可持續運作的日常工作系統',
-  'senior-employees-ai-upskilling-strategy-not-replaced': '資深工作者善用領域經驗與 AI 協作，放大價值而不是被取代',
-  'marketing-personal-brand-start-guide': '掌握行銷與個人品牌的整體地圖，先建立定位與漏斗再衝擴散',
-  'digital-marketing-basics': '用白話搞懂數位行銷核心架構，不再把工具操作當成行銷策略',
-  'marketing-diagnosis': '當流量、轉換或業績卡關時，用系統化方法找出真正漏水的環節',
-  'marketing-metrics-2026-what-to-track': '挑出真正影響決策的關鍵行銷指標，不被報表數字牽著鼻子走',
-  'marketing-calculator': '快速試算行銷漏斗關鍵數字與目標推估，讓預算規劃更有依據',
-  'marketing-positioning': '找到清楚的市場切角與差異化主張，讓受眾一眼看懂你的價值',
-  'marketing-team-roles': '釐清行銷團隊常見分工與協作介面，避免權責重疊或無人負責',
-  'audience-broad-or-focused': '判斷受眾該抓廣還是切窄，找到兼顧擴散潛力與精準度的起點',
-  'audience-is-not-a-label': '跳脫人口統計標籤思維，從真實情境與任務切入理解受眾',
-  'self-media-first-month-positioning-or-posting': '回答自媒體第一個月該先定調還是先發文，建立可持續的起跑節奏',
-  'personal-brand-trust-not-reach': '看懂個人品牌長期累積的核心在於信任與辨識度，而非短暫爆紅',
-  'content-channel-trust-growth': '規劃內容與渠道分工，讓每一次輸出都能累積信任與長期資產',
-  'threads-not-pro': '沒有專家頭銜也能在 Threads 開始寫作，用真實視角建立連結',
-  'threads-what-to-post': '掌握 Threads 選題方向與短文節奏，解決每天不知道發什麼的困擾',
-  'threads-monetize': '看懂 Threads 從互動累積到自然導流與變現的銜接邏輯',
-  'threads-no-traffic-diagnosis': '當 Threads 曝光與互動低迷時，逐項排查選題、開頭與互動結構',
-  'ig-insights-report-guide': '看懂 IG 洞察報告關鍵數據代表什麼訊號，用來調整下一輪內容',
-  'substack-taiwan-newsletter-guide': '了解 Substack 電子報在台灣經營的定位、節奏與讀者關係經營',
-  'influencer-marketing-next-step': '跳脫單次業配思維，規劃更具延續性的創作者與口碑合作',
-  'writing-persuasion-logic': '強化文章與文案的論證與說服結構，讓觀點更容易被理解與認同',
-  'seo-self-study-guide': '建立自學 SEO 的清楚順序與優先級，不迷失在零散教學與工具裡',
-  'seo-how-seo-works': '搞懂搜尋引擎爬取、索引與排序的基本運作，建立正確 SEO 心智模型',
-  'seo-keywords': '學會從搜尋需求與意圖出發挑關鍵字，而不是只看搜尋量數字',
-  'search-intent-guide': '判斷搜尋者背後真正想完成的任務，讓內容精準對齊搜尋意圖',
-  'seo-on-page': '掌握標題、段落結構、內鏈與語意等站內優化重點，提升搜尋體質',
-  'seo-internal-links': '用內部連結串起主題文章與核心指南，強化權重傳遞與閱讀動線',
-  'free-seo-tools': '盤點實用的免費 SEO 工具與適用情境，用低成本完成日常檢查',
-  'domain-authority-guide': '正確認識網域權重指標的參考價值與限制，不被單一分數誤導',
-  'gsc-crawled-not-indexed-fix': '診斷 Google Search Console「已爬取但尚未索引」的常見原因與解法',
-  'website-speed-seo-checks': '用 SEO 視角檢查網站載入速度與體驗瓶頸，抓出真正影響體驗的項目',
-  'ads-not-working-diagnosis': '廣告沒有成效時，從受眾、素材、著陸頁與轉換追蹤逐層排查',
-  'ad-budget-new-vs-returning': '規劃新客開發與舊客再行銷的預算比例，兼顧擴量與轉換效率',
-  'ad-fatigue-frequency-creative-rotation': '辨識廣告疲勞訊號與頻次變化，建立有節奏的素材輪替機制',
-  'ad-performance-reporting-stakeholders': '把廣告數據轉化成主管或客戶能快速做決策的重點彙報',
-  'ctr-benchmarks-what-counts-as-good': '理解點擊率基準背後的版位與受眾差異，不拿錯誤標準自我懷疑',
-  'facebook-ads-cost-rising': '拆解廣告成本墊高的結構性原因與可行的因應調整方向',
-  'ga4-bounce-rate-key-events-guide': '在 GA4 中看懂互動率、跳出率與關鍵事件，精準追蹤有效行為',
-  'business-thinking-start-guide': '用第一性原理與商業視角看懂生意怎麼運作，建立經營思考起點',
-  'why-business-exists-nine-questions': '透過九個核心提問重新檢視事業存在的價值、護城河與取捨',
-  'what-i-didnt-learn-in-business-school': '對照理論與實務落差，補上商學院課本之外的真實經營判斷',
-  'analyze-company-strategy-public-info': '從徵才、產品、定價與公開資訊蛛絲馬跡，拆解一家公司的策略動向',
-  'free-zero-price-business-models': '看懂免費與低門檻策略背後的商業算盤，避免免錢做到虧損',
-  'sales-forecast-4-methods': '認識四種常見營收預估方法的假設與限制，做出更務實的預測',
-  'content-to-product-knowledge-business': '把內容影響力轉化為可交付的知識產品或服務，建立變現路徑',
-  'pricing-strategy-value-based-guide': '看懂成本、競爭與價值定價的差異，用三階價格錨點抓住主力客群',
-  'mvp-validation-and-break-even-guide': '用 3 個真實付費訊號驗證 MVP 需求，並算出固定成本與毛利損益兩平點',
-  'learning-thinking-start-guide': '建立適合自己的閱讀、筆記與思考系統，讓輸入真正轉化為輸出',
-  'personal-knowledge-system-minimal': '用最小可行的個人知識管理系統保存靈感與經驗，避免陷入工具焦慮',
-  'learn-new-field-with-ai-30-days': '用 30 天計畫搭配 AI 輔助，快速建立陌生領域的基礎架構與實作能力',
-  'working-professional-self-study-guide': '在忙碌工作節奏下安排有效自學，把零散時間變成長期能力複利',
-  'deliberate-practice-knowledge-work': '把刻意練習應用在知識工作與寫作表達，針對弱點做有回饋的訓練',
-  'career-strategy-after-35': '盤點 35 歲後的職涯籌碼、風險承受度與轉型選項，做出不後悔的選擇',
-  'career-opportunity-cost-decision': '用機會成本視角評估職涯與重大選擇，看清楚放棄了什麼與換來什麼',
-  'almanack-of-naval-ravikant-book-notes': '提煉《納瓦爾寶典》關於槓桿、專長與長期累積的核心觀念',
-  'expert-secrets-book-notes': '整理《專家機密》中將經驗轉化為教學與溝通框架的實用啟發',
-  'laws-of-communication-book-notes': '掌握《溝通的黃金法則》重點，提升日常對齊、說服與衝突處理品質',
-  'seven-habits-book-notes': '重溫《與成功有約》核心習慣，對齊個人原則、角色與優先順序',
-  'storytelling-marketing-book-notes': '學習用故事結構傳遞品牌與產品價值，讓訊息更容易被記住',
-  'traffic-pool-book-notes': '拆解《流量池》關於公域、私域與用戶資產經營的關鍵觀念',
-  'visible-thinking-book-notes': '把抽象思考過程視覺化，讓團隊討論與個人推演更清晰聚焦',
-};
+  const currentTags = new Set((currentPost.data.tags ?? []).map((tag) => String(tag).trim()));
+  const relatedPosts = publishedPosts
+    .filter((post) => post.id !== postId && post.id !== excludeId && post.data.category === theme.name)
+    .map((post) => {
+      const sharedTags = (post.data.tags ?? []).filter((tag) => currentTags.has(String(tag).trim())).length;
+      return { post, sharedTags };
+    })
+    .sort((a, b) =>
+      b.sharedTags - a.sharedTags ||
+      (b.post.data.publishedDate?.getTime() ?? 0) - (a.post.data.publishedDate?.getTime() ?? 0)
+    )
+    .slice(0, 2)
+    .map(({ post }) => ({
+      id: post.id,
+      title: post.data.title,
+      summary: articleOutcomes[post.id] || post.data.description,
+      href: `/blog/${post.id}/`,
+    }));
 
-/**
- * 依據文章的 pillar 與 matrixRole，挑出互補的「下一步矩陣推薦」
- */
-export function getMatrixRecommendations(params: {
-  currentSlug: string;
-  pillar?: string;
-  matrixRole?: string;
-  crossPillars?: string[];
-  allPosts: Array<{
-    slug: string;
-    title: string;
-    description: string;
-    pillar?: string;
-    matrixRole?: string;
-    category: string;
-  }>;
-}) {
-  const { currentSlug, pillar, matrixRole, crossPillars = [], allPosts } = params;
-  const candidates = allPosts.filter((p) => p.slug !== currentSlug);
-
-  const rolePriority: Record<string, MatrixRole[]> = {
-    hub: ['diagnosis', 'howto', 'tool'],
-    diagnosis: ['howto', 'tool', 'hub'],
-    howto: ['tool', 'diagnosis', 'hub'],
-    tool: ['howto', 'diagnosis', 'hub'],
+  return {
+    pillarName: theme.name,
+    pillarHref: topicUrl(theme.slug),
+    pillarLead: theme.description,
+    areaName: '主要分類',
+    areaHref: '/topics/',
+    relatedPosts,
   };
-
-  const desiredRoles = rolePriority[matrixRole || 'howto'] || ['howto', 'diagnosis', 'tool'];
-  const picked: typeof candidates = [];
-  const usedSlugs = new Set<string>([currentSlug]);
-
-  // 1. 同 Pillar 內優先補齊互補角色（diagnosis / howto / tool / hub）
-  if (pillar) {
-    for (const role of desiredRoles) {
-      const match = candidates.find(
-        (p) => !usedSlugs.has(p.slug) && p.pillar === pillar && p.matrixRole === role
-      );
-      if (match) {
-        picked.push(match);
-        usedSlugs.add(match.slug);
-      }
-      if (picked.length >= 2) break;
-    }
-
-    // 若同 Pillar 角色不足，補同 Pillar 其他文章
-    if (picked.length < 2) {
-      for (const p of candidates) {
-        if (!usedSlugs.has(p.slug) && p.pillar === pillar) {
-          picked.push(p);
-          usedSlugs.add(p.slug);
-        }
-        if (picked.length >= 2) break;
-      }
-    }
-  }
-
-  // 2. 跨 Pillar 串聯（第 3 張卡片優先從 crossPillars 挑選）
-  for (const cp of crossPillars) {
-    const match = candidates.find((p) => !usedSlugs.has(p.slug) && p.pillar === cp);
-    if (match) {
-      picked.push(match);
-      usedSlugs.add(match.slug);
-      break;
-    }
-  }
-
-  // 3. 若仍不足 3 篇，從剩餘文章補足
-  for (const p of candidates) {
-    if (picked.length >= 3) break;
-    if (!usedSlugs.has(p.slug)) {
-      picked.push(p);
-      usedSlugs.add(p.slug);
-    }
-  }
-
-  return picked.slice(0, 3).map((item) => ({
-    ...item,
-    roleLabel: item.matrixRole ? MATRIX_ROLE_LABELS[item.matrixRole as MatrixRole] : undefined,
-    outcome: ARTICLE_OUTCOMES[item.slug] || item.description,
-  }));
 }
