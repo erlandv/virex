@@ -4,7 +4,7 @@
 > 1. **每次新對話動工前**：同步 `origin/main` 後，**優先閱讀本檔**即可掌握全站架構與最新進度，無需重掃全站檔案。
 > 2. **每次修改完成後**：**必須同步更新本檔**（更新「最後更新日期」「內容現況快照」「待辦清單狀態」與「最近修改紀錄」），確保不同 AI 對話之間進度 100% 一致。
 
-- **最後更新**：2026-12-02（基準 commit：`69acd1b`）
+- **最後更新**：2026-12-02（基準 commit：`7ff80da`）
 - **專案倉庫**：`billy4select/virex1`
 - **正式網站**：`https://www.billy4select.com`（比利陳｜行銷裡的路人甲）
 - **技術棧**：Astro 5 + Tailwind CSS v4 + Cloudflare Pages（Wrangler）+ Pagefind 全文檢索 + Satori OG 圖產生器
@@ -92,7 +92,8 @@
 
 | 日期 | 任務摘要 | 改動檔案 | 狀態 |
 | --- | --- | --- | --- |
-| 2026-12-02 | 完成 P2 批次 C（全站盤點收官）：深化 3 篇商業與知識管理偏短文章（`sales-forecast-4-methods`、`analyze-company-strategy-public-info`、`personal-knowledge-system-minimal`），補齊開頭結論、3 秒速查表、實戰演算／拆解案例與知識卡模板（`check-content.mjs` 90 篇 0 致命錯誤） | `src/content/blog/sales-forecast-4-methods.md`, `analyze-company-strategy-public-info.md`, `personal-knowledge-system-minimal.md`, `AI_CONTEXT.md` | 已上線 |
+| 2026-12-02 | 重構 `/start-here/`「開始這裡」頁面：由 4 條路線擴充為 5 條學習路徑（15 個起點，已核對並自動修正 3 個實際對應 slug：`ai-work-team-lesson-03`、`search-intent-guide`、`content-to-product-knowledge-business`），更新主標題區數據標籤與底部 4 個分流入口及頁尾備註 | `src/pages/start-here.astro`, `AI_CONTEXT.md` | 已上線 |
+| 2026-12-02 | 完成 P2 批次 C（全站盤點收官）：深化 3 篇商業與知識管理偏短文章（`sales-forecast-4-methods`、`analyze-company-strategy-public-info`、`personal-knowledge-system-minimal`），補齊開頭結論、3 秒速查表、實戰演算／拆解案例與知識卡模板（`check-content.mjs` 90 篇 0 致命錯誤） | `src/content/blog/sales-forecast-4-methods.md`, `analyze-company-strategy-public-info.md`, `personal-knowledge-system-minimal.md`, `AI_CONTEXT.md` | 已上線 (`7ff80da`) |
 | 2026-12-02 | 完成 P2 批次 B：深化 4 篇行銷／SEO 偏短文章（`free-seo-tools`、`ig-insights-report-guide`、`website-speed-seo-checks`、`ad-fatigue-frequency-creative-rotation`），補齊開頭結論、3 秒速查表、實戰案例與明確判斷門檻（`check-content.mjs` 90 篇 0 致命錯誤） | `src/content/blog/free-seo-tools.md`, `ig-insights-report-guide.md`, `website-speed-seo-checks.md`, `ad-fatigue-frequency-creative-rotation.md`, `AI_CONTEXT.md` | 已上線 (`69acd1b`) |
 | 2026-12-01 | 完成 P2 批次 A：為 19 篇工具／AI 工作流、Threads 平台與數據分析文章批次補齊 `testedAt`、`testNotes` 與官方 `sources`（67/90 具實測條件、64/90 具官方來源，`check-content.mjs` 0 致命錯誤） | `src/content/blog/*.md` (19 篇), `AI_CONTEXT.md` | 已上線 (`838ac43`) |
 | 2026-12-01 | 建立 0.1 秒零依賴文章檢查腳本 `tools/check-content.mjs`（90 篇全數通過、0 致命錯誤）；將省算力鐵律寫入 `AGENTS.md` 與 `AI_CONTEXT.md`，並將 P2 待辦拆分為批次 A–D | `tools/check-content.mjs`, `AGENTS.md`, `AI_CONTEXT.md` | 已上線 (`229f725`) |
@@ -101,4 +102,3 @@
 | 2026-12-01 | 首頁 Hero 主視覺標題上方新增眉標小字「一個十年行銷人的經驗與思考」（`Hero.astro` 新增 `eyebrow` prop） | `src/components/sections/marketing/Hero.astro`, `src/pages/index.astro`, `AI_CONTEXT.md` | 已上線 |
 | 2026-12-01 | 修復 `tools/sync-series-chrome.mjs` 刪除舊版靜態系列目錄後 `walk()` 找不到目錄的 prebuild 報錯 | `tools/sync-series-chrome.mjs`, `AI_CONTEXT.md` | 已上線 (`2093d74`) |
 | 2026-12-01 | 清理第 1–3 類無效檔案（孤兒圖、舊版架構元件、Virex SaaS 模板殘留共 116 檔），並移除 `changelog` 集合定義 | `src/content.config.ts`, `AI_CONTEXT.md` 及刪除 116 檔 | 已上線 (`28750ae`) |
-| 2026-12-01 | 完成全站文章與架構盤點；建立 `AI_CONTEXT.md` 並在 `AGENTS.md` 加入強制讀寫規範 | `AI_CONTEXT.md`, `AGENTS.md` | 已上線 (`8333b9f`) |

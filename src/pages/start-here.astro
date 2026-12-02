@@ -1,9 +1,9 @@
 ---
 /**
- * 這裡開始 /start-here/
+ * 開始這裡 /start-here/
  *
  * 新訪客分流頁與全站內部權重中繼站：
- * 依四種核心需求分流到全站知識地圖主題、行銷執行專區與免費工具。
+ * 依五條核心學習路徑（15 個起點）分流到全站四大主題、核心實戰文章與免費工具。
  */
 import MarketingLayout from '@/layouts/MarketingLayout.astro';
 import Breadcrumbs from '@/components/Breadcrumbs.astro';
@@ -13,12 +13,14 @@ import { entityConfig } from '@/config/entity';
 
 interface GuideItem {
   title: string;
+  note: string;
   href: string;
 }
 
 interface GuideSection {
   no: string;
   heading: string;
+  audience: string;
   lead: string;
   items: GuideItem[];
   footerLabel: string;
@@ -28,95 +30,152 @@ interface GuideSection {
 const sections: GuideSection[] = [
   {
     no: '01',
-    heading: '我想透過閱讀與整理，累積帶得走的思考能力',
-    lead: '看了很多書卻容易忘，是大多數人的困擾。這條路幫你把零散的閱讀，整理成工作與生活都用得上的判斷力。',
+    heading: '把 AI 放進日常工作',
+    audience: '給：每天要寫東西、開會、做簡報，想少花一點時間的人',
+    lead: '先盤點工作，再建立角色與說明書，最後加上交付檢查。順序反了，你就只是在每天換不同工具玩。',
     items: [
       {
-        title: '《納瓦爾寶典》重點整理與心得：專屬知識、三種槓桿，怎麼放大個人價值？',
-        href: '/blog/almanack-of-naval-ravikant-book-notes/',
+        title: '怎麼開始用 AI 工作？先盤點最值得交給 AI 的 3 類日常任務',
+        note: '先分清「可交付」與「只能自己判斷」，這一步決定後面所有設定。',
+        href: '/blog/ai-work-team-lesson-01/',
       },
       {
-        title: '個人知識管理（PKM）怎麼做？收集、理解到輸出的最小系統',
-        href: '/blog/personal-knowledge-system-minimal/',
+        title: 'AI 角色分工怎麼設？把 AI 從問答機器變成穩定工作夥伴的 3 步驟',
+        note: '沒有職責邊界與背景說明，AI 產出的東西每一次都不一樣。',
+        href: '/blog/ai-work-team-lesson-03/',
       },
       {
-        title: '離開公司後帶得走的能力：中階主管的 5 項可攜帶資產（2027）',
-        href: '/blog/career-strategy-after-35/',
+        title: 'AI 產出怎麼檢查才不出包？交付四道關卡、資安 5 底線與數據防誤判清單',
+        note: '學會「怎麼驗收 AI 的草稿」，才是真正省時間的關鍵，而不是盲目信任。',
+        href: '/blog/ai-output-quality-check/',
       },
     ],
-    footerLabel: '更多：閱讀、學習與思考',
-    footerHref: '/topics/learning-thinking/',
+    footerLabel: '查看全部「工作方法與 AI」文章',
+    footerHref: '/topics/work-ai/',
   },
   {
     no: '02',
-    heading: '我想在工作之餘開始輸出，卻不知道怎麼寫、寫了也沒人看',
-    lead: '不用辭職，也能在原本的日常之外建立自己的聲音。從克服「怕不夠專業」開始，找到適合自己的寫作節奏。',
+    heading: '開始經營 Threads／自媒體',
+    audience: '給：想固定發文、累積讀者，但一直卡在「不知道寫什麼」的人',
+    lead: '定位先對，選題才有東西寫；有穩定頻率才有數據；有數據才談自然變現。',
     items: [
       {
-        title: '起步心態：不夠專業、沒人看怎麼辦',
+        title: 'Threads 新手入門與定位指南：不靠專家頭銜也能開始（含人設與 IG 分工）',
+        note: '不用等到成為大師才寫，先用「比昨天的自己多走一步」的角度切入。',
         href: '/blog/threads-not-pro/',
       },
       {
-        title: '不知道要寫什麼：10 個起步選題',
+        title: 'Threads 要發什麼？10 個選題切入點、對話感寫法與三步互動公式',
+        note: '從你已經會的、被問過的、踩過的坑開始，建立不用等靈感的選題庫。',
         href: '/blog/threads-what-to-post/',
       },
       {
-        title: 'Threads 140 天從 0 到 1 萬追蹤：成長過程與可複製的部分',
-        href: '/topics/personal-business/threads-growth/',
+        title: 'Threads 發文頻率、留言互動與自然變現：從穩定更新到不推銷導流',
+        note: '流量起來之後，怎麼把路人變成信任你的讀者，而不是只賺到按讚數。',
+        href: '/blog/threads-monetize/',
       },
     ],
-    footerLabel: '更多：行銷與個人品牌',
+    footerLabel: '查看全部「行銷與個人品牌」文章',
     footerHref: '/topics/marketing-brand/',
   },
   {
     no: '03',
-    heading: '我有在寫東西或推專案，想用行銷思維讓對的人看見',
-    lead: '不只是賣東西才需要行銷。當內容沒人共鳴時，問題常常出在更前面的受眾定義與搜尋意圖。',
+    heading: '學行銷，先學會看懂數字',
+    audience: '給：有產品或內容要推，但不知道成效為什麼好、為什麼壞的人',
+    lead: '行銷不是工具清單，是需求、通路、訊息三個角，加上能幫你做決策的關鍵數字。從診斷開始，不是從加預算開始。',
     items: [
       {
-        title: '行銷不是曝光：需求、通路、訊息三個角',
+        title: '數位行銷是什麼？入門先從消費者決策理解需求、通路與訊息',
+        note: '先把三個角分清楚，才不會用「多投一點廣告」去解決訊息寫錯的問題。',
         href: '/blog/digital-marketing-basics/',
       },
       {
-        title: '個人品牌怎麼做才有效？沒流量也能讓對的人理解、信任、記得你',
-        href: '/blog/personal-brand-trust-not-reach/',
+        title: '業績掉了先查哪一段？四段乘法診斷＋90 天修復行動計畫',
+        note: '流量、轉換、客單價、回購，四段哪一段在漏，決定你今天該修哪裡。',
+        href: '/blog/marketing-diagnosis/',
       },
       {
-        title: '搜尋意圖：同樣一句話，他可能在找定義、比較或準備行動',
-        href: '/blog/search-intent-guide/',
+        title: '行銷指標有哪些（2027）？只追 5 個影響決策的數字',
+        note: '別被後台幾十個報表淹沒，把這 5 個核心數字看懂，就知道該不該加預算。',
+        href: '/blog/marketing-metrics-2026-what-to-track/',
       },
     ],
-    footerLabel: '更多：知識地圖',
-    footerHref: '/topics/',
+    footerLabel: '查看全部「行銷與個人品牌」文章',
+    footerHref: '/topics/marketing-brand/',
   },
   {
     no: '04',
-    heading: '我想把 AI 放進日常工作與輸出流程，替自己省出時間',
-    lead: '要兼顧正職與個人累積，不能靠下班硬撐。工具每個月都在出新的，先學流程設計通常比背指令省時間。',
+    heading: '學 SEO，讓文章被找到',
+    audience: '給：已經有寫內容，但 Google 搜尋流量一直是零的人',
+    lead: '不從買付費工具開始，從 Google 怎麼處理一個頁面、讀者搜尋時想解決什麼問題開始。',
     items: [
       {
-        title: '工作盤點：哪些事真的該交給 AI',
-        href: '/blog/ai-work-team-lesson-01/',
+        title: 'SEO 是什麼？先搞懂爬取、索引、排序、呈現四件事',
+        note: '爬取、索引、排序、呈現，四個階段各自會壞在哪，先排查再寫新文。',
+        href: '/blog/seo-how-seo-works/',
       },
       {
-        title: '建立 AI 員工：角色、職責與工作說明書',
-        href: '/blog/ai-work-team-lesson-03/',
+        title: '搜尋意圖是什麼？4 種類型與判斷方法，先看搜尋者要完成什麼事',
+        note: '同一個關鍵字，讀者想找「定義」還是「比較」，文章結構完全不同。',
+        href: '/blog/search-intent-guide/',
       },
       {
-        title: 'NotebookLM 教學與實測：功能解析、提問指令與知識庫指南',
-        href: '/blog/notebooklm-complete-guide-2026/',
+        title: 'SEO 文章結構怎麼寫？標題、首段、H2、圖片與 On-Page 六項檢查',
+        note: '把你已經寫好的舊文章照這六項改一遍，往往比拼命寫新文章更快見效。',
+        href: '/blog/seo-on-page/',
       },
     ],
-    footerLabel: '更多：工作方法與 AI',
-    footerHref: '/topics/work-ai/',
+    footerLabel: '查看「SEO 自學怎麼開始」完整路線',
+    footerHref: '/blog/seo-self-study-guide/',
+  },
+  {
+    no: '05',
+    heading: '商業思考與職涯破局',
+    audience: '給：想看懂一門生意怎麼賺錢，或正在評估轉職、副業與知識變現的工作者',
+    lead: '不用把現在的生活推倒重來。先學會拆解商業價值，再把本業經驗轉化成可累積的個人槓桿。',
+    items: [
+      {
+        title: '商業思考入門：用 4 個問題看懂一門生意，也看懂怎麼行銷自己',
+        note: '誰付錢、解決什麼痛點、憑什麼選你、怎麼持續賺，四個問題看透商業本質。',
+        href: '/blog/business-thinking-start-guide/',
+      },
+      {
+        title: '35 歲職涯規劃怎麼做（2027）？中年轉職前先盤點你的市場價值',
+        note: '在 AI 時代，單純「執行力強」已經不夠，盤點你身上真正不可替代的判斷力。',
+        href: '/blog/career-strategy-after-35/',
+      },
+      {
+        title: '知識變現怎麼做（2027）？先從一個有人願意付費解決的問題開始',
+        note: '不靠割韭菜或誇大承諾，把你的實戰經驗包裝成能幫別人省時間的產品。',
+        href: '/blog/content-to-product-knowledge-business/',
+      },
+    ],
+    footerLabel: '查看「定位與職涯破局（完整指南）」',
+    footerHref: '/positioning-guide/',
   },
 ];
 
 const quickPicks = [
-  { href: '/topics/', title: '知識地圖' },
-  { href: '/resources/', title: '免費資源' },
-  { href: '/blog/', title: '全部文章' },
-  { href: '/site-map/', title: '網站地圖' },
+  {
+    href: '/resources/',
+    title: '免費資源',
+    description: 'Prompt 指令範本、AI 工作說明書模板、白話名詞字典，複製就能直接用。',
+  },
+  {
+    href: '/topics/',
+    title: '知識地圖',
+    description: '按四大核心主題瀏覽全站結構，適合想系統性深挖單一領域的你。',
+  },
+  {
+    href: '/blog/',
+    title: '全部文章',
+    description: '依時間由新到舊排列，想看我最近在研究什麼、寫了什麼新觀察從這裡進。',
+  },
+  {
+    href: '/site-map/',
+    title: '網站地圖',
+    description: '全站文章一覽表，記得標題、想直接找特定某一篇時用這頁。',
+  },
 ];
 
 const canonical = `${siteConfig.url}/start-here/`;
@@ -126,9 +185,9 @@ const schema = {
   '@context': 'https://schema.org',
   '@type': 'CollectionPage',
   '@id': `${canonical}#collection`,
-  name: '從這裡開始：行銷裡的路人甲全站閱讀指南',
+  name: '開始這裡：別從全部文章開始，先選一條路',
   description:
-    '第一次來到行銷裡的路人甲？比利陳幫你依 AI 工作流、行銷診斷、職涯轉型與一人事業四種需求，整理最快上手的閱讀順序。',
+    '這裡有近百篇實戰文章。比利陳幫你整理 5 條實戰學習路徑（15 個起點）：AI 日常工作、Threads 自媒體、行銷數字診斷、SEO 流量與商業職涯破局，半小時掌握底層邏輯。',
   url: canonical,
   inLanguage: 'zh-Hant-TW',
   author: { '@id': entityConfig.ids.person },
@@ -148,27 +207,26 @@ const schema = {
 ---
 
 <MarketingLayout
-  title={`從這裡開始：行銷裡的路人甲全站閱讀指南 - ${siteConfig.name}`}
-  description="第一次來到行銷裡的路人甲？比利陳幫你依 AI 工作流、行銷診斷、職涯轉型與一人事業四種需求，整理最快上手的閱讀順序。"
+  title={`開始這裡：別從全部文章開始，先選一條路 - ${siteConfig.name}`}
+  description="這裡有近百篇實戰文章。比利陳幫你整理 5 條實戰學習路徑（15 個起點）：AI 日常工作、Threads 自媒體、行銷數字診斷、SEO 流量與商業職涯破局，半小時掌握底層邏輯。"
   structuredData={[schema]}
 >
-  <Breadcrumbs containerClass="max-w-4xl" items={[{ label: '首頁', href: '/' }, { label: '從這裡開始', href: '/start-here/' }]} />
+  <Breadcrumbs containerClass="max-w-4xl" items={[{ label: '首頁', href: '/' }, { label: '開始這裡', href: '/start-here/' }]} />
 
   <section class="page-band">
     <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
       <p class="text-sm font-semibold tracking-[0.15em] text-primary">全站閱讀指南</p>
       <h1 class="mt-3 text-3xl font-extrabold leading-tight tracking-tight text-text md:text-4xl lg:text-5xl">
-        從這裡開始
+        開始這裡
       </h1>
+      <p class="mt-3 text-xl font-bold tracking-tight text-text/90 md:text-2xl">
+        別從全部文章開始，先選一條路
+      </p>
       <p class="mt-5 max-w-3xl text-base leading-8 text-text-muted md:text-lg">
-        如果你是第一次來到這裡，站上累積了數十篇深度實戰指南與多套系統化教學專題，可能會不知道從哪一篇點起。照你現在最想解決的問題選一條路走；想先認識我，可以看
-        <a
-          href="/about/"
-          class="font-semibold text-primary underline decoration-primary/35 underline-offset-4 transition-colors hover:text-primary-dark"
-        >
-          關於比利陳
-        </a>
-        。
+        這裡有近百篇實戰文章。第一次來，最有效的方式不是從最新文章往下滑，而是挑一條你現在最想解決的問題，依序走完三個起點——大約半小時，你就能看懂這件事的底層邏輯，並知道下一步該做什麼。
+      </p>
+      <p class="mt-4 font-mono text-xs font-semibold tracking-[0.12em] text-primary sm:text-sm">
+        5 條路徑 · 15 個起點 · 每篇 6–10 分鐘
       </p>
     </div>
   </section>
@@ -180,11 +238,14 @@ const schema = {
           sections.map((section) => (
             <section class="border-t border-border pt-10 first:border-t-0 first:pt-0">
               <p class="font-mono text-xs font-bold tracking-[0.15em] text-primary">
-                路線 {section.no}
+                路徑 {section.no}
               </p>
               <h2 class="mt-1.5 text-xl font-extrabold tracking-tight text-text md:text-2xl">
                 {section.heading}
               </h2>
+              <p class="mt-2 inline-block rounded-full border border-border bg-surface px-3 py-1 text-xs font-medium text-text-muted sm:text-sm">
+                {section.audience}
+              </p>
               <p class="mt-3 max-w-3xl text-sm leading-7 text-text-muted md:text-base">
                 {section.lead}
               </p>
@@ -201,6 +262,9 @@ const schema = {
                           <h3 class="text-base font-bold leading-snug text-text transition-colors group-hover:text-primary">
                             {item.title}
                           </h3>
+                          <p class="mt-1 text-sm leading-6 text-text-muted">
+                            {item.note}
+                          </p>
                         </div>
                         <span
                           class="pt-0.5 text-sm font-semibold text-text-muted transition-transform group-hover:translate-x-0.5 group-hover:text-primary"
@@ -264,18 +328,38 @@ const schema = {
 
         {/* 快速入口 */}
         <div class="rounded-2xl border border-border bg-surface p-6 md:p-7">
-          <h2 class="text-lg font-extrabold tracking-tight text-text">不想照順序，只想直接找工具或文章</h2>
-          <ul class="mt-3 flex flex-wrap gap-x-6 gap-y-2">
+          <h2 class="text-lg font-extrabold tracking-tight text-text">
+            不想照順序，只想直接找工具或特定主題？
+          </h2>
+          <ul class="mt-4 grid list-none gap-4 pl-0 sm:grid-cols-2">
             {
               quickPicks.map((item) => (
-                <li>
-                  <a class="text-sm font-bold text-text hover:text-primary" href={item.href}>
-                    {item.title} →
+                <li class="list-none">
+                  <a
+                    class="block rounded-xl border border-border bg-background/60 p-4 transition-colors hover:border-primary/40"
+                    href={item.href}
+                  >
+                    <span class="text-sm font-bold text-text hover:text-primary">
+                      {item.title} →
+                    </span>
+                    <p class="mt-1 text-xs leading-6 text-text-muted sm:text-sm">
+                      {item.description}
+                    </p>
                   </a>
                 </li>
               ))
             }
           </ul>
+          <p class="mt-5 border-t border-border pt-4 text-xs leading-6 text-text-muted sm:text-sm">
+            這一頁是幫你省時間的「分流入口」，不是完整目錄。如果你想先認識我為什麼寫這些、我的背景與經歷，歡迎先看
+            <a
+              href="/about/"
+              class="font-semibold text-primary underline decoration-primary/35 underline-offset-4 transition-colors hover:text-primary-dark"
+            >
+              關於我
+            </a>
+            。
+          </p>
         </div>
       </div>
     </div>
