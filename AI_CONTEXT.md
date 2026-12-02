@@ -1,0 +1,94 @@
+# AI 協作快速導讀與進度總表（AI_CONTEXT.md）
+
+> **強制規則（詳見 `AGENTS.md`）**：
+> 1. **每次新對話動工前**：同步 `origin/main` 後，**優先閱讀本檔**即可掌握全站架構與最新進度，無需重掃全站檔案。
+> 2. **每次修改完成後**：**必須同步更新本檔**（更新「最後更新日期」「內容現況快照」「待辦清單狀態」與「最近修改紀錄」），確保不同 AI 對話之間進度 100% 一致。
+
+- **最後更新**：2026-12-01（基準 commit：`cacc850`）
+- **專案倉庫**：`billy4select/virex1`
+- **正式網站**：`https://www.billy4select.com`（比利陳｜行銷裡的路人甲）
+- **技術棧**：Astro 5 + Tailwind CSS v4 + Cloudflare Pages（Wrangler）+ Pagefind 全文檢索 + Satori OG 圖產生器
+
+---
+
+## 1. 常用指令與驗證方式
+
+- 開發預覽：`npm run dev`
+- 靜態檢查（Lint + Prettier + Astro Type Check）：`npm run check`
+- 正式建置（含 prebuild 轉址/OG 檢查 + Pagefind）：`npm run build`
+- 單獨補齊 OG 圖：`npm run og`
+
+> **上線鐵律**：未經使用者明確回覆「可以上線」，**禁止** `git push`、`npm run deploy`、`wrangler deploy`。
+> **禁區檔案**：`astro.config.mjs`、`src/config/site.ts`（`url`）、`wrangler.jsonc`、`src/pages/robots.txt.ts`、`public/_redirects`、`tools/check-redirects.mjs`、`public/ads.txt`、`googlec0026ef1195a0d98.html`（含 `public/`）、`BaseLayout.astro` 的 GTM／廣告碼一律禁止更動。
+
+---
+
+## 2. 全站架構速查（Single Source of Truth）
+
+### 2.1 四大核心主題（目前唯一主分類）
+定義於 `src/lib/themes.ts`（`blogThemes`、`themeLearningPaths`）：
+
+| 主題名稱 (`category`) | 主題網址 | 起始入門文 (`startGuide`) | 目前篇數 |
+| --- | --- | --- | ---: |
+| **工作方法與 AI** | `/topics/work-ai/` | `ai-work-start-guide` | 29 |
+| **行銷與個人品牌** | `/topics/marketing-brand/` | `marketing-personal-brand-start-guide` | 42 |
+| **商業與經營思考** | `/topics/business-thinking/` | `business-thinking-start-guide` | 7 |
+| **閱讀、學習與思考** | `/topics/learning-thinking/` | `learning-thinking-start-guide` | 12 |
+| **合計** | — | 4 篇入門指南（皆已深化） | **90**（0 草稿） |
+
+### 2.2 關鍵資料與設定檔
+- `src/lib/themes.ts`：四大主題、子題關鍵字動態歸類、`startGuide`、`themeLearningPaths`（1-2-3-4 學習路徑）。
+- `src/lib/content-matrix.ts`：文章底部「同支柱深化／跨支柱連動」矩陣導覽（5 支柱：`positioning` / `ai-workflow` / `threads` / `seo` / `monetization`）。
+- `src/lib/topic-curation.ts`：**舊版遺留檔**（原 19 個小主題書櫃），目前仍被用於：
+  - `articleOutcomes`（文章頁延伸區塊的一句話摘要）
+  - `getArticleTopicCluster()`（已改為依四大主分類運作）
+  - `src/pages/topics/[topic].astro` 與 `[topic]/[slug].astro`（舊網址 301 轉址來源）
+  - `src/pages/about.astro`、`src/components/home/AboutSection.astro`（⚠️ 仍讀取 `topics.length`，需改對齊四大主題）
+- `src/config/navigation.ts`：Header／Footer 導覽（Substack 電子報：`https://billy4select.substack.com/`；NARRATIVE ENGINE 為付費工具 `/narrative-engine/`）。
+- `src/pages/` 核心頁面：`/`、`/start-here/`、`/topics/`、`/topics/[topic]/`、`/blog/`、`/blog/[...slug]/`、`/resources/`、`/positioning-guide/`、`/about/`、`/testimonials/`、`/faq/`、`/contact/`、`/site-map/`、`/privacy/`、`/disclaimer/`。
+- `public/narrative-engine/index.html`：付費工具靜態頁；`public/llms.txt`：AI 檢索說明檔。
+
+### 2.3 品牌與寫作規範速記
+- 品牌稱呼統一：**「比利陳｜行銷裡的路人甲」**
+- 電子報連結統一：`https://billy4select.substack.com/`（禁用 `kit.com`）
+- **NARRATIVE ENGINE**（`/narrative-engine/`）為**付費工具**，不可寫成免費
+- 新文章／大幅改寫必檢：`testedAt` + `testNotes` + `sources`、開頭結論／3 秒速查表、至少 1 條連往四大 `/topics/.../` 的內鏈、登記 `articleOutcomes`、補齊 OG 圖
+
+---
+
+## 3. 全站盤點待辦清單（依優先級排序）
+
+> 下次對話可直接從此清單挑選項目執行；完成後請打勾 `[x]` 並記錄到第 4 節。
+
+### P0｜高優先：明顯內容重疊與壞連結／缺圖修復
+- [ ] **Threads 沒流量重疊整併**：`threads-not-pro.md`（第四節「發文沒人看怎麼辦：前 30 篇 vs 30 篇後 5 大原因」）與 `threads-no-traffic-diagnosis.md` 幾乎重複。建議：`threads-not-pro` 聚焦新手起步／心態／IG 分工，精簡第四節並導流到 `threads-no-traffic-diagnosis` 專攻「沒流量排查」。
+- [ ] **補齊 6 篇缺失的 OG 預覽圖**（執行 `npm run og` 驗證）：`ai-work-start-guide`、`business-thinking-start-guide`、`learning-thinking-start-guide`、`marketing-personal-brand-start-guide`、`threads-no-traffic-diagnosis`、`working-professional-self-study-guide`；並清理 `public/og/txt` 雜檔與 6 張已刪文章的孤兒 OG 圖。
+- [ ] **清理 109 條文章內的舊版 `/topics/...` 內鏈**：許多文章正文仍連結 `/topics/ai-workflow/`、`/topics/marketing/ads-numbers/`、`/topics/personal-business/` 等舊路徑（雖會 301 轉址，但造成內鏈跳轉損耗），建議批次改直連四大主題 `/topics/work-ai/`、`/topics/marketing-brand/`、`/topics/business-thinking/`、`/topics/learning-thinking/`。
+
+### P1｜中優先：新舊架構對齊與 SEO 補強
+- [ ] **統一「四大主題」敘事，淘汰舊版「8 主題／19 小主題」殘留**：
+  - `src/pages/about.astro`（L252 仍顯示 `{topicList.length} 個主題`）與 `src/components/home/AboutSection.astro` 改讀 `blogThemes`。
+  - `public/llms.txt` 仍寫「8 大主題書櫃」且含大量舊 `/topics/` 連結，需更新為四大主題架構。
+  - `src/lib/topic-curation.ts` 清理 22 個已不存在的 dead slug（`articleOutcomes` 22 筆、`topics[*].articleIds` 17 筆），並補齊 28 篇新文章的 `articleOutcomes`（讓文章底部延伸推薦有一句話摘要）。
+- [ ] **補齊 26 篇缺少 `pillar` 的文章**：目前 90 篇中有 26 篇未設定 `pillar`（導致文章底部 `MatrixNavFooter` 矩陣導覽不會出現）。
+- [ ] **釐清並區隔中度重疊文章的角色定位**：
+  - **AI 入門**：`ai-work-start-guide`（總覽入口）vs `ai-work-team-lesson-01` / `lesson-04`（單步深入）— 確保標題與首段清楚分工、互相導流。
+  - **AI 會議與知識沉澱**：`ai-work-team-workflows-meeting-notes` vs `ai-knowledge-capture-meetings-projects` — 明確區分「會議當下流程模板」vs「會後知識庫沉澱」。
+  - **新手學行銷**：`marketing-personal-brand-start-guide` vs `learn-marketing-roadmap`（僅 1306 字）vs `digital-marketing-basics` — 評估是否把 `learn-marketing-roadmap` 深化或與入門指南分工。
+  - **受眾分析**：`audience-is-not-a-label`（4060 字）vs `audience-broad-or-focused`（1527 字）— 明確互鏈與切角分工。
+  - **中階主管／資深員工 AI 轉型**：`senior-employees-ai-upskilling-strategy-not-replaced`（5502 字）vs `middle-manager-transition-to-ai-curator-3-stages`（僅 1297 字）— 評估深化或整併。
+
+### P2｜長期優化：薄內容深化、分類平衡與模板清理
+- [ ] **15 篇偏短文章（< 1,500 字）批次深化**：優先挑搜尋價值高者補實測案例與表格（如 `free-seo-tools`、`ig-insights-report-guide`、`website-speed-seo-checks`、`ad-fatigue-frequency-creative-rotation`、`sales-forecast-4-methods`、`analyze-company-strategy-public-info`、`personal-knowledge-system-minimal`）。
+- [ ] **補齊實測證據與來源（E-E-A-T）**：目前 41/90 篇缺 `testedAt`、45/90 篇缺 `sources`，工具／平台／SEO／廣告類優先補上。
+- [ ] **平衡四大主題內容厚度**：「商業與經營思考」目前僅 7 篇（遠少於行銷 42 篇、AI 29 篇），後續新文可優先補此區。
+- [ ] **清理 Virex 原生 SaaS 模板未使用殘留**（確認無引用後再刪）：`src/components/dashboard*`、`src/layouts/DashboardLayout.astro`、`src/layouts/DocsLayout.astro`、`src/config/dashboard-navigation.ts`、`src/lib/dashboard-data.ts`、`src/content/changelog/`、未使用的 `public/ai-work-team/assets/` 與 `public/threads/assets/`。
+
+---
+
+## 4. 最近修改紀錄（每次修改完必填，保留最近 10 筆）
+
+| 日期 | 任務摘要 | 改動檔案 | 狀態 |
+| --- | --- | --- | --- |
+| 2026-12-01 | 完成全站文章與架構盤點；建立 `AI_CONTEXT.md` 並在 `AGENTS.md` 加入強制讀寫規範 | `AI_CONTEXT.md`, `AGENTS.md` | 已上線 |
+| 2026-12-01 | 深化四大主題入門指南（`business-thinking`、`learning-thinking`、`marketing-personal-brand`、`ai-work`）並在主題頁加入 1-2-3-4 學習路徑 | `src/content/blog/*-start-guide.md`, `src/lib/themes.ts`, `src/pages/topics/[topic].astro` | 已上線 (`cacc850`) |
