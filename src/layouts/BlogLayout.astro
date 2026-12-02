@@ -288,24 +288,26 @@ const citations = sources.map((source) => source.url);
             <ArticleEvidence testedAt={testedAt} testNotes={testNotes} sources={sources} />
             <ArticleFAQ faqs={faq} />
 
-            {/* 第一順位：先抓名單與主要轉換（Substack 電子報＋延伸電子書） */}
+            {/* 第一層：分享文章（緊接正文結束，單列細線工具列） */}
+            <ShareCard
+              title={displayTitle}
+              description={description}
+              url={canonicalUrl}
+            />
+
+            {/* 第二層：持續看文章（延伸閱讀主體：系列導覽 + 3 選 1 網狀延伸） */}
+            {series && postId && <SeriesNav seriesName={series} currentSlug={postId} />}
+            <MatrixNavFooter matrix={matrixNav} />
+
+            {/* 第三層：關於作者（精簡資訊列） */}
+            <ArticleAuthor />
+
+            {/* 第四層：電子書與電子報（極簡低干擾提示條） */}
             <ArticleNewsletter
               categorySlug={category?.slug}
               categoryName={category?.name}
               postId={postId}
               tags={tags}
-            />
-
-            {/* 第二順位：沒訂閱再留人（精簡 3 選 1：完整指南 / 同主題 1 篇 / 跨主題 1 篇） */}
-            {series && postId && <SeriesNav seriesName={series} currentSlug={postId} />}
-            <MatrixNavFooter matrix={matrixNav} />
-
-            {/* 極簡收尾：作者信任與分享 */}
-            <ArticleAuthor />
-            <ShareCard
-              title={displayTitle}
-              description={description}
-              url={canonicalUrl}
             />
           </div>
         </div>

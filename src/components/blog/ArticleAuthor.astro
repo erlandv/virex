@@ -1,69 +1,44 @@
 ---
 import { logo } from '@/config';
 import { entityConfig } from '@/config/entity';
-
-const quickProfiles = entityConfig.externalProfiles.filter((item) =>
-  ['portaly', 'youtube', 'substack', 'threads'].includes(item.id)
-);
 ---
 
 <section
   aria-label="關於作者"
-  class="not-prose mt-8 rounded-2xl border border-border bg-surface p-6"
+  class="not-prose mt-8 rounded-xl border border-border bg-surface/50 p-5"
 >
-  <div class="flex flex-col gap-4 sm:flex-row sm:items-start">
+  <div class="flex items-start gap-4 sm:items-center">
     <a href="/about/" rel="author" class="shrink-0">
       <img
         src={logo}
         alt={entityConfig.canonicalBrand}
-        class="h-16 w-16 shrink-0 rounded-full border border-border object-cover transition-opacity duration-150 hover:opacity-90"
+        class="h-12 w-12 shrink-0 rounded-full border border-border object-cover transition-opacity duration-150 hover:opacity-90"
         loading="lazy"
-        width="64"
-        height="64"
+        width="48"
+        height="48"
       />
     </a>
 
     <div class="min-w-0 flex-1">
-      <p class="text-[11px] font-bold tracking-[0.14em] text-primary">關於作者</p>
-      <h2 class="mt-1 text-base font-bold tracking-[-0.02em] text-text sm:text-lg">
-        <a href="/about/" rel="author" class="transition-colors duration-150 hover:text-primary">
-          {entityConfig.canonicalBrand}
-        </a>
-      </h2>
-      <p class="mt-1 text-xs font-medium text-text/80">
-        {entityConfig.shortCredentials}
-      </p>
-      <p class="mt-2.5 max-w-[65ch] text-sm leading-relaxed text-text-muted">
-        {entityConfig.bio}
-      </p>
-
-      <div class="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs">
+      <div class="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
+        <h2 class="text-sm font-bold tracking-[-0.02em] text-text sm:text-base">
+          <a href="/about/" rel="author" class="transition-colors duration-150 hover:text-primary">
+            {entityConfig.canonicalBrand}
+          </a>
+        </h2>
         <a
           href="/about/"
           rel="author"
-          class="group inline-flex items-center gap-1 font-semibold text-primary underline decoration-primary/30 underline-offset-4 transition-colors duration-150 hover:text-primary-dark"
+          class="group inline-flex shrink-0 items-center gap-1 text-xs font-semibold text-primary transition-colors duration-150 hover:text-primary-dark"
         >
-          <span>完整經歷、五本著作與查核原則</span>
+          <span>更多介紹</span>
           <span aria-hidden="true" class="inline-block transition-transform duration-150 group-hover:translate-x-0.5">→</span>
         </a>
-
-        <span class="hidden text-border sm:inline" aria-hidden="true">|</span>
-
-        <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-text-muted">
-          {
-            quickProfiles.map((profile) => (
-              <a
-                href={profile.href}
-                target="_blank"
-                rel="me noopener noreferrer"
-                class="transition-colors duration-150 hover:text-primary"
-              >
-                {profile.id === 'portaly' ? 'Portaly' : profile.id === 'substack' ? 'Substack' : profile.name}
-              </a>
-            ))
-          }
-        </div>
       </div>
+
+      <p class="mt-1 max-w-[65ch] text-xs leading-relaxed text-text-muted sm:text-sm">
+        {entityConfig.shortCredentials}
+      </p>
     </div>
   </div>
 </section>
