@@ -6,7 +6,7 @@
 
 - 開始修改任何檔案之前，必須先執行 `git fetch origin` 確認遠端狀態，並將本地分支同步到 `origin/main` 最新版本（例如 `git pull --ff-only origin main`）。
 - 若本地已有未提交修改，或與遠端發生衝突，必須先告知使用者並確認處理方式，不可私自丟棄或強制覆蓋（禁止 `git reset --hard`、`git push --force`）。
-- **同步完成後，第一步必須優先閱讀根目錄的 `AI_CONTEXT.md`**，以快速掌握全站架構、文章數量、待辦清單與最近進度，避免每次對話都重掃整份程式碼庫。
+- **同步完成後，第一步必須優先閱讀根目錄的 `AI_CONTEXT.md`**，以快速掌握全站架構、文章數量、待辦清單與最近進度，避免每次對話都重掃整份程式碼庫；若任務涉及前端畫面、版面或元件修改，**亦須同步完整閱讀根目錄的 `DESIGN.md`**。
 
 ## 2. 改完先更新 `AI_CONTEXT.md` 並確認沒有報錯；等使用者說「可以上線」再推送
 
@@ -60,29 +60,19 @@
 
 為避免重複安裝套件與重度編譯浪費時間與算力（正式建置由 Cloudflare Pages 負責）：
 
-- **內容／文件類任務一律只跑輕量檢查**：凡是「僅修改 Markdown 文章、圖片/SVG、內鏈或文件（如 `AGENTS.md`、`AI_CONTEXT.md`、`public/llms.txt`）」的任務，一律**只執行 `node tools/check-content.mjs`** 驗證，**嚴禁無故執行 `npm install`、`npm ci`、`npm run check` 與 `npm run build`**。
+- **內容／文件類任務一律只跑輕量檢查**：凡是「僅修改 Markdown 文章、圖片/SVG、內鏈或文件（如 `AGENTS.md`、`AI_CONTEXT.md`、`DESIGN.md`、`public/llms.txt`）」的任務，一律**只執行 `node tools/check-content.mjs`** 驗證，**嚴禁無故執行 `npm install`、`npm ci`、`npm run check` 與 `npm run build`**。
 - **修改超過 3 個檔案一律寫臨時腳本批次處理**：凡單次任務需修改超過 3 個檔案（例如批次補齊 frontmatter、批次替換內鏈），一律撰寫臨時 Node.js 腳本一次完成批次處理，並於驗證後**立即刪除臨時腳本**，禁止逐檔反覆編輯。
 
-## 7. UI & Layout Guardrails（前端改版邊界與對齊鎖定規則）
+## 7. UI & Layout Guardrails（前端改版邊界與 `DESIGN.md` 必讀規則）
 
-所有前端頁面、版面與共用元件的修改，一律遵守以下設計系統基準線，不可破壞既有對齊與無障礙／深色模式相容性：
+所有前端頁面、版面、樣式與共用元件的新增、修改或重構，一律以根目錄 **[`DESIGN.md`](./DESIGN.md)** 為唯一設計規範來源：
 
-- **雙層對齊基準線（鎖定不可破壞）**：
-  - **全站外殼層**（`Header`、`Footer`、`AnnouncementBar`）固定為 `max-w-7xl mx-auto px-4 sm:px-6 lg:px-8`，且 **Header 高度固定 `h-16`（64px）**，確保與 `public/series-assets/series-shell.css` 像素對齊。
-  - **標準內容與索引層**（`Breadcrumbs`、`.page-band` 頁首帶、內頁區塊）統一對齊 **`max-w-4xl mx-auto px-4 sm:px-6 lg:px-8`**（長文閱讀頁 `BlogLayout` 維持雙欄 `220px + 760px`）。
-- **強制使用語意色票（`src/styles/global.css`）**：
-  - 全面使用 `bg-background`、`bg-surface`、`text-text`、`text-text-muted`、`text-primary`、`text-on-primary`、`border-border` 與狀態色（`success` / `warning` / `error` / `info` 及對應 `-bg`）。
-  - 嚴禁寫死 `bg-white`、`text-white`、`text-gray-*` 或 `red-*` / `green-*` 等 Tailwind 固定色階，確保 `.dark` 深色模式對比正常。
-- **結構與動態底線**：
+- **動手前必讀 `DESIGN.md`**：凡涉及 `.astro`、`.css`、版面調整或互動動效的任務，開始修改前**必須先完整讀取 `DESIGN.md`**，嚴格遵守其版面骨架（外殼 `max-w-7xl` + `#site-header` `h-16`、內容層 `max-w-4xl`）、表面與語意色票、字體與重複語彙、Emil Kowalski 動效工程原則，以及行動端原生與 Break-UI 防護。
+- **結構與無障礙底線**：
   - 保留 `data-pagefind-ignore`、`#site-header`、`#main-content` 與每頁單一 `<h1>` 結構。
-  - 數字與計數一律加上 `tabular-nums`；禁用 `transition-all`，僅允許明確屬性的 `transition-[...]`（或 `transition-colors` / `transition-transform` 等單一屬性）；保留 `@media (hover: none)` 與 `prefers-reduced-motion` 相容性。
+  - 保留 `@media (hover: hover)` / `@media (hover: none)` 懸停隔離與 `prefers-reduced-motion` 相容性。
+- **設計偏好演進紀律**：若使用者在審查畫面時提出新的視覺或互動偏好（例如不喜歡的框線、陰影或排法），除了修正程式碼外，須同步將該結論與原因（Why）收錄進 `DESIGN.md`，並附上日期與原話註解（如 `<!-- YYYY-MM-DD: "使用者原話" -->`），讓後續對話持續遵守。
 
-### 視覺設計語言規範（風格 B：俐落工具書／現代知識庫）
-
-1. **對比（Contrast）**：全站維持「90% 黑白灰表面 + 10% 品牌橘強調」的克制比例（`--color-primary` 僅用於眉標、主要按鈕與選中狀態）；標題字重加粗並收緊負字距，數據與日期縮小降灰；卡片靠 `1px` 細線邊框（`border-border`）與微幅明度差區隔，禁用厚重陰影。
-2. **對齊（Alignment）**：內容區（`max-w-4xl`）所有元素切齊同一條左垂直基準線；列表與索引卡片內部統一「標題與摘要靠左、數據與箭頭靠右」的兩端對齊掃描軸。
-3. **重複（Repetition）**：重點分類與步驟模組統一使用等寬兩位數編號（`01`、`02`、`03`）；全站圓角階層統一（大卡片 `rounded-2xl`、內嵌框與按鈕 `rounded-xl`、篩選標籤 `rounded-full`）；統一懸停邊框微亮與箭頭右移微互動。
-4. **親密性（Proximity）**：組內元素緊湊（`8px–12px`）、獨立區塊拉開呼吸感（`32px–48px`）；卡片內部優先用垂直留白與 `1px` 細分隔線分組，減少層層套框。
 
 
 

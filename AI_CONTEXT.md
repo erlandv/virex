@@ -4,10 +4,11 @@
 > 1. **每次新對話動工前**：同步 `origin/main` 後，**優先閱讀本檔**即可掌握全站架構與最新進度，無需重掃全站檔案。
 > 2. **每次修改完成後**：**必須同步更新本檔**（更新「最後更新日期」「內容現況快照」「待辦清單狀態」與「最近修改紀錄」），確保不同 AI 對話之間進度 100% 一致。
 
-- **最後更新**：2026-12-02（基準 commit：`34a59c6`）
+- **最後更新**：2026-12-02（基準 commit：`0e05449`）
 - **專案倉庫**：`billy4select/virex1`
 - **正式網站**：`https://www.billy4select.com`（比利陳｜行銷裡的路人甲）
 - **技術棧**：Astro 5 + Tailwind CSS v4 + Cloudflare Pages（Wrangler）+ Pagefind 全文檢索 + Satori OG 圖產生器
+- **設計規範書**：根目錄 `DESIGN.md`（風格 B：俐落工具書／現代知識庫＋Emil Kowalski 設計工程原則；凡前端畫面與元件修改前必讀）
 - **主要作者**：比利陳 Billy Chen（`src/config/site.ts`）
 
 ---
@@ -73,13 +74,13 @@
 
 | 日期 | 任務摘要 | 改動檔案 | 狀態 |
 | --- | --- | --- | --- |
-| 2026-12-02 | 建立 `AGENTS.md` 第 7 節 UI & Layout Guardrails 與風格 B 視覺設計語言規範；統一 `privacy`/`disclaimer` 為 `max-w-4xl`；修復 `ContactForm`/`CTA`/`AnnouncementBar`/`BaseLayout` 深色模式色票；刪除未使用 `ui/ThemePostRow.astro`；清零全站 `astro check` 26 項型別錯誤（0 errors, 0 warnings） | `AGENTS.md`, `src/content.config.ts`, `src/pages/privacy.astro`, `src/pages/disclaimer.astro`, `src/pages/topics/[topic].astro`, `src/pages/index.astro`, `src/pages/testimonials.astro`, `src/pages/blog/tag/[tag].astro`, `src/layouts/BaseLayout.astro`, `src/layouts/BlogLayout.astro`, `src/lib/blog.ts`, `src/lib/content-matrix.ts`, `src/components/blog/ThemePostRow.astro`, `src/components/blog/SeriesNav.astro`, `src/components/series/PillarMatrixSection.astro`, `src/components/forms/ContactForm.astro`, `src/components/sections/marketing/CTA.astro`, `src/components/layout/AnnouncementBar.astro`, `src/components/ui/ThemePostRow.astro`（刪除）, `AI_CONTEXT.md` | 已上線 |
-| 2026-12-02 | 優化知識地圖頁面（`/topics/`）UI 層次、掃讀節奏與行動端互動體驗（Hero 規模錨點、01–04 編號、按鈕化計數、子分類膠囊防溢位、整列「從這篇開始」微卡片、`hover: none` 與 `prefers-reduced-motion` 隔離） | `src/pages/topics/index.astro`, `AI_CONTEXT.md` | 已上線 |
-| 2026-12-02 | 修復 `topic-curation.ts` 被覆寫導致的 Cloudflare Pages 建置失敗（還原 `topics`、`ArticleTopicCluster`、`getArticleTopicCluster` 並登記 2 篇新文摘要）；批次修復 14 篇文章共 31 處 CommonMark 中文標點 `**` 粗體失效；修正 `check-content.mjs` 跨行誤報 | `src/lib/topic-curation.ts`, `src/content/blog/*.md` (14 篇), `tools/check-content.mjs`, `AI_CONTEXT.md` | 已上線 |
+| 2026-12-02 | 建立根目錄獨立設計規範書 `DESIGN.md`（整合風格 B 視覺系統與 Emil Kowalski 設計工程原則），並同步更新 `AGENTS.md`（第 1、6、7 節改以 `DESIGN.md` 為唯一規範來源）與 `AI_CONTEXT.md` | `DESIGN.md`, `AGENTS.md`, `AI_CONTEXT.md` | 已上線 |
+| 2026-12-02 | 建立 `AGENTS.md` 第 7 節 UI & Layout Guardrails 與風格 B 視覺設計語言規範；統一 `privacy`/`disclaimer` 為 `max-w-4xl`；修復 `ContactForm`/`CTA`/`AnnouncementBar`/`BaseLayout` 深色模式色票；刪除未使用 `ui/ThemePostRow.astro`；清零全站 `astro check` 26 項型別錯誤（0 errors, 0 warnings） | `AGENTS.md`, `src/content.config.ts`, `src/pages/privacy.astro`, `src/pages/disclaimer.astro`, `src/pages/topics/[topic].astro`, `src/pages/index.astro`, `src/pages/testimonials.astro`, `src/pages/blog/tag/[tag].astro`, `src/layouts/BaseLayout.astro`, `src/layouts/BlogLayout.astro`, `src/lib/blog.ts`, `src/lib/content-matrix.ts`, `src/components/blog/ThemePostRow.astro`, `src/components/blog/SeriesNav.astro`, `src/components/series/PillarMatrixSection.astro`, `src/components/forms/ContactForm.astro`, `src/components/sections/marketing/CTA.astro`, `src/components/layout/AnnouncementBar.astro`, `src/components/ui/ThemePostRow.astro`（刪除）, `AI_CONTEXT.md` | 已上線 (`0e05449`) |
+| 2026-12-02 | 優化知識地圖頁面（`/topics/`）UI 層次、掃讀節奏與行動端互動體驗（Hero 規模錨點、01–04 編號、按鈕化計數、子分類膠囊防溢位、整列「從這篇開始」微卡片、`hover: none` 與 `prefers-reduced-motion` 隔離） | `src/pages/topics/index.astro`, `AI_CONTEXT.md` | 已上線 (`49f85dd`) |
+| 2026-12-02 | 修復 `topic-curation.ts` 被覆寫導致的 Cloudflare Pages 建置失敗（還原 `topics`、`ArticleTopicCluster`、`getArticleTopicCluster` 並登記 2 篇新文摘要）；批次修復 14 篇文章共 31 處 CommonMark 中文標點 `**` 粗體失效；修正 `check-content.mjs` 跨行誤報 | `src/lib/topic-curation.ts`, `src/content/blog/*.md` (14 篇), `tools/check-content.mjs`, `AI_CONTEXT.md` | 已上線 (`addf16f`) |
 | 2026-12-02 | 完成 P3-0 與 P3-1：登記 2 篇新文摘要、新增 P3 清單並擴充 `check-content.mjs` 孤島頁與品牌規範檢查 | `src/lib/topic-curation.ts`, `tools/check-content.mjs`, `AI_CONTEXT.md` | 已上線 (`b5e92c2`) |
 | 2026-12-02 | 新增 2 篇「商業與經營思考」基礎文（定價策略、MVP 驗證與損益兩平計算），完成四大主題閉環 | `src/content/blog/pricing-strategy-value-based-guide.md`, `src/content/blog/mvp-validation-and-break-even-guide.md` | 已上線 (`95484cb`) |
 | 2026-12-02 | 重構 `/start-here/` 為 5 條學習路徑、15 個已驗證文章起點與底部快捷分流區 | `src/pages/start-here.astro`, `AI_CONTEXT.md` | 已上線 (`9b23a3a`) |
 | 2026-12-02 | 完成 P2 批次 C：深化 3 篇商業與知識管理偏短文章 | `src/content/blog/sales-forecast-4-methods.md`, `src/content/blog/analyze-company-strategy-public-info.md`, `src/content/blog/personal-knowledge-system-minimal.md`, `AI_CONTEXT.md` | 已上線 (`7ff80da`) |
 | 2026-12-02 | 完成 P2 批次 B：深化 4 篇行銷／SEO 偏短文章 | `src/content/blog/free-seo-tools.md`, `src/content/blog/ig-insights-report-guide.md`, `src/content/blog/website-speed-seo-checks.md`, `src/content/blog/ad-fatigue-frequency-creative-rotation.md`, `AI_CONTEXT.md` | 已上線 (`69acd1b`) |
 | 2026-12-02 | 完成 P2 批次 A：為 19 篇工具／工作流／平台／數據文章補齊 E-E-A-T 實測證據欄位 | `src/content/blog/*.md` (19 篇), `AI_CONTEXT.md` | 已上線 (`838ac43`) |
-| 2026-12-01 | 建立 0.1 秒零依賴文章檢查腳本 `tools/check-content.mjs`；將省算力鐵律寫入 `AGENTS.md` 與 `AI_CONTEXT.md`，拆分 P2 批次 A–D | `tools/check-content.mjs`, `AGENTS.md`, `AI_CONTEXT.md` | 已上線 (`229f725`) |
