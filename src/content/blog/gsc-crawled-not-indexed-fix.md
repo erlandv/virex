@@ -9,7 +9,7 @@ tags:
   - Google Search Console
   - 未建立索引
   - 網站架構
-category: "搜尋引擎最佳化與 SEO"
+category: "行銷與個人品牌"
 draft: false
 schemaType: "Article"
 faq:
@@ -177,5 +177,5 @@ crossPillars:
 
 - [SEO 頁面優化怎麼做？標題、內文與結構檢核](/blog/seo-on-page/)
 - [關鍵字怎麼找？從搜尋意圖拆解長尾與核心詞](/blog/seo-keywords/)
-- [搜尋與 SEO 主題總覽](/topics/seo/)
+- [搜尋與 SEO 主題總覽](/topics/marketing-brand/)
 - [上班族 AI 入門（2027）：如何把 AI 用進日常工作？從一件麻煩事開始](/blog/ai-work-start-guide/)

@@ -3,6 +3,7 @@ title: '35 歲職涯規劃怎麼做（2027）？中年轉職前，先想清楚�
 description: '35 歲工作十年想轉職，先別急著投履歷。我從實戰出發，帶你釐清離開原因、排出目標優先順序、評估家庭與經濟風險、用 AI 擴大十年經驗，並盤點帶得走的市場價值。'
 publishedDate: '2026-10-28'
 author: '比利陳｜行銷裡的路人甲'
+category: '閱讀、學習與思考'
 pillar: 'positioning'
 crossPillars:
   - 'monetization'
@@ -206,3 +207,4 @@ matrixRole: 'howto'
 * [職涯選擇怎麼做？用機會成本看轉職、留任與副業的取捨](/blog/career-opportunity-cost-decision/)
 * [一人公司怎麼運作？從 AI 協作、工作流程到時間管理（2027）](/blog/one-person-company-ai-work-system/)
 * [知識變現怎麼做（2027）？從現有專業開始，找到第一個願意付費的客戶](/blog/content-to-product-knowledge-business/)
+* [瀏覽「閱讀、學習與思考」完整主題文章](/topics/learning-thinking/)

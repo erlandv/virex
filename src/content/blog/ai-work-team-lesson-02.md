@@ -3,6 +3,7 @@ title: '免費 AI 工具推薦與比較：ChatGPT、Gemini、Claude、Grok、Per
 description: '還在猶豫免費 AI 工具怎麼選？我整理目前在工作與自媒體實戰中搭配 ChatGPT、Gemini、Claude、Grok、Perplexity 與 ElevenLabs 的分工邏輯、測試方法與額度資安判斷。'
 publishedDate: '2026-10-10'
 author: '比利陳｜行銷裡的路人甲'
+category: '工作方法與 AI'
 pillar: 'ai-workflow'
 crossPillars:
   - 'positioning'
@@ -177,3 +178,4 @@ Perplexity 的產品定位偏向搜尋與研究，適合拿來處理需要查找
 * [AI 角色分工怎麼設？讓 AI 訪問你，建立適合自己的工作角色](/blog/ai-work-team-lesson-03/)
 * [Claude vs. ChatGPT 寫提案怎麼選？我的實戰分工與使用建議](/blog/claude-vs-chatgpt-proposal/)
 * [Google AI Pro 方案值得買嗎？免費版限制、額度差異與家庭共用解析](/blog/google-ai-pro-vs-free-limits-family-sharing/)
+* [瀏覽「工作方法與 AI」完整主題文章](/topics/work-ai/)

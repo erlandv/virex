@@ -3,6 +3,7 @@ title: 'SEO 是什麼？用圖書館理解爬取、索引、排序與搜尋結�
 description: '新手搞懂 SEO 不用先背操作技巧。我用圖書館比喻拆解爬取、索引、排序與呈現四階段，說明有收錄卻沒流量的原因、E-E-A-T 信任邏輯與新手正確推進順序。'
 publishedDate: '2026-10-31'
 author: '比利陳｜行銷裡的路人甲'
+category: '行銷與個人品牌'
 pillar: 'seo'
 crossPillars:
   - 'positioning'
@@ -165,3 +166,4 @@ E-E-A-T 本身不是一個單一的排名因素，而是用來說明內容經驗
 * [SEO 自學怎麼開始？先理解原理，再從用戶搜尋需求開始](/blog/seo-self-study-guide/)
 * [免費 SEO 工具推薦：GSC、GA4 搭配 AI，先把網站看懂](/blog/free-seo-tools/)
 * [內部連結怎麼做？用主題關聯與自然脈絡強化網站結構](/blog/seo-internal-links/)
+* [瀏覽「行銷與個人品牌」完整主題文章](/topics/marketing-brand/)

@@ -3,6 +3,7 @@ title: '個人品牌怎麼做才有效（2027）？從喜歡分享的事開始�
 description: '經營個人品牌不用一開始就想好所有定位或硬凹人設。我從實戰出發，分享如何從願意長期分享的主題起步、延伸受眾切角、選能穩定產出的平台，並用數據回頭檢視內容。'
 publishedDate: '2026-10-26'
 author: '比利陳｜行銷裡的路人甲'
+category: '行銷與個人品牌'
 pillar: 'positioning'
 crossPillars:
   - 'ai-workflow'
@@ -110,3 +111,4 @@ matrixRole: 'howto'
 * [行銷與個人品牌新手入門（2027）：從目標開始，找到適合自己的經營方式](/blog/marketing-personal-brand-start-guide/)
 * [自媒體第一個月做什麼（2027）？先找到初心，再拆解第一個行動](/blog/self-media-first-month-positioning-or-posting/)
 * [知識變現怎麼做（2027）？從現有專業開始，找到第一個願意付費的客戶](/blog/content-to-product-knowledge-business/)
+* [瀏覽「行銷與個人品牌」完整主題文章](/topics/marketing-brand/)

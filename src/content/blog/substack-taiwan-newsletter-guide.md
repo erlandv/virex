@@ -9,7 +9,7 @@ tags:
   - 電子報經營
   - 個人品牌
   - 內容變現
-category: "內容與電子報經營"
+category: "行銷與個人品牌"
 draft: false
 schemaType: "Article"
 faq:
@@ -223,3 +223,4 @@ Substack 的文章發布與電子報寄送整合在一起，你可以選擇發�
 - [把內容變成知識產品：從免費分享到付費交付的轉換路線](/blog/content-to-product-knowledge-business/)
 - [免費商業模式怎麼賺錢？四種常見結構與轉換邏輯](/blog/free-zero-price-business-models/)
 - [個人品牌建立信任而不是只追曝光](/blog/personal-brand-trust-not-reach/)
+- [瀏覽「行銷與個人品牌」完整主題文章](/topics/marketing-brand/)

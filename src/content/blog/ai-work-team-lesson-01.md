@@ -3,6 +3,7 @@ title: '怎麼開始用 AI 工作？從 ChatGPT 問出第一個問題開始'
 description: '還在煩惱怎麼開始用 AI 工作嗎？我從實務出發，帶你先用 ChatGPT 問出第一個問題、拆解結果不理想的原因，並透過多輪對話逐步調整出可用的工作幫手。'
 publishedDate: '2026-10-08'
 author: '比利陳｜行銷裡的路人甲'
+category: '工作方法與 AI'
 pillar: 'ai-workflow'
 crossPillars:
   - 'positioning'
@@ -172,3 +173,4 @@ matrixRole: 'howto'
 * [AI 產出品質怎麼把關？我用來避免「看起來很像、實際不能用」的 5 個檢查步驟](/blog/ai-output-quality-check/)
 * [怎麼用 AI 在 30 天內快速進入陌生領域？我的實戰學習步驟](/blog/learn-new-field-with-ai-30-days/)
 * [打造 AI 工作團隊：下一課往實戰工作流推進](/blog/ai-work-team-lesson-02/)
+* [瀏覽「工作方法與 AI」完整主題文章](/topics/work-ai/)

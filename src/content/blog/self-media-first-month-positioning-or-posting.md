@@ -9,7 +9,7 @@ tags:
   - 個人品牌
   - 內容定位
   - 知識變現
-category: "自媒體與個人品牌"
+category: "行銷與個人品牌"
 draft: false
 schemaType: "Article"
 faq:

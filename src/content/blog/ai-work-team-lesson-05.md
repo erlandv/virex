@@ -3,6 +3,7 @@ title: '多個 AI 工具怎麼協作？從工作交接到跨 AI 接力的實際�
 description: '不必一開始就設計複雜多角色流程。我分享遇到額度或能力瓶頸時跨 AI 接力的實戰做法、交接與接手提示詞、人工檢查重點，以及方案分歧時的判斷方式。'
 publishedDate: '2026-10-16'
 author: '比利陳｜行銷裡的路人甲'
+category: '工作方法與 AI'
 pillar: 'ai-workflow'
 crossPillars:
   - 'positioning'
@@ -176,3 +177,4 @@ matrixRole: 'howto'
 * [免費 AI 工具推薦與比較：ChatGPT、Gemini、Claude、Grok、Perplexity 怎麼選？](/blog/ai-work-team-lesson-02/)
 * [AI 背景說明書怎麼寫？用 AI 訪談建立數位分身，讓 AI 理解你的思考與決策](/blog/ai-work-team-lesson-04/)
 * [一人公司怎麼用 AI 建立工作系統？我的實戰架構與日常運作](/blog/one-person-company-ai-work-system/)
+* [瀏覽「工作方法與 AI」完整主題文章](/topics/work-ai/)

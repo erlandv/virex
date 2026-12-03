@@ -9,7 +9,7 @@ tags:
   - 內容定位
   - 社群互動
   - 流量診斷
-category: "社群與 Threads 經營"
+category: "行銷與個人品牌"
 draft: false
 schemaType: "Article"
 faq:
@@ -163,4 +163,4 @@ crossPillars:
 - [個人品牌怎麼開始？先搞懂定位、內容與受眾關係](/blog/marketing-personal-brand-start-guide/)
 - [行銷診斷怎麼做？先找出問題出在哪一段，再決定怎麼改](/blog/marketing-diagnosis/)
 - [Threads 變現怎麼做？從內容信任到商品轉換](/blog/threads-monetize/)
-- [社群與 Threads 經營主題總覽](/topics/threads/)
+- [社群與 Threads 經營主題總覽](/topics/marketing-brand/)

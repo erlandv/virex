@@ -46,7 +46,7 @@ export const blogThemes: BlogTheme[] = [
     shortName: '工作方法與 AI',
     startGuide: {
       slug: 'ai-work-start-guide',
-      title: '上班族 AI 入門：4 步驟把 AI 用進日常工作',
+      title: '上班族 AI 入門（2027）：如何把 AI 用進日常工作？從一件麻煩事開始',
       summary: '從選任務到檢查產出，先建立一套可以重複使用的做法。',
     },
     readerQuestion: '如何運用工具與方法，改善日常工作？',
@@ -137,7 +137,7 @@ export const blogThemes: BlogTheme[] = [
     shortName: '行銷與個人品牌',
     startGuide: {
       slug: 'marketing-personal-brand-start-guide',
-      title: '行銷與個人品牌新手入門：3 個階段與閱讀順序',
+      title: '行銷與個人品牌新手入門（2027）：從目標開始，找到適合自己的經營方式',
       summary: '先判斷自己在哪個階段，再決定該先讀哪一篇。',
     },
     readerQuestion: '如何找到受眾、傳達價值，建立自己的市場辨識度？',
@@ -241,7 +241,7 @@ export const blogThemes: BlogTheme[] = [
     shortName: '商業與經營思考',
     startGuide: {
       slug: 'business-thinking-start-guide',
-      title: '商業思考入門：用 4 個問題看懂一門生意',
+      title: '商業思考入門：從品牌如何賣東西，學會如何行銷自己',
       summary: '同一套問題，也能拿來看懂怎麼行銷自己。',
     },
     readerQuestion: '一門生意如何創造價值，又如何做出經營決策？',
@@ -322,7 +322,7 @@ export const blogThemes: BlogTheme[] = [
     shortName: '閱讀、學習與思考',
     startGuide: {
       slug: 'learning-thinking-start-guide',
-      title: '讀書記不住？用 4 步驟把閱讀變成自己的能力',
+      title: '讀書總是記不住？從閱讀、思考到輸出，找到適合自己的讀書方法',
       summary: '從輸入、整理、輸出到判斷，把讀過的東西用出來。',
     },
     readerQuestion: '如何理解問題、培養能力，形成自己的判斷？',
@@ -422,20 +422,20 @@ export const themeLearningPaths: Record<string, ThemeLearningPath[]> = {
         {
           slug: 'ai-work-team-lesson-01',
           stage: '選對題目',
-          title: '怎麼開始用 AI 工作？先盤點最值得交給 AI 的 3 類日常任務',
-          outcome: '用 A／B／C 分類法盤點手邊工作，找出第一個容易驗收的切入點。',
+          title: '怎麼開始用 AI 工作？從 ChatGPT 問出第一個問題開始',
+          outcome: '先從一件最想解決的事問出第一個問題，透過多輪對話校準 AI 產出。',
         },
         {
           slug: 'ai-work-team-lesson-04',
           stage: '餵入脈絡',
-          title: 'AI 背景說明書怎麼寫？一次設定角色與脈絡，不用每次重頭交代',
-          outcome: '整理出 1–2 頁個人工作說明書，解決 AI 回答太空泛的問題。',
+          title: 'AI 背景說明書怎麼寫？用 AI 訪談建立數位分身，讓 AI 理解你的思考與決策',
+          outcome: '用 AI 訪談整理出個人背景與決策原則，讓 AI 真正理解你的思考脈絡。',
         },
         {
           slug: 'ai-work-team-lesson-03',
           stage: '建立分工',
-          title: 'AI 角色分工怎麼設？把 AI 從問答機器變成穩定工作夥伴的 3 步驟',
-          outcome: '學會寫出可重複使用、跨工具通用的任務規格書。',
+          title: 'AI 角色分工怎麼設？讓 AI 訪問你，建立適合自己的工作角色',
+          outcome: '讓 AI 透過訪談幫你拆解任務邊界，建立穩定可重複使用的工作角色。',
         },
         {
           slug: 'ai-output-quality-check',
@@ -502,7 +502,7 @@ export const themeLearningPaths: Record<string, ThemeLearningPath[]> = {
         {
           slug: 'content-to-product-knowledge-business',
           stage: '價值變現',
-          title: '知識變現怎麼做（2027）？先從一個有人願意付費解決的問題開始',
+          title: '知識變現怎麼做（2027）？從現有專業開始，找到第一個願意付費的客戶',
           outcome: '區分免費內容與付費產品的分工，避開低價定價陷阱。',
         },
       ],
@@ -517,7 +517,7 @@ export const themeLearningPaths: Record<string, ThemeLearningPath[]> = {
         {
           slug: 'self-media-first-month-positioning-or-posting',
           stage: '起步取捨',
-          title: '自媒體第一個月做什麼（2027）？新手該先定位還是先發文',
+          title: '自媒體第一個月做什麼（2027）？先找到初心，再拆解第一個行動',
           outcome: '排定前 30 天的行動優先順序，不在起步階段原地空轉。',
         },
         {
@@ -550,7 +550,7 @@ export const themeLearningPaths: Record<string, ThemeLearningPath[]> = {
         {
           slug: 'seo-how-seo-works',
           stage: '看懂原理',
-          title: 'SEO 是什麼？先搞懂爬取、索引、排序、呈現四件事',
+          title: 'SEO 是什麼？用圖書館理解爬取、索引、排序與搜尋結果呈現',
           outcome: '理解 Google 處理網頁的四個關卡，知道問題出在哪一段。',
         },
         {
@@ -585,7 +585,7 @@ export const themeLearningPaths: Record<string, ThemeLearningPath[]> = {
         {
           slug: 'business-thinking-start-guide',
           stage: '建立全景',
-          title: '商業思考入門：用 4 個問題看懂一門生意，也看懂怎麼行銷自己',
+          title: '商業思考入門：從品牌如何賣東西，學會如何行銷自己',
           outcome: '掌握檢視任何商業模式與個人定位的四個核心問題。',
         },
         {
@@ -620,13 +620,13 @@ export const themeLearningPaths: Record<string, ThemeLearningPath[]> = {
         {
           slug: 'working-professional-self-study-guide',
           stage: '擠出時間',
-          title: '上班族自學怎麼安排？下班學習、通勤閱讀與零碎時間的 4 個做法（2027）',
+          title: '上班族自學怎麼安排？從解決問題開始，比硬排學習時間更重要',
           outcome: '建立不靠意志力、能嵌進日常作息的學習節奏。',
         },
         {
           slug: 'learning-thinking-start-guide',
           stage: '內化輸出',
-          title: '讀書總是記不住？用輸入、整理、輸出、判斷 4 步驟，把閱讀變成自己的能力',
+          title: '讀書總是記不住？從閱讀、思考到輸出，找到適合自己的讀書方法',
           outcome: '用四步驟框架把看過的書轉化成可提取的觀點。',
         },
         {

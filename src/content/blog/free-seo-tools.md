@@ -3,6 +3,7 @@ title: '免費 SEO 工具推薦：GSC、GA4 搭配 AI，先把網站看懂'
 description: '個人或中小網站不用一次註冊幾十款 SEO 工具。我分享如何用 Google Search Console 抓搜尋字詞、用 GA4 看進站反應、搭 AI 檢視技術體質與內容架構，並理性看待 DR/DA。'
 publishedDate: '2026-10-30'
 author: '比利陳｜行銷裡的路人甲'
+category: '行銷與個人品牌'
 pillar: 'seo'
 crossPillars:
   - 'ai-workflow'
@@ -224,3 +225,4 @@ SEO 工具其實不需要準備很多。對我來說，GSC 是觀察搜尋需求
 * [網站權重是什麼？DR、DA 有用嗎？新手看懂權重指標的正確心態](/blog/domain-authority-guide/)
 * [GSC「已檢索－目前尚未索引」怎麼辦？常見原因與排查順序](/blog/gsc-crawled-not-indexed-fix/)
 * [GA4 跳出率與重要事件怎麼看？從進站互動判讀內容價值](/blog/ga4-bounce-rate-key-events-guide/)
+* [瀏覽「行銷與個人品牌」完整主題文章](/topics/marketing-brand/)

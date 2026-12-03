@@ -36,8 +36,9 @@
   - `商業與經營思考`：9 篇
   - `閱讀、學習與思考`：12 篇
 - **文章矩陣（Pillar × MatrixRole）**：92/92 篇已具備 `pillar` 與 `matrixRole`（新增 2 篇商業思考文已於 `95484cb` 上線），`src/lib/topic-curation.ts` 提供 `articleOutcomes`（92/92）、`topics` 與 `getArticleTopicCluster()`，`src/lib/content-matrix.ts` 提供 `getMatrixNavigation()`。
-- **E-E-A-T 實測證據**：67/90 篇已具備 `testedAt` 與 `testNotes`，64/90 篇已具備 `sources`（2026-12-02 批次 A 已為 19 篇工具／平台／數據文章補齊）。
-- **視覺與 OG 圖資產**：`public/og/` 涵蓋既有 90 篇文章（新增 2 篇待補 OG 圖）。
+- **E-E-A-T 實測證據**：56/92 篇已具備 `testedAt`（36 篇未填，含書籍導讀、觀念型與 AI 工作團隊系列）。
+- **視覺與 OG 圖資產**：`public/og/` 已涵蓋全站 **92/92 篇（100%）**。
+- **全站盤點報告**：已產出 `reports/articles-audit.md`；盤點發現的 24 篇分類／主題連結錯誤、6 篇書評日期倒置與 `themes.ts` 13 處舊標題已於 2026-12-02 批次修復（`check-content.mjs` 0 致命錯誤）。
 
 ---
 
@@ -67,6 +68,7 @@
 - [ ] **P3-2（轉換動線 CTA 優化）**：盤點 4 篇 `*-start-guide.md` 與高意向文章，將文末／文中 CTA 改為貼合該篇痛點的導流鉤子（連往 `/resources/` 模板或 Substack 電子報）。
 - [ ] **P3-3（商業與經營思考進階擴充）**：在「商業與經營思考」分類（目前 9 篇）補寫 3 篇高搜尋意圖長文（一人公司最小財報、免費與付費內容邊界、以終為始／離錢最近專案取捨）。
 - [ ] **P3-4（長尾流量互動工具）**：新增 1 支輕量前端互動計算機（如損益兩平 ROAS／定價試算器），計算結果導向對應教學與電子報。
+- [x] **P3-5（盤點異常批次修復）**：已批次修復 24 篇分類／主題連結錯誤、6 篇書評 `updatedDate < publishedDate` 倒置與 `src/lib/themes.ts` 13 處脫鉤標題（`ai-work-team-resources-glossary` 零入站孤島與 `topic-curation.ts` 摘要微調列後續優化）。
 
 ---
 
@@ -74,6 +76,7 @@
 
 | 日期 | 任務摘要 | 改動檔案 | 狀態 |
 | --- | --- | --- | --- |
+| 2026-12-02 | 完成全站 92 篇文章盤點報告（`reports/articles-audit.md`）並批次修復盤點異常：補齊／修正 24 篇文章 `category` 與四大主題頁連結（4 處舊 `/topics/` 替換、16 篇文末補主題頁內鏈）、修正 6 篇書籍導讀 `updatedDate < publishedDate` 倒置、同步 `src/lib/themes.ts` 13 處脫鉤標題與 3 處學習成果摘要（`check-content.mjs` 0 致命錯誤） | `reports/articles-audit.md`, `src/content/blog/*.md` (30 篇), `src/lib/themes.ts`, `AI_CONTEXT.md` | 已上線 |
 | 2026-12-02 | 改寫全站殘留未渲染 LaTeX 公式（`mvp-validation-and-break-even-guide.md` 共 3 處）為符合風格 B 的半形純文字與語意 HTML 算式區塊（`tabular-nums`、`border-border`、`bg-surface`），並在 `tools/check-content.mjs` 新增未渲染 LaTeX 公式防呆檢查（偵測 `$$` 與 `\frac`/`\text`/`\mathbf`/`\times`/`\div`/`\sum`/`\sqrt`，自動排除程式碼區塊與行內反引號） | `src/content/blog/mvp-validation-and-break-even-guide.md`, `tools/check-content.mjs`, `AI_CONTEXT.md` | 已上線 |
 | 2026-12-02 | 調整長文閱讀頁文末四大區塊順序為「分享 → 延伸閱讀 → 作者 → 精簡版電子報與電子書」，並統一間距（`mt-8`）與資訊密度：`ShareCard` 收斂為單列細線工具列、`SeriesNav`/`MatrixNavFooter` 維持延伸閱讀主體、`ArticleAuthor` 精簡為頭像＋核心定位＋更多介紹、`ArticleNewsletter` 濃縮為單列低干擾提示條 | `src/layouts/BlogLayout.astro`, `src/components/common/ShareCard.astro`, `src/components/blog/SeriesNav.astro`, `src/components/blog/MatrixNavFooter.astro`, `src/components/blog/ArticleAuthor.astro`, `src/components/blog/ArticleNewsletter.astro`, `AI_CONTEXT.md` | 已上線 |
 | 2026-12-02 | 完成「風格 B 文案規範防呆」與「邊角區塊／功能頁收尾」：在 `DESIGN.md` 新增第 6 節文案語彙與半形編號規範；於 `tools/check-content.mjs` 擴充全形數字（`０`–`９`）自動檢查（涵蓋文章 `title`/`description`/內文標題與 `src/lib/` 設定檔）；統一 `/topics/[topic]/` 步驟前綴為中文「步驟 01」；完成底部 `CTA`、聯絡頁與表單（`>=16px` 防 iOS 放大）、`404` 錯誤頁（`100dvh` 與等寬錯誤碼）風格 B 改造並正式上線 | `DESIGN.md`, `tools/check-content.mjs`, `src/pages/topics/[topic].astro`, `src/components/sections/marketing/CTA.astro`, `src/pages/contact.astro`, `src/components/forms/ContactForm.astro`, `src/layouts/ErrorLayout.astro`, `src/components/error/ErrorPage.astro`, `AI_CONTEXT.md` | 已上線 |
@@ -83,4 +86,3 @@
 | 2026-12-02 | 優化知識地圖頁面（`/topics/`）UI 層次、掃讀節奏與行動端互動體驗（Hero 規模錨點、01–04 編號、按鈕化計數、子分類膠囊防溢位、整列「從這篇開始」微卡片、`hover: none` 與 `prefers-reduced-motion` 隔離） | `src/pages/topics/index.astro`, `AI_CONTEXT.md` | 已上線 (`49f85dd`) |
 | 2026-12-02 | 修復 `topic-curation.ts` 被覆寫導致的 Cloudflare Pages 建置失敗（還原 `topics`、`ArticleTopicCluster`、`getArticleTopicCluster` 並登記 2 篇新文摘要）；批次修復 14 篇文章共 31 處 CommonMark 中文標點 `**` 粗體失效；修正 `check-content.mjs` 跨行誤報 | `src/lib/topic-curation.ts`, `src/content/blog/*.md` (14 篇), `tools/check-content.mjs`, `AI_CONTEXT.md` | 已上線 (`addf16f`) |
 | 2026-12-02 | 完成 P3-0 與 P3-1：登記 2 篇新文摘要、新增 P3 清單並擴充 `check-content.mjs` 孤島頁與品牌規範檢查 | `src/lib/topic-curation.ts`, `tools/check-content.mjs`, `AI_CONTEXT.md` | 已上線 (`b5e92c2`) |
-| 2026-12-02 | 新增 2 篇「商業與經營思考」基礎文（定價策略、MVP 驗證與損益兩平計算），完成四大主題閉環 | `src/content/blog/pricing-strategy-value-based-guide.md`, `src/content/blog/mvp-validation-and-break-even-guide.md` | 已上線 (`95484cb`) |

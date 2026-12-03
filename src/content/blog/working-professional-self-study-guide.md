@@ -9,7 +9,7 @@ tags:
   - 職場成長
   - 個人品牌
   - AI 工作流程
-category: "學習與成長思考"
+category: "閱讀、學習與思考"
 draft: false
 schemaType: "Article"
 faq:

@@ -3,6 +3,7 @@ title: 'AI 工作流怎麼測試與優化？從實際錯誤找原因，讓 AI �
 description: 'AI 工作流程第一次跑得順不代表每次都穩。我分享出錯時先追問原因、提出可驗證修正、實際測試有效後再寫回 Prompt 或工作規範的閉環做法。'
 publishedDate: '2026-10-19'
 author: '比利陳｜行銷裡的路人甲'
+category: '工作方法與 AI'
 pillar: 'ai-workflow'
 crossPillars:
   - 'positioning'
@@ -197,3 +198,4 @@ matrixRole: 'howto'
 * [AI 產出品質怎麼把關？我用來避免「看起來很像、實際不能用」的 5 個檢查步驟](/blog/ai-output-quality-check/)
 * [AI 怎麼幫你整理會議與專案經驗？把做完的事變成可複用的知識](/blog/ai-knowledge-capture-meetings-projects/)
 * [內容創作 AI 工作流怎麼設計？從選題、草稿到潤稿的實戰拆解](/blog/ai-work-team-workflows-content-creation/)
+* [瀏覽「工作方法與 AI」完整主題文章](/topics/work-ai/)

@@ -9,7 +9,7 @@ tags:
   - 機會成本
   - 職涯規劃
   - 生活平衡
-category: "職涯與生活決策"
+category: "閱讀、學習與思考"
 draft: false
 schemaType: "Article"
 faq:

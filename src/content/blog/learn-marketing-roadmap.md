@@ -3,6 +3,7 @@ title: '自學行銷怎麼學？零基礎先從理解生意、顧客與數據開
 description: '零基礎自學行銷不用先死背理論或全學工具。我從實戰出發，分享先釐清求職或解題目的、用業績公式與一週觀察盤點現況、站在消費者角度選流量管道，並用數據驗證調整。'
 publishedDate: '2026-10-29'
 author: '比利陳｜行銷裡的路人甲'
+category: '行銷與個人品牌'
 pillar: 'positioning'
 crossPillars:
   - 'seo'
@@ -167,3 +168,4 @@ matrixRole: 'howto'
 * [數位行銷入門指南：搞懂核心概念與常見管道，不再盲目追工具](/blog/digital-marketing-basics/)
 * [行銷計算機：快速試算流量、轉換率與客單價對業績的影響](/blog/marketing-calculator/)
 * [搜尋意圖怎麼判斷？搞懂四種意圖，寫出符合需求的內容](/blog/search-intent-guide/)
+* [瀏覽「行銷與個人品牌」完整主題文章](/topics/marketing-brand/)

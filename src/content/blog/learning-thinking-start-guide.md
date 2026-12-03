@@ -9,7 +9,7 @@ tags:
   - 閱讀筆記
   - 學習思考
   - AI 輔助閱讀
-category: "學習與成長思考"
+category: "閱讀、學習與思考"
 draft: false
 schemaType: "Article"
 faq:

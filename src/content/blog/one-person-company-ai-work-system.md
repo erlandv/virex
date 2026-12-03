@@ -3,6 +3,7 @@ title: '一人公司怎麼運作？從 AI 協作、工作流程到時間管理�
 description: '一人公司不用一開始就拆成龐大 AI 團隊或搞複雜自動化。我分享從與 AI 釐清事業方向、實測分工、固定穩定流程、依精神狀態排程到對外交付把關的實戰做法。'
 publishedDate: '2026-10-24'
 author: '比利陳｜行銷裡的路人甲'
+category: '工作方法與 AI'
 pillar: 'ai-workflow'
 crossPillars:
   - 'monetization'
@@ -169,3 +170,4 @@ AI 與自動化經常被放在一起討論。很多人會展示自動寄信、�
 * [AI 工作流怎麼測試與優化？從實際錯誤找原因，讓 AI 修正工作規範](/blog/ai-work-team-lesson-06/)
 * [AI 產出品質怎麼把關？我用來避免「看起來很像、實際不能用」的 5 個檢查步驟](/blog/ai-output-quality-check/)
 * [個人知識管理（PKM）怎麼做？收集、理解到輸出的最小系統（2026）](/blog/personal-knowledge-system-minimal/)
+* [瀏覽「工作方法與 AI」完整主題文章](/topics/work-ai/)

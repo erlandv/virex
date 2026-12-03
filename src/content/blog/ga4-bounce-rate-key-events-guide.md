@@ -9,7 +9,7 @@ tags:
   - 跳出率
   - 重要事件
   - 網站數據分析
-category: "數據分析與 GA4"
+category: "行銷與個人品牌"
 draft: false
 schemaType: "Article"
 faq:
@@ -292,4 +292,4 @@ Direct 是直接流量的來源分類，但不代表每個訪客都是手動輸�
 - [行銷指標有哪些？怎麼看懂數據背後的問題？](/blog/marketing-metrics-2026-what-to-track/)
 - [SEO 頁面優化怎麼做？標題、內文與結構檢核](/blog/seo-on-page/)
 - [商業思考入門：從品牌如何賣東西，學會如何行銷自己](/blog/business-thinking-start-guide/)
-- [搜尋與 SEO 主題總覽](/topics/seo/)
+- [搜尋與 SEO 主題總覽](/topics/marketing-brand/)

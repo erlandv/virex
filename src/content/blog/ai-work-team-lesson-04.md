@@ -3,6 +3,7 @@ title: 'AI 背景說明書怎麼寫？用 AI 訪談建立數位分身，讓 AI �
 description: '每次換 AI 工具都要重頭交代背景？我分享如何讓 AI 一問一答訪問你，整理出思考、決策與合作偏好，拆成精簡自訂指令與完整文件，並隨經驗動態更新。'
 publishedDate: '2026-10-14'
 author: '比利陳｜行銷裡的路人甲'
+category: '工作方法與 AI'
 pillar: 'ai-workflow'
 crossPillars:
   - 'positioning'
@@ -223,3 +224,4 @@ ChatGPT 自訂指令可以讓你設定希望 AI 在回覆時考量的資訊，�
 * [AI 角色分工怎麼設？讓 AI 訪問你，建立適合自己的工作角色](/blog/ai-work-team-lesson-03/)
 * [讓不同 AI 員工一起工作：串聯多角色流程](/blog/ai-work-team-lesson-05/)
 * [個人知識管理（PKM）怎麼做？收集、理解到輸出的最小系統（2026）](/blog/personal-knowledge-system-minimal/)
+* [瀏覽「工作方法與 AI」完整主題文章](/topics/work-ai/)
