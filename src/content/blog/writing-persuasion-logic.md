@@ -9,7 +9,7 @@ tags:
   - 內容行銷
   - 故事行銷
   - 說服力
-category: "行銷與個人品牌"
+category: "個人品牌與內容經營"
 featured: false
 boost: false
 draft: false

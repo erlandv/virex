@@ -49,9 +49,9 @@ const REQUIRED_FIELDS = [
 
 const VALID_CATEGORIES = new Set([
   '工作方法與 AI',
-  '行銷與個人品牌',
-  '商業與經營思考',
-  '閱讀、學習與思考',
+  '個人品牌與內容經營',
+  '商業思考與自我經營',
+  '學習、職涯與個人成長',
 ]);
 
 const VALID_TOPIC_SLUGS = new Set([

@@ -8,7 +8,7 @@ tags:
   - SEO
   - On-Page SEO
   - SEO 從零開始
-category: "行銷與個人品牌"
+category: "個人品牌與內容經營"
 featured: false
 draft: false
 schemaType: "Article"

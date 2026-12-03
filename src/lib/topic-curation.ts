@@ -24,12 +24,10 @@ export interface CategoryGroup {
 export const articleOutcomes: Record<string, string> = {
   // === 1. 四大核心主題入門指南（4 篇） ===
   'ai-work-start-guide': '用「選任務、給背景、設分工、查產出」四步驟建立可重複使用的日常 AI 工作法。',
-  'marketing-personal-brand-start-guide': '先判斷自己在哪個階段，再照 3 階段閱讀順序系統性建立行銷與個人品牌基礎。',
   'business-thinking-start-guide': '用四個核心問題看懂一門生意如何成立，也看懂怎麼替自己建立市場定位。',
   'learning-thinking-start-guide': '用「輸入、整理、輸出、判斷」四步驟，把讀過的書與筆記轉化為帶得走的能力。',
 
   // === 2. 打造 AI 工作團隊與工作流（14 篇） ===
-  'ai-work-team-lesson-01': '用「花時間／可標準化／錯誤可承受」三指標挑出最適合先交給 AI 的工作。',
   'ai-work-team-lesson-02': '依任務需求與風險等級挑選免費 AI 工具，不盲目訂閱多套重疊方案。',
   'ai-work-team-lesson-03': '替單一 AI 任務寫出角色、邊界與交付格式，讓輸出穩定可預期。',
   'ai-work-team-lesson-04': '把個人脈絡、偏好與禁忌整理成工作背景檔，減少每次重下指令的成本。',
@@ -52,7 +50,6 @@ export const articleOutcomes: Record<string, string> = {
   'seo-self-study-guide': '依 5 階段順序與 30 天四週行動表，從零系統性自學 SEO 並盯住每週 3 個關鍵指標。',
   'gsc-crawled-not-indexed-fix': '排查「已探索未建立索引」與「已檢索未建立索引」常見原因並排出修復順序。',
   'website-speed-seo-checks': '用行動版體驗、載入效能與基礎技術檢核排除拖累搜尋表現的瓶頸。',
-  'domain-authority-guide': '理解網域權重與搜尋排名的真實關聯，不被第三方分數誤導優化方向。',
   'free-seo-tools': '用 Search Console、GA4 與免費工具建立日常搜尋與流量檢核習慣。',
   'ga4-bounce-rate-key-events-guide': '用每週 10 分鐘 GA4 診斷流程，靠跳出率與重要事件交叉比對找出流量或頁面瓶頸。',
 
@@ -61,27 +58,15 @@ export const articleOutcomes: Record<string, string> = {
   'threads-what-to-post': '建立日常觀察、經驗拆解與提問互動的選題庫，不再每天對著空白框發呆。',
   'threads-no-traffic-diagnosis': '用症狀對照表判斷 Threads 卡在哪個階段，再用 5 個原因與兩週排查法逐項修正。',
   'threads-monetize': '在建立足夠信任與真實需求後，把內容互動順理成章接上電子報、諮詢或產品。',
-  'ig-insights-report-guide': '聚焦 IG 洞察後台真正影響決策的 6 個指標與 3 步驟診斷順序，避開誤讀陷阱。',
 
   // === 5. 行銷策略、定位與廣告投放 ===
-  'ad-budget-new-vs-returning': '區分新客獲取與舊客回購的預算邏輯，避免把回購紅利誤判成投放成效。',
-  'ad-fatigue-frequency-creative-rotation': '看懂 Meta 廣告頻次與受眾飽和訊號，建立有依據的素材輪替與止血節奏。',
-  'ad-performance-reporting-stakeholders': '把複雜廣告報表整理成主管看得懂的週報，直接聚焦轉換率、瓶頸與下一步。',
-  'ads-not-working-diagnosis': '廣告有花錢卻沒轉換時，依受眾、素材、到達頁與商品 offer 依序排查。',
-  'audience-broad-or-focused': '從市場需求、競爭差異與資源三維度，判斷目標客群該收斂在利基還是擴大。',
   'audience-is-not-a-label': '從情境、任務、障礙、替代方案到五個低成本市場需求實測驗證。',
   'content-channel-trust-growth': '把單篇內容、社群互動與長期通路串起來，讓信任隨時間複利。',
   'content-to-product-knowledge-business': '從真實被反覆問到的問題出發，把經驗整理成可交付的知識產品或服務。',
-  'ctr-benchmarks-what-counts-as-good': '拆解 CTR、ROAS 基準該怎麼比，並用 A/B 測試邏輯判斷數據是否真的有效。',
   'digital-marketing-basics': '從消費者發現需求、比較選項到下單的決策路徑，理解數位行銷的通路與資源分配。',
-  'facebook-ads-cost-rising': '拆解 FB／Meta 廣告成本上升的結構原因，排出從素材、受眾到頁面轉換的改善順序。',
-  'influencer-marketing-next-step': '區分曝光型與導購型 KOL 的任務目標，避免用錯指標評估網紅合作成效。',
-  'learn-marketing-roadmap': '零基礎自學行銷的五階段順序，先打底層判斷再學工具與投放。',
-  'marketing-calculator': '快速試算轉換率、客單價與獲客成本對營收的影響，看清數字背後的槓桿。',
   'marketing-diagnosis': '把業績下滑拆解成四段乘法並搭配 90 天三階段修復節奏，找出真正掉的那一段。',
   'marketing-metrics-2026-what-to-track': '挑出真正能指導決策的指標，避免在虛榮數字與複雜報表裡迷失。',
   'marketing-positioning': '從品類與替代方案切入，找到讓顧客一眼記住的品牌與個人定位。',
-  'marketing-team-roles': '看懂行銷團隊常見角色分工與協作介面，一人做事也能借鏡清楚的職責切分。',
   'personal-brand-trust-not-reach': '在工作之餘靠一致觀點與真實經驗累積信任，比盲目追求單篇觸及更長久。',
   'self-media-first-month-positioning-or-posting': '自媒體第一個月先求穩定輸出還是先打磨定位？給出務實的起步順序。',
   'substack-taiwan-newsletter-guide': '了解 Substack 經營與電子報留存做法，把公域讀者慢慢接進私域關係。',
@@ -90,16 +75,10 @@ export const articleOutcomes: Record<string, string> = {
   // === 6. AI 工具、NotebookLM 與知識工作 ===
   'ai-batch-review-analysis': '用 AI 批次整理上百則客戶評論與留言，歸納高頻痛點並產出可排序的產品改善清單。',
   'ai-copywriting-mistakes': '從賣點提煉、餵真實受眾資料到修正 AI 長文案三大毛病的完整解法。',
-  'ai-knowledge-capture-meetings-projects': '用四欄沉澱模板與三步 AI 整理流程，把會議與專案討論留成可查閱的脈絡。',
   'ai-output-quality-check': '交付前四道審核關卡、去 AI 味編輯三動作，以及主管週報實戰流程。',
-  'claude-objection-simulation': '用 AI 模擬客戶或利害關係人的反對意見，提前補齊提案盲點與證據。',
   'claude-vs-chatgpt-proposal': '比較 Claude 與 ChatGPT 在長文梳理、結構拆解與提案草擬上的實際差異。',
   'google-ai-pro-vs-free-limits-family-sharing': '對照免費版與付費方案的額度、模型能力與使用場景，決定該不該升級。',
   'notebooklm-complete-guide-2026': '掌握 NotebookLM 的來源管理、引用查核與研究整理做法，避免變成剪藏倉庫。',
-  'notebooklm-problems-solutions': '針對 NotebookLM 常見的來源限制、摘要失真與整理卡點提供解法。',
-  'notebooklm-vs-claude-internal-docs': '比較 NotebookLM 與 Claude 處理內部文件與報告的強項，建立跨工具分工流程。',
-  'notebooklm-vs-notion-ai-knowledge-base': '釐清 NotebookLM（研究消化）與 Notion（結構沉澱）的分工與搭配方式。',
-  'notebooklm-workplace-research': '把會議逐字稿、報告與參考資料放進 NotebookLM 做快速交叉比對與研究。',
   'one-person-company-ai-work-system': '用角色分工、時間切塊與清楚交付邊界，建立可穩定運作的一人工作系統。',
   'personal-knowledge-system-minimal': '用「收集、理解、輸出」最小可行系統把閱讀與筆記變成可用資產。',
 
@@ -121,7 +100,6 @@ export const articleOutcomes: Record<string, string> = {
   'judgment-in-ai-era': '避開 AI 迎合偏誤並核對證據與代價，用 4 行字決策紀錄表鍛鍊獨立判斷力。',
   'laws-of-communication-book-notes': '從《溝通法則》提煉說服與傾聽的底層原則，轉化為職場提案、向上彙報與日常對話技巧。',
   'learn-new-field-with-ai-30-days': '用 30 天節奏搭配 AI 拆解陌生領域，從看懂名詞走到能做出小成果。',
-  'middle-manager-transition-to-ai-curator-3-stages': '從個人省時、團隊標準到資訊策展的三個階段，把經驗轉化為判斷與決策槓桿。',
   'senior-employees-ai-upskilling-strategy-not-replaced': '資深工作者面對 AI 變化時，把經驗轉化為問題定義與品質把關優勢。',
   'seven-habits-book-notes': '整理《與成功有約》七個習慣、四象限與情感帳戶，放進行銷與自媒體日常決策。',
   'storytelling-marketing-book-notes': '從《故事行銷》提煉情境、轉折與意義連結，讓訊息更容易被記住。',
@@ -142,7 +120,6 @@ export const topics: Topic[] = [
     intro:
       '兼顧正職與個人輸出，靠的是把重複整理交給 AI、把判斷留給自己。這區整理研究、寫作、會議與品質檢查流程，幫你在有限時間裡省下內耗。',
     articleIds: [
-      'ai-work-team-lesson-01',
       'ai-work-team-lesson-02',
       'ai-work-team-lesson-03',
       'ai-work-team-lesson-04',
@@ -176,8 +153,6 @@ export const topics: Topic[] = [
     articleIds: [
       'ai-output-quality-check',
       'claude-vs-chatgpt-proposal',
-      'claude-objection-simulation',
-      'ai-knowledge-capture-meetings-projects',
       'ai-work-team-workflows-meeting-notes',
       'ai-work-team-workflows-market-research',
       'ai-work-team-workflows-customer-reply',
@@ -204,9 +179,6 @@ export const topics: Topic[] = [
       '閱讀與研究資料一多就容易淹沒在筆記裡。這區整理 NotebookLM 的來源管理、交叉比對與排錯方法，幫你在有限時間裡更快消化資料、抽出自己的觀點。',
     articleIds: [
       'notebooklm-complete-guide-2026',
-      'notebooklm-workplace-research',
-      'notebooklm-problems-solutions',
-      'notebooklm-vs-notion-ai-knowledge-base',
     ],
   },
 
@@ -221,10 +193,8 @@ export const topics: Topic[] = [
       '行銷不只是賣貨，也是把你的價值講清楚、讓人看懂為什麼選你。這區從需求、通路與訊息切入，帶你找出卡住轉換或信任的那一段，做出有依據的判斷。',
     articleIds: [
       'marketing-positioning',
-      'learn-marketing-roadmap',
       'audience-is-not-a-label',
       'content-channel-trust-growth',
-      'marketing-team-roles',
       'marketing-metrics-2026-what-to-track',
     ],
   },
@@ -236,9 +206,6 @@ export const topics: Topic[] = [
       '沒人看、沒轉換或成效掉下來時，別急著盲目加碼或推倒重來。這區用拆解與排查順序幫你定位真正的漏水點，先修對地方再動手。',
     articleIds: [
       'marketing-diagnosis',
-      'ads-not-working-diagnosis',
-      'ad-budget-new-vs-returning',
-      'marketing-calculator',
       'sales-forecast-4-methods',
     ],
   },
@@ -263,9 +230,7 @@ export const topics: Topic[] = [
       '看懂數字背後的商業邏輯，才不會被短期波動或表象指標牽著走。這區整理指標挑選、預算分配、營收預估與商業模式拆解，幫你把決策建立在清楚的假設上。',
     articleIds: [
       'marketing-metrics-2026-what-to-track',
-      'marketing-calculator',
       'sales-forecast-4-methods',
-      'ad-budget-new-vs-returning',
       'free-zero-price-business-models',
       'analyze-company-strategy-public-info',
     ],
@@ -313,7 +278,6 @@ export const topics: Topic[] = [
       '不用被複雜報表與工具數字綁架。這區幫你看懂權重訊號、免費工具用法與技術地雷，把心力留在真正影響被搜尋與被點擊的關鍵環節。',
     articleIds: [
       'free-seo-tools',
-      'domain-authority-guide',
       'gsc-crawled-not-indexed-fix',
       'website-speed-seo-checks',
     ],
@@ -330,7 +294,6 @@ export const topics: Topic[] = [
       '在上班與離開之間，先看清自己手上的籌碼與代價。這區整理 35 歲後的市場價值盤點、可攜帶能力與決策判斷，幫你在職場變化裡穩住節奏、長出選擇權。',
     articleIds: [
       'career-strategy-after-35',
-      'middle-manager-transition-to-ai-curator-3-stages',
       'senior-employees-ai-upskilling-strategy-not-replaced',
       'learn-new-field-with-ai-30-days',
     ],
@@ -343,10 +306,7 @@ export const topics: Topic[] = [
       '下班時間有限，學東西不能只靠硬撐。這區把閱讀拆解、知識整理與 AI 輔助學習串起來，幫你把零散資訊變成真正用得上的思考與輸出能力。',
     articleIds: [
       'personal-knowledge-system-minimal',
-      'ai-knowledge-capture-meetings-projects',
       'learn-new-field-with-ai-30-days',
-      'learn-marketing-roadmap',
-      'notebooklm-vs-notion-ai-knowledge-base',
     ],
   },
   {

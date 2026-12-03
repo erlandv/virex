@@ -35,7 +35,7 @@ export const MATRIX_PILLARS: Record<MatrixPillar, PillarMeta> = {
     name: 'Threads 與社群驗證',
     shortName: 'Threads 社群',
     hubHref: '/topics/marketing-brand/',
-    hubLabel: '瀏覽行銷與個人品牌文章',
+    hubLabel: '瀏覽個人品牌與內容經營文章',
     summary: '低成本透過日常短文與電子報驗證觀點，自然累積第一批同頻信任。',
   },
   seo: {
@@ -43,15 +43,15 @@ export const MATRIX_PILLARS: Record<MatrixPillar, PillarMeta> = {
     name: 'SEO 與長青資產',
     shortName: 'SEO 長青資產',
     hubHref: '/topics/marketing-brand/',
-    hubLabel: '瀏覽行銷與個人品牌文章',
+    hubLabel: '瀏覽個人品牌與內容經營文章',
     summary: '從搜尋意圖、結構化寫作到技術排查，把好文章變成 24 小時自然流量。',
   },
   monetization: {
     id: 'monetization',
-    name: '變現與行銷診斷',
-    shortName: '變現與行銷',
+    name: '商業思考與變現',
+    shortName: '商業與變現',
     hubHref: '/topics/business-thinking/',
-    hubLabel: '瀏覽商業與經營思考文章',
+    hubLabel: '瀏覽商業思考與自我經營文章',
     summary: '從需求驗證、商業模式到流量轉換與數據決策，看懂一門生意如何成立。',
   },
 };

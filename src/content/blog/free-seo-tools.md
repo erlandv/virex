@@ -3,7 +3,7 @@ title: '免費 SEO 工具推薦：GSC、GA4 搭配 AI，先把網站看懂'
 description: '個人或中小網站不用一次註冊幾十款 SEO 工具。我分享如何用 Google Search Console 抓搜尋字詞、用 GA4 看進站反應、搭 AI 檢視技術體質與內容架構，並理性看待 DR/DA。'
 publishedDate: '2026-10-30'
 author: '比利陳｜行銷裡的路人甲'
-category: '行銷與個人品牌'
+category: "個人品牌與內容經營"
 pillar: 'seo'
 crossPillars:
   - 'ai-workflow'
@@ -166,11 +166,21 @@ PageSpeed Insights 是 Google 提供的免費網站效能檢測工具，可以�
 
 ## 六、第三方 SEO 權重分數重要嗎？DR、DA 可以參考，但不要當成目標
 
-很多 SEO 工具都會提供網站權重分數，例如 Ahrefs 的 Domain Rating（DR）與 Moz 的 Domain Authority（DA）。這些分數經常被拿來比較不同網站的權重，也容易讓剛開始經營網站的人感到焦慮：例如自己的網站 DR 只有 0 或 3，看到競爭對手已經有 40、50，就會開始懷疑是不是網站還不夠好。
+很多 SEO 工具都會提供網站權重分數，例如 Moz 的 Domain Authority（DA）、Ahrefs 的 Domain Rating（DR）與 Semrush 的 Authority Score（AS）。這些分數經常被拿來比較不同網站的權重，也容易讓剛開始經營網站的人感到焦慮：看到自己的分數只有個位數、對手有四五十，就開始懷疑網站不夠好，甚至花錢去買來路不明的外鏈。
 
-我會在意這些數字，但也知道它們不是 Google 官方的排名指標。DR、DA 都是第三方工具根據各自的資料與計算方式產生的指標，可以拿來觀察網站在外部連結等方面的相對狀況，但不能直接代表 Google 對網站的評價，Google 並不會直接使用 Ahrefs 的 DR 或 Moz 的 DA 作為搜尋排名分數。
+| 權重指標 | 推出工具 | 主要計算依據 | Google 官方是否採用 |
+| :--- | :--- | :--- | :--- |
+| **DA（Domain Authority）** | Moz | 外部連結網域數、連結品質與歷史資料 | 否（僅為第三方估算） |
+| **DR（Domain Rating）** | Ahrefs | 外部連結網域的數量與對方的 DR 強度 | 否（僅為第三方估算） |
+| **AS（Authority Score）** | Semrush | 反向連結、自然流量估算與垃圾連結訊號 | 否（僅為第三方估算） |
 
-所以，如果你的網站 DR、DA 不高，但 GSC 的曝光、點擊與相關搜尋字詞持續增加，這仍然是值得觀察的成長訊號；反過來說，就算第三方工具給了很高的分數，也不代表網站一定有好的搜尋流量。我會把這些分數當成參考資料，而不是每天追逐的目標（詳細原理可參考 [網站權重是什麼？DR、DA 有用嗎？新手看懂權重指標的正確心態](/blog/domain-authority-guide/)）。
+核心事實很單純：**Google 官方並沒有直接使用 DA、DR 或 AS 作為搜尋排名分數**。它們只是第三方工具為了粗略估算外部連結強度而設計的參考值，頂多拿來觀察競爭對手的相對規模，不能拿來當作每天追逐的目標。
+
+對個人網站或中小網站來說，與其花錢洗分數，真正該累積的是三件 Google 看得懂的訊號：
+
+1. **在核心領域持續寫深並做好內部連結**：把主題寫成完整的[主題集群與內部連結](/blog/seo-internal-links/)，讓搜尋引擎清楚理解網站專長。
+2. **寫出別人願意自然引用的內容**：當你的教學、比較表或工具真的解決問題，自然會在社群或文章中被提及。
+3. **盯緊 GSC 與 GA4 的真實成長**：就算 DR、DA 不高，只要 GSC 的曝光、點擊與相關搜尋字詞持續增加，就是最實在的成長證據。
 
 ## 七、免費 SEO 工具的使用順序：先看數據，再決定內容策略
 
@@ -222,7 +232,6 @@ SEO 工具其實不需要準備很多。對我來說，GSC 是觀察搜尋需求
 
 * [SEO 關鍵字怎麼找？從搜尋意圖到長尾詞的實戰方法](/blog/seo-keywords/)
 * [網站速度怎麼檢查？用 PageSpeed Insights 看懂核心網頁指標與改善優先順序](/blog/website-speed-seo-checks/)
-* [網站權重是什麼？DR、DA 有用嗎？新手看懂權重指標的正確心態](/blog/domain-authority-guide/)
 * [GSC「已檢索－目前尚未索引」怎麼辦？常見原因與排查順序](/blog/gsc-crawled-not-indexed-fix/)
 * [GA4 跳出率與重要事件怎麼看？從進站互動判讀內容價值](/blog/ga4-bounce-rate-key-events-guide/)
-* [瀏覽「行銷與個人品牌」完整主題文章](/topics/marketing-brand/)
+* [瀏覽「個人品牌與內容經營」完整主題文章](/topics/marketing-brand/)

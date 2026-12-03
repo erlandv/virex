@@ -9,7 +9,7 @@ tags:
   - 機會成本
   - 職涯規劃
   - 生活平衡
-category: "閱讀、學習與思考"
+category: "學習、職涯與個人成長"
 draft: false
 schemaType: "Article"
 faq:
@@ -198,4 +198,4 @@ crossPillars:
 
 - [上班族自學怎麼安排？從解決問題開始，比硬排學習時間更重要](/blog/working-professional-self-study-guide/)
 - [商業思考入門：從品牌如何賣東西，學會如何行銷自己](/blog/business-thinking-start-guide/)
-- [商業與經營思考主題總覽](/topics/business-thinking/)
+- [商業思考與自我經營主題總覽](/topics/business-thinking/)

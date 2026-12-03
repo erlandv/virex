@@ -9,7 +9,7 @@ tags:
   - 閱讀筆記
   - 學習思考
   - AI 輔助閱讀
-category: "閱讀、學習與思考"
+category: "學習、職涯與個人成長"
 draft: false
 schemaType: "Article"
 faq:
@@ -188,4 +188,4 @@ crossPillars:
 - [上班族自學怎麼安排？從解決問題開始，比硬排學習時間更重要](/blog/working-professional-self-study-guide/)
 - [上班族 AI 入門（2027）：如何把 AI 用進日常工作？從一件麻煩事開始](/blog/ai-work-start-guide/)
 - [商業思考入門：從品牌如何賣東西，學會如何行銷自己](/blog/business-thinking-start-guide/)
-- [商業與經營思考主題總覽](/topics/business-thinking/)
+- [商業思考與自我經營主題總覽](/topics/business-thinking/)

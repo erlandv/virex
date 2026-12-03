@@ -9,7 +9,7 @@ tags:
   - 免費經濟
   - 商業模式
   - 自媒體經營
-category: "商業與經營思考"
+category: "商業思考與自我經營"
 featured: false
 boost: false
 draft: false

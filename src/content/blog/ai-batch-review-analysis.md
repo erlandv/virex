@@ -79,4 +79,4 @@ AI 幫你分完類之後，最後的排序還是得由熟悉業務的人來定�
 
 - [AI 工作流程主題總覽](/topics/work-ai/)
 - [NotebookLM 教學：2026 最新功能實測、提問指令與知識庫建立完整指南](/blog/notebooklm-complete-guide-2026/)
-- [打造你的 AI 工作團隊｜主題 01：工作盤點與第一條 AI 流程](/blog/ai-work-team-lesson-01/)
+- [打造你的 AI 工作團隊｜主題 01：工作盤點與第一條 AI 流程](/blog/ai-work-start-guide/)

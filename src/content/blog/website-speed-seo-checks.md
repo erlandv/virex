@@ -10,7 +10,7 @@ tags:
   - 網站速度
   - Core Web Vitals
   - 技術優化
-category: "行銷與個人品牌"
+category: "個人品牌與內容經營"
 featured: false
 boost: false
 draft: false
@@ -117,6 +117,6 @@ crossPillars:
 
 ## 延伸閱讀
 
-- [行銷與個人品牌主題總覽（含 SEO 與內容策略）](/topics/marketing-brand/)
+- [個人品牌與內容經營主題總覽（含 SEO 與內容策略）](/topics/marketing-brand/)
 - [SEO 文章有寫卻沒流量？先檢查這五個環節](/blog/gsc-crawled-not-indexed-fix/)
 - [SEO 自學怎麼開始？別先急著調版型，照這四步把流量跑起來](/blog/seo-self-study-guide/)

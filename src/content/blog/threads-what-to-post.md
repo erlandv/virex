@@ -9,7 +9,7 @@ tags:
   - 自媒體
   - 寫作技巧
   - 選題策略
-category: "行銷與個人品牌"
+category: "個人品牌與內容經營"
 featured: false
 draft: false
 schemaType: "Article"

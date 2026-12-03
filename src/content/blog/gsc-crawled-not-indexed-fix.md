@@ -9,7 +9,7 @@ tags:
   - Google Search Console
   - 未建立索引
   - 網站架構
-category: "行銷與個人品牌"
+category: "個人品牌與內容經營"
 draft: false
 schemaType: "Article"
 faq:

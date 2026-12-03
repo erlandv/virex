@@ -3,7 +3,7 @@ title: 'AI 工作流怎麼測試與優化？從實際錯誤找原因，讓 AI �
 description: 'AI 工作流程第一次跑得順不代表每次都穩。我分享出錯時先追問原因、提出可驗證修正、實際測試有效後再寫回 Prompt 或工作規範的閉環做法。'
 publishedDate: '2026-10-19'
 author: '比利陳｜行銷裡的路人甲'
-category: '工作方法與 AI'
+category: "工作方法與 AI"
 pillar: 'ai-workflow'
 crossPillars:
   - 'positioning'
@@ -115,7 +115,7 @@ matrixRole: 'howto'
 1. **每次使用 Prompt 執行**：有些工作是我每次都會貼上一份 Prompt，讓 AI 按照指令完成任務。這種情況下，如果發現原本的 Prompt 有問題，就請 AI 修改原本的 Prompt，並提供完整的新版本，之後每次執行都使用更新後的版本。
 2. **先建立工作規範，再交付不同任務**：有些工作不是每次都貼上一大段 Prompt，而是先讓 AI 理解一套工作規範（例如這個工作負責什麼、應該怎麼執行、產出要符合哪些要求、遇到特殊情況怎麼處理），接著每次只需要提供新的任務，AI 就能按照原本的規範執行。如果發現問題，就請 AI 把這次確認有效的修正內容，更新到原本的工作規範。
 
-這兩種方式沒有哪個一定比較好，主要看工作本身的使用情境：如果是單純、重複性高的任務，固定 Prompt 可能就夠了；如果需要持續接收不同任務，先建立工作規範會比較方便。若想把這類實戰經驗整理成可複用的知識資產，也可參考[AI 怎麼幫你整理會議與專案經驗？把做完的事變成可複用的知識](/blog/ai-knowledge-capture-meetings-projects/)。
+這兩種方式沒有哪個一定比較好，主要看工作本身的使用情境：如果是單純、重複性高的任務，固定 Prompt 可能就夠了；如果需要持續接收不同任務，先建立工作規範會比較方便。若想把這類實戰經驗整理成可複用的知識資產，也可參考[AI 怎麼幫你整理會議與專案經驗？把做完的事變成可複用的知識](/blog/ai-work-team-workflows-meeting-notes/)。
 
 > **工作規範更新提示詞**
 >
@@ -196,6 +196,6 @@ matrixRole: 'howto'
 
 * [多個 AI 工具怎麼協作？從工作交接到跨 AI 接力的實際做法](/blog/ai-work-team-lesson-05/)
 * [AI 產出品質怎麼把關？我用來避免「看起來很像、實際不能用」的 5 個檢查步驟](/blog/ai-output-quality-check/)
-* [AI 怎麼幫你整理會議與專案經驗？把做完的事變成可複用的知識](/blog/ai-knowledge-capture-meetings-projects/)
+* [AI 怎麼幫你整理會議與專案經驗？把做完的事變成可複用的知識](/blog/ai-work-team-workflows-meeting-notes/)
 * [內容創作 AI 工作流怎麼設計？從選題、草稿到潤稿的實戰拆解](/blog/ai-work-team-workflows-content-creation/)
 * [瀏覽「工作方法與 AI」完整主題文章](/topics/work-ai/)

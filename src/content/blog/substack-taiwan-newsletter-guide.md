@@ -9,7 +9,7 @@ tags:
   - 電子報經營
   - 個人品牌
   - 內容變現
-category: "行銷與個人品牌"
+category: "個人品牌與內容經營"
 draft: false
 schemaType: "Article"
 faq:
@@ -114,7 +114,7 @@ Substack 有自己的讀者網絡，但我還是會建議創作者透過其他�
 * **個人網站**：在文章頁面、首頁或適合的位置放置訂閱表單（Substack 也提供可嵌入網站的訂閱表單，讓讀者直接在網站訂閱，不必每次跳轉到 Substack）。
 * **其他社群與電子報**：在原本就有讀者的地方，讓大家知道你也有經營 Substack。
 
-若還在規劃整體內容與個人品牌起手式，可參考 [行銷與個人品牌新手入門（2027）：從目標開始，找到適合自己的經營方式](/blog/marketing-personal-brand-start-guide/)。
+若還在規劃整體內容與個人品牌起手式，可參考 [行銷與個人品牌新手入門（2027）：從目標開始，找到適合自己的經營方式](/blog/personal-brand-trust-not-reach/)。
 
 ---
 
@@ -219,8 +219,8 @@ Substack 的文章發布與電子報寄送整合在一起，你可以選擇發�
 
 ## 延伸閱讀
 
-- [行銷與個人品牌新手入門（2027）：從目標開始，找到適合自己的經營方式](/blog/marketing-personal-brand-start-guide/)
+- [行銷與個人品牌新手入門（2027）：從目標開始，找到適合自己的經營方式](/blog/personal-brand-trust-not-reach/)
 - [把內容變成知識產品：從免費分享到付費交付的轉換路線](/blog/content-to-product-knowledge-business/)
 - [免費商業模式怎麼賺錢？四種常見結構與轉換邏輯](/blog/free-zero-price-business-models/)
 - [個人品牌建立信任而不是只追曝光](/blog/personal-brand-trust-not-reach/)
-- [瀏覽「行銷與個人品牌」完整主題文章](/topics/marketing-brand/)
+- [瀏覽「個人品牌與內容經營」完整主題文章](/topics/marketing-brand/)

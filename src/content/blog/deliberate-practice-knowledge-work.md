@@ -3,13 +3,13 @@ title: "工作能力如何持續提升？從實際工作、框架運用到跨領
 description: "知識工作沒有標準答案，怎麼讓工作能力持續進步？從框架輔助思考、在完整任務中累積經驗、跨領域閱讀借鏡到外部請教與 FAQ，整理可落地的提升方式。"
 publishedDate: 2026-12-02T07:40:00+08:00
 updatedDate: 2026-12-03T17:50:00+08:00
-author: "比利陳 Billy Chen"
+author: "比利陳｜行銷裡的路人甲"
 tags:
   - 工作能力提升
   - 知識工作
   - 思考框架
   - 跨領域閱讀
-category: "工作方法與 AI"
+category: "學習、職涯與個人成長"
 draft: false
 schemaType: "Article"
 faq:

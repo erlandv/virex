@@ -9,7 +9,7 @@ tags:
   - 納瓦爾寶典
   - 槓桿
   - 個人品牌
-category: "閱讀、學習與思考"
+category: "學習、職涯與個人成長"
 featured: false
 boost: false
 draft: false

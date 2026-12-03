@@ -112,6 +112,6 @@ sources:
 
 ## 延伸閱讀
 
-- [會議與專案資料怎麼沉澱成知識庫？四欄模板與 AI 整理法](/blog/ai-knowledge-capture-meetings-projects/)
+- [會議與專案資料怎麼沉澱成知識庫？四欄模板與 AI 整理法](/blog/ai-work-team-workflows-meeting-notes/)
 - [一人公司怎麼運作？用 AI 建立可穩定交付的工作系統（2027）](/blog/one-person-company-ai-work-system/)
-- [閱讀、學習與思考主題總覽](/topics/learning-thinking/)
+- [學習、職涯與個人成長主題總覽](/topics/learning-thinking/)

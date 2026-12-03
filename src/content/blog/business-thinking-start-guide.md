@@ -9,7 +9,7 @@ tags:
   - 個人品牌
   - 職涯發展
   - 行銷思維
-category: "商業與經營思考"
+category: "商業思考與自我經營"
 draft: false
 schemaType: "Article"
 faq:
@@ -171,7 +171,7 @@ crossPillars:
 
 ## 延伸閱讀
 
-- [商業與經營思考主題總覽](/topics/business-thinking/)
-- [個人品牌怎麼開始？先搞懂定位、內容與受眾關係](/blog/marketing-personal-brand-start-guide/)
+- [商業思考與自我經營主題總覽](/topics/business-thinking/)
+- [個人品牌怎麼開始？先搞懂定位、內容與受眾關係](/blog/personal-brand-trust-not-reach/)
 - [如何分析一家公司？從公開資訊拆解經營與競爭策略](/blog/analyze-company-strategy-public-info/)
 - [產品定價策略怎麼訂？成本、競爭與價值定價比較與實戰建議](/blog/pricing-strategy-value-based-guide/)

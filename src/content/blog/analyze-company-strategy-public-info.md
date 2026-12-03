@@ -9,7 +9,7 @@ tags:
   - 商業策略
   - 企業分析
   - 商業思考
-category: "商業與經營思考"
+category: "商業思考與自我經營"
 featured: false
 boost: false
 draft: false
@@ -106,5 +106,5 @@ sources:
 
 ## 延伸閱讀
 
-- [商業與經營思考主題總覽](/topics/business-thinking/)
+- [商業思考與自我經營主題總覽](/topics/business-thinking/)
 - [業績掉了，先查哪一段？行銷漏斗五段診斷法](/blog/marketing-diagnosis/)

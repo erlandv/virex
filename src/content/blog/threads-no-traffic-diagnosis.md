@@ -9,7 +9,7 @@ tags:
   - 內容定位
   - 社群互動
   - 流量診斷
-category: "行銷與個人品牌"
+category: "個人品牌與內容經營"
 draft: false
 schemaType: "Article"
 faq:
@@ -74,7 +74,7 @@ crossPillars:
 * 你希望吸引的人，會不會對這些內容有興趣？
 * 讀者看完幾篇之後，能不能理解這個帳號的特色？
 
-這些問題沒有標準答案，但可以幫助你重新確認自己的內容方向。若還在釐清個人定位與內容方向，可參考 [個人品牌怎麼開始？先搞懂定位、內容與受眾關係](/blog/marketing-personal-brand-start-guide/)。
+這些問題沒有標準答案，但可以幫助你重新確認自己的內容方向。若還在釐清個人定位與內容方向，可參考 [個人品牌怎麼開始？先搞懂定位、內容與受眾關係](/blog/personal-brand-trust-not-reach/)。
 
 ---
 
@@ -160,7 +160,7 @@ crossPillars:
 
 ## 延伸閱讀
 
-- [個人品牌怎麼開始？先搞懂定位、內容與受眾關係](/blog/marketing-personal-brand-start-guide/)
+- [個人品牌怎麼開始？先搞懂定位、內容與受眾關係](/blog/personal-brand-trust-not-reach/)
 - [行銷診斷怎麼做？先找出問題出在哪一段，再決定怎麼改](/blog/marketing-diagnosis/)
 - [Threads 變現怎麼做？從內容信任到商品轉換](/blog/threads-monetize/)
 - [社群與 Threads 經營主題總覽](/topics/marketing-brand/)

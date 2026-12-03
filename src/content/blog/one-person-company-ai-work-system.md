@@ -3,7 +3,7 @@ title: '一人公司怎麼運作？從 AI 協作、工作流程到時間管理�
 description: '一人公司不用一開始就拆成龐大 AI 團隊或搞複雜自動化。我分享從與 AI 釐清事業方向、實測分工、固定穩定流程、依精神狀態排程到對外交付把關的實戰做法。'
 publishedDate: '2026-10-24'
 author: '比利陳｜行銷裡的路人甲'
-category: '工作方法與 AI'
+category: "商業思考與自我經營"
 pillar: 'ai-workflow'
 crossPillars:
   - 'monetization'

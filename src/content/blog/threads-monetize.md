@@ -9,7 +9,7 @@ tags:
   - 自媒體
   - 社群互動
   - 導流變現
-category: "行銷與個人品牌"
+category: "個人品牌與內容經營"
 featured: false
 draft: false
 schemaType: "Article"

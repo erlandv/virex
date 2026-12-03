@@ -3,7 +3,7 @@ title: 'AI 工作流程模板大全：13 組可直接複製的 AI 提示詞'
 description: '整理 13 組可直接複製的訪談式 AI 工作流程提示詞，涵蓋流程建立、角色分工、任務交接、品質檢查與工具替換，按需取用不用一次全套上陣。'
 publishedDate: '2026-10-20'
 author: '比利陳｜行銷裡的路人甲'
-category: '工作方法與 AI'
+category: "工作方法與 AI"
 pillar: 'ai-workflow'
 crossPillars:
   - 'positioning'

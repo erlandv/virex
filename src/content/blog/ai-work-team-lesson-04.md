@@ -3,7 +3,7 @@ title: 'AI 背景說明書怎麼寫？用 AI 訪談建立數位分身，讓 AI �
 description: '每次換 AI 工具都要重頭交代背景？我分享如何讓 AI 一問一答訪問你，整理出思考、決策與合作偏好，拆成精簡自訂指令與完整文件，並隨經驗動態更新。'
 publishedDate: '2026-10-14'
 author: '比利陳｜行銷裡的路人甲'
-category: '工作方法與 AI'
+category: "工作方法與 AI"
 pillar: 'ai-workflow'
 crossPillars:
   - 'positioning'

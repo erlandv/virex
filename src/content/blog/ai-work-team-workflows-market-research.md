@@ -141,5 +141,5 @@ crossPillars:
 - [AI 工作流程與工具主題總覽](/topics/work-ai/)
 - [我想用 AI 做資料、評論與研究分析（專屬路線）](/topics/work-ai/)
 - [AI 產出怎麼檢查才不出包？交付四道關卡與資安 5 底線](/blog/ai-output-quality-check/)
-- [客戶簡報前用 Claude 跑反對意見模擬](/blog/claude-objection-simulation/)
+- [客戶簡報前用 Claude 跑反對意見模擬](/blog/claude-vs-chatgpt-proposal/)
 - [NotebookLM 完整實戰指南：讀透研究報告與訪談逐字稿](/blog/notebooklm-complete-guide-2026/)
