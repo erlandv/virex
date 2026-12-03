@@ -4,7 +4,7 @@ description: >-
   很多人做 SEO 天天盯著 DA、DR 等網站權重分數焦慮。這篇用白話講清楚網站權重其實是第三方工具估算值，以及比起追分數，你真正該先看懂的 GSC 與內容指標。
 publishedDate: 2023-03-27T01:00:00Z
 updatedDate: 2026-11-27T00:00:00+08:00
-author: 比利陳 Billy Chen
+author: "比利陳｜行銷裡的路人甲"
 tags:
   - SEO
   - 網站權重

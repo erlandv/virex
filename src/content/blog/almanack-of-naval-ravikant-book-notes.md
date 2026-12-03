@@ -3,7 +3,7 @@ title: "《納瓦爾寶典》重點整理與心得：專屬知識、三種槓桿
 description: 收入只隨工作時數增加，成長終究會被時間限制。這篇讀《納瓦爾寶典》，整理財富與金錢的差別、專屬知識、三種槓桿、Productize Yourself，以及在 AI 時代怎麼應用。
 publishedDate: 2026-11-28T09:10:00+08:00
 updatedDate: 2026-11-28T09:10:00+08:00
-author: 比利陳 Billy Chen
+author: "比利陳｜行銷裡的路人甲"
 tags:
   - 書籍閱讀
   - 納瓦爾寶典

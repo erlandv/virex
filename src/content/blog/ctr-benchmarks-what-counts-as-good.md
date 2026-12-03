@@ -4,7 +4,7 @@ description: >-
   CTR 1% 算好嗎？點擊率或轉換率低，到底該換素材還是改受眾？這篇整合三層比較基準、五段漏斗排查表、素材與受眾拆解判斷，以及 2 天 1,000 元就能看出勝負的 A/B 測試做法。
 publishedDate: 2023-04-18T01:00:00Z
 updatedDate: 2026-11-27T00:00:00+08:00
-author: 比利陳 Billy Chen
+author: "比利陳｜行銷裡的路人甲"
 tags:
   - CTR
   - ROAS

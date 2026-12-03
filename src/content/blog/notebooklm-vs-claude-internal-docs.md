@@ -4,7 +4,7 @@ description: >-
   NotebookLM 適合丟進大量原始資料反覆查證與拆解，Claude 適合把確認過的重點寫成報告、簡報或提案。從實際工作流看兩個工具怎麼分工最順手。
 publishedDate: 2026-04-22T15:34:21Z
 updatedDate: 2026-11-27T00:00:00+08:00
-author: 比利陳 Billy Chen
+author: "比利陳｜行銷裡的路人甲"
 tags:
   - 工具比較評測
 category: "工作方法與 AI"

@@ -18,7 +18,7 @@ export const description =
 export const url = 'https://www.billy4select.com';
 
 /** 作者名稱 */
-export const author = '比利陳 Billy Chen';
+export const author = '比利陳｜行銷裡的路人甲';
 
 /** 文章作者盒用的短自介 */
 export const authorBio =

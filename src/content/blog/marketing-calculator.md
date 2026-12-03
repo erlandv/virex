@@ -4,7 +4,7 @@ description: >-
   整理廣告投放必備的七個核心公式（CPM、CTR、CPC、CVR、CPA、ROAS、ROI）、毛利損益平衡 ROAS 對照表、ROAS 與 ROI 真實差異，以及看報表不踩坑的判讀順序。
 publishedDate: 2023-04-24T01:00:00Z
 updatedDate: 2026-11-27T00:00:00+08:00
-author: 比利陳 Billy Chen
+author: "比利陳｜行銷裡的路人甲"
 tags:
   - 行銷指標
   - ROAS

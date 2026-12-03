@@ -4,7 +4,7 @@ description: >-
   覺得 Facebook 廣告越來越貴、投不動了嗎？別急著馬上放棄或亂換平台。這篇拆解廣告變貴的三個真實原因，以及怎麼看轉換率跟 GA4 跳出率判斷問題在哪。
 publishedDate: 2023-06-06T01:00:00Z
 updatedDate: 2026-11-27T00:00:00+08:00
-author: 比利陳 Billy Chen
+author: "比利陳｜行銷裡的路人甲"
 tags:
   - Facebook 廣告
   - CPM

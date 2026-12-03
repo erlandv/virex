@@ -3,7 +3,7 @@ title: "SEO 文章結構怎麼寫？標題、首段、H2、圖片與 On-Page 六
 description: "同樣的知識深度，文章結構對不對排名差很多。這篇整理發布前 10 分鐘就能跑完的 SEO On-Page 六項檢查標準、好壞標題與首段實例對照，以及最常見的 3 個排版地雷。"
 publishedDate: 2026-11-20T00:00:00Z
 updatedDate: 2026-11-30T00:00:00+08:00
-author: "比利陳 Billy Chen"
+author: "比利陳｜行銷裡的路人甲"
 tags:
   - SEO
   - On-Page SEO

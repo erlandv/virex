@@ -4,7 +4,7 @@ description: >-
   NotebookLM 怎麼用最有效？這篇完整實戰指南涵蓋 2027 功能速查、上傳前四項準備、五種高精準提問指令、Audio Overview 語音摘要實測與兩大限制解法，幫你把難啃的資料變成可用知識庫。
 publishedDate: 2026-04-23T00:00:00Z
 updatedDate: 2026-11-27T00:00:00+08:00
-author: 比利陳 Billy Chen
+author: "比利陳｜行銷裡的路人甲"
 tags:
   - NotebookLM教學
 category: "工作方法與 AI"

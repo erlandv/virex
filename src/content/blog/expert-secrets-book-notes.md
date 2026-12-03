@@ -3,7 +3,7 @@ title: "《專家機密》重點整理與心得：銷售漏斗、價值階梯與
 description: "有專業、有粉絲，卻始終沒人付費？問題可能是還沒設計出從認識到付費的路徑。這篇讀《專家機密》（Expert Secrets），整理新機會、Big Domino、頓悟橋、銷售漏斗與價值階梯。"
 publishedDate: 2026-11-28T09:40:00+08:00
 updatedDate: 2026-11-28T09:40:00+08:00
-author: 比利陳 Billy Chen
+author: "比利陳｜行銷裡的路人甲"
 tags:
   - 書籍閱讀
   - 專家機密

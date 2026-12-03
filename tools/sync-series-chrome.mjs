@@ -213,7 +213,7 @@ function footBlock(series) {
 <footer id="sr-foot" class="sr-foot foot footer">
   <div class="sr-foot-in">
     <div class="sr-foot-brand">
-      <b>比利陳 Billy Chen</b>
+      <b>比利陳｜行銷裡的路人甲</b>
       <p>不用把現在的生活推倒重來。陪你在工作之餘透過閱讀、輸出與實戰思維，為生活多長出選擇權。</p>
       <span class="sr-theme-space" aria-hidden="true"></span>
       <a class="sr-cta" href="https://billy4select.substack.com/" target="_blank" rel="noopener">訂閱電子報</a>

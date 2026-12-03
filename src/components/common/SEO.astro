@@ -197,7 +197,7 @@ const entityGraph = {
 <meta name="title" content={fullTitle} />
 <meta name="description" content={description} />
 {noindex && <meta name="robots" content="noindex, follow" />}
-<meta name="author" content={author || entityConfig.personName} />
+<meta name="author" content={author || entityConfig.canonicalBrand} />
 {tags.length > 0 && <meta name="keywords" content={tags.join(', ')} />}
 
 <link rel="canonical" href={canonicalURL} />

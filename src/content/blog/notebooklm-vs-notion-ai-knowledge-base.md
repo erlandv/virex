@@ -4,7 +4,7 @@ description: >-
   NotebookLM 比較像放原始資料的研究資料庫，Notion 則是篩選整理後的雲端結果資料庫。從實際工作流程看兩者的差別，以及什麼時候該一起用。
 publishedDate: 2026-04-21T13:48:52Z
 updatedDate: 2026-11-27T00:00:00+08:00
-author: 比利陳 Billy Chen
+author: "比利陳｜行銷裡的路人甲"
 tags:
   - 工具比較評測
   - 知識管理

@@ -4,7 +4,7 @@ description: >-
   網頁開太慢會讓手機讀者直接關掉，連帶拖累 SEO 表現。這篇整理 Core Web Vitals 紅黃綠燈門檻速查表、非工程師也能先修的前 3 項，以及「實驗室分數 vs 真實用戶數據」的關鍵判讀提醒。
 publishedDate: 2026-05-04T01:00:00Z
 updatedDate: 2026-12-02T00:00:00+08:00
-author: 比利陳 Billy Chen
+author: "比利陳｜行銷裡的路人甲"
 tags:
   - SEO
   - 網站速度

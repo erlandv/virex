@@ -5,7 +5,7 @@ description: >-
   Claude 和 ChatGPT 在提案寫作上的真實差異。
 publishedDate: 2026-04-20T09:22:18Z
 updatedDate: 2026-11-27T00:00:00Z
-author: 比利陳 Billy Chen
+author: "比利陳｜行銷裡的路人甲"
 tags:
   - 工具比較評測
   - 行銷文案

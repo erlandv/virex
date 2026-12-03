@@ -3,7 +3,7 @@ title: "搜尋意圖是什麼？4 種類型與判斷方法，先看搜尋者要�
 description: 搜尋意圖不是把關鍵字硬分成四類，而是理解搜尋者此刻要解決的問題。本文說明如何觀察搜尋結果、辨認混合意圖，以及決定頁面形式。
 publishedDate: 2023-04-11T01:00:00Z
 updatedDate: 2026-11-26T09:00:00Z
-author: 比利陳 Billy Chen
+author: "比利陳｜行銷裡的路人甲"
 tags:
   - SEO
   - 搜尋意圖

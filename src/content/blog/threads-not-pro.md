@@ -3,7 +3,7 @@ title: "Threads 新手入門與定位指南：不靠專家頭銜也能開始（�
 description: "想經營 Threads 卻覺得不夠專業、不知道要不要先定人設，或猶豫該經營 Threads 還是 IG？這篇從聊天室心態、起步素材、品牌邊界到平台分工一次整理。"
 publishedDate: 2026-11-19T00:00:00Z
 updatedDate: 2026-12-01T00:00:00+08:00
-author: "比利陳 Billy Chen"
+author: "比利陳｜行銷裡的路人甲"
 tags:
   - Threads
   - 自媒體

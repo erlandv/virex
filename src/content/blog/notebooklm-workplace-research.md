@@ -4,7 +4,7 @@ description: >-
   收到一堆產業報告或客戶訪談，整理完卻還是下不了判斷？分享我用 NotebookLM 做職場研究的實際順序：先問架構、逐點問為什麼，最後怎麼脫離 AI 生硬文字，整理出自己的觀點。
 publishedDate: 2026-04-24T00:00:00Z
 updatedDate: 2026-11-27T00:00:00+08:00
-author: 比利陳 Billy Chen
+author: "比利陳｜行銷裡的路人甲"
 tags:
   - NotebookLM教學
   - 工作方法

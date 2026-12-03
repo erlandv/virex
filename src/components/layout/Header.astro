@@ -3,6 +3,7 @@
  * Header - 全站導覽與文章搜尋入口
  */
 import { siteConfig } from '@/config';
+import { getPublishedPosts } from '@/lib/blog';
 import { Icon } from 'astro-icon/components';
 import ThemeToggle from '@ui/ThemeToggle.astro';
 import BlogSearch from '@/components/blog/BlogSearch.astro';
@@ -10,6 +11,7 @@ import type { FeatureFlags } from '@/lib/types';
 
 const { features, navigation } = siteConfig;
 const { header: headerNav } = navigation;
+const totalPostCount = (await getPublishedPosts()).length;
 
 // 根據 Feature Flags 過濾導覽專案
 const mainNavItems = headerNav.main.filter(
@@ -52,7 +54,7 @@ const isActive = (href: string) => {
             {siteConfig.name.split(' | ')[0]}
           </span>
           <span class="text-[10px] md:text-xs text-text-muted mt-1 font-medium">
-            {siteConfig.name.split(' | ')[1] || '比利陳 Billy Chen'}
+            {siteConfig.name.split(' | ')[1] || '行銷裡的路人甲'}
           </span>
         </div>
       </a>
@@ -128,15 +130,15 @@ const isActive = (href: string) => {
                     <div class="mt-2 flex items-center justify-between border-t border-border px-3 pt-2.5 pb-0.5 text-xs">
                       <a
                         href={item.href}
-                        class="font-semibold text-primary transition-colors hover:text-primary-dark"
+                        class="font-semibold tabular-nums text-primary transition-colors hover:text-primary-dark"
                       >
-                        查看全部{item.label}總覽 →
+                        全部 {item.children.length} 大主題 →
                       </a>
                       <a
                         href="/blog/"
-                        class="font-medium text-text-muted transition-colors hover:text-text"
+                        class="font-medium tabular-nums text-text-muted transition-colors hover:text-text"
                       >
-                        依時間看全部文章 →
+                        全部 {totalPostCount} 篇 →
                       </a>
                     </div>
                   </div>

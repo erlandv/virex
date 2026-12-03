@@ -3,7 +3,7 @@ title: "Threads 要發什麼？10 個選題切入點、對話感寫法與三步�
 description: "打開 Threads 編輯器一片空白、寫出來像報告沒人回？這篇整理情緒／認知／資訊三種價值配比、10 個馬上能動筆的選題入口、15 分鐘語音破冰法，以及「停下來→共鳴感→留下來」完整寫作公式。"
 publishedDate: 2026-11-19T00:00:00Z
 updatedDate: 2026-11-30T00:00:00+08:00
-author: "比利陳 Billy Chen"
+author: "比利陳｜行銷裡的路人甲"
 tags:
   - Threads
   - 自媒體

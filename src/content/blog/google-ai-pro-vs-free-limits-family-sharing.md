@@ -3,7 +3,7 @@ title: "Google AI Pro（Gemini）值得買嗎（2027）？費用與額度實測"
 description: "Google AI Pro（Gemini）每月 NT$ 650 值得買嗎？這篇以整批上傳檔案、5 小時額度的實際消耗為基礎，比較 ChatGPT、Claude 的費用，並整理家庭共享規則與買後的工作流設定。"
 publishedDate: 2026-11-27T12:00:00+08:00
 updatedDate: 2026-11-28T10:30:00+08:00
-author: 比利陳 Billy Chen
+author: "比利陳｜行銷裡的路人甲"
 tags:
   - Google AI Pro
   - Gemini

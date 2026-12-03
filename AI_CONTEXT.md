@@ -9,7 +9,7 @@
 - **正式網站**：`https://www.billy4select.com`（比利陳｜行銷裡的路人甲）
 - **技術棧**：Astro 5 + Tailwind CSS v4 + Cloudflare Pages（Wrangler）+ Pagefind 全文檢索 + Satori OG 圖產生器
 - **設計規範書**：根目錄 `DESIGN.md`（風格 B：俐落工具書／現代知識庫＋Emil Kowalski 設計工程原則；凡前端畫面與元件修改前必讀）
-- **主要作者**：比利陳 Billy Chen（`src/config/site.ts`）
+- **主要作者**：比利陳｜行銷裡的路人甲（`src/config/site.ts`）
 
 ---
 
@@ -69,7 +69,7 @@
 - [ ] **P3-3（商業與經營思考進階擴充）**：在「商業與經營思考」分類（目前 9 篇）補寫 3 篇高搜尋意圖長文（一人公司最小財報、免費與付費內容邊界、以終為始／離錢最近專案取捨）。
 - [ ] **P3-4（長尾流量互動工具）**：新增 1 支輕量前端互動計算機（如損益兩平 ROAS／定價試算器），計算結果導向對應教學與電子報。
 - [x] **P3-5（盤點異常批次修復）**：已完成前 5 項優先清單與高確定性結構修復（24＋1 篇分類／主題連結、6 篇書評日期倒置、`themes.ts` 與 `start-here.astro` 脫鉤標題／摘要同步、`topic-curation.ts` 4 處舊 `series.href` 與 3 筆極短摘要、零入站孤島歸零、2 篇低出站補內鏈）。
-- [ ] **P3-6（待評估項目）**：由使用者評估後再決定是否執行：① `author` 欄位統一（`比利陳 Billy Chen` 76 篇 vs `比利陳｜行銷裡的路人甲` 16 篇）；② 8 篇 `< 1,000 字` 薄內容深化；③ 6 組重疊文章定位改寫／整併；④ 7 處跨頁按鈕微文案對齊「全部 {N} 篇」；⑤ 14 篇時效文季度覆核與 35 篇 `testedAt` 補齊；⑥ `topic-curation.ts`／`themes.ts` 其餘短摘要是否拉長至 35–55 字。
+- [ ] **P3-6（待評估項目）**：由使用者評估後再決定是否執行：① 8 篇 `< 1,000 字` 薄內容深化；② 6 組重疊文章定位改寫／整併；③ 14 篇時效文季度覆核與 35 篇 `testedAt` 補齊；④ `topic-curation.ts`／`themes.ts` 其餘短摘要是否拉長至 35–55 字。（已完成：`author` 全站統一為「比利陳｜行銷裡的路人甲」、7 處跨頁按鈕微文案對齊「全部 {N} 篇」）
 
 ---
 
@@ -77,6 +77,7 @@
 
 | 日期 | 任務摘要 | 改動檔案 | 狀態 |
 | --- | --- | --- | --- |
+| 2026-12-02 | 統一全站 92 篇文章 `author` frontmatter（批次更新 76 篇 `比利陳 Billy Chen` → `比利陳｜行銷裡的路人甲`，保留原有 16 篇不變）與站點作者預設值（`site.ts`、`SEO.astro`、`Header.astro`、`sync-series-chrome.mjs`）；並將 `index.astro`、`start-here.astro`、`topics/[topic].astro`、`Header.astro` 共 7 處跨頁導引按鈕微文案對齊 `DESIGN.md` 第 6 節「全部 {N} 篇」與 `tabular-nums` | `src/content/blog/*.md` (76 篇), `src/config/site.ts`, `src/components/common/SEO.astro`, `src/components/layout/Header.astro`, `src/pages/index.astro`, `src/pages/start-here.astro`, `src/pages/topics/[topic].astro`, `tools/sync-series-chrome.mjs`, `AI_CONTEXT.md` | 已上線 |
 | 2026-12-02 | 完成盤點優先清單收尾與所有高確定性結構修復：修正 `content-channel-trust-growth.md` 非標準分類；同步 `start-here.astro` 6 處脫鉤標題與 `themes.ts` 起點摘要；補齊 `threads-what-to-post`、`ai-work-start-guide`、`lesson-01/02`、`audience-broad-or-focused`、`how-ai-changes-cost-and-competition` 內鏈（零入站孤島與低出站雙雙歸零）；修正 `topic-curation.ts` 4 處舊版 `series.href` 與 3 筆極短摘要（`check-content.mjs` 0 致命錯誤） | `src/pages/start-here.astro`, `src/lib/themes.ts`, `src/lib/topic-curation.ts`, `src/content/blog/*.md` (7 篇), `AI_CONTEXT.md` | 已上線 |
 | 2026-12-02 | 完成全站 92 篇文章盤點報告（`reports/articles-audit.md`）並批次修復盤點異常：補齊／修正 24 篇文章 `category` 與四大主題頁連結（4 處舊 `/topics/` 替換、16 篇文末補主題頁內鏈）、修正 6 篇書籍導讀 `updatedDate < publishedDate` 倒置、同步 `src/lib/themes.ts` 13 處脫鉤標題與 3 處學習成果摘要（`check-content.mjs` 0 致命錯誤） | `reports/articles-audit.md`, `src/content/blog/*.md` (30 篇), `src/lib/themes.ts`, `AI_CONTEXT.md` | 已上線 (`c15d57f`) |
 | 2026-12-02 | 改寫全站殘留未渲染 LaTeX 公式（`mvp-validation-and-break-even-guide.md` 共 3 處）為符合風格 B 的半形純文字與語意 HTML 算式區塊（`tabular-nums`、`border-border`、`bg-surface`），並在 `tools/check-content.mjs` 新增未渲染 LaTeX 公式防呆檢查（偵測 `$$` 與 `\frac`/`\text`/`\mathbf`/`\times`/`\div`/`\sum`/`\sqrt`，自動排除程式碼區塊與行內反引號） | `src/content/blog/mvp-validation-and-break-even-guide.md`, `tools/check-content.mjs`, `AI_CONTEXT.md` | 已上線 |
@@ -86,4 +87,3 @@
 | 2026-12-02 | 建立根目錄獨立設計規範書 `DESIGN.md`（整合風格 B 視覺系統與 Emil Kowalski 設計工程原則），並同步更新 `AGENTS.md`（第 1、6、7 節改以 `DESIGN.md` 為唯一規範來源）與 `AI_CONTEXT.md` | `DESIGN.md`, `AGENTS.md`, `AI_CONTEXT.md` | 已上線 |
 | 2026-12-02 | 建立 `AGENTS.md` 第 7 節 UI & Layout Guardrails 與風格 B 視覺設計語言規範；統一 `privacy`/`disclaimer` 為 `max-w-4xl`；修復 `ContactForm`/`CTA`/`AnnouncementBar`/`BaseLayout` 深色模式色票；刪除未使用 `ui/ThemePostRow.astro`；清零全站 `astro check` 26 項型別錯誤（0 errors, 0 warnings） | `AGENTS.md`, `src/content.config.ts`, `src/pages/privacy.astro`, `src/pages/disclaimer.astro`, `src/pages/topics/[topic].astro`, `src/pages/index.astro`, `src/pages/testimonials.astro`, `src/pages/blog/tag/[tag].astro`, `src/layouts/BaseLayout.astro`, `src/layouts/BlogLayout.astro`, `src/lib/blog.ts`, `src/lib/content-matrix.ts`, `src/components/blog/ThemePostRow.astro`, `src/components/blog/SeriesNav.astro`, `src/components/series/PillarMatrixSection.astro`, `src/components/forms/ContactForm.astro`, `src/components/sections/marketing/CTA.astro`, `src/components/layout/AnnouncementBar.astro`, `src/components/ui/ThemePostRow.astro`（刪除）, `AI_CONTEXT.md` | 已上線 (`0e05449`) |
 | 2026-12-02 | 優化知識地圖頁面（`/topics/`）UI 層次、掃讀節奏與行動端互動體驗（Hero 規模錨點、01–04 編號、按鈕化計數、子分類膠囊防溢位、整列「從這篇開始」微卡片、`hover: none` 與 `prefers-reduced-motion` 隔離） | `src/pages/topics/index.astro`, `AI_CONTEXT.md` | 已上線 (`49f85dd`) |
-| 2026-12-02 | 修復 `topic-curation.ts` 被覆寫導致的 Cloudflare Pages 建置失敗（還原 `topics`、`ArticleTopicCluster`、`getArticleTopicCluster` 並登記 2 篇新文摘要）；批次修復 14 篇文章共 31 處 CommonMark 中文標點 `**` 粗體失效；修正 `check-content.mjs` 跨行誤報 | `src/lib/topic-curation.ts`, `src/content/blog/*.md` (14 篇), `tools/check-content.mjs`, `AI_CONTEXT.md` | 已上線 (`addf16f`) |

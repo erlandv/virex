@@ -4,7 +4,7 @@ description: >-
   簡報做得很滿意，上場卻被客戶或老闆兩個問題直接問倒？分享我在重要提案前一定會跑的 Claude 反對意見模擬流程，提前把提案漏洞找出來補好。
 publishedDate: 2026-04-15T14:22:10Z
 updatedDate: 2026-11-27T00:00:00+08:00
-author: 比利陳 Billy Chen
+author: "比利陳｜行銷裡的路人甲"
 tags:
   - AI工作流程
 category: "工作方法與 AI"

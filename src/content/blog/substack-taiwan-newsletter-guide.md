@@ -3,7 +3,7 @@ title: "Substack 台灣怎麼用（2027）？適合誰經營、如何累積讀�
 description: "台灣創作者怎麼用 Substack 經營電子報？整理 Substack 功能、Notes 與 Recommendations 累積讀者做法、Stripe 付費訂閱限制與替代變現方式，並附常見問題。"
 publishedDate: 2026-12-02T08:20:00+08:00
 updatedDate: 2026-12-03T11:14:00+08:00
-author: "比利陳 Billy Chen"
+author: "比利陳｜行銷裡的路人甲"
 tags:
   - Substack
   - 電子報經營

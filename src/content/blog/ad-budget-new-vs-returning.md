@@ -4,7 +4,7 @@ description: >-
   廣告預算到底要 7:3 還是 8:2 分給新客跟再行銷？現在 Meta 等平台高度自動化，這篇聊聊為什麼我改讓 FB AI 自動分配預算，以及你真正該手動把關的三件事。
 publishedDate: 2026-03-11T01:00:00Z
 updatedDate: 2026-11-27T00:00:00+08:00
-author: 比利陳 Billy Chen
+author: "比利陳｜行銷裡的路人甲"
 tags:
   - 廣告預算
   - 新客獲取

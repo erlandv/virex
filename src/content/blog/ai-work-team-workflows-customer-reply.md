@@ -3,7 +3,7 @@ title: "AI 客戶溝通與客服工作流：詢問回覆、跟進郵件、客訴
 description: "用 AI 處理客戶訊息最怕亂承諾折扣、交期或退款。這篇整理一套安全可控的 AI 客戶溝通工作流，涵蓋詢問回覆核心 Prompt、跟進郵件、客訴分類與 FAQ 生成四種可直接套用的實戰模板。"
 publishedDate: 2026-11-24T00:00:00Z
 updatedDate: 2026-11-30T00:00:00+08:00
-author: "比利陳 Billy Chen"
+author: "比利陳｜行銷裡的路人甲"
 tags:
   - AI 工作流
   - AI 工作團隊

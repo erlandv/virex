@@ -96,6 +96,7 @@ export async function getStaticPaths() {
       props: {
         theme,
         primaryCount: primaryPosts.length,
+        totalPostCount: allPosts.length,
         subtopics: subtopicGroups.map(({ subtopic, posts }) => ({
           slug: subtopic.slug,
           name: subtopic.name,
@@ -138,7 +139,7 @@ const props = Astro.props;
 if ('target' in props && typeof props.target === 'string') return Astro.redirect(props.target, 301);
 if (!('theme' in props) || !props.theme) return Astro.redirect('/topics/', 301);
 
-const { theme, primaryCount, subtopics, items, learningPaths } = props;
+const { theme, primaryCount, totalPostCount, subtopics, items, learningPaths } = props;
 ---
 
 <MarketingLayout
@@ -353,8 +354,8 @@ const { theme, primaryCount, subtopics, items, learningPaths } = props;
         <a href="/topics/" class="text-primary transition-colors duration-150 hover:underline">
           ← 回到知識地圖
         </a>
-        <a href="/blog/" class="text-text-muted transition-colors duration-150 hover:text-primary hover:underline">
-          瀏覽全部文章 →
+        <a href="/blog/" class="tabular-nums text-text-muted transition-colors duration-150 hover:text-primary hover:underline">
+          全部 {totalPostCount} 篇 →
         </a>
       </div>
     </div>

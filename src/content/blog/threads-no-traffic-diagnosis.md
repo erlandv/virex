@@ -3,7 +3,7 @@ title: "Threads 沒流量怎麼辦？從內容定位、受眾到互動，找出�
 description: "Threads 瀏覽數只有一兩百、套公式卻沒流量怎麼辦？從內容定位、受眾關聯、互動討論與排查表格切入，找出 Threads 流量低的原因與改善方向，並附 FAQ。"
 publishedDate: 2026-12-02T07:50:00+08:00
 updatedDate: 2026-12-03T11:02:00+08:00
-author: "比利陳 Billy Chen"
+author: "比利陳｜行銷裡的路人甲"
 tags:
   - Threads 經營
   - 內容定位
