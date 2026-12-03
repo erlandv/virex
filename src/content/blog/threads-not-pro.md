@@ -1,5 +1,5 @@
 ---
-title: "Threads 新手怎麼開始？先分享自己有興趣的內容，再從讀者反應找到方向"
+title: "Threads 新手經營教學：如何開始發文並找到內容方向"
 description: "Threads 新手不知道發什麼、怕沒定位或人設怎麼辦？先寫自己有興趣的內容，從讀者反應看方向，並比較個人與商業帳號、Threads 與 IG 選擇及 FAQ。"
 publishedDate: 2026-12-02T07:55:00+08:00
 updatedDate: 2026-12-03T16:33:00+08:00

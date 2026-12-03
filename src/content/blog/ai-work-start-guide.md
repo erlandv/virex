@@ -1,5 +1,5 @@
 ---
-title: "上班族 AI 入門（2027）：如何把 AI 用進日常工作？從一件麻煩事開始"
+title: "上班族如何使用 AI？日常工作應用與入門教學（2027）"
 description: "上班族剛開始用 AI，該選 ChatGPT、Gemini 還是 Claude？不用先學完 Prompt 或比較所有工具，從每天最麻煩的一件事開始問、邊做邊測、沉澱重複方法並注意 Token 與資料安全。"
 publishedDate: 2026-12-02T08:00:00+08:00
 updatedDate: 2026-12-03T10:08:00+08:00
