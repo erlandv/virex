@@ -198,4 +198,4 @@ crossPillars:
 
 - [上班族自學怎麼安排？從解決問題開始，比硬排學習時間更重要](/blog/working-professional-self-study-guide/)
 - [商業思維怎麼學？從品牌如何賣東西理解一門生意](/blog/business-thinking-start-guide/)
-- [職涯與 AI 時代選擇權主題總覽](/topics/learning-thinking/?sub=career-options)
+- [工作能力與職涯主題總覽](/topics/learning-thinking/?sub=career-options)

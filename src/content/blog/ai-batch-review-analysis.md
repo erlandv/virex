@@ -77,6 +77,7 @@ AI 幫你分完類之後，最後的排序還是得由熟悉業務的人來定�
 
 ## 延伸閱讀
 
-- [AI 工作流程主題總覽](/topics/work-ai/)
+- [AI 工具應用主題總覽](/topics/work-ai/?sub=ai-tools)
+- [AI 客服工作流程：客戶回覆、客訴分類與 FAQ 提示詞模板](/blog/ai-work-team-workflows-customer-reply/)
 - [NotebookLM 教學（2027）：功能實測、提問指令與知識庫](/blog/notebooklm-complete-guide-2026/)
 - [上班族如何使用 AI？日常工作應用與入門教學（2027）](/blog/ai-work-start-guide/)

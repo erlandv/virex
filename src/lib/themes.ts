@@ -3,6 +3,8 @@ import type { BlogPost } from './blog';
 export interface ThemeSubtopic {
   slug: string;
   name: string;
+  description: string;
+  postIds: string[];
   keywords: string[];
 }
 
@@ -27,6 +29,8 @@ export interface BlogTheme {
   shortName: string;
   /** 主題的「從這篇開始」入門文章（網站各處的引導閱讀入口） */
   startGuide?: { slug: string; title: string; summary: string };
+  /** 知識地圖卡片展示的代表文章（不含 startGuide，避免重複） */
+  featuredSlugs?: string[];
   readerQuestion: string;
   description: string;
   articleScope: string;
@@ -49,64 +53,66 @@ export const blogThemes: BlogTheme[] = [
       title: '上班族如何使用 AI？日常工作應用與入門教學（2027）',
       summary: '從每天最麻煩的一件事開始問，邊做邊測並沉澱出可重複使用的 AI 工作法。',
     },
+    featuredSlugs: ['ai-output-quality-check', 'notebooklm-complete-guide-2026'],
     readerQuestion: '如何用工具與方法改善工作，讓自己有更多時間與能力？',
     description:
-      '從 AI 入門、工作團隊協作、品質把關到個人知識管理，探索如何用工具與方法改善日常工作，讓自己有更多時間與餘裕。',
+      '從 AI 工具實測、工作流程分工、提示詞模板到個人知識管理，探索如何用工具與方法改善日常工作，讓自己有更多時間與餘裕。',
     articleScope:
-      '包含 AI 入門、AI 工作團隊系列、AI 品質檢查、AI 實戰工作流、工具實測、NotebookLM 主指南與個人知識管理等內容。',
-    focusAreas: [
-      'AI 工具實測與應用',
-      'AI 工作團隊與任務協作',
-      'AI 實戰工作流與模板',
-      'NotebookLM 與資料整理',
-      '個人知識管理',
-    ],
+      '包含 AI 工具比較與實測、AI 工作團隊與品質把關流程、可直接複製的提示詞與工作模板，以及 NotebookLM 與個人知識管理。',
+    focusAreas: ['AI 工具應用', 'AI 工作流程', '提示詞與模板', 'AI 學習與知識管理'],
     subtopics: [
       {
         slug: 'ai-tools',
-        name: 'AI 工具實測與應用',
-        keywords: [
-          'claude',
-          'chatgpt',
-          'gemini',
-          'google-ai',
-          'prompt',
-          'copywriting',
-          'review-analysis',
-          'glossary',
-          '工具比較',
-          '提示詞',
+        name: 'AI 工具應用',
+        description: '從日常入門、主流工具比較到文案與評論分析實測，挑對工具用在對的地方。',
+        postIds: [
+          'ai-work-start-guide',
+          'ai-work-team-lesson-02',
+          'claude-vs-chatgpt-proposal',
+          'google-ai-pro-vs-free-limits-family-sharing',
+          'ai-copywriting-mistakes',
+          'ai-batch-review-analysis',
         ],
+        keywords: ['claude', 'chatgpt', 'gemini', 'google-ai', 'copywriting', 'review-analysis'],
       },
       {
         slug: 'ai-workflows',
-        name: 'AI 工作團隊與流程模板',
-        keywords: [
-          'ai-work-start-guide',
-          'ai-work-team',
-          'workflow',
-          'quality-check',
-          '工作流',
-          '工作團隊',
-          '協作',
-          '會議',
-          'sop',
+        name: 'AI 工作流程',
+        description: '設定角色分工、建立個人背景文件、跨工具接力與交付前品質把關。',
+        postIds: [
+          'ai-work-team-lesson-03',
+          'ai-work-team-lesson-04',
+          'ai-work-team-lesson-05',
+          'ai-work-team-lesson-06',
+          'ai-output-quality-check',
         ],
+        keywords: ['ai-work-team-lesson', 'quality-check', '工作流', '工作團隊', '協作'],
       },
       {
-        slug: 'notebooklm',
-        name: 'NotebookLM 與資料整理',
-        keywords: ['notebooklm', '資料整理', '知識庫'],
+        slug: 'ai-templates',
+        name: '提示詞與模板',
+        description: '整理可直接複製的 Prompt 指令庫，以及內容、市場研究、客服與會議 4 大實戰模板。',
+        postIds: [
+          'ai-work-team-resources-prompts',
+          'ai-work-team-resources-templates',
+          'ai-work-team-workflows-content-creation',
+          'ai-work-team-workflows-market-research',
+          'ai-work-team-workflows-customer-reply',
+          'ai-work-team-workflows-meeting-notes',
+        ],
+        keywords: ['prompts', 'templates', 'workflows', '提示詞', '模板', 'sop'],
       },
       {
         slug: 'pkm',
-        name: '個人知識管理與自學',
-        keywords: [
-          'personal-knowledge-system',
-          'learn-new-field',
-          '知識管理',
-          '第二大腦',
+        name: 'AI 學習與知識管理',
+        description: '搭配 NotebookLM、極簡知識系統與核心名詞解釋，把零散資料沉澱成可重複使用的知識。',
+        postIds: [
+          'notebooklm-complete-guide-2026',
+          'personal-knowledge-system-minimal',
+          'learn-new-field-with-ai-30-days',
+          'ai-work-team-resources-glossary',
         ],
+        keywords: ['notebooklm', 'personal-knowledge-system', 'learn-new-field', 'glossary', '知識管理'],
       },
     ],
     indexable: true,
@@ -120,68 +126,69 @@ export const blogThemes: BlogTheme[] = [
       title: '個人品牌怎麼建立？從內容定位、受眾到信任累積（2027）',
       summary: '從願意長期分享的主題起步，選能穩定產出的平台，累積真正信任你的受眾。',
     },
+    featuredSlugs: ['seo-self-study-guide', 'threads-not-pro'],
     readerQuestion: '如何讓別人理解自己的價值，累積可持續的內容資產？',
     description:
-      '從個人品牌、自媒體、Threads、電子報到自有網站與 SEO，理解如何讓別人看懂你的價值，把輸出累積成可持續的內容資產。',
+      '從 SEO 與自有網站、Threads 與電子報經營、個人品牌定位到行銷數據分析，理解如何把輸出累積成可持續的內容資產。',
     articleScope:
-      '包含個人品牌、自媒體起步、Threads 經營、Substack 電子報、說服力寫作、網站經營與 SEO、以及受眾與行銷基礎診斷等內容。',
-    focusAreas: [
-      '個人品牌與自媒體',
-      'Threads 與電子報經營',
-      'SEO 與自有網站',
-      '寫作與內容表達',
-      '受眾、定位與行銷診斷',
-    ],
+      '包含 SEO 與網站經營、Threads 與 Substack 社群寫作、個人品牌與內容定位，以及受眾分析、GA4 與行銷成效診斷。',
+    focusAreas: ['SEO 與網站經營', '社群與內容經營', '個人品牌與定位', '行銷與成效分析'],
     subtopics: [
       {
-        slug: 'personal-brand',
-        name: '個人品牌與自媒體',
-        keywords: [
-          'personal-brand',
-          'self-media',
-          'substack',
-          'newsletter',
-          'content-channel',
-          '個人品牌',
-          '自媒體',
-          '電子報',
+        slug: 'content-seo',
+        name: 'SEO 與網站經營',
+        description: '從搜尋原理、搜尋意圖、關鍵字、文章結構、內部連結到 GSC 索引與網站速度排查。',
+        postIds: [
+          'seo-self-study-guide',
+          'seo-how-seo-works',
+          'search-intent-guide',
+          'seo-keywords',
+          'seo-on-page',
+          'seo-internal-links',
+          'gsc-crawled-not-indexed-fix',
+          'website-speed-seo-checks',
+          'free-seo-tools',
         ],
+        keywords: ['seo', 'search-intent', 'gsc', 'website-speed', '搜尋意圖'],
       },
       {
         slug: 'threads',
-        name: 'Threads 社群經營',
-        keywords: ['threads', '社群經營'],
-      },
-      {
-        slug: 'content-seo',
-        name: 'SEO 與自有網站',
-        keywords: [
-          'seo',
-          'search-intent',
-          'gsc',
-          'ga4',
-          'website-speed',
-          '搜尋意圖',
+        name: '社群與內容經營',
+        description: '涵蓋 Threads 起步、選題、互動導流與流量診斷，以及 Substack 電子報與說服力寫作。',
+        postIds: [
+          'threads-not-pro',
+          'threads-what-to-post',
+          'threads-monetize',
+          'threads-no-traffic-diagnosis',
+          'substack-taiwan-newsletter-guide',
+          'writing-persuasion-logic',
         ],
+        keywords: ['threads', 'substack', 'newsletter', 'writing-persuasion', '社群經營'],
       },
       {
-        slug: 'writing-expression',
-        name: '寫作與內容表達',
-        keywords: ['writing-persuasion', '說服力', '內容行銷'],
+        slug: 'personal-brand',
+        name: '個人品牌與定位',
+        description: '釐清品牌定位、受眾認知與自媒體第一個月起步取捨，讓內容逐步累積長期信任。',
+        postIds: [
+          'personal-brand-trust-not-reach',
+          'self-media-first-month-positioning-or-posting',
+          'content-channel-trust-growth',
+          'marketing-positioning',
+        ],
+        keywords: ['personal-brand', 'self-media', 'content-channel', 'marketing-positioning', '個人品牌'],
       },
       {
         slug: 'marketing-diagnosis',
-        name: '受眾、定位與行銷診斷',
-        keywords: [
-          'digital-marketing',
-          'marketing-diagnosis',
-          'marketing-metrics',
+        name: '行銷與成效分析',
+        description: '掌握數位行銷基礎、TA 分析、業績下滑拆解、關鍵行銷 KPI 與 GA4 指標判讀。',
+        postIds: [
+          'digital-marketing-basics',
           'audience-is-not-a-label',
-          'marketing-positioning',
-          '受眾',
-          '品牌定位',
-          '行銷診斷',
+          'marketing-diagnosis',
+          'marketing-metrics-2026-what-to-track',
+          'ga4-bounce-rate-key-events-guide',
         ],
+        keywords: ['digital-marketing', 'audience-is-not-a-label', 'marketing-diagnosis', 'marketing-metrics', 'ga4'],
       },
     ],
     indexable: true,
@@ -195,62 +202,51 @@ export const blogThemes: BlogTheme[] = [
       title: '商業思維怎麼學？從品牌如何賣東西理解一門生意',
       summary: '用四個商業問題看懂一門生意如何成立，也用來思考如何經營自己的專業價值。',
     },
+    featuredSlugs: ['mvp-validation-and-break-even-guide', 'content-to-product-knowledge-business'],
     readerQuestion: '如何看懂一門生意，並把能力轉成服務、產品或收入？',
     description:
-      '從商業模式、定價、MVP 驗證到一人公司與知識變現，理解一門生意如何成立，並把自己的能力轉化成服務、產品或新收入可能。',
+      '從商業模式、產品定價、一人事業到營收與企業分析，理解一門生意如何成立，並把專業能力轉化成可持續的價值。',
     articleScope:
-      '包含商業模式分析、MVP 驗證與損益兩平、定價策略、營收預估、企業公開資訊分析、一人公司、知識變現與商業書評等內容。',
-    focusAreas: [
-      '商業模式與獲利結構',
-      'MVP 驗證、定價與預估',
-      '一人公司與知識變現',
-      '企業與市場策略觀察',
-    ],
+      '包含商業模式拆解、MVP 驗證與價值定價、一人公司與知識變現，以及營收預估、企業公開資訊分析與商業策略書評。',
+    focusAreas: ['商業模式', '產品與定價', '創業與個人事業', '營收與經營分析'],
     subtopics: [
       {
         slug: 'business-models',
-        name: '商業模式與獲利結構',
-        keywords: [
+        name: '商業模式',
+        description: '從基礎商業思維、九個核心問題到免費模式與 AI 成本結構變化，看懂生意為什麼成立。',
+        postIds: [
           'business-thinking-start-guide',
-          'why-business-exists',
-          'free-zero-price',
-          '商業模式',
-          '獲利',
+          'why-business-exists-nine-questions',
+          'free-zero-price-business-models',
+          'how-ai-changes-cost-and-competition',
         ],
+        keywords: ['business-thinking-start-guide', 'why-business-exists', 'free-zero-price', 'cost-and-competition'],
       },
       {
         slug: 'validation-pricing',
-        name: 'MVP 驗證、定價與預估',
-        keywords: [
-          'mvp-validation',
-          'pricing-strategy',
-          'sales-forecast',
-          '損益兩平',
-          '定價',
-          '營收預估',
-        ],
+        name: '產品與定價',
+        description: '用低成本驗證產品需求與付費意願，算出損益兩平並制定合適的定價策略。',
+        postIds: ['mvp-validation-and-break-even-guide', 'pricing-strategy-value-based-guide'],
+        keywords: ['mvp-validation', 'pricing-strategy', '損益兩平', '定價'],
       },
       {
         slug: 'solo-monetization',
-        name: '一人公司與知識變現',
-        keywords: [
-          'one-person-company',
-          'knowledge-business',
-          '一人公司',
-          '知識變現',
-        ],
+        name: '創業與個人事業',
+        description: '從找到第一個付費客戶到一人公司的 AI 協作與時間節奏，建立個人事業運作系統。',
+        postIds: ['content-to-product-knowledge-business', 'one-person-company-ai-work-system'],
+        keywords: ['one-person-company', 'knowledge-business', '一人公司', '知識變現'],
       },
       {
         slug: 'market-strategy',
-        name: '企業與市場策略觀察',
-        keywords: [
-          'analyze-company',
-          'cost-and-competition',
-          'what-i-didnt-learn',
-          'traffic-pool',
-          '企業分析',
-          '商業策略',
+        name: '營收與經營分析',
+        description: '透過營收預估公式、公開資訊解讀企業策略，並從經典商業案例累積實戰判斷。',
+        postIds: [
+          'sales-forecast-4-methods',
+          'analyze-company-strategy-public-info',
+          'traffic-pool-book-notes',
+          'what-i-didnt-learn-in-business-school',
         ],
+        keywords: ['sales-forecast', 'analyze-company', 'traffic-pool', 'what-i-didnt-learn'],
       },
     ],
     indexable: true,
@@ -264,60 +260,50 @@ export const blogThemes: BlogTheme[] = [
       title: '讀書怎麼記得更牢？從理解、思考到輸出建立閱讀方法',
       summary: '從輸入、整理、輸出到判斷，把讀過的書與經驗轉化成帶得走的能力。',
     },
+    featuredSlugs: ['working-professional-self-study-guide', 'career-opportunity-cost-decision'],
     readerQuestion: '如何持續學習、累積判斷力，並評估下一步？',
     description:
-      '從閱讀方法、刻意練習、AI 時代判斷力到職涯選擇權評估，在現有工作之外持續累積可攜帶能力，穩健評估下一步。',
+      '從閱讀方法、自學與判斷力、職涯選擇評估到經典書籍導讀，在現有工作之外持續累積可攜帶能力，穩健評估下一步。',
     articleScope:
-      '包含書籍導讀與閱讀心得、上班族自學方法、刻意練習、獨立判斷力、AI 時代工作選擇權、溝通表達與中年轉職評估等內容。',
-    focusAreas: [
-      '閱讀方法與書籍導讀',
-      '自學與刻意練習',
-      '判斷力與思考表達',
-      '職涯與 AI 時代選擇權',
-    ],
+      '包含閱讀與自學方法、工作能力精進與 AI 時代判斷力、轉職機會成本與 35 歲職涯規劃，以及多本精選書籍導讀。',
+    focusAreas: ['學習方法與思考', '工作能力與職涯', '書籍導讀與個人成長'],
     subtopics: [
       {
-        slug: 'book-notes',
-        name: '閱讀方法與書籍導讀',
-        keywords: [
-          'learning-thinking-start-guide',
-          'book-notes',
-          '書籍導讀',
-          '讀書心得',
-        ],
-      },
-      {
         slug: 'learning-methods',
-        name: '自學與刻意練習',
-        keywords: [
-          'working-professional-self-study',
-          'deliberate-practice',
-          '自學',
-          '刻意練習',
-        ],
-      },
-      {
-        slug: 'thinking-communication',
-        name: '判斷力與溝通表達',
-        keywords: [
+        name: '學習方法與思考',
+        description: '建立從閱讀理解、問題導向自學、刻意練習到獨立判斷力的日常成長迴路。',
+        postIds: [
+          'learning-thinking-start-guide',
+          'working-professional-self-study-guide',
+          'deliberate-practice-knowledge-work',
           'judgment-in-ai-era',
-          'visible-thinking',
-          'laws-of-communication',
-          '判斷力',
-          '溝通',
         ],
+        keywords: ['learning-thinking-start-guide', 'working-professional-self-study', 'deliberate-practice', 'judgment-in-ai-era'],
       },
       {
         slug: 'career-options',
-        name: '職涯與 AI 時代選擇權',
-        keywords: [
-          'career',
-          'senior-employees',
-          'naval-ravikant',
-          'seven-habits',
-          '職涯',
-          '轉職',
+        name: '工作能力與職涯',
+        description: '冷靜評估轉職機會成本、35 歲後的職涯規劃，以及面對 AI 自動化的職場應對策略。',
+        postIds: [
+          'career-opportunity-cost-decision',
+          'career-strategy-after-35',
+          'senior-employees-ai-upskilling-strategy-not-replaced',
         ],
+        keywords: ['career', 'senior-employees', '職涯', '轉職'],
+      },
+      {
+        slug: 'book-notes',
+        name: '書籍導讀與個人成長',
+        description: '拆解自我成長、溝通、視覺思考與表達等經典書籍的核心觀點，整理成可帶入日常的做法。',
+        postIds: [
+          'almanack-of-naval-ravikant-book-notes',
+          'seven-habits-book-notes',
+          'laws-of-communication-book-notes',
+          'visible-thinking-book-notes',
+          'expert-secrets-book-notes',
+          'storytelling-marketing-book-notes',
+        ],
+        keywords: ['book-notes', '書籍導讀', '讀書心得'],
       },
     ],
     indexable: true,
@@ -590,37 +576,54 @@ export function getThemeCounts(posts: BlogPost[]): { theme: BlogTheme; count: nu
   }));
 }
 
-/** 判斷單篇文章是否屬於指定子題（以文章 id、標題與標籤動態比對，支援跨主題關聯）。 */
+/** 判斷單篇文章是否屬於指定子題（優先比對明確整理的 postIds，未收錄的新文章才以關鍵字備援比對）。 */
 export function matchesSubtopic(post: BlogPost, subtopic: ThemeSubtopic): boolean {
-  const haystack = [
-    post.id,
-    post.data.title,
-    ...(post.data.tags ?? []),
-  ]
-    .join(' ')
-    .toLowerCase();
+  if (subtopic.postIds.includes(post.id)) return true;
 
+  const haystack = [post.id, post.data.title, ...(post.data.tags ?? [])].join(' ').toLowerCase();
   return subtopic.keywords.some((keyword) => haystack.includes(keyword.toLowerCase()));
 }
 
-/** 取得某主題下指定子題的文章列表（動態計算，不寫死）。 */
+/** 取得某主題下指定子題的文章列表（僅收錄屬於該分類的文章，避免跨分類重複計數）。 */
 export function getSubtopicPosts(
   allPosts: BlogPost[],
   theme: BlogTheme,
   subtopicSlug: string
 ): BlogPost[] {
-  const subtopic = theme.subtopics.find((item) => item.slug === subtopicSlug);
-  if (!subtopic) return [];
-  return allPosts.filter((post) => matchesSubtopic(post, subtopic));
+  const groups = getThemeSubtopicsWithPosts(allPosts, theme);
+  return groups.find((group) => group.subtopic.slug === subtopicSlug)?.posts ?? [];
 }
 
-/** 取得某主題底下所有子題及其動態文章列表。 */
+/** 取得某主題底下所有子題及其文章列表（每篇分類文章歸入最適合的單一子主題，並依整理順序排列）。 */
 export function getThemeSubtopicsWithPosts(
   allPosts: BlogPost[],
   theme: BlogTheme
 ): { subtopic: ThemeSubtopic; posts: BlogPost[] }[] {
-  return theme.subtopics.map((subtopic) => ({
-    subtopic,
-    posts: allPosts.filter((post) => matchesSubtopic(post, subtopic)),
-  }));
+  const primaryPosts = getThemePosts(allPosts, theme);
+  const postById = new Map(primaryPosts.map((post) => [post.id, post]));
+  const assigned = new Set<string>();
+
+  const groups = theme.subtopics.map((subtopic) => {
+    const curated: BlogPost[] = [];
+    for (const id of subtopic.postIds) {
+      const matched = postById.get(id);
+      if (matched && !assigned.has(matched.id)) {
+        curated.push(matched);
+        assigned.add(matched.id);
+      }
+    }
+    return { subtopic, posts: curated };
+  });
+
+  // 未來若有尚未列入 postIds 的新文章，依關鍵字歸入最相符的第一個子主題
+  for (const post of primaryPosts) {
+    if (assigned.has(post.id)) continue;
+    const target = groups.find((group) => matchesSubtopic(post, group.subtopic)) ?? groups[0];
+    if (target) {
+      target.posts.push(post);
+      assigned.add(post.id);
+    }
+  }
+
+  return groups;
 }

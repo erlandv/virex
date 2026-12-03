@@ -161,5 +161,6 @@ AI 產出的內容看起來完整，不代表一定正確或能直接使用。�
 - [免費 AI 工具推薦與比較：ChatGPT、Gemini、Claude、Grok、Perplexity 怎麼選？](/blog/ai-work-team-lesson-02/)
 - [如何設定 AI 工作角色？透過訪談建立適合自己的 AI 助手](/blog/ai-work-team-lesson-03/)
 - [AI 生成內容如何查證？資料安全、內容檢查與結果驗證](/blog/ai-output-quality-check/)
+- [AI 工作流程模板下載：13 組可直接複製的提示詞](/blog/ai-work-team-resources-templates/)
 - [AI 名詞解釋：Prompt、AI 幻覺、上下文視窗與工作流](/blog/ai-work-team-resources-glossary/)
 - [工作方法與 AI 主題總覽](/topics/work-ai/)

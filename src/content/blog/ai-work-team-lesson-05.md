@@ -176,5 +176,6 @@ matrixRole: 'howto'
 
 * [免費 AI 工具推薦與比較：ChatGPT、Gemini、Claude、Grok、Perplexity 怎麼選？](/blog/ai-work-team-lesson-02/)
 * [如何讓 ChatGPT 了解你？用 AI 訪談建立個人背景設定文件](/blog/ai-work-team-lesson-04/)
+* [AI 市場研究怎麼做？用 AI 整理訪談、分析資料與製作簡報](/blog/ai-work-team-workflows-market-research/)
 * [一人公司怎麼經營？工作流程、AI 協作與時間管理（2027）](/blog/one-person-company-ai-work-system/)
-* [瀏覽「工作方法與 AI」完整主題文章](/topics/work-ai/)
+* [AI 工作流程主題總覽](/topics/work-ai/?sub=ai-workflows)

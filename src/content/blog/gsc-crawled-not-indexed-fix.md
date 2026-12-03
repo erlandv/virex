@@ -175,7 +175,7 @@ crossPillars:
 
 ## 延伸閱讀
 
+- [SEO 是什麼？用圖書館理解 Google 爬取、索引與排名](/blog/seo-how-seo-works/)
 - [SEO 文章結構怎麼寫？標題、首段、H2、圖片與 On-Page 六項檢查](/blog/seo-on-page/)
 - [SEO 關鍵字怎麼找？從搜尋需求與顧客問題挖掘關鍵字](/blog/seo-keywords/)
-- [搜尋與 SEO 主題總覽](/topics/marketing-brand/?sub=content-seo)
-- [上班族如何使用 AI？日常工作應用與入門教學（2027）](/blog/ai-work-start-guide/)
+- [SEO 與網站經營主題總覽](/topics/marketing-brand/?sub=content-seo)

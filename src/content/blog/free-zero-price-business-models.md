@@ -215,4 +215,6 @@ crossPillars:
 
 ## 延伸閱讀
 
-- [商業與成長書單主題總覽](/topics/learning-thinking/)
+- [商業模式怎麼分析？從需求、價值與成本看一門生意為什麼成立](/blog/why-business-exists-nine-questions/)
+- [AI 如何改變商業模式？成本結構與競爭優勢的變化](/blog/how-ai-changes-cost-and-competition/)
+- [商業模式主題總覽](/topics/business-thinking/?sub=business-models)

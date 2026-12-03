@@ -119,6 +119,8 @@ const socialLinks = [
                 <li>
                   <a
                     href={link.href}
+                    target={link.href.startsWith('http') ? '_blank' : undefined}
+                    rel={link.href.startsWith('http') ? 'noopener noreferrer' : undefined}
                     class="text-sm text-text-muted hover:text-text transition-colors"
                   >
                     {link.label}
@@ -133,12 +135,14 @@ const socialLinks = [
       {
         resourcesLinks.length > 0 && (
           <div>
-            <h3 class="font-semibold text-sm text-text mb-4">更多資源</h3>
+            <h3 class="font-semibold text-sm text-text mb-4">訂閱與聯絡</h3>
             <ul class="space-y-3">
               {resourcesLinks.map((link) => (
                 <li>
                   <a
                     href={link.href}
+                    target={link.href.startsWith('http') ? '_blank' : undefined}
+                    rel={link.href.startsWith('http') ? 'noopener noreferrer' : undefined}
                     class="text-sm text-text-muted hover:text-text transition-colors"
                   >
                     {link.label}
@@ -153,12 +157,14 @@ const socialLinks = [
       {
         companyLinks.length > 0 && (
           <div>
-            <h3 class="font-semibold text-sm text-text mb-4">追蹤我</h3>
+            <h3 class="font-semibold text-sm text-text mb-4">其他平台</h3>
             <ul class="space-y-3">
               {companyLinks.map((link) => (
                 <li>
                   <a
                     href={link.href}
+                    target={link.href.startsWith('http') ? '_blank' : undefined}
+                    rel={link.href.startsWith('http') ? 'noopener noreferrer' : undefined}
                     class="text-sm text-text-muted hover:text-text transition-colors"
                   >
                     {link.label}

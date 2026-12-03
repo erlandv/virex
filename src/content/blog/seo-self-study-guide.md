@@ -165,4 +165,4 @@ SEO 還有很多技術名詞，這些知識當然有用，但我不認為新手�
 * [SEO 文章結構怎麼寫？標題、首段、H2、圖片與 On-Page 六項檢查](/blog/seo-on-page/)
 * [免費 SEO 工具推薦：GSC、GA4 搭配 AI，先把網站看懂](/blog/free-seo-tools/)
 * [數位行銷是什麼？入門認識消費者、通路與行銷方式](/blog/digital-marketing-basics/)
-* [瀏覽「SEO 與自有網站」主題文章](/topics/marketing-brand/?sub=content-seo)
+* [SEO 與網站經營主題總覽](/topics/marketing-brand/?sub=content-seo)

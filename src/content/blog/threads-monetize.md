@@ -120,6 +120,6 @@ Threads 正文直接塞外部連結通常觸及較保守，實務上依你的目
 
 ## 延伸閱讀
 
-- [Threads 經營實戰路線總覽（3 篇完整系統）](/topics/marketing-brand/?sub=threads)
+- [社群與內容經營主題總覽](/topics/marketing-brand/?sub=threads)
 - [第一篇｜Threads 新手經營教學：如何開始發文並找到內容方向](/blog/threads-not-pro/)
 - [上一篇｜Threads 要發什麼？10 個發文題材與貼文寫法](/blog/threads-what-to-post/)

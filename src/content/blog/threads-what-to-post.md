@@ -146,7 +146,7 @@ sources:
 
 ## 延伸閱讀
 
-- [Threads 經營實戰路線總覽（3 篇完整系統）](/topics/marketing-brand/?sub=threads)
+- [社群與內容經營主題總覽](/topics/marketing-brand/?sub=threads)
 - [上一篇｜Threads 新手經營教學：如何開始發文並找到內容方向](/blog/threads-not-pro/)
 - [下一篇｜Threads 如何經營？發文頻率、留言互動與自然導流](/blog/threads-monetize/)
 - [Threads 沒流量怎麼辦？從內容定位、受眾到互動，找出流量低的原因](/blog/threads-no-traffic-diagnosis/)

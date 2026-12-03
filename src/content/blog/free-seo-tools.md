@@ -234,4 +234,4 @@ SEO 工具其實不需要準備很多。對我來說，GSC 是觀察搜尋需求
 * [網站速度怎麼檢查？PageSpeed Insights 與 Core Web Vitals 看卡點](/blog/website-speed-seo-checks/)
 * [SEO 文章未被 Google 收錄怎麼辦？GSC 索引問題檢查教學](/blog/gsc-crawled-not-indexed-fix/)
 * [GA4 跳出率怎麼看？計算方式、正常值與改善方法，附重要事件設定教學](/blog/ga4-bounce-rate-key-events-guide/)
-* [瀏覽「SEO 與自有網站」主題文章](/topics/marketing-brand/?sub=content-seo)
+* [SEO 與網站經營主題總覽](/topics/marketing-brand/?sub=content-seo)

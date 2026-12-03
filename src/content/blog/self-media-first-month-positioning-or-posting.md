@@ -197,4 +197,4 @@ crossPillars:
 - [個人品牌怎麼建立？從內容定位、受眾到信任累積（2027）](/blog/personal-brand-trust-not-reach/)
 - [個人知識管理怎麼做？用 3 個步驟建立能持續使用的知識系統](/blog/personal-knowledge-system-minimal/)
 - [Substack 台灣怎麼用（2027）？適合誰經營、如何累積讀者與收費限制](/blog/substack-taiwan-newsletter-guide/)
-- [個人品牌與自媒體主題總覽](/topics/marketing-brand/?sub=personal-brand)
+- [個人品牌與定位主題總覽](/topics/marketing-brand/?sub=personal-brand)

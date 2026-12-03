@@ -39,6 +39,23 @@ const themeCount = blogThemes.length;
       累積 <strong class="tabular-nums text-text">{postCount}</strong> 篇深度文章。
     </p>
 
+    <div class="mt-4 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-sm font-semibold">
+      <a
+        href="/about/"
+        class="group inline-flex items-center gap-1 text-primary transition-colors duration-150 hover:text-primary-dark"
+      >
+        <span>完整背景與經歷</span>
+        <span aria-hidden="true" class="inline-block transition-transform duration-150 group-hover:translate-x-0.5">→</span>
+      </a>
+      <a
+        href="/about/#books"
+        class="group inline-flex items-center gap-1 text-text-muted transition-colors duration-150 hover:text-primary"
+      >
+        <span>五本獨立出版電子書</span>
+        <span aria-hidden="true" class="inline-block transition-transform duration-150 group-hover:translate-x-0.5">→</span>
+      </a>
+    </div>
+
     <div class="mt-5 flex flex-wrap items-center justify-center gap-4 text-xs text-text-muted">
       <a
         href={social.youtube}
