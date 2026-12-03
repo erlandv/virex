@@ -1,9 +1,9 @@
 ---
-title: '35 歲職涯規劃怎麼做（2027）？中年轉職前，先想清楚家庭、風險與市場價值'
+title: '35 歲轉職前怎麼規劃？評估市場價值、風險與家庭因素（2027）'
 description: '35 歲工作十年想轉職，先別急著投履歷。我從實戰出發，帶你釐清離開原因、排出目標優先順序、評估家庭與經濟風險、用 AI 擴大十年經驗，並盤點帶得走的市場價值。'
 publishedDate: '2026-10-28'
 author: '比利陳｜行銷裡的路人甲'
-category: '閱讀、學習與思考'
+category: "學習、職涯與個人成長"
 pillar: 'positioning'
 crossPillars:
   - 'monetization'
@@ -102,7 +102,7 @@ matrixRole: 'howto'
 
 AI 正在改變部分工作的完成方式，值得把它納入職涯盤點。但轉職時仍然要回到自己想做什麼、目前有哪些能力、下一份工作需要什麼，以及家庭和經濟能否承擔變化。
 
-如果你想了解 AI 對個人工作內容的影響，可以另外看[AI 會取代我的工作嗎？資深員工如何重新定位](/blog/senior-employees-ai-upskilling-strategy-not-replaced/)；如果你是負責帶團隊的中階主管，則可參考[中階主管如何調整團隊的 AI 工作方式](/blog/middle-manager-transition-to-ai-curator-3-stages/)。這兩類問題值得深入討論，但不需要讓 AI 成為所有職涯選擇的唯一標準。
+如果你想了解 AI 對個人工作內容的影響，可以另外看[AI 會取代我的工作嗎？資深員工如何重新定位](/blog/senior-employees-ai-upskilling-strategy-not-replaced/)；如果你是負責帶團隊的中階主管，則可參考[中階主管如何調整團隊的 AI 工作方式](/blog/senior-employees-ai-upskilling-strategy-not-replaced/)。這兩類問題值得深入討論，但不需要讓 AI 成為所有職涯選擇的唯一標準。
 
 ## 七、轉職前，重新盤點自己能帶走的市場價值
 
@@ -191,4 +191,4 @@ AI 正在改變部分工作的完成方式，值得把它納入職涯盤點。�
 * [職涯選擇怎麼做？用機會成本看轉職、留任與副業的取捨](/blog/career-opportunity-cost-decision/)
 * [一人公司怎麼運作？從 AI 協作、工作流程到時間管理（2027）](/blog/one-person-company-ai-work-system/)
 * [知識變現怎麼做（2027）？從現有專業開始，找到第一個願意付費的客戶](/blog/content-to-product-knowledge-business/)
-* [瀏覽「閱讀、學習與思考」完整主題文章](/topics/learning-thinking/)
+* [瀏覽「學習、職涯與個人成長」完整主題文章](/topics/learning-thinking/)

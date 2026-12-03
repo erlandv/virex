@@ -1,9 +1,9 @@
 ---
-title: '知識變現怎麼做（2027）？從現有專業開始，找到第一個願意付費的客戶'
+title: '知識變現怎麼開始？從專業找到第一個付費客戶（2027）'
 description: '知識變現不用急著開課或寫電子書。我從行銷與產品企劃實戰出發，分享如何先找誰需要你的專業、用服務解決問題、從市場低標起步再產品化，並先拿第一筆收入。'
 publishedDate: '2026-10-22'
 author: '比利陳｜行銷裡的路人甲'
-category: '行銷與個人品牌'
+category: "商業思考與自我經營"
 pillar: 'monetization'
 crossPillars:
   - 'positioning'
@@ -167,4 +167,4 @@ matrixRole: 'howto'
 * [Threads 怎麼變現？從內容累積、信任建立到自然成交的實戰路徑](/blog/threads-monetize/)
 * [MVP 驗證與損益平衡怎麼算？新手推出產品前必做的實戰評估](/blog/mvp-validation-and-break-even-guide/)
 * [定價策略怎麼做？從成本、競爭到價值定價的實戰指南](/blog/pricing-strategy-value-based-guide/)
-* [瀏覽「行銷與個人品牌」完整主題文章](/topics/marketing-brand/)
+* [瀏覽「個人品牌與內容經營」完整主題文章](/topics/marketing-brand/)

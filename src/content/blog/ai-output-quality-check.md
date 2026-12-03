@@ -1,9 +1,9 @@
 ---
-title: "AI 產出怎麼檢查？從資料安全、結果確認到交付前的人工判斷"
+title: "AI 生成內容如何查證？資料安全、內容檢查與結果驗證"
 description: "AI 產出看起來完整卻不能直接用怎麼辦？從資料安全紅線、是否解決問題、不符合需求怎麼改、跨 AI 交叉比對與查原理到 FAQ，整理交付前檢查方法。"
 publishedDate: 2026-12-02T08:35:00+08:00
 updatedDate: 2026-12-03T17:58:00+08:00
-author: "比利陳 Billy Chen"
+author: "比利陳｜行銷裡的路人甲"
 tags:
   - AI 產出檢查
   - 資料安全
@@ -108,5 +108,5 @@ AI 可以協助完成工作，但最後交出去的東西，還是要由自己�
 
 - [上班族 AI 入門（2027）：如何把 AI 用進日常工作？從一件麻煩事開始](/blog/ai-work-start-guide/)
 - [AI 時代如何培養判斷力？多做、多看，累積自己的實務經驗](/blog/judgment-in-ai-era/)
-- [AI 如何整理會議紀錄？從錄音到決議與待辦事項](/blog/ai-knowledge-capture-meetings-projects/)
+- [AI 如何整理會議紀錄？從錄音到決議與待辦事項](/blog/ai-work-team-workflows-meeting-notes/)
 - [工作方法與 AI 主題總覽](/topics/work-ai/)

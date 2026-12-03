@@ -1,5 +1,5 @@
 ---
-title: "商業思考入門：從品牌如何賣東西，學會如何行銷自己"
+title: "商業思維怎麼學？從品牌如何賣東西理解一門生意"
 description: "沒有商學院背景也能學商業思考？從平常會買的生活品牌出發，拆解「業績＝流量 × 轉換 × 客單」如何套用到個人職涯與自我行銷，並附常見問題整理。"
 publishedDate: 2026-12-02T07:00:00+08:00
 updatedDate: 2026-12-03T10:33:00+08:00
@@ -9,7 +9,7 @@ tags:
   - 個人品牌
   - 職涯發展
   - 行銷思維
-category: "商業與經營思考"
+category: "商業思考與自我經營"
 draft: false
 schemaType: "Article"
 faq:
@@ -171,7 +171,7 @@ crossPillars:
 
 ## 延伸閱讀
 
-- [商業與經營思考主題總覽](/topics/business-thinking/)
-- [個人品牌怎麼開始？先搞懂定位、內容與受眾關係](/blog/marketing-personal-brand-start-guide/)
+- [商業思考與自我經營主題總覽](/topics/business-thinking/)
+- [個人品牌怎麼開始？先搞懂定位、內容與受眾關係](/blog/personal-brand-trust-not-reach/)
 - [如何分析一家公司？從公開資訊拆解經營與競爭策略](/blog/analyze-company-strategy-public-info/)
 - [產品定價策略怎麼訂？成本、競爭與價值定價比較與實戰建議](/blog/pricing-strategy-value-based-guide/)

@@ -19,6 +19,8 @@ const themeCountBySlug = new Map(
 );
 const workAiCount = themeCountBySlug.get('work-ai') ?? 0;
 const marketingBrandCount = themeCountBySlug.get('marketing-brand') ?? 0;
+const businessThinkingCount = themeCountBySlug.get('business-thinking') ?? 0;
+const learningThinkingCount = themeCountBySlug.get('learning-thinking') ?? 0;
 
 interface GuideItem {
   title: string;
@@ -39,14 +41,14 @@ interface GuideSection {
 const sections: GuideSection[] = [
   {
     no: '01',
-    heading: '把 AI 放進日常工作',
-    audience: '給：每天要寫東西、開會、做簡報，想少花一點時間的人',
-    lead: '先從一件最想解決的事問出第一個問題，再建立角色分工與交付檢查。順序反了，你就只是在每天換不同工具玩。',
+    heading: '想把 AI 用進日常工作',
+    audience: '給：每天要寫東西、開會、整理資料，想用工具騰出更多時間與能力的人',
+    lead: '不用先背提示詞或比較所有工具。從一件最麻煩的事開始提問，接著建立角色分工與交付把關，把 AI 變成穩定工作夥伴。',
     items: [
       {
-        title: '怎麼開始用 AI 工作？從 ChatGPT 問出第一個問題開始',
-        note: '不用先背提示詞公式，先用平常說話的方式問出第一題，透過多輪對話校準產出。',
-        href: '/blog/ai-work-team-lesson-01/',
+        title: '上班族 AI 入門（2027）：如何把 AI 用進日常工作？從一件麻煩事開始',
+        note: '從手邊最耗時的工作開始問出第一題，透過多輪對話校準產出，不浪費時間研究用不到的功能。',
+        href: '/blog/ai-work-start-guide/',
       },
       {
         title: 'AI 角色分工怎麼設？讓 AI 訪問你，建立適合自己的工作角色',
@@ -54,7 +56,7 @@ const sections: GuideSection[] = [
         href: '/blog/ai-work-team-lesson-03/',
       },
       {
-        title: 'AI 產出怎麼檢查才不出包？交付四道關卡、資安 5 底線與數據防誤判清單',
+        title: 'AI 產出怎麼檢查？從資料安全、結果確認到交付前的人工判斷',
         note: '學會「怎麼驗收 AI 的草稿」，才是真正省時間的關鍵，而不是盲目信任。',
         href: '/blog/ai-output-quality-check/',
       },
@@ -64,103 +66,93 @@ const sections: GuideSection[] = [
   },
   {
     no: '02',
-    heading: '開始經營 Threads／自媒體',
-    audience: '給：想固定發文、累積讀者，但一直卡在「不知道寫什麼」的人',
-    lead: '定位先對，選題才有東西寫；有穩定頻率才有數據；有數據才談自然變現。',
+    heading: '想經營個人品牌與內容資產',
+    audience: '給：想在工作之餘分享觀點、累積受眾，讓別人理解自己價值的人',
+    lead: '從願意長期分享的主題出發，先穩定輸出與建立對話感，再透過電子報與 SEO 把內容變成可長期累積的資產。',
     items: [
       {
-        title: 'Threads 新手入門與定位指南：不靠專家頭銜也能開始（含人設與 IG 分工）',
-        note: '不用等到成為大師才寫，先用「比昨天的自己多走一步」的角度切入。',
+        title: '個人品牌怎麼做才有效（2027）？從喜歡分享的事開始，找到真正的受眾',
+        note: '不必一開始就硬凹人設或想三年藍圖，從順手的主題起步並用真實反應校準受眾。',
+        href: '/blog/personal-brand-trust-not-reach/',
+      },
+      {
+        title: '自媒體第一個月做什麼（2027）？先找到初心，再拆解第一個行動',
+        note: '排定前 30 天的行動優先順序，不在起步階段原地空轉。',
+        href: '/blog/self-media-first-month-positioning-or-posting/',
+      },
+      {
+        title: 'Threads 新手怎麼開始？先分享自己有興趣的內容，再從讀者反應找到方向',
+        note: '卸下專家包袱，用真實觀察與對話感累積第一批同頻讀者。',
         href: '/blog/threads-not-pro/',
       },
       {
-        title: 'Threads 要發什麼？10 個選題切入點、對話感寫法與三步互動公式',
-        note: '從你已經會的、被問過的、踩過的坑開始，建立不用等靈感的選題庫。',
-        href: '/blog/threads-what-to-post/',
-      },
-      {
-        title: 'Threads 發文頻率、留言互動與自然變現：從穩定更新到不推銷導流',
-        note: '流量起來之後，怎麼把路人變成信任你的讀者，而不是只賺到按讚數。',
-        href: '/blog/threads-monetize/',
+        title: 'SEO 自學怎麼開始？先理解 Google 原理，再從用戶搜尋需求開始',
+        note: '把值得留下的文章放進自有網站，讓內容在發布之後持續被搜尋到。',
+        href: '/blog/seo-self-study-guide/',
       },
     ],
-    footerLabel: `行銷與個人品牌 · 全部 ${marketingBrandCount} 篇`,
+    footerLabel: `個人品牌與內容經營 · 全部 ${marketingBrandCount} 篇`,
     footerHref: '/topics/marketing-brand/',
   },
   {
     no: '03',
-    heading: '學行銷，先學會看懂數字',
-    audience: '給：有產品或內容要推，但不知道成效為什麼好、為什麼壞的人',
-    lead: '行銷不是工具清單，是需求、通路、訊息三個角，加上能幫你做決策的關鍵數字。從診斷開始，不是從加預算開始。',
-    items: [
-      {
-        title: '數位行銷是什麼？入門先從消費者決策理解需求、通路與訊息',
-        note: '先把三個角分清楚，才不會用「多投一點廣告」去解決訊息寫錯的問題。',
-        href: '/blog/digital-marketing-basics/',
-      },
-      {
-        title: '業績掉了先查哪一段？四段乘法診斷＋90 天修復行動計畫',
-        note: '流量、轉換、客單價、回購，四段哪一段在漏，決定你今天該修哪裡。',
-        href: '/blog/marketing-diagnosis/',
-      },
-      {
-        title: '行銷指標有哪些（2027）？只追 5 個影響決策的數字',
-        note: '別被後台幾十個報表淹沒，把這 5 個核心數字看懂，就知道該不該加預算。',
-        href: '/blog/marketing-metrics-2026-what-to-track/',
-      },
-    ],
-    footerLabel: `行銷與個人品牌 · 全部 ${marketingBrandCount} 篇`,
-    footerHref: '/topics/marketing-brand/',
-  },
-  {
-    no: '04',
-    heading: '學 SEO，讓文章被找到',
-    audience: '給：已經有寫內容，但 Google 搜尋流量一直是零的人',
-    lead: '不從買付費工具開始，從 Google 怎麼處理一個頁面、讀者搜尋時想解決什麼問題開始。',
-    items: [
-      {
-        title: 'SEO 是什麼？用圖書館理解爬取、索引、排序與搜尋結果呈現',
-        note: '爬取、索引、排序、呈現，四個階段各自會壞在哪，先排查再寫新文。',
-        href: '/blog/seo-how-seo-works/',
-      },
-      {
-        title: '搜尋意圖是什麼？4 種類型與判斷方法，先看搜尋者要完成什麼事',
-        note: '同一個關鍵字，讀者想找「定義」還是「比較」，文章結構完全不同。',
-        href: '/blog/search-intent-guide/',
-      },
-      {
-        title: 'SEO 文章結構怎麼寫？標題、首段、H2、圖片與 On-Page 六項檢查',
-        note: '把你已經寫好的舊文章照這六項改一遍，往往比拼命寫新文章更快見效。',
-        href: '/blog/seo-on-page/',
-      },
-    ],
-    footerLabel: '查看「SEO 自學怎麼開始」完整路線',
-    footerHref: '/blog/seo-self-study-guide/',
-  },
-  {
-    no: '05',
-    heading: '商業思考與職涯破局',
-    audience: '給：想看懂一門生意怎麼賺錢，或正在評估轉職、副業與知識變現的工作者',
-    lead: '不用把現在的生活推倒重來。先學會拆解商業價值，再把本業經驗轉化成可累積的個人槓桿。',
+    heading: '想看懂生意、嘗試新的收入可能',
+    audience: '給：想理解商業運作，並探索把既有能力轉成服務、產品或一人事業的人',
+    lead: '不用把現在的生活推倒重來。先看懂一門生意如何成立，再用低成本驗證需求與回本門檻，穩健踏出第一步。',
     items: [
       {
         title: '商業思考入門：從品牌如何賣東西，學會如何行銷自己',
-        note: '誰付錢、解決什麼痛點、憑什麼選你、怎麼持續賺，四個問題看透商業本質。',
+        note: '用四個核心商業問題看懂一門生意如何成立，也用來思考如何經營自己。',
         href: '/blog/business-thinking-start-guide/',
       },
       {
-        title: '35 歲職涯規劃怎麼做（2027）？中年轉職前，先想清楚家庭、風險與市場價值',
-        note: '在 AI 時代，單純「執行力強」已經不夠，盤點你身上真正不可替代的判斷力。',
-        href: '/blog/career-strategy-after-35/',
+        title: 'MVP 驗證與損益兩平計算：怎麼測產品需求、付費意願與回本門檻？',
+        note: '投入大量時間之前，先用最小成本測出真實付費意願並算出打平門檻。',
+        href: '/blog/mvp-validation-and-break-even-guide/',
       },
       {
         title: '知識變現怎麼做（2027）？從現有專業開始，找到第一個願意付費的客戶',
-        note: '不靠割韭菜或誇大承諾，把你的實戰經驗包裝成能幫別人省時間的產品。',
+        note: '從身邊真實被反覆問到的需求起步，把經驗包裝成能幫別人省時間的服務或產品。',
         href: '/blog/content-to-product-knowledge-business/',
       },
+      {
+        title: '一人公司怎麼運作？從 AI 協作、工作流程到時間管理（2027）',
+        note: '用 AI 協作與時間切塊，建立在有限精力下也能穩定推進的個人工作系統。',
+        href: '/blog/one-person-company-ai-work-system/',
+      },
     ],
-    footerLabel: '查看「定位與職涯破局（完整指南）」',
-    footerHref: '/positioning-guide/',
+    footerLabel: `商業思考與自我經營 · 全部 ${businessThinkingCount} 篇`,
+    footerHref: '/topics/business-thinking/',
+  },
+  {
+    no: '04',
+    heading: '想提升學習、判斷力與工作選擇權',
+    audience: '給：想在 AI 時代持續累積可攜帶能力，並冷靜評估職涯下一步的工作者',
+    lead: '把閱讀、實務經驗與獨立判斷串成日常迴路，讓你在現有工作與生活之外，逐步增加屬於自己的第三種選擇。',
+    items: [
+      {
+        title: '上班族自學怎麼安排？從解決問題開始，比硬排學習時間更重要',
+        note: '不靠硬撐意志力，從真實工作與生活問題切入，把學習嵌進日常作息。',
+        href: '/blog/working-professional-self-study-guide/',
+      },
+      {
+        title: '工作能力如何持續提升？從實際工作、框架運用到跨領域閱讀',
+        note: '把日常任務、思考框架與跨領域閱讀串成持續累積的成長閉環。',
+        href: '/blog/deliberate-practice-knowledge-work/',
+      },
+      {
+        title: 'AI 時代如何培養判斷力？多做、多看，累積自己的實務經驗',
+        note: '當 AI 能快速給出標準答案，真正拉開差距的是現場判斷與承擔結果的能力。',
+        href: '/blog/judgment-in-ai-era/',
+      },
+      {
+        title: 'AI 會取代我的工作嗎？當 AI 能完成 70% 的工作，員工該怎麼辦？',
+        note: '盤點能帶到其他公司的解決問題能力，為自己保留更多職涯選擇權。',
+        href: '/blog/senior-employees-ai-upskilling-strategy-not-replaced/',
+      },
+    ],
+    footerLabel: `學習、職涯與個人成長 · 全部 ${learningThinkingCount} 篇`,
+    footerHref: '/topics/learning-thinking/',
   },
 ];
 
@@ -196,7 +188,7 @@ const schema = {
   '@id': `${canonical}#collection`,
   name: '開始這裡：別從全部文章開始，先選一條路',
   description:
-    '這裡有近百篇實戰文章。比利陳幫你整理 5 條實戰學習路徑（15 個起點）：AI 日常工作、Threads 自媒體、行銷數字診斷、SEO 流量與商業職涯破局，半小時掌握底層邏輯。',
+    '從現有工作與能力出發，透過 4 條實戰學習路徑（15 個起點）：工作方法與 AI、個人品牌與內容經營、商業思考與自我經營、學習與工作選擇權，逐步增加自己的第三種選擇。',
   url: canonical,
   inLanguage: 'zh-Hant-TW',
   author: { '@id': entityConfig.ids.person },
@@ -217,7 +209,7 @@ const schema = {
 
 <MarketingLayout
   title={`開始這裡：別從全部文章開始，先選一條路 - ${siteConfig.name}`}
-  description="這裡有近百篇實戰文章。比利陳幫你整理 5 條實戰學習路徑（15 個起點）：AI 日常工作、Threads 自媒體、行銷數字診斷、SEO 流量與商業職涯破局，半小時掌握底層邏輯。"
+  description="從現有工作與能力出發，透過 4 條實戰學習路徑（15 個起點）：工作方法與 AI、個人品牌與內容經營、商業思考與自我經營、學習與工作選擇權，逐步增加自己的第三種選擇。"
   structuredData={[schema]}
 >
   <Breadcrumbs containerClass="max-w-4xl" items={[{ label: '首頁', href: '/' }, { label: '開始這裡', href: '/start-here/' }]} />
@@ -232,10 +224,10 @@ const schema = {
         別從全部文章開始，先選一條路
       </p>
       <p class="mt-5 max-w-[65ch] text-base leading-8 text-text-muted md:text-lg">
-        這裡有近百篇實戰文章。第一次來，最有效的方式不是從最新文章往下滑，而是挑一條你現在最想解決的問題，依序走完三個起點——大約半小時，你就能看懂這件事的底層邏輯，並知道下一步該做什麼。
+        第一次來，最有效的方式不是從最新文章往下滑，而是挑一條你現在最想解決的問題，依序走完起點文章——大約半小時，你就能看懂這件事的底層邏輯，並知道下一步該做什麼。
       </p>
       <p class="mt-4 font-mono text-xs font-semibold tracking-[0.12em] tabular-nums text-primary sm:text-sm">
-        5 條路徑 · 15 個起點 · 每篇 6–10 分鐘
+        4 條路徑 · {allItems.length} 個起點 · 每篇 6–10 分鐘
       </p>
     </div>
   </section>

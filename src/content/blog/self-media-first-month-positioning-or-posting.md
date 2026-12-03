@@ -1,5 +1,5 @@
 ---
-title: "自媒體第一個月做什麼（2027）？先找到初心，再拆解第一個行動"
+title: "自媒體新手怎麼開始？第一個月的定位與發文計畫（2027）"
 description: "自媒體新手第一個月該先定位還是先發文？從初心動機、目標拆解、能力差距盤點、大方向藍圖到最小可行任務與 FAQ，整理可落地的第一個月起步做法。"
 publishedDate: 2026-12-02T07:05:00+08:00
 updatedDate: 2026-12-03T11:55:00+08:00
@@ -9,7 +9,7 @@ tags:
   - 個人品牌
   - 內容定位
   - 知識變現
-category: "行銷與個人品牌"
+category: "個人品牌與內容經營"
 draft: false
 schemaType: "Article"
 faq:
@@ -156,7 +156,7 @@ crossPillars:
 | **第三階段** | 拆解最小任務 | 讓自己開始執行 |
 | **第四階段** | 檢視實際結果 | 決定下一步怎麼調整 |
 
-這不是每個人都要照著跑的固定週計畫——有人一天就能完成前面的整理，有人可能需要一週；有人第一個月就開始接案，也有人還在熟悉平台與表達方式。不要為了符合別人的進度，反而讓自己做了一堆與目標無關的事情（相關起手式也可參考 [行銷與個人品牌新手入門（2027）：從目標開始，找到適合自己的經營方式](/blog/marketing-personal-brand-start-guide/)）。
+這不是每個人都要照著跑的固定週計畫——有人一天就能完成前面的整理，有人可能需要一週；有人第一個月就開始接案，也有人還在熟悉平台與表達方式。不要為了符合別人的進度，反而讓自己做了一堆與目標無關的事情（相關起手式也可參考 [行銷與個人品牌新手入門（2027）：從目標開始，找到適合自己的經營方式](/blog/personal-brand-trust-not-reach/)）。
 
 ---
 
@@ -197,5 +197,5 @@ crossPillars:
 - [個人品牌建立信任而不是只追曝光](/blog/personal-brand-trust-not-reach/)
 - [極簡個人知識管理系統](/blog/personal-knowledge-system-minimal/)
 - [Substack 台灣怎麼用（2027）？適合誰經營、如何累積讀者與收費限制](/blog/substack-taiwan-newsletter-guide/)
-- [行銷與個人品牌新手入門（2027）：從目標開始，找到適合自己的經營方式](/blog/marketing-personal-brand-start-guide/)
-- [商業與經營思考主題總覽](/topics/business-thinking/)
+- [行銷與個人品牌新手入門（2027）：從目標開始，找到適合自己的經營方式](/blog/personal-brand-trust-not-reach/)
+- [商業思考與自我經營主題總覽](/topics/business-thinking/)

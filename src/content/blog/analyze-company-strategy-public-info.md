@@ -1,5 +1,5 @@
 ---
-title: "如何分析一家公司？用公開資訊看懂商業策略與企業的選擇"
+title: "如何分析一家公司？用公開資訊看懂企業策略與商業模式"
 description: >-
   策略不是口號，而是一連串資源分配的選擇。這篇整理公開資訊 4 大線索速查表、30 分鐘拆解一家公司真實賺錢引擎的實戰流程，以及區分公關畫餅與真實投入的判斷標準。
 publishedDate: 2026-11-20T15:00:00Z
@@ -9,7 +9,7 @@ tags:
   - 商業策略
   - 企業分析
   - 商業思考
-category: "商業與經營思考"
+category: "商業思考與自我經營"
 featured: false
 boost: false
 draft: false
@@ -106,5 +106,5 @@ sources:
 
 ## 延伸閱讀
 
-- [商業與經營思考主題總覽](/topics/business-thinking/)
+- [商業思考與自我經營主題總覽](/topics/business-thinking/)
 - [業績掉了，先查哪一段？行銷漏斗五段診斷法](/blog/marketing-diagnosis/)

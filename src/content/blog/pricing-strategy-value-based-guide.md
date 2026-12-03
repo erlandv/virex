@@ -9,7 +9,7 @@ tags:
   - 定價策略
   - 商業思考
   - 知識變現
-category: "商業與經營思考"
+category: "商業思考與自我經營"
 draft: false
 schemaType: "Article"
 faq:
@@ -147,4 +147,4 @@ crossPillars:
 * [免費商業模式怎麼賺錢？四種常見結構與轉換邏輯](/blog/free-zero-price-business-models/)
 * [把內容變成知識產品：從免費分享到付費交付的轉換路線](/blog/content-to-product-knowledge-business/)
 * [營收預估怎麼做？四種常見預測方法與適用情境](/blog/sales-forecast-4-methods/)
-* [商業與經營思考主題總覽](/topics/business-thinking/)
+* [商業思考與自我經營主題總覽](/topics/business-thinking/)

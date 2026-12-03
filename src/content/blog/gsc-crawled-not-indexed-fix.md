@@ -1,5 +1,5 @@
 ---
-title: "SEO 文章沒收錄怎麼辦？GSC 未建立索引、沒排名與流量診斷教學"
+title: "SEO 文章未被 Google 收錄怎麼辦？GSC 索引問題檢查教學"
 description: "SEO 文章發布後沒收錄、GSC 顯示已檢索或已探索但未建立索引，或已收錄卻沒排名怎麼辦？整理 GSC 狀態判讀、五項檢查、成效報表分析、AI 架构排查與 FAQ。"
 publishedDate: 2026-12-02T09:10:00+08:00
 updatedDate: 2026-12-03T11:36:00+08:00
@@ -9,7 +9,7 @@ tags:
   - Google Search Console
   - 未建立索引
   - 網站架構
-category: "行銷與個人品牌"
+category: "個人品牌與內容經營"
 draft: false
 schemaType: "Article"
 faq:

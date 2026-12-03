@@ -1,15 +1,15 @@
 ---
-title: "Threads 新手怎麼開始？先分享自己有興趣的內容，再從讀者反應找到方向"
+title: "Threads 新手經營教學：如何開始發文並找到內容方向"
 description: "Threads 新手不知道發什麼、怕沒定位或人設怎麼辦？先寫自己有興趣的內容，從讀者反應看方向，並比較個人與商業帳號、Threads 與 IG 選擇及 FAQ。"
 publishedDate: 2026-12-02T07:55:00+08:00
 updatedDate: 2026-12-03T16:33:00+08:00
-author: "比利陳 Billy Chen"
+author: "比利陳｜行銷裡的路人甲"
 tags:
   - Threads 新手
   - 社群經營
   - 帳號定位
   - 內容創作
-category: "行銷與個人品牌"
+category: "個人品牌與內容經營"
 draft: false
 schemaType: "Article"
 faq:
@@ -149,5 +149,5 @@ Threads 上的讀者不一定是來上課的，很多人打開社群只是想看
 
 - [Threads 要發什麼？從日常觀察、觀點到互動選題](/blog/threads-what-to-post/)
 - [Threads 沒流量怎麼辦？從內容定位、受眾到互動，找出流量低的原因](/blog/threads-no-traffic-diagnosis/)
-- [行銷與個人品牌新手入門（2027）：從目標開始，找到適合自己的經營方式](/blog/marketing-personal-brand-start-guide/)
-- [社群與 Threads 經營主題總覽](/topics/threads/)
+- [個人品牌怎麼做才有效（2027）？從喜歡分享的事開始，找到真正的受眾](/blog/personal-brand-trust-not-reach/)
+- [個人品牌與內容經營主題總覽](/topics/marketing-brand/)

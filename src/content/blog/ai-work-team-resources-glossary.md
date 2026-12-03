@@ -1,5 +1,5 @@
 ---
-title: "AI 常用名詞白話字典：Prompt、幻覺、上下文視窗與工作流一次看懂"
+title: "AI 名詞解釋：Prompt、AI 幻覺、上下文視窗與工作流"
 description: "用工作情境解釋 15 個 AI 入門名詞：Prompt、System Prompt、Context Window、Token、AI 幻覺、多模態、AI 員工、Agent、Human-in-the-loop 與影子運行等。"
 publishedDate: 2026-11-24T00:00:00Z
 author: "比利陳｜行銷裡的路人甲"

@@ -1,5 +1,5 @@
 ---
-title: "Threads 發文頻率、留言互動與自然變現：從穩定更新到不推銷導流"
+title: "Threads 如何經營？發文頻率、留言互動與自然導流"
 description: "Threads 一週要發幾篇才不會斷更？留言怎麼回才不句點？有產品怎麼導流到官網又不惹人厭？這篇依「頻率→互動→導流→變現」四步驟，整理 4 種導流位置比較與商業帳號實戰寫法。"
 publishedDate: 2026-11-19T00:00:00Z
 updatedDate: 2026-11-30T00:00:00+08:00
@@ -9,7 +9,7 @@ tags:
   - 自媒體
   - 社群互動
   - 導流變現
-category: "行銷與個人品牌"
+category: "個人品牌與內容經營"
 featured: false
 draft: false
 schemaType: "Article"

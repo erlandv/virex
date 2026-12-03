@@ -9,7 +9,7 @@ tags:
   - 跳出率
   - 重要事件
   - 網站數據分析
-category: "行銷與個人品牌"
+category: "個人品牌與內容經營"
 draft: false
 schemaType: "Article"
 faq:

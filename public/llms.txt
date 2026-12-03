@@ -9,17 +9,17 @@
 - [Substack 電子報](https://billy4select.substack.com/): 每週一封由比利陳本人撰寫的實戰思考、閱讀拆解與 AI 協作筆記。
 
 ## 四大核心主題（知識地圖）
-- [工作方法與 AI](https://www.billy4select.com/topics/work-ai/): 涵蓋 AI 工具實測與選型、AI 工作流程與任務協作、NotebookLM 與資料整理、個人知識管理（PKM）與交付品質把關。入門指南：[上班族 AI 入門（2027）：4 步驟把 AI 用進日常工作](https://www.billy4select.com/blog/ai-work-start-guide/)。
-- [行銷與個人品牌](https://www.billy4select.com/topics/marketing-brand/): 涵蓋行銷策略與診斷、受眾分析與品牌定位、個人品牌與自媒體、SEO 長青內容、Threads 經營、電子報與廣告數據判讀。入門指南：[行銷與個人品牌新手入門（2027）：3 個階段與閱讀順序](https://www.billy4select.com/blog/marketing-personal-brand-start-guide/)。
-- [商業與經營思考](https://www.billy4select.com/topics/business-thinking/): 涵蓋商業模式與獲利結構、市場與競爭分析、產品價值創造、定價與營收預估等商業決策邏輯。入門指南：[商業思考入門：用 4 個問題看懂一門生意](https://www.billy4select.com/blog/business-thinking-start-guide/)。
-- [閱讀、學習與思考](https://www.billy4select.com/topics/learning-thinking/): 涵蓋書籍導讀與閱讀心得、上班族自學與刻意練習、AI 時代判斷力與思考模型、溝通表達與職涯轉型決策。入門指南：[讀書總是記不住？用輸入、整理、輸出、判斷 4 步驟把閱讀變成能力](https://www.billy4select.com/blog/learning-thinking-start-guide/)。
+- [工作方法與 AI](https://www.billy4select.com/topics/work-ai/): 涵蓋 AI 入門、AI 工作團隊與任務協作、AI 品質把關、實戰工作流、工具實測、NotebookLM 主指南與個人知識管理。入門指南：[上班族 AI 入門（2027）：如何把 AI 用進日常工作？從一件麻煩事開始](https://www.billy4select.com/blog/ai-work-start-guide/)。
+- [個人品牌與內容經營](https://www.billy4select.com/topics/marketing-brand/): 涵蓋個人品牌、自媒體起步、Threads 經營、Substack 電子報、說服力寫作、自有網站與 SEO，以及受眾與行銷診斷。入門指南：[個人品牌怎麼做才有效（2027）？從喜歡分享的事開始，找到真正的受眾](https://www.billy4select.com/blog/personal-brand-trust-not-reach/)。
+- [商業思考與自我經營](https://www.billy4select.com/topics/business-thinking/): 涵蓋商業模式分析、MVP 驗證與損益兩平、定價策略、營收預估、企業公開資訊分析、一人公司與知識變現。入門指南：[商業思考入門：從品牌如何賣東西，學會如何行銷自己](https://www.billy4select.com/blog/business-thinking-start-guide/)。
+- [學習、職涯與個人成長](https://www.billy4select.com/topics/learning-thinking/): 涵蓋閱讀方法與書籍導讀、上班族自學與刻意練習、AI 時代判斷力與工作選擇權、溝通表達與中年轉職評估。入門指南：[讀書總是記不住？從閱讀、思考到輸出，找到適合自己的讀書方法](https://www.billy4select.com/blog/learning-thinking-start-guide/)。
 
 ## 五大內容支柱（文章底部延伸矩陣）
 - [支柱 1：定位與職涯破局](https://www.billy4select.com/positioning-guide/): 盤點可攜帶資產、建立閱讀與知識管理系統，找出工作之餘的第二曲線。
 - [支柱 2：AI 工作流與產能](https://www.billy4select.com/topics/work-ai/): 用分工流程、NotebookLM 與交付審核，把碎片時間變成穩定產出。
 - [支柱 3：Threads 與社群驗證](https://www.billy4select.com/topics/marketing-brand/): 低成本透過日常短文與 Substack 電子報驗證觀點，自然累積第一批同頻信任。
 - [支柱 4：SEO 與長青資產](https://www.billy4select.com/topics/marketing-brand/): 從搜尋原理、搜尋意圖、關鍵字研究、結構化寫作到技術排查，把好文章變成長期自然流量。
-- [支柱 5：變現與行銷診斷](https://www.billy4select.com/topics/business-thinking/): 從需求驗證、商業模式到流量／轉換／客單價／回購四段乘法與數據決策，看懂一門生意如何成立。
+- [支柱 5：商業思考與變現](https://www.billy4select.com/topics/business-thinking/): 從需求驗證、商業模式、定價與一人公司到知識變現，看懂一門生意如何成立。
 
 ## 導覽、免費資源與付費工具
 - [從這裡開始](https://www.billy4select.com/start-here/): 依 4 種當下狀態整理的精選起步長文。

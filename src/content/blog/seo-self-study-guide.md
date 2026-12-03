@@ -3,7 +3,7 @@ title: 'SEO 自學怎麼開始？先理解 Google 原理，再從用戶搜尋需
 description: '新手自學 SEO 不用先背齊所有工具與技術名詞。我從實戰出發，帶你先搞懂爬取、索引與排序，再看搜尋意圖、用 GSC 觀察曝光點擊，並把繁複技術與執行交給 AI 輔助。'
 publishedDate: '2026-10-31'
 author: '比利陳｜行銷裡的路人甲'
-category: '行銷與個人品牌'
+category: "個人品牌與內容經營"
 pillar: 'seo'
 crossPillars:
   - 'ai-workflow'
@@ -164,5 +164,5 @@ SEO 還有很多技術名詞，這些知識當然有用，但我不認為新手�
 * [SEO 是什麼？用圖書館理解爬取、索引、排序與搜尋結果呈現](/blog/seo-how-seo-works/)
 * [SEO On Page 優化：網站內容與頁面優化](/blog/seo-on-page/)
 * [免費 SEO 工具推薦：GSC、GA4 搭配 AI，先把網站看懂](/blog/free-seo-tools/)
-* [自學行銷怎麼學？零基礎先從理解生意、顧客與數據開始](/blog/learn-marketing-roadmap/)
-* [瀏覽「行銷與個人品牌」完整主題文章](/topics/marketing-brand/)
+* [自學行銷怎麼學？零基礎先從理解生意、顧客與數據開始](/blog/digital-marketing-basics/)
+* [瀏覽「個人品牌與內容經營」完整主題文章](/topics/marketing-brand/)

@@ -1,15 +1,15 @@
 ---
-title: "AI 時代如何培養判斷力？多做、多看，累積自己的實務經驗"
+title: "如何培養判斷力？從實務經驗與持續觀察開始"
 description: "AI 給出完整建議卻不知道能不能用？從實務經驗評估、反向詰問 AI、看待數據與研究、做錯時回溯原因到多做多看與 FAQ，整理 AI 時代培養判斷力的方法。"
 publishedDate: 2026-12-02T07:45:00+08:00
 updatedDate: 2026-12-03T16:06:00+08:00
-author: "比利陳 Billy Chen"
+author: "比利陳｜行銷裡的路人甲"
 tags:
   - 判斷力培養
   - AI 協作
   - 實務經驗
   - 決策思考
-category: "工作方法與 AI"
+category: "學習、職涯與個人成長"
 draft: false
 schemaType: "Article"
 faq:

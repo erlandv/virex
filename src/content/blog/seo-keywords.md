@@ -1,5 +1,5 @@
 ---
-title: "關鍵字怎麼找？從購買前的煩惱挖，不要從工具清單挑"
+title: "SEO 關鍵字怎麼找？從搜尋需求與顧客問題挖掘關鍵字"
 description: "SEO 工具只給你字詞，不會告訴你顧客真正卡在哪。這篇教你用 5 種問句離成交距離排序、用「主體×情境×限制」挖出高轉換長尾詞，並用 4 個免費工具驗證需求。"
 publishedDate: 2026-11-20T00:00:00Z
 updatedDate: 2026-11-30T00:00:00+08:00
@@ -8,7 +8,7 @@ tags:
   - SEO
   - 關鍵字研究
   - SEO 從零開始
-category: "行銷與個人品牌"
+category: "個人品牌與內容經營"
 featured: false
 draft: false
 schemaType: "Article"

@@ -1,5 +1,5 @@
 ---
-title: "極簡個人知識管理系統：別再讓筆記變成數位垃圾場，用 3 個步驟建立會產出的第二大腦"
+title: "個人知識管理怎麼做？用 3 個步驟建立能持續使用的知識系統"
 description: >-
   花大錢買筆記軟體、學複雜標籤系統，結果筆記越記越亂？這篇整理囤積型 vs 輸出型知識管理速查表、4 欄可複用知識卡模板範例，以及每週 15 分鐘轉化為輸出的實戰節奏。
 publishedDate: 2026-04-12T08:00:00Z
@@ -112,6 +112,6 @@ sources:
 
 ## 延伸閱讀
 
-- [會議與專案資料怎麼沉澱成知識庫？四欄模板與 AI 整理法](/blog/ai-knowledge-capture-meetings-projects/)
+- [會議與專案資料怎麼沉澱成知識庫？四欄模板與 AI 整理法](/blog/ai-work-team-workflows-meeting-notes/)
 - [一人公司怎麼運作？用 AI 建立可穩定交付的工作系統（2027）](/blog/one-person-company-ai-work-system/)
-- [閱讀、學習與思考主題總覽](/topics/learning-thinking/)
+- [學習、職涯與個人成長主題總覽](/topics/learning-thinking/)

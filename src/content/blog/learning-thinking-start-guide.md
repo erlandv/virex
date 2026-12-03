@@ -1,5 +1,5 @@
 ---
-title: "讀書總是記不住？從閱讀、思考到輸出，找到適合自己的讀書方法"
+title: "讀書怎麼記得更牢？從理解、思考到輸出建立閱讀方法"
 description: "買了書、畫了重點卻總是記不住？從閱讀目的出發，拆解記不住的常見原因、三種閱讀目的對應做法、AI 輔助閱讀方式與 FAQ，找到適合自己的讀書方法。"
 publishedDate: 2026-12-02T07:20:00+08:00
 updatedDate: 2026-12-03T10:34:00+08:00
@@ -9,7 +9,7 @@ tags:
   - 閱讀筆記
   - 學習思考
   - AI 輔助閱讀
-category: "閱讀、學習與思考"
+category: "學習、職涯與個人成長"
 draft: false
 schemaType: "Article"
 faq:
@@ -188,4 +188,4 @@ crossPillars:
 - [上班族自學怎麼安排？從解決問題開始，比硬排學習時間更重要](/blog/working-professional-self-study-guide/)
 - [上班族 AI 入門（2027）：如何把 AI 用進日常工作？從一件麻煩事開始](/blog/ai-work-start-guide/)
 - [商業思考入門：從品牌如何賣東西，學會如何行銷自己](/blog/business-thinking-start-guide/)
-- [商業與經營思考主題總覽](/topics/business-thinking/)
+- [商業思考與自我經營主題總覽](/topics/business-thinking/)

@@ -1,9 +1,9 @@
 ---
-title: 'AI 角色分工怎麼設？讓 AI 訪問你，建立適合自己的工作角色'
+title: '如何設定 AI 工作角色？透過訪談建立適合自己的 AI 助手'
 description: 'AI 角色設定不用一開始就寫出完美工作說明書。我分享透過讓 AI 訪談你、先拿去跑真實任務、依結果反覆修正，再定稿保存單一角色的實戰方法。'
 publishedDate: '2026-10-12'
 author: '比利陳｜行銷裡的路人甲'
-category: '工作方法與 AI'
+category: "工作方法與 AI"
 pillar: 'ai-workflow'
 crossPillars:
   - 'positioning'
@@ -194,7 +194,7 @@ AI 角色設定是告訴 AI 它要扮演什麼角色、負責哪些工作，以�
 
 ## 延伸閱讀
 
-* [怎麼開始用 AI 工作？從 ChatGPT 問出第一個問題開始](/blog/ai-work-team-lesson-01/)
+* [怎麼開始用 AI 工作？從 ChatGPT 問出第一個問題開始](/blog/ai-work-start-guide/)
 * [讓 AI 了解你：下一課建立個人脈絡與背景](/blog/ai-work-team-lesson-04/)
 * [讓不同 AI 員工一起工作：串聯多角色流程](/blog/ai-work-team-lesson-05/)
 * [AI 工作團隊提示詞範本庫](/blog/ai-work-team-resources-prompts/)

@@ -10,7 +10,7 @@ tags:
   - 營收預測
   - 行銷指標
   - 商業分析
-category: "商業與經營思考"
+category: "商業思考與自我經營"
 featured: false
 boost: false
 draft: false
@@ -116,6 +116,6 @@ sources:
 
 ## 延伸閱讀
 
-- [商業與經營思考主題總覽](/topics/business-thinking/)
+- [商業思考與自我經營主題總覽](/topics/business-thinking/)
 - [一門生意為什麼成立？商業模式九大問題與獲利結構完整指南](/blog/why-business-exists-nine-questions/)
 - [如何分析一家公司？用公開資訊看懂商業策略與企業的選擇](/blog/analyze-company-strategy-public-info/)
