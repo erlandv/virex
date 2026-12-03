@@ -217,6 +217,6 @@ crossPillars:
 
 ## 延伸閱讀
 
-- 想練習從公開資訊看企業的選擇，可以看[如何分析一家公司的商業策略？從公開資訊看企業的選擇](/blog/analyze-company-strategy-public-info/)。
-- 同教學的另一篇書籍閱讀：[《免費！揭開零定價的獲利祕密》：免費的東西，為什麼反而能讓企業賺更多錢？](/blog/free-zero-price-business-models/)
+- 想練習從公開資訊看企業的選擇，可以看[如何分析一家公司？用公開資訊看懂企業策略與商業模式](/blog/analyze-company-strategy-public-info/)。
+- 同教學的另一篇書籍閱讀：[《免費！揭開零定價的獲利祕密》重點整理與心得：四種免費商業模式解析](/blog/free-zero-price-business-models/)
 - [商業與成長書單主題總覽](/topics/learning-thinking/)

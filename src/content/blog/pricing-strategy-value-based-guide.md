@@ -142,9 +142,9 @@ crossPillars:
 
 ## 延伸閱讀
 
-* [商業思考入門：用 4 個問題看懂一門生意](/blog/business-thinking-start-guide/)
-* [最小可行性驗證與損益兩平計算：花錢做產品前先測這 3 個付費訊號](/blog/mvp-validation-and-break-even-guide/)
-* [免費商業模式怎麼賺錢？四種常見結構與轉換邏輯](/blog/free-zero-price-business-models/)
-* [把內容變成知識產品：從免費分享到付費交付的轉換路線](/blog/content-to-product-knowledge-business/)
-* [營收預估怎麼做？四種常見預測方法與適用情境](/blog/sales-forecast-4-methods/)
+* [商業思維怎麼學？從品牌如何賣東西理解一門生意](/blog/business-thinking-start-guide/)
+* [MVP 怎麼驗證？產品需求、付費意願與損益兩平計算](/blog/mvp-validation-and-break-even-guide/)
+* [《免費！揭開零定價的獲利祕密》重點整理與心得：四種免費商業模式解析](/blog/free-zero-price-business-models/)
+* [知識變現怎麼開始？從專業找到第一個付費客戶（2027）](/blog/content-to-product-knowledge-business/)
+* [業績預估怎麼做？4 種營收預估方法、公式與可直接套用的試算範例](/blog/sales-forecast-4-methods/)
 * [商業思考與自我經營主題總覽](/topics/business-thinking/)

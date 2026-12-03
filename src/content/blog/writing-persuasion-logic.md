@@ -97,8 +97,8 @@ crossPillars:
 
 ## 延伸閱讀
 
-- [文案與賣點主題總覽](/topics/marketing-brand/)
-- [《故事行銷》書籍重點整理與實戰心得](/blog/storytelling-marketing-book-notes/)
-- [《看得見的高效思考》重點整理：把想法整理清楚的方法](/blog/visible-thinking-book-notes/)
-- [AI 文案常見的三種問題：從賣點提煉、餵真實資料到避開長文案毛病](/blog/ai-copywriting-mistakes/)
-- [SEO 從零開始：從搜尋意圖、關鍵字到內部連結完整教學](/topics/marketing-brand/)
+- [寫作與內容表達主題總覽](/topics/marketing-brand/?sub=writing-expression)
+- [《故事行銷》重點整理與心得：故事如何提升商品價值與說服力](/blog/storytelling-marketing-book-notes/)
+- [《看得見的高效思考》重點整理與心得：劉奕酉教你把想法變成好懂的視覺表達](/blog/visible-thinking-book-notes/)
+- [AI 寫廣告文案的 3 個常見問題：短文案還行，長文越寫越容易出錯](/blog/ai-copywriting-mistakes/)
+- [SEO 從零開始：從搜尋意圖、關鍵字到內部連結完整教學](/topics/marketing-brand/?sub=content-seo)

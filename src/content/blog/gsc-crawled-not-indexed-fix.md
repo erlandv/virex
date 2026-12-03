@@ -175,7 +175,7 @@ crossPillars:
 
 ## 延伸閱讀
 
-- [SEO 頁面優化怎麼做？標題、內文與結構檢核](/blog/seo-on-page/)
-- [關鍵字怎麼找？從搜尋意圖拆解長尾與核心詞](/blog/seo-keywords/)
-- [搜尋與 SEO 主題總覽](/topics/marketing-brand/)
-- [上班族 AI 入門（2027）：如何把 AI 用進日常工作？從一件麻煩事開始](/blog/ai-work-start-guide/)
+- [SEO 文章結構怎麼寫？標題、首段、H2、圖片與 On-Page 六項檢查](/blog/seo-on-page/)
+- [SEO 關鍵字怎麼找？從搜尋需求與顧客問題挖掘關鍵字](/blog/seo-keywords/)
+- [搜尋與 SEO 主題總覽](/topics/marketing-brand/?sub=content-seo)
+- [上班族如何使用 AI？日常工作應用與入門教學（2027）](/blog/ai-work-start-guide/)

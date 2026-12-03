@@ -219,8 +219,8 @@ Substack 的文章發布與電子報寄送整合在一起，你可以選擇發�
 
 ## 延伸閱讀
 
-- [行銷與個人品牌新手入門（2027）：從目標開始，找到適合自己的經營方式](/blog/personal-brand-trust-not-reach/)
-- [把內容變成知識產品：從免費分享到付費交付的轉換路線](/blog/content-to-product-knowledge-business/)
-- [免費商業模式怎麼賺錢？四種常見結構與轉換邏輯](/blog/free-zero-price-business-models/)
-- [個人品牌建立信任而不是只追曝光](/blog/personal-brand-trust-not-reach/)
+- [個人品牌怎麼建立？從內容定位、受眾到信任累積（2027）](/blog/personal-brand-trust-not-reach/)
+- [知識變現怎麼開始？從專業找到第一個付費客戶（2027）](/blog/content-to-product-knowledge-business/)
+- [《免費！揭開零定價的獲利祕密》重點整理與心得：四種免費商業模式解析](/blog/free-zero-price-business-models/)
+- [Threads 如何經營？發文頻率、留言互動與自然導流](/blog/threads-monetize/)
 - [瀏覽「個人品牌與內容經營」完整主題文章](/topics/marketing-brand/)

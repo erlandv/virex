@@ -117,5 +117,5 @@ sources:
 ## 延伸閱讀
 
 - [商業思考與自我經營主題總覽](/topics/business-thinking/)
-- [一門生意為什麼成立？商業模式九大問題與獲利結構完整指南](/blog/why-business-exists-nine-questions/)
-- [如何分析一家公司？用公開資訊看懂商業策略與企業的選擇](/blog/analyze-company-strategy-public-info/)
+- [商業模式怎麼分析？從需求、價值與成本看一門生意為什麼成立](/blog/why-business-exists-nine-questions/)
+- [如何分析一家公司？用公開資訊看懂企業策略與商業模式](/blog/analyze-company-strategy-public-info/)

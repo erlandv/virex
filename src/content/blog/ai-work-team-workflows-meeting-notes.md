@@ -150,6 +150,6 @@ crossPillars:
 ## 延伸閱讀
 
 - [工作方法與 AI 主題總覽](/topics/work-ai/)
-- [上班族 AI 入門（2027）：如何把 AI 用進日常工作？從一件麻煩事開始](/blog/ai-work-start-guide/)
-- [極簡個人知識管理系統：別再讓筆記變成數位垃圾場，用 3 個步驟建立會產出的第二大腦](/blog/personal-knowledge-system-minimal/)
-- [AI 產出怎麼檢查？從資料安全、結果確認到交付前的人工判斷](/blog/ai-output-quality-check/)
+- [上班族如何使用 AI？日常工作應用與入門教學（2027）](/blog/ai-work-start-guide/)
+- [個人知識管理怎麼做？用 3 個步驟建立能持續使用的知識系統](/blog/personal-knowledge-system-minimal/)
+- [AI 生成內容如何查證？資料安全、內容檢查與結果驗證](/blog/ai-output-quality-check/)

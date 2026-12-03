@@ -112,6 +112,6 @@ sources:
 
 ## 延伸閱讀
 
-- [會議與專案資料怎麼沉澱成知識庫？四欄模板與 AI 整理法](/blog/ai-work-team-workflows-meeting-notes/)
-- [一人公司怎麼運作？用 AI 建立可穩定交付的工作系統（2027）](/blog/one-person-company-ai-work-system/)
+- [AI 會議紀錄與專案管理：議程、進度追蹤、週報與 SOP 模板](/blog/ai-work-team-workflows-meeting-notes/)
+- [一人公司怎麼經營？工作流程、AI 協作與時間管理（2027）](/blog/one-person-company-ai-work-system/)
 - [學習、職涯與個人成長主題總覽](/topics/learning-thinking/)

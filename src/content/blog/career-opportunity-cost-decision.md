@@ -197,5 +197,5 @@ crossPillars:
 ## 延伸閱讀
 
 - [上班族自學怎麼安排？從解決問題開始，比硬排學習時間更重要](/blog/working-professional-self-study-guide/)
-- [商業思考入門：從品牌如何賣東西，學會如何行銷自己](/blog/business-thinking-start-guide/)
-- [商業思考與自我經營主題總覽](/topics/business-thinking/)
+- [商業思維怎麼學？從品牌如何賣東西理解一門生意](/blog/business-thinking-start-guide/)
+- [職涯與 AI 時代選擇權主題總覽](/topics/learning-thinking/?sub=career-options)

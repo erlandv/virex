@@ -146,8 +146,8 @@ sources:
 
 ## 延伸閱讀
 
-- [Threads 經營實戰路線總覽（3 篇完整系統）](/topics/marketing-brand/)
-- [上一篇｜Threads 新手入門與定位指南：不靠專家頭銜也能開始](/blog/threads-not-pro/)
-- [下一篇｜Threads 發文頻率、留言互動與自然變現](/blog/threads-monetize/)
-- [Threads 沒流量怎麼辦？先判斷階段，再用 5 個原因與兩週排查法修正](/blog/threads-no-traffic-diagnosis/)
-- [有說服力的文章怎麼寫？從具體故事到邏輯證據](/blog/writing-persuasion-logic/)
+- [Threads 經營實戰路線總覽（3 篇完整系統）](/topics/marketing-brand/?sub=threads)
+- [上一篇｜Threads 新手經營教學：如何開始發文並找到內容方向](/blog/threads-not-pro/)
+- [下一篇｜Threads 如何經營？發文頻率、留言互動與自然導流](/blog/threads-monetize/)
+- [Threads 沒流量怎麼辦？從內容定位、受眾到互動，找出流量低的原因](/blog/threads-no-traffic-diagnosis/)
+- [有說服力的文章怎麼寫？用故事與證據建立論點](/blog/writing-persuasion-logic/)

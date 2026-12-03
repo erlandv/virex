@@ -148,7 +148,7 @@ AI 可以快速提供答案與解決方案，但能不能評估這些建議是�
 
 ## 延伸閱讀
 
-- [上班族 AI 入門（2027）：如何把 AI 用進日常工作？從一件麻煩事開始](/blog/ai-work-start-guide/)
-- [AI 產出怎麼檢查？用 4 個標準判斷能不能直接用](/blog/ai-output-quality-check/)
-- [商業思考入門：從品牌如何賣東西，學會如何行銷自己](/blog/business-thinking-start-guide/)
+- [上班族如何使用 AI？日常工作應用與入門教學（2027）](/blog/ai-work-start-guide/)
+- [AI 生成內容如何查證？資料安全、內容檢查與結果驗證](/blog/ai-output-quality-check/)
+- [商業思維怎麼學？從品牌如何賣東西理解一門生意](/blog/business-thinking-start-guide/)
 - [工作方法與 AI 主題總覽](/topics/work-ai/)

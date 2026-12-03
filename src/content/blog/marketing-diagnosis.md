@@ -169,7 +169,7 @@ crossPillars:
 
 ## 延伸閱讀
 
-- [行銷指標有哪些（2027）？只追 5 個影響決策的數字](/blog/marketing-metrics-2026-what-to-track/)
+- [行銷 KPI 有哪些？常見行銷指標與 5 個決策數字（2027）](/blog/marketing-metrics-2026-what-to-track/)
 - [GA4 跳出率怎麼看？計算方式、正常值與改善方法，附重要事件設定教學](/blog/ga4-bounce-rate-key-events-guide/)
 - [產品定價策略怎麼訂？成本、競爭與價值定價比較與實戰建議](/blog/pricing-strategy-value-based-guide/)
 - [個人品牌與內容經營主題總覽](/topics/marketing-brand/)

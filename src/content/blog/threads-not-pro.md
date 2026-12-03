@@ -147,7 +147,7 @@ Threads 上的讀者不一定是來上課的，很多人打開社群只是想看
 
 ## 延伸閱讀
 
-- [Threads 要發什麼？從日常觀察、觀點到互動選題](/blog/threads-what-to-post/)
+- [Threads 要發什麼？10 個發文題材與貼文寫法](/blog/threads-what-to-post/)
 - [Threads 沒流量怎麼辦？從內容定位、受眾到互動，找出流量低的原因](/blog/threads-no-traffic-diagnosis/)
-- [個人品牌怎麼做才有效（2027）？從喜歡分享的事開始，找到真正的受眾](/blog/personal-brand-trust-not-reach/)
-- [個人品牌與內容經營主題總覽](/topics/marketing-brand/)
+- [個人品牌怎麼建立？從內容定位、受眾到信任累積（2027）](/blog/personal-brand-trust-not-reach/)
+- [Threads 社群經營主題總覽](/topics/marketing-brand/?sub=threads)

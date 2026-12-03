@@ -130,6 +130,6 @@ crossPillars:
 ## 延伸閱讀
 
 - [AI 工作流程與工具主題總覽](/topics/work-ai/)
-- [打造 AI 工作團隊起步路線](/topics/work-ai/)
-- [AI 產出怎麼檢查才不出包？交付四道關卡與資安 5 底線](/blog/ai-output-quality-check/)
-- [AI 會議與專案管理工作流：議程、紀錄、進度追蹤與 SOP](/blog/ai-work-team-workflows-meeting-notes/)
+- [上班族如何使用 AI？日常工作應用與入門教學（2027）](/blog/ai-work-start-guide/)
+- [AI 生成內容如何查證？資料安全、內容檢查與結果驗證](/blog/ai-output-quality-check/)
+- [AI 會議紀錄與專案管理：議程、進度追蹤、週報與 SOP 模板](/blog/ai-work-team-workflows-meeting-notes/)

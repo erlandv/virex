@@ -174,5 +174,5 @@ NotebookLM 最值錢的地方，是把你從翻找文件的苦工裡救出來；
 
 - [工作方法與 AI 主題總覽](/topics/work-ai/)
 - [Claude vs ChatGPT 怎麼選（2027）？寫提案與長文實測比較](/blog/claude-vs-chatgpt-proposal/)
-- [極簡個人知識管理系統：別再讓筆記變成數位垃圾場，用 3 個步驟建立會產出的第二大腦](/blog/personal-knowledge-system-minimal/)
+- [個人知識管理怎麼做？用 3 個步驟建立能持續使用的知識系統](/blog/personal-knowledge-system-minimal/)
 - [Google AI Pro（Gemini）值得買嗎（2027）？費用與額度實測](/blog/google-ai-pro-vs-free-limits-family-sharing/)

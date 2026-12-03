@@ -10,9 +10,9 @@ const libraries = [
     title: '4 大 AI 實戰工作流',
     description:
       '不用懂複雜設定。整合內容產製、市場研究、客戶溝通與會議專案 4 套可直接照跑的實戰工作流與模板——挑一個情境就能跑完一輪。',
-    href: '/topics/work-ai/',
+    href: '#ai-workflows',
     meta: '4 大工作流 · 內容 / 研究 / 溝通 / 會議',
-    action: '打開工作流',
+    action: '查看 4 大工作流',
   },
   {
     label: '指令範本',
@@ -43,6 +43,37 @@ const libraries = [
   },
 ];
 
+const workflows = [
+  {
+    label: '內容產製',
+    title: 'AI 行銷工作流程：文章、社群貼文與電子報產製模板',
+    description: '涵蓋先定規格、分角協作與分段寫作流程，附文章大綱、生圖需求單、圖表腳本、社群與電子報 6 組模板。',
+    href: '/blog/ai-work-team-workflows-content-creation/',
+    meta: '6 組實戰模板',
+  },
+  {
+    label: '市場研究',
+    title: 'AI 市場研究怎麼做？用 AI 整理訪談、分析資料與製作簡報',
+    description: '整合研究員、分析師到簡報企劃的協作步驟，附兩大核心 Prompt 與訪談整理、競品掃描等 4 組模板。',
+    href: '/blog/ai-work-team-workflows-market-research/',
+    meta: '4 組實戰模板',
+  },
+  {
+    label: '客戶溝通',
+    title: 'AI 客服工作流程：客戶回覆、客訴分類與 FAQ 提示詞模板',
+    description: '安全可控的客服協作流程，涵蓋詢問回覆核心 Prompt、跟進郵件、客訴分類與 FAQ 生成 4 組模板。',
+    href: '/blog/ai-work-team-workflows-customer-reply/',
+    meta: '4 組實戰模板',
+  },
+  {
+    label: '會議專案',
+    title: 'AI 會議紀錄與專案管理：議程、進度追蹤、週報與 SOP 模板',
+    description: '可重複使用的會議與專案整理流程，附會議紀錄核心 Prompt，以及會前議程、週報與 SOP 撰寫 4 組模板。',
+    href: '/blog/ai-work-team-workflows-meeting-notes/',
+    meta: '4 組實戰模板',
+  },
+];
+
 // Google AdSense：只有本頁載入
 const ADSENSE_CLIENT = 'ca-pub-3229697751722054';
 const ADSENSE_SLOT = '5433378708'; // billy4select_resources_2026
@@ -68,7 +99,9 @@ const collectionSchema = {
       position: index + 1,
       name: item.label,
       description: item.description,
-      url: `https://www.billy4select.com${item.href}`,
+      url: item.href.startsWith('#')
+        ? `https://www.billy4select.com/resources/${item.href}`
+        : `https://www.billy4select.com${item.href}`,
     })),
   },
 };
@@ -120,9 +153,9 @@ const collectionSchema = {
       </p>
       <ul class="mt-5 space-y-2.5 rounded-2xl border border-border bg-surface/60 p-5 text-sm leading-relaxed text-text-muted">
         <li class="flex flex-wrap items-baseline gap-x-1.5">
-          <strong class="font-semibold text-text">剛讀完一本書或長文，想整理成自己的觀點</strong>
+          <strong class="font-semibold text-text">想直接照跑內容、研究、客服或會議的 AI 流程</strong>
           <span>→ 先從</span>
-          <a href="/topics/work-ai/" class="font-semibold text-primary hover:underline">01 4 大 AI 實戰工作流</a>
+          <a href="#ai-workflows" class="font-semibold text-primary hover:underline">01 4 大 AI 實戰工作流</a>
           <span>開始</span>
         </li>
         <li class="flex flex-wrap items-baseline gap-x-1.5">
@@ -159,6 +192,43 @@ const collectionSchema = {
             </span>
           </a>
         ))}
+      </div>
+
+      <div id="ai-workflows" class="mt-12 scroll-mt-20 border-t border-border pt-10">
+        <p class="text-xs font-bold uppercase tracking-[0.18em] text-primary">實戰工作流入口</p>
+        <h2 class="mt-3 text-2xl font-extrabold tracking-[-0.02em] text-text md:text-3xl">
+          4 大 AI 實戰工作流與模板
+        </h2>
+        <p class="mt-3 max-w-[65ch] text-sm leading-relaxed text-text-muted md:text-base">
+          每套工作流都包含核心 Prompt 與可直接複製的實戰模板，依你現在手邊的任務直接進入：
+        </p>
+        <div class="mt-6 grid gap-4 sm:grid-cols-2">
+          {workflows.map((wf, index) => (
+            <a
+              href={wf.href}
+              class="editorial-card group flex h-full flex-col rounded-2xl border border-border bg-surface p-5"
+            >
+              <span class="font-mono text-xs font-semibold tracking-widest tabular-nums text-primary/80">
+                {String(index + 1).padStart(2, '0')} · {wf.label}
+              </span>
+              <h3 class="mt-2.5 text-base font-extrabold leading-snug tracking-[-0.015em] text-text transition-colors duration-150 group-hover:text-primary">
+                {wf.title}
+              </h3>
+              <p class="mt-2 flex-1 text-sm leading-relaxed text-text-muted">{wf.description}</p>
+              <div class="mt-4 flex items-center justify-between gap-3 text-xs font-semibold">
+                <span class="tabular-nums text-text-muted">{wf.meta}</span>
+                <span class="inline-flex items-center gap-1 font-bold text-primary">
+                  <span>打開工作流</span>
+                  <span aria-hidden="true" class="inline-block transition-transform duration-150 group-hover:translate-x-0.5">→</span>
+                </span>
+              </div>
+            </a>
+          ))}
+        </div>
+        <p class="mt-5 text-sm text-text-muted">
+          想先看完整 AI 角色分工與系統化導入教學？前往
+          <a href="/topics/work-ai/?sub=ai-workflows" class="font-semibold text-primary hover:underline">「AI 工作團隊與流程模板」主題頁</a>。
+        </p>
       </div>
     </div>
   </section>

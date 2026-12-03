@@ -188,7 +188,7 @@ AI 正在改變部分工作的完成方式，值得把它納入職涯盤點。�
 
 ## 延伸閱讀
 
-* [職涯選擇怎麼做？用機會成本看轉職、留任與副業的取捨](/blog/career-opportunity-cost-decision/)
-* [一人公司怎麼運作？從 AI 協作、工作流程到時間管理（2027）](/blog/one-person-company-ai-work-system/)
-* [知識變現怎麼做（2027）？從現有專業開始，找到第一個願意付費的客戶](/blog/content-to-product-knowledge-business/)
+* [轉職機會成本怎麼評估（2027）？新工作值得去嗎？先比較現況與生活代價](/blog/career-opportunity-cost-decision/)
+* [一人公司怎麼經營？工作流程、AI 協作與時間管理（2027）](/blog/one-person-company-ai-work-system/)
+* [知識變現怎麼開始？從專業找到第一個付費客戶（2027）](/blog/content-to-product-knowledge-business/)
 * [瀏覽「學習、職涯與個人成長」完整主題文章](/topics/learning-thinking/)

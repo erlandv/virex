@@ -567,7 +567,7 @@ C. 暫時由我自己處理。
 ## 延伸閱讀
 
 - [AI 工作流程與工具主題總覽](/topics/work-ai/)
-- [AI 內容與行銷產製工作流：長文大綱、社群貼文與電子報模板](/blog/ai-work-team-workflows-content-creation/)
-- [AI 市場研究、訪談整理與簡報提案工作流](/blog/ai-work-team-workflows-market-research/)
-- [AI 客戶溝通與客服工作流：詢問回覆、跟進郵件與客訴模板](/blog/ai-work-team-workflows-customer-reply/)
-- [AI 會議與專案管理工作流：議程、紀錄、進度追蹤與 SOP](/blog/ai-work-team-workflows-meeting-notes/)
+- [AI 行銷工作流程：文章、社群貼文與電子報產製模板](/blog/ai-work-team-workflows-content-creation/)
+- [AI 市場研究怎麼做？用 AI 整理訪談、分析資料與製作簡報](/blog/ai-work-team-workflows-market-research/)
+- [AI 客服工作流程：客戶回覆、客訴分類與 FAQ 提示詞模板](/blog/ai-work-team-workflows-customer-reply/)
+- [AI 會議紀錄與專案管理：議程、進度追蹤、週報與 SOP 模板](/blog/ai-work-team-workflows-meeting-notes/)
