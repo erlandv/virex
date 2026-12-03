@@ -135,8 +135,8 @@ seriesOrder: 1
 
 ## 延伸閱讀
 
-- [業績下滑怎麼分析？從流量、轉換率、客單價到回購率找出問題](/blog/marketing-diagnosis/)
-- [行銷指標有哪些（2027）？只追 5 個影響決策的數字](/blog/marketing-metrics-2026-what-to-track/)
+- [業績下滑原因怎麼分析？從流量、轉換率、客單價與回購找問題](/blog/marketing-diagnosis/)
+- [行銷 KPI 有哪些？常見行銷指標與 5 個決策數字（2027）](/blog/marketing-metrics-2026-what-to-track/)
 - [搜尋意圖是什麼？4 種類型與判斷方法，先看搜尋者要完成什麼事](/blog/search-intent-guide/)
-- [商業思考入門：從品牌如何賣東西，學會如何行銷自己](/blog/business-thinking-start-guide/)
+- [商業思維怎麼學？從品牌如何賣東西理解一門生意](/blog/business-thinking-start-guide/)
 - [個人品牌與內容經營主題總覽](/topics/marketing-brand/)

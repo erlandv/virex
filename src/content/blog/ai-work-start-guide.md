@@ -159,7 +159,7 @@ AI 產出的內容看起來完整，不代表一定正確或能直接使用。�
 ## 延伸閱讀
 
 - [免費 AI 工具推薦與比較：ChatGPT、Gemini、Claude、Grok、Perplexity 怎麼選？](/blog/ai-work-team-lesson-02/)
-- [AI 角色分工怎麼設？讓 AI 訪問你，建立適合自己的工作角色](/blog/ai-work-team-lesson-03/)
-- [AI 產出怎麼檢查？從資料安全、結果確認到交付前的人工判斷](/blog/ai-output-quality-check/)
-- [AI 常用名詞白話字典](/blog/ai-work-team-resources-glossary/)
+- [如何設定 AI 工作角色？透過訪談建立適合自己的 AI 助手](/blog/ai-work-team-lesson-03/)
+- [AI 生成內容如何查證？資料安全、內容檢查與結果驗證](/blog/ai-output-quality-check/)
+- [AI 名詞解釋：Prompt、AI 幻覺、上下文視窗與工作流](/blog/ai-work-team-resources-glossary/)
 - [工作方法與 AI 主題總覽](/topics/work-ai/)

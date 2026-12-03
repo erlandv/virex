@@ -194,8 +194,8 @@ AI 角色設定是告訴 AI 它要扮演什麼角色、負責哪些工作，以�
 
 ## 延伸閱讀
 
-* [怎麼開始用 AI 工作？從 ChatGPT 問出第一個問題開始](/blog/ai-work-start-guide/)
-* [讓 AI 了解你：下一課建立個人脈絡與背景](/blog/ai-work-team-lesson-04/)
-* [讓不同 AI 員工一起工作：串聯多角色流程](/blog/ai-work-team-lesson-05/)
-* [AI 工作團隊提示詞範本庫](/blog/ai-work-team-resources-prompts/)
+* [上班族如何使用 AI？日常工作應用與入門教學（2027）](/blog/ai-work-start-guide/)
+* [下一課｜如何讓 ChatGPT 了解你？用 AI 訪談建立個人背景設定文件](/blog/ai-work-team-lesson-04/)
+* [多個 AI 工具如何分工協作？工作交接與跨 AI 任務接力](/blog/ai-work-team-lesson-05/)
+* [職場 AI Prompt 指令範本庫：研究、寫作、會議與客服可直接複製](/blog/ai-work-team-resources-prompts/)
 * [瀏覽「工作方法與 AI」完整主題文章](/topics/work-ai/)

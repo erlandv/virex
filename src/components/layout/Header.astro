@@ -51,10 +51,10 @@ const isActive = (href: string) => {
         }
         <div class="flex flex-col leading-none">
           <span class="font-bold text-lg md:text-xl text-text tracking-tight">
-            {siteConfig.name.split(' | ')[0]}
+            {siteConfig.name.split(/\s*[|｜]\s*/)[0]}
           </span>
           <span class="text-[10px] md:text-xs text-text-muted mt-1 font-medium">
-            {siteConfig.name.split(' | ')[1] || '行銷裡的路人甲'}
+            {siteConfig.name.split(/\s*[|｜]\s*/)[1] || '行銷裡的路人甲'}
           </span>
         </div>
       </a>

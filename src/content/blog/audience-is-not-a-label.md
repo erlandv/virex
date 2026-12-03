@@ -158,7 +158,7 @@ crossPillars:
 
 ## 延伸閱讀
 
-- [品牌定位怎麼做？從用戶認知、企業方向到品牌信任](/blog/marketing-positioning/)
-- [MVP 驗證與損益兩平計算：怎麼測產品需求、付費意願與回本門檻？](/blog/mvp-validation-and-break-even-guide/)
-- [數位行銷是什麼？入門先從消費者決策理解需求、通路與訊息](/blog/digital-marketing-basics/)
+- [品牌定位怎麼做？從顧客認知、競品與企業方向找定位](/blog/marketing-positioning/)
+- [MVP 怎麼驗證？產品需求、付費意願與損益兩平計算](/blog/mvp-validation-and-break-even-guide/)
+- [數位行銷是什麼？入門認識消費者、通路與行銷方式](/blog/digital-marketing-basics/)
 - [個人品牌與內容經營主題總覽](/topics/marketing-brand/)

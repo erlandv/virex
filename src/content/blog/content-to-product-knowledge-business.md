@@ -163,8 +163,8 @@ matrixRole: 'howto'
 
 ## 延伸閱讀
 
-* [個人品牌怎麼建立信任而不是只追曝光？我的實戰做法](/blog/personal-brand-trust-not-reach/)
-* [Threads 怎麼變現？從內容累積、信任建立到自然成交的實戰路徑](/blog/threads-monetize/)
-* [MVP 驗證與損益平衡怎麼算？新手推出產品前必做的實戰評估](/blog/mvp-validation-and-break-even-guide/)
-* [定價策略怎麼做？從成本、競爭到價值定價的實戰指南](/blog/pricing-strategy-value-based-guide/)
+* [個人品牌怎麼建立？從內容定位、受眾到信任累積（2027）](/blog/personal-brand-trust-not-reach/)
+* [Threads 如何經營？發文頻率、留言互動與自然導流](/blog/threads-monetize/)
+* [MVP 怎麼驗證？產品需求、付費意願與損益兩平計算](/blog/mvp-validation-and-break-even-guide/)
+* [產品定價策略怎麼訂？成本、競爭與價值定價比較與實戰建議](/blog/pricing-strategy-value-based-guide/)
 * [瀏覽「個人品牌與內容經營」完整主題文章](/topics/marketing-brand/)

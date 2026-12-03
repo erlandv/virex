@@ -141,7 +141,7 @@ crossPillars:
 ## 延伸閱讀
 
 - [AI 工作流程與工具主題總覽](/topics/work-ai/)
-- [打造 AI 工作團隊起步路線](/topics/work-ai/)
-- [AI 文案常見的三種問題：從賣點提煉、餵真實資料到避開長文案毛病](/blog/ai-copywriting-mistakes/)
-- [AI 產出怎麼檢查才不出包？交付四道關卡與資安 5 底線](/blog/ai-output-quality-check/)
-- [有說服力的文章怎麼寫？從具體故事切入、用邏輯證據站穩](/blog/writing-persuasion-logic/)
+- [上班族如何使用 AI？日常工作應用與入門教學（2027）](/blog/ai-work-start-guide/)
+- [AI 寫廣告文案的 3 個常見問題：短文案還行，長文越寫越容易出錯](/blog/ai-copywriting-mistakes/)
+- [AI 生成內容如何查證？資料安全、內容檢查與結果驗證](/blog/ai-output-quality-check/)
+- [有說服力的文章怎麼寫？用故事與證據建立論點](/blog/writing-persuasion-logic/)

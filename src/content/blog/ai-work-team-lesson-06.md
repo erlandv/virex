@@ -194,8 +194,8 @@ matrixRole: 'howto'
 
 ## 延伸閱讀
 
-* [多個 AI 工具怎麼協作？從工作交接到跨 AI 接力的實際做法](/blog/ai-work-team-lesson-05/)
-* [AI 產出品質怎麼把關？我用來避免「看起來很像、實際不能用」的 5 個檢查步驟](/blog/ai-output-quality-check/)
-* [AI 怎麼幫你整理會議與專案經驗？把做完的事變成可複用的知識](/blog/ai-work-team-workflows-meeting-notes/)
-* [內容創作 AI 工作流怎麼設計？從選題、草稿到潤稿的實戰拆解](/blog/ai-work-team-workflows-content-creation/)
+* [多個 AI 工具如何分工協作？工作交接與跨 AI 任務接力](/blog/ai-work-team-lesson-05/)
+* [AI 生成內容如何查證？資料安全、內容檢查與結果驗證](/blog/ai-output-quality-check/)
+* [AI 會議紀錄與專案管理：議程、進度追蹤、週報與 SOP 模板](/blog/ai-work-team-workflows-meeting-notes/)
+* [AI 行銷工作流程：文章、社群貼文與電子報產製模板](/blog/ai-work-team-workflows-content-creation/)
 * [瀏覽「工作方法與 AI」完整主題文章](/topics/work-ai/)

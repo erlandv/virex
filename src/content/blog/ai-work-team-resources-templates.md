@@ -564,9 +564,9 @@ matrixRole: 'tool'
 
 ## 延伸閱讀
 
-* [AI 背景說明書怎麼寫？用 AI 訪談建立數位分身，讓 AI 理解你的思考與決策](/blog/ai-work-team-lesson-04/)
-* [AI 角色分工怎麼設？讓 AI 訪問你，建立適合自己的工作角色](/blog/ai-work-team-lesson-03/)
-* [多個 AI 工具怎麼協作？從工作交接到跨 AI 接力的實際做法](/blog/ai-work-team-lesson-05/)
-* [AI 工作流怎麼測試與優化？從實際錯誤找原因，讓 AI 修正工作規範](/blog/ai-work-team-lesson-06/)
-* [AI 工作團隊提示詞範本庫](/blog/ai-work-team-resources-prompts/)
+* [如何讓 ChatGPT 了解你？用 AI 訪談建立個人背景設定文件](/blog/ai-work-team-lesson-04/)
+* [如何設定 AI 工作角色？透過訪談建立適合自己的 AI 助手](/blog/ai-work-team-lesson-03/)
+* [多個 AI 工具如何分工協作？工作交接與跨 AI 任務接力](/blog/ai-work-team-lesson-05/)
+* [AI 工作流程如何測試與優化？從錯誤案例修正 AI 工作規範](/blog/ai-work-team-lesson-06/)
+* [職場 AI Prompt 指令範本庫：研究、寫作、會議與客服可直接複製](/blog/ai-work-team-resources-prompts/)
 * [瀏覽「工作方法與 AI」完整主題文章](/topics/work-ai/)

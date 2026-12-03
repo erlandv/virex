@@ -4,7 +4,7 @@
 > 1. **每次新對話動工前**：同步 `origin/main` 後，**優先閱讀本檔**即可掌握全站架構與最新進度，無需重掃全站檔案。
 > 2. **每次修改完成後**：**必須同步更新本檔**（更新「最後更新日期」「內容現況快照」「待辦清單狀態」與「最近修改紀錄」），確保不同 AI 對話之間進度 100% 一致。
 
-- **最後更新**：2026-12-03（修復 `public/_redirects` 失效目的地與多重跳轉、修復 `public/narrative-engine/index.html` 頁尾與麵包屑連結、新增 `tools/check-links.mjs` 並納入 `npm run build`）
+- **最後更新**：2026-12-03（批次修正 68 篇文章延伸閱讀重複連結、子分類入口與標題同步；移除 `robots.txt.ts` 不存在 Sitemap 並對齊 `site-map.astro` 頁數計算；`resources.astro` 補上 `#ai-workflows` 四大實戰工作流直接入口；統一全站品牌名稱為「比利陳｜行銷裡的路人甲」）
 - **專案倉庫**：`billy4select/virex1`
 - **正式網站**：`https://www.billy4select.com`（比利陳｜行銷裡的路人甲）
 - **技術棧**：Astro 5 + Tailwind CSS v4 + Cloudflare Pages（Wrangler）+ Pagefind 全文檢索 + Satori OG 圖產生器
@@ -68,13 +68,13 @@
 - [x] **P3-0（收尾同步）**：在 `src/lib/topic-curation.ts` 補齊 `pricing-strategy-value-based-guide` 與 `mvp-validation-and-break-even-guide` 的 `articleOutcomes` 摘要，並同步 `AI_CONTEXT.md` 全站 92 篇／商業與經營思考 9 篇數據。
 - [x] **P3-1（自動化防呆）**：擴充 `tools/check-content.mjs` 自動檢查「文章內文至少包含 1 條 `/topics/.../` 主題頁連結（防孤島頁）」與「`NARRATIVE ENGINE` 附近是否誤寫免費」。
 - [ ] **P3-2（轉換動線 CTA 優化）**：盤點 4 篇 `*-start-guide.md` 與高意向文章，將文末／文中 CTA 改為貼合該篇痛點的導流鉤子（連往 `/resources/` 模板或 Substack 電子報）。
-- [ ] **P3-3（商業與經營思考進階擴充）**：在「商業與經營思考」分類（目前 9 篇）補寫 3 篇高搜尋意圖長文（一人公司最小財報、免費與付費內容邊界、以終為始／離錢最近專案取捨）。
+- [ ] **P3-3（商業思考與自我經營進階擴充）**：在「商業思考與自我經營」分類（目前 12 篇）補寫 3 篇高搜尋意圖長文（一人公司最小財報、免費與付費內容邊界、以終為始／離錢最近專案取捨）。
 - [ ] **P3-4（長尾流量互動工具）**：新增 1 支輕量前端互動計算機（如損益兩平 ROAS／定價試算器），計算結果導向對應教學與電子報。
 - [x] **P3-5（盤點異常批次修復）**：已完成前 5 項優先清單與高確定性結構修復（24＋1 篇分類／主題連結、6 篇書評日期倒置、`themes.ts` 與 `start-here.astro` 脫鉤標題／摘要同步、`topic-curation.ts` 4 處舊 `series.href` 與 3 筆極短摘要、零入站孤島歸零、2 篇低出站補內鏈）。
 - [ ] **P3-6（分項評估與執行）**：四項工作分開追蹤，不以其中一項完成代表整體結案：
   - [ ] ① **8 篇短篇薄內容深化**（內文少於 1,000 字）：尚未執行，需先逐篇判斷搜尋意圖、文章任務與是否有值得補充的實際內容，不以字數作為唯一擴寫理由。
   - [x] ② **6 組重疊文章定位檢查與調整（第一輪完成）**：共檢查 22 篇文章，修改 11 篇正文，另 11 篇檢查後保留原文；第一輪修訂稿已套用，詳見 2026-12-03 最近修改紀錄。後續若實際閱讀或網站數據發現仍有重複，再針對問題處理，不預設需要第二輪。
-  - [ ] ③ **14 篇時效文章季度覆核與 35 篇 `testedAt` 補齊**：尚未執行。覆核時確認資訊是否仍有效；只有確實有親自測試或可核實的測試紀錄才填寫 `testedAt`，不得為了補齊欄位而虛構測試日期。
+  - [ ] ③ **14 篇時效文章季度覆核與 25 篇 `testedAt` 補齊**：尚未執行。覆核時確認資訊是否仍有效；只有確實有親自測試或可核實的測試紀錄才填寫 `testedAt`，不得為了補齊欄位而虛構測試日期。
   - [ ] ④ **`topic-curation.ts`／`themes.ts` 短摘要檢查**：尚未評估是否需要將其餘短摘要延長至 35–55 字；先檢查摘要是否足以說明文章內容與讀者收穫，再決定是否修改，不以字數達標為目的。
   
   已完成的其他收尾：`author` 全站統一為「比利陳｜行銷裡的路人甲」、7 處跨頁按鈕微文案對齊「全部 {N} 篇」。
@@ -85,6 +85,7 @@
 
 | 日期 | 任務摘要 | 改動檔案 | 狀態 |
 | --- | --- | --- | --- |
+| 2026-12-03 | 全站網站修正：逐篇盤點 70 篇文章延伸閱讀並修正 68 篇（消除 9 篇重複連結、修正 6 篇分類入口與 SEO/Threads 子分類 `?sub=` 統一、整併 `search-intent-guide.md` 重複標題、同步連結文字對齊正式標題並保留書名與章節前綴）；移除 `robots.txt.ts` 不存在的 `/ai-work-team/sitemap.xml` 與 `/threads/sitemap.xml`；修正 `site-map.astro` 頁數統計對齊實際顯示項目；`resources.astro` 新增 `#ai-workflows` 區塊直連 4 大實戰工作流模板頁；統一全站品牌名稱為「比利陳｜行銷裡的路人甲」（同步修正 `Header.astro` 分割邏輯與 `SEO.astro` WebSite `alternateName` 去重） | `src/content/blog/*.md` (68 篇), `src/pages/robots.txt.ts`, `src/pages/site-map.astro`, `src/pages/resources.astro`, `src/config/site.ts`, `src/components/common/SEO.astro`, `src/components/layout/Header.astro`, `AI_CONTEXT.md` | 已上線 |
 | 2026-12-03 | 修復全站超連結與 301 轉址：修正 `public/_redirects` 12 條失效目的地、保留並標記 `/threads/frequency/` 為 `@pending-confirm` 待確認、消除 35 條多重跳轉（含 6 條 `_redirects` 內部鏈與 29 條指向 Astro 舊轉址頁的規則）；修正 `public/narrative-engine/index.html` 頁尾與 JSON-LD 麵包屑連結；新增 `tools/check-links.mjs` 全站連結／錨點／301／選配外部網址檢查並整合至 `npm run build`（`npm run build` 與全站 241 頁掃描 0 錯誤，1 筆待確認） | `public/_redirects`, `public/narrative-engine/index.html`, `tools/check-links.mjs`, `package.json`, `AI_CONTEXT.md` | 已上線 |
 | 2026-12-03 | 同步全站起點卡片、主題學習路線與 `llms.txt` 內的 42 處手動標題對齊最新文章標題（`themes.ts` 25 處、`start-here.astro` 13 處、`llms.txt` 4 處；`check-content.mjs` 0 致命錯誤） | `src/lib/themes.ts`, `src/pages/start-here.astro`, `public/llms.txt`, `AI_CONTEXT.md` | 已上線 |
 | 2026-12-03 | 批次更新 42 篇保留文章 frontmatter `title`（同步更新頁面 H1 與 SEO `<title>`，未更動正文、slug、description 與分類），並將 PR #80（`content-restructure-third-choice`）合併至 `main` 上線（`check-content.mjs` 0 致命錯誤） | `src/content/blog/*.md` (42 篇), `AI_CONTEXT.md` | 已上線 (PR #80) |
@@ -94,4 +95,3 @@
 | 2026-12-02 | 完成盤點優先清單收尾與所有高確定性結構修復：修正 `content-channel-trust-growth.md` 非標準分類；同步 `start-here.astro` 6 處脫鉤標題與 `themes.ts` 起點摘要；補齊 `threads-what-to-post`、`ai-work-start-guide`、`lesson-01/02`、`audience-broad-or-focused`、`how-ai-changes-cost-and-competition` 內鏈（零入站孤島與低出站雙雙歸零）；修正 `topic-curation.ts` 4 處舊版 `series.href` 與 3 筆極短摘要（`check-content.mjs` 0 致命錯誤） | `src/pages/start-here.astro`, `src/lib/themes.ts`, `src/lib/topic-curation.ts`, `src/content/blog/*.md` (7 篇), `AI_CONTEXT.md` | 已上線 (`64e4455`) |
 | 2026-12-02 | 完成全站 92 篇文章盤點報告（`reports/articles-audit.md`）並批次修復盤點異常：補齊／修正 24 篇文章 `category` 與四大主題頁連結（4 處舊 `/topics/` 替換、16 篇文末補主題頁內鏈）、修正 6 篇書籍導讀 `updatedDate < publishedDate` 倒置、同步 `src/lib/themes.ts` 13 處脫鉤標題與 3 處學習成果摘要（`check-content.mjs` 0 致命錯誤） | `reports/articles-audit.md`, `src/content/blog/*.md` (30 篇), `src/lib/themes.ts`, `AI_CONTEXT.md` | 已上線 (`c15d57f`) |
 | 2026-12-02 | 改寫全站殘留未渲染 LaTeX 公式（`mvp-validation-and-break-even-guide.md` 共 3 處）為符合風格 B 的半形純文字與語意 HTML 算式區塊（`tabular-nums`、`border-border`、`bg-surface`），並在 `tools/check-content.mjs` 新增未渲染 LaTeX 公式防呆檢查（偵測 `$$` 與 `\frac`/`\text`/`\mathbf`/`\times`/`\div`/`\sum`/`\sqrt`，自動排除程式碼區塊與行內反引號） | `src/content/blog/mvp-validation-and-break-even-guide.md`, `tools/check-content.mjs`, `AI_CONTEXT.md` | 已上線 |
-| 2026-12-02 | 調整長文閱讀頁文末四大區塊順序為「分享 → 延伸閱讀 → 作者 → 精簡版電子報與電子書」，並統一間距（`mt-8`）與資訊密度：`ShareCard` 收斂為單列細線工具列、`SeriesNav`/`MatrixNavFooter` 維持延伸閱讀主體、`ArticleAuthor` 精簡為頭像＋核心定位＋更多介紹、`ArticleNewsletter` 濃縮為單列低干擾提示條 | `src/layouts/BlogLayout.astro`, `src/components/common/ShareCard.astro`, `src/components/blog/SeriesNav.astro`, `src/components/blog/MatrixNavFooter.astro`, `src/components/blog/ArticleAuthor.astro`, `src/components/blog/ArticleNewsletter.astro`, `AI_CONTEXT.md` | 已上線 |

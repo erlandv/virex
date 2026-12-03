@@ -208,7 +208,7 @@ NT$ 650 買到的不只是聊天框，而是一整組綁在 Google 帳號裡的�
 ## 延伸閱讀
 
 - [AI 工作流程與工具實戰總覽](/topics/work-ai/)
-- [打造你的 AI 工作團隊｜主題 02：AI 工具挑選評估與免費組合](/blog/ai-work-team-lesson-02/)
-- [NotebookLM (Gemini Notebook) 教學 2026：功能實測、提問指令與知識庫指南](/blog/notebooklm-complete-guide-2026/)
-- [AI 產出怎麼檢查？去 AI 味、避免幻覺的 4 道交付前檢查](/blog/ai-output-quality-check/)
-- [Claude vs ChatGPT 怎麼選（2026）？寫提案與長文實測比較，哪個更少改稿？](/blog/claude-vs-chatgpt-proposal/)
+- [免費 AI 工具推薦與比較：ChatGPT、Gemini、Claude、Grok、Perplexity 怎麼選？](/blog/ai-work-team-lesson-02/)
+- [NotebookLM 教學（2027）：功能實測、提問指令與知識庫](/blog/notebooklm-complete-guide-2026/)
+- [AI 生成內容如何查證？資料安全、內容檢查與結果驗證](/blog/ai-output-quality-check/)
+- [Claude vs ChatGPT 怎麼選（2027）？寫提案與長文實測比較](/blog/claude-vs-chatgpt-proposal/)

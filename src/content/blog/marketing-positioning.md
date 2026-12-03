@@ -122,7 +122,7 @@ crossPillars:
 
 ## 延伸閱讀
 
-- [目標客群 TA 怎麼找？從現有客戶、競品使用者到實際購買行為](/blog/audience-is-not-a-label/)
-- [內容行銷、通路到品牌信任：曝光之後，關係如何延續](/blog/content-channel-trust-growth/)
-- [行銷與個人品牌新手入門（2027）：從目標開始，找到適合自己的經營方式](/blog/personal-brand-trust-not-reach/)
+- [目標客群怎麼找？從現有客戶與競品使用者做 TA 分析](/blog/audience-is-not-a-label/)
+- [內容行銷如何建立品牌信任？從曝光、轉換到長期關係](/blog/content-channel-trust-growth/)
+- [個人品牌怎麼建立？從內容定位、受眾到信任累積（2027）](/blog/personal-brand-trust-not-reach/)
 - [個人品牌與內容經營主題總覽](/topics/marketing-brand/)

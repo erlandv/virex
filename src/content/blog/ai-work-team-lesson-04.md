@@ -221,7 +221,7 @@ ChatGPT 自訂指令可以讓你設定希望 AI 在回覆時考量的資訊，�
 
 ## 延伸閱讀
 
-* [AI 角色分工怎麼設？讓 AI 訪問你，建立適合自己的工作角色](/blog/ai-work-team-lesson-03/)
-* [讓不同 AI 員工一起工作：串聯多角色流程](/blog/ai-work-team-lesson-05/)
-* [個人知識管理（PKM）怎麼做？收集、理解到輸出的最小系統（2026）](/blog/personal-knowledge-system-minimal/)
+* [如何設定 AI 工作角色？透過訪談建立適合自己的 AI 助手](/blog/ai-work-team-lesson-03/)
+* [多個 AI 工具如何分工協作？工作交接與跨 AI 任務接力](/blog/ai-work-team-lesson-05/)
+* [個人知識管理怎麼做？用 3 個步驟建立能持續使用的知識系統](/blog/personal-knowledge-system-minimal/)
 * [瀏覽「工作方法與 AI」完整主題文章](/topics/work-ai/)

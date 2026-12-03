@@ -114,7 +114,7 @@ matrixRole: 'howto'
 
 ## 延伸閱讀
 
-* [自媒體第一個月做什麼（2027）？先找到初心，再拆解第一個行動](/blog/self-media-first-month-positioning-or-posting/)
-* [知識變現怎麼做（2027）？從現有專業開始，找到第一個願意付費的客戶](/blog/content-to-product-knowledge-business/)
-* [商業思考入門：從品牌如何賣東西，學會如何行銷自己](/blog/business-thinking-start-guide/)
+* [自媒體新手怎麼開始？第一個月的定位與發文計畫（2027）](/blog/self-media-first-month-positioning-or-posting/)
+* [知識變現怎麼開始？從專業找到第一個付費客戶（2027）](/blog/content-to-product-knowledge-business/)
+* [商業思維怎麼學？從品牌如何賣東西理解一門生意](/blog/business-thinking-start-guide/)
 * [瀏覽「個人品牌與內容經營」完整主題文章](/topics/marketing-brand/)

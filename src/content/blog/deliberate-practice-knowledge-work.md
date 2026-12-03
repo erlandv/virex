@@ -106,7 +106,7 @@ crossPillars:
 
 ## 延伸閱讀
 
-- [AI 時代如何培養判斷力？多做、多看，累積自己的實務經驗](/blog/judgment-in-ai-era/)
-- [讀書總是記不住？從閱讀、思考到輸出，找到適合自己的讀書方法](/blog/learning-thinking-start-guide/)
+- [如何培養判斷力？從實務經驗與持續觀察開始](/blog/judgment-in-ai-era/)
+- [讀書怎麼記得更牢？從理解、思考到輸出建立閱讀方法](/blog/learning-thinking-start-guide/)
 - [上班族自學怎麼安排？從解決問題開始，比硬排學習時間更重要](/blog/working-professional-self-study-guide/)
-- [工作方法與 AI 主題總覽](/topics/work-ai/)
+- [自學與刻意練習主題總覽](/topics/learning-thinking/?sub=learning-methods)

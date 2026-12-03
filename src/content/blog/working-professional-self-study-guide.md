@@ -143,7 +143,7 @@ crossPillars:
 
 ## 延伸閱讀
 
-- [學習思考入門：如何建立自己的學習方向與節奏？](/blog/learning-thinking-start-guide/)
-- [個人品牌怎麼開始？先搞懂定位、內容與受眾關係](/blog/personal-brand-trust-not-reach/)
-- [用 AI 學習新領域：30 天建立可驗證的能力地圖](/blog/learn-new-field-with-ai-30-days/)
-- [商業思考與自我經營主題總覽](/topics/business-thinking/)
+- [讀書怎麼記得更牢？從理解、思考到輸出建立閱讀方法](/blog/learning-thinking-start-guide/)
+- [個人品牌怎麼建立？從內容定位、受眾到信任累積（2027）](/blog/personal-brand-trust-not-reach/)
+- [用 AI 學習新領域怎麼開始？從建立知識框架到深入學習](/blog/learn-new-field-with-ai-30-days/)
+- [自學與刻意練習主題總覽](/topics/learning-thinking/?sub=learning-methods)

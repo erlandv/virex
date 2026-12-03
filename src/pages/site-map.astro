@@ -43,7 +43,7 @@ function scanStaticPages() {
       } else if (entry.name === 'index.html') {
         const html = fs.readFileSync(full, 'utf8').slice(0, 6000);
         const match = html.match(/<title>(.*?)<\/title>/s);
-        const title = match ? match[1].split('｜')[0].split('｜')[0].trim() : '';
+        const title = match ? match[1].split('｜')[0].trim() : '';
         const href = full.replace(root, '').replace(/index\.html$/, '');
         if (title) found.push({ href: href.endsWith('/') ? href : `${href}/`, label: title });
       }
@@ -63,7 +63,7 @@ const byTheme = blogThemes.map((theme) => ({
 }));
 const unassigned = posts.filter((post) => !blogThemes.some((theme) => theme.name === post.data.category));
 
-const totalPages = corePages.length + blogThemes.length + staticPages.length + posts.length;
+const totalPages = corePages.length + blogThemes.length + soloPages.length + posts.length;
 
 const breadcrumbs = [
   { label: '首頁', href: '/' },

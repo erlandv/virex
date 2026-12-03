@@ -141,10 +141,7 @@ SEO 最核心的能力不是寫作，是判斷「搜這個詞的人現在想幹�
 
 判準很簡單：看前十名有沒有在賣東西。有，就往交易型靠；沒有，就往資訊型靠。
 
-### 延伸閱讀
-
-- [好文章為什麼沒流量：五個結構原因](/blog/gsc-crawled-not-indexed-fix/)
-
 ## 延伸閱讀
 
-- [SEO 與內容策略主題總覽](/topics/marketing-brand/)
+- [SEO 文章未被 Google 收錄怎麼辦？GSC 索引問題檢查教學](/blog/gsc-crawled-not-indexed-fix/)
+- [SEO 與內容策略主題總覽](/topics/marketing-brand/?sub=content-seo)

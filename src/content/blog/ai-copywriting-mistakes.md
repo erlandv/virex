@@ -105,10 +105,9 @@ AI 生出草稿後，無論多趕時間，按上架或排程之前固定掃過�
 
 ## 延伸閱讀
 
-- [行銷計算機：CPC、CTR、CPM、CPA、ROAS、ROI 公式與毛利損益平衡表](/blog/marketing-metrics-2026-what-to-track/)
-- [文案與賣點主題總覽](/topics/marketing-brand/)
-- [廣告數據與預算主題總覽](/topics/marketing-brand/)
-- [受眾分析怎麼做？從情境、任務與替代方案理解顧客](/blog/audience-is-not-a-label/)
-- [AI 產出怎麼檢查？交付前確認事實、推論、語氣與責任的四道關卡](/blog/ai-output-quality-check/)
-- [AI 批量分析使用者評論：從上百則留言裡，抓出真的值得改的方向](/blog/ai-batch-review-analysis/)
-- [文章說服力怎麼提升？先讓讀者看懂你的理由、經驗與證據](/blog/writing-persuasion-logic/)
+- [行銷 KPI 有哪些？常見行銷指標與 5 個決策數字（2027）](/blog/marketing-metrics-2026-what-to-track/)
+- [工作方法與 AI 工具實測](/topics/work-ai/?sub=ai-tools)
+- [目標客群怎麼找？從現有客戶與競品使用者做 TA 分析](/blog/audience-is-not-a-label/)
+- [AI 生成內容如何查證？資料安全、內容檢查與結果驗證](/blog/ai-output-quality-check/)
+- [AI 分析客戶評論與留言：從上百則評論抓出真正值得改的方向](/blog/ai-batch-review-analysis/)
+- [有說服力的文章怎麼寫？用故事與證據建立論點](/blog/writing-persuasion-logic/)

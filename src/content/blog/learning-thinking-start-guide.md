@@ -186,6 +186,6 @@ crossPillars:
 如果你想進一步改善自己的學習方式，也可以從以下主題開始：
 
 - [上班族自學怎麼安排？從解決問題開始，比硬排學習時間更重要](/blog/working-professional-self-study-guide/)
-- [上班族 AI 入門（2027）：如何把 AI 用進日常工作？從一件麻煩事開始](/blog/ai-work-start-guide/)
-- [商業思考入門：從品牌如何賣東西，學會如何行銷自己](/blog/business-thinking-start-guide/)
-- [商業思考與自我經營主題總覽](/topics/business-thinking/)
+- [上班族如何使用 AI？日常工作應用與入門教學（2027）](/blog/ai-work-start-guide/)
+- [商業思維怎麼學？從品牌如何賣東西理解一門生意](/blog/business-thinking-start-guide/)
+- [學習、職涯與個人成長主題總覽](/topics/learning-thinking/)

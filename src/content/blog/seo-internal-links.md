@@ -74,5 +74,5 @@ crossPillars:
 
 - [SEO 從零開始：完整 7 章實戰路線總覽](/topics/marketing-brand/)
 - [上一章｜SEO 文章結構怎麼寫？標題、首段、H2、圖片與 On-Page 六項檢查](/blog/seo-on-page/)
-- [下一章｜SEO 沒收錄、沒排名怎麼辦？GSC 已檢索未建立索引 5 步排查清單](/blog/gsc-crawled-not-indexed-fix/)
-- [SEO 自學怎麼開始？5 階段學習路線＋30 天起步執行清單（2027）](/blog/seo-self-study-guide/)
+- [下一章｜SEO 文章未被 Google 收錄怎麼辦？GSC 索引問題檢查教學](/blog/gsc-crawled-not-indexed-fix/)
+- [SEO 自學怎麼開始？先理解 Google 原理，再從用戶搜尋需求開始](/blog/seo-self-study-guide/)

@@ -139,7 +139,7 @@ AI 可以幫你把三小時的初稿縮成半小時，但提案會不會過，�
 
 ## 延伸閱讀
 
-- [AI 產出怎麼檢查？從資料安全、結果確認到交付前的人工判斷](/blog/ai-output-quality-check/)
+- [AI 生成內容如何查證？資料安全、內容檢查與結果驗證](/blog/ai-output-quality-check/)
 - [免費 AI 工具推薦與比較：ChatGPT、Gemini、Claude、Grok、Perplexity 怎麼選？](/blog/ai-work-team-lesson-02/)
 - [Google AI Pro（Gemini）值得買嗎（2027）？費用與額度實測](/blog/google-ai-pro-vs-free-limits-family-sharing/)
 - [工作方法與 AI 主題總覽](/topics/work-ai/)

@@ -161,8 +161,8 @@ SEO 還有很多技術名詞，這些知識當然有用，但我不認為新手�
 
 ## 延伸閱讀
 
-* [SEO 是什麼？用圖書館理解爬取、索引、排序與搜尋結果呈現](/blog/seo-how-seo-works/)
-* [SEO On Page 優化：網站內容與頁面優化](/blog/seo-on-page/)
+* [SEO 是什麼？用圖書館理解 Google 爬取、索引與排名](/blog/seo-how-seo-works/)
+* [SEO 文章結構怎麼寫？標題、首段、H2、圖片與 On-Page 六項檢查](/blog/seo-on-page/)
 * [免費 SEO 工具推薦：GSC、GA4 搭配 AI，先把網站看懂](/blog/free-seo-tools/)
-* [自學行銷怎麼學？零基礎先從理解生意、顧客與數據開始](/blog/digital-marketing-basics/)
-* [瀏覽「個人品牌與內容經營」完整主題文章](/topics/marketing-brand/)
+* [數位行銷是什麼？入門認識消費者、通路與行銷方式](/blog/digital-marketing-basics/)
+* [瀏覽「SEO 與自有網站」主題文章](/topics/marketing-brand/?sub=content-seo)

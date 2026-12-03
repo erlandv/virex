@@ -230,8 +230,8 @@ SEO 工具其實不需要準備很多。對我來說，GSC 是觀察搜尋需求
 
 ## 延伸閱讀
 
-* [SEO 關鍵字怎麼找？從搜尋意圖到長尾詞的實戰方法](/blog/seo-keywords/)
-* [網站速度怎麼檢查？用 PageSpeed Insights 看懂核心網頁指標與改善優先順序](/blog/website-speed-seo-checks/)
-* [GSC「已檢索－目前尚未索引」怎麼辦？常見原因與排查順序](/blog/gsc-crawled-not-indexed-fix/)
-* [GA4 跳出率與重要事件怎麼看？從進站互動判讀內容價值](/blog/ga4-bounce-rate-key-events-guide/)
-* [瀏覽「個人品牌與內容經營」完整主題文章](/topics/marketing-brand/)
+* [SEO 關鍵字怎麼找？從搜尋需求與顧客問題挖掘關鍵字](/blog/seo-keywords/)
+* [網站速度怎麼檢查？PageSpeed Insights 與 Core Web Vitals 看卡點](/blog/website-speed-seo-checks/)
+* [SEO 文章未被 Google 收錄怎麼辦？GSC 索引問題檢查教學](/blog/gsc-crawled-not-indexed-fix/)
+* [GA4 跳出率怎麼看？計算方式、正常值與改善方法，附重要事件設定教學](/blog/ga4-bounce-rate-key-events-guide/)
+* [瀏覽「SEO 與自有網站」主題文章](/topics/marketing-brand/?sub=content-seo)

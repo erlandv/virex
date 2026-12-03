@@ -139,7 +139,7 @@ GA4 有幾十個指標，廣告後台有幾十個，社群平台又有幾十個�
 
 ## 延伸閱讀
 
-- [業績下滑怎麼分析？從流量、轉換率、客單價到回購率找出問題](/blog/marketing-diagnosis/)
-- [MVP 驗證與損益兩平計算：怎麼測產品需求、付費意願與回本門檻？](/blog/mvp-validation-and-break-even-guide/)
+- [業績下滑原因怎麼分析？從流量、轉換率、客單價與回購找問題](/blog/marketing-diagnosis/)
+- [MVP 怎麼驗證？產品需求、付費意願與損益兩平計算](/blog/mvp-validation-and-break-even-guide/)
 - [GA4 跳出率怎麼看？計算方式、正常值與改善方法，附重要事件設定教學](/blog/ga4-bounce-rate-key-events-guide/)
 - [個人品牌與內容經營主題總覽](/topics/marketing-brand/)

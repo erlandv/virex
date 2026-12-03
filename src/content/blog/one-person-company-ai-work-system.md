@@ -166,8 +166,8 @@ AI 與自動化經常被放在一起討論。很多人會展示自動寄信、�
 
 ## 延伸閱讀
 
-* [知識變現怎麼做（2027）？從現有專業開始，找到第一個願意付費的客戶](/blog/content-to-product-knowledge-business/)
-* [AI 工作流怎麼測試與優化？從實際錯誤找原因，讓 AI 修正工作規範](/blog/ai-work-team-lesson-06/)
-* [AI 產出品質怎麼把關？我用來避免「看起來很像、實際不能用」的 5 個檢查步驟](/blog/ai-output-quality-check/)
-* [個人知識管理（PKM）怎麼做？收集、理解到輸出的最小系統（2026）](/blog/personal-knowledge-system-minimal/)
+* [知識變現怎麼開始？從專業找到第一個付費客戶（2027）](/blog/content-to-product-knowledge-business/)
+* [AI 工作流程如何測試與優化？從錯誤案例修正 AI 工作規範](/blog/ai-work-team-lesson-06/)
+* [AI 生成內容如何查證？資料安全、內容檢查與結果驗證](/blog/ai-output-quality-check/)
+* [個人知識管理怎麼做？用 3 個步驟建立能持續使用的知識系統](/blog/personal-knowledge-system-minimal/)
 * [瀏覽「工作方法與 AI」完整主題文章](/topics/work-ai/)

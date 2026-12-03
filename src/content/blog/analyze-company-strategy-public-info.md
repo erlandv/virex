@@ -107,4 +107,4 @@ sources:
 ## 延伸閱讀
 
 - [商業思考與自我經營主題總覽](/topics/business-thinking/)
-- [業績掉了，先查哪一段？行銷漏斗五段診斷法](/blog/marketing-diagnosis/)
+- [業績下滑原因怎麼分析？從流量、轉換率、客單價與回購找問題](/blog/marketing-diagnosis/)

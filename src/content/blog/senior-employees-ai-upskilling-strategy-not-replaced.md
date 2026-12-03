@@ -121,8 +121,8 @@ AI 工具會持續改變，今天能做的事情，可能過一段時間就能�
 
 ## 延伸閱讀
 
-- [AI 時代如何培養判斷力？多做、多看，累積自己的實務經驗](/blog/judgment-in-ai-era/)
-- [上班族 AI 入門（2027）：如何把 AI 用進日常工作？從一件麻煩事開始](/blog/ai-work-start-guide/)
-- [35 歲職涯規劃怎麼做（2027）？中年轉職前，先想清楚家庭、風險與市場價值](/blog/career-strategy-after-35/)
+- [如何培養判斷力？從實務經驗與持續觀察開始](/blog/judgment-in-ai-era/)
+- [上班族如何使用 AI？日常工作應用與入門教學（2027）](/blog/ai-work-start-guide/)
+- [35 歲轉職前怎麼規劃？評估市場價值、風險與家庭因素（2027）](/blog/career-strategy-after-35/)
 - [轉職機會成本怎麼評估（2027）？新工作值得去嗎？先比較現況與生活代價](/blog/career-opportunity-cost-decision/)
 - [學習、職涯與個人成長主題總覽](/topics/learning-thinking/)

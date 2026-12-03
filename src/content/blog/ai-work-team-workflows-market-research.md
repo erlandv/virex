@@ -139,7 +139,7 @@ crossPillars:
 ## 延伸閱讀
 
 - [AI 工作流程與工具主題總覽](/topics/work-ai/)
-- [我想用 AI 做資料、評論與研究分析（專屬路線）](/topics/work-ai/)
-- [AI 產出怎麼檢查才不出包？交付四道關卡與資安 5 底線](/blog/ai-output-quality-check/)
-- [客戶簡報前用 Claude 跑反對意見模擬](/blog/claude-vs-chatgpt-proposal/)
-- [NotebookLM 完整實戰指南：讀透研究報告與訪談逐字稿](/blog/notebooklm-complete-guide-2026/)
+- [AI 分析客戶評論與留言：從上百則評論抓出真正值得改的方向](/blog/ai-batch-review-analysis/)
+- [AI 生成內容如何查證？資料安全、內容檢查與結果驗證](/blog/ai-output-quality-check/)
+- [Claude vs ChatGPT 怎麼選（2027）？寫提案與長文實測比較](/blog/claude-vs-chatgpt-proposal/)
+- [NotebookLM 教學（2027）：功能實測、提問指令與知識庫](/blog/notebooklm-complete-guide-2026/)

@@ -160,7 +160,7 @@ crossPillars:
 
 ## 延伸閱讀
 
-- [個人品牌怎麼開始？先搞懂定位、內容與受眾關係](/blog/personal-brand-trust-not-reach/)
-- [行銷診斷怎麼做？先找出問題出在哪一段，再決定怎麼改](/blog/marketing-diagnosis/)
-- [Threads 變現怎麼做？從內容信任到商品轉換](/blog/threads-monetize/)
-- [社群與 Threads 經營主題總覽](/topics/marketing-brand/)
+- [個人品牌怎麼建立？從內容定位、受眾到信任累積（2027）](/blog/personal-brand-trust-not-reach/)
+- [業績下滑原因怎麼分析？從流量、轉換率、客單價與回購找問題](/blog/marketing-diagnosis/)
+- [Threads 如何經營？發文頻率、留言互動與自然導流](/blog/threads-monetize/)
+- [社群與 Threads 經營主題總覽](/topics/marketing-brand/?sub=threads)

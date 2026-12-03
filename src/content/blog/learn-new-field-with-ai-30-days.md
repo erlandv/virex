@@ -123,6 +123,6 @@ crossPillars:
 ## 延伸閱讀
 
 - [上班族自學怎麼安排？從解決問題開始，比硬排學習時間更重要](/blog/working-professional-self-study-guide/)
-- [上班族 AI 入門（2027）：如何把 AI 用進日常工作？從一件麻煩事開始](/blog/ai-work-start-guide/)
-- [AI 產出怎麼檢查？從資料安全、結果確認到交付前的人工判斷](/blog/ai-output-quality-check/)
+- [上班族如何使用 AI？日常工作應用與入門教學（2027）](/blog/ai-work-start-guide/)
+- [AI 生成內容如何查證？資料安全、內容檢查與結果驗證](/blog/ai-output-quality-check/)
 - [工作方法與 AI 主題總覽](/topics/work-ai/)

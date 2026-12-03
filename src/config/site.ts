@@ -8,7 +8,7 @@
 import type { SocialLinks, LegalConfig } from '../lib/types';
 
 /** 網站名稱：顯示在標題、頁尾和 SEO 標籤中 */
-export const name = '比利陳 | 行銷裡的路人甲';
+export const name = '比利陳｜行銷裡的路人甲';
 
 /** 網站描述：SEO 用，出現在搜尋結果 */
 export const description =

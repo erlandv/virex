@@ -143,8 +143,8 @@ MVP 的價值，就在於用較低的成本盡快取得真實市場反應；至�
 
 ## 延伸閱讀
 
-* [商業思考入門：用 4 個問題看懂一門生意](/blog/business-thinking-start-guide/)
+* [商業思維怎麼學？從品牌如何賣東西理解一門生意](/blog/business-thinking-start-guide/)
 * [產品定價策略怎麼訂？成本、競爭與價值定價比較與實戰建議](/blog/pricing-strategy-value-based-guide/)
-* [營收預估怎麼做？四種常見預測方法與適用情境](/blog/sales-forecast-4-methods/)
-* [把內容變成知識產品：從免費分享到付費交付的轉換路線](/blog/content-to-product-knowledge-business/)
+* [業績預估怎麼做？4 種營收預估方法、公式與可直接套用的試算範例](/blog/sales-forecast-4-methods/)
+* [知識變現怎麼開始？從專業找到第一個付費客戶（2027）](/blog/content-to-product-knowledge-business/)
 * [商業思考與自我經營主題總覽](/topics/business-thinking/)

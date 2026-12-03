@@ -80,6 +80,6 @@ crossPillars:
 ## 延伸閱讀
 
 - [SEO 從零開始：完整 7 章實戰路線總覽](/topics/marketing-brand/)
-- [上一章｜搜尋意圖是什麼？4 種類型與判斷方法](/blog/search-intent-guide/)
+- [上一章｜搜尋意圖是什麼？4 種類型與判斷方法，先看搜尋者要完成什麼事](/blog/search-intent-guide/)
 - [下一章｜SEO 文章結構怎麼寫？標題、首段、H2、圖片與 On-Page 六項檢查](/blog/seo-on-page/)
-- [免費 SEO 工具推薦：GSC、GA4 先用熟就夠（2027）](/blog/free-seo-tools/)
+- [免費 SEO 工具推薦：GSC、GA4 搭配 AI，先把網站看懂](/blog/free-seo-tools/)
