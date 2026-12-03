@@ -18,7 +18,7 @@
   "homepage": "https://virex.erland.me",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && pagefind --site dist",
+    "build": "astro build && pagefind --site dist && node tools/check-links.mjs",
     "preview": "npm run build && wrangler dev",
     "astro": "astro",
     "lint": "eslint .",
@@ -26,6 +26,8 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "check": "npm run lint && npm run format:check && astro check",
+    "check:links": "node tools/check-links.mjs",
+    "check:links:external": "node tools/check-links.mjs --check-external",
     "deploy": "npm run build && wrangler deploy",
     "cf-typegen": "wrangler types",
     "prebuild": "node tools/check-redirects.mjs && node tools/collect-static-urls.mjs && node tools/sync-series-chrome.mjs && node tools/og-image.mjs",

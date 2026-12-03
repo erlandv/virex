@@ -4,7 +4,7 @@
 > 1. **每次新對話動工前**：同步 `origin/main` 後，**優先閱讀本檔**即可掌握全站架構與最新進度，無需重掃全站檔案。
 > 2. **每次修改完成後**：**必須同步更新本檔**（更新「最後更新日期」「內容現況快照」「待辦清單狀態」與「最近修改紀錄」），確保不同 AI 對話之間進度 100% 一致。
 
-- **最後更新**：2026-12-03（同步 `themes.ts`、`start-here.astro`、`llms.txt` 共 42 處推薦與學習路線標題並上線）
+- **最後更新**：2026-12-03（修復 `public/_redirects` 失效目的地與多重跳轉、修復 `public/narrative-engine/index.html` 頁尾與麵包屑連結、新增 `tools/check-links.mjs` 並納入 `npm run build`）
 - **專案倉庫**：`billy4select/virex1`
 - **正式網站**：`https://www.billy4select.com`（比利陳｜行銷裡的路人甲）
 - **技術棧**：Astro 5 + Tailwind CSS v4 + Cloudflare Pages（Wrangler）+ Pagefind 全文檢索 + Satori OG 圖產生器
@@ -16,9 +16,11 @@
 ## 1. 常用指令與驗證方式
 
 - **輕量文章檢查（首選，約 0.1 秒、零依賴）**：`node tools/check-content.mjs`
+- **全站超連結、錨點與 301 轉址檢查**：`npm run check:links`（`node tools/check-links.mjs`；含 `dist/` 建置產物掃描，並已納入 `npm run build`）
+- **外部網址線上檢查（選配）**：`npm run check:links:external`（`node tools/check-links.mjs --check-external`）
 - 開發預覽：`npm run dev`
 - 靜態檢查（Lint + Prettier + Astro Type Check，僅改程式碼時使用）：`npm run check`
-- 正式建置（含 prebuild 轉址/OG 檢查 + Pagefind，正式部署由 Cloudflare Pages 負責）：`npm run build`
+- 正式建置（含 prebuild 轉址/OG 檢查 + Pagefind + 全站連結檢查，正式部署由 Cloudflare Pages 負責）：`npm run build`
 - 單獨補齊 OG 圖：`npm run og`
 
 > **省算力鐵律**：凡「僅修改 Markdown 文章、圖片/SVG、內鏈或文件」的任務，一律**只執行 `node tools/check-content.mjs`** 驗證，**嚴禁無故執行 `npm install`、`npm ci`、`npm run check` 與 `npm run build`**；單次修改超過 3 個檔案一律寫臨時腳本批次處理並於執行後刪除。
@@ -83,6 +85,7 @@
 
 | 日期 | 任務摘要 | 改動檔案 | 狀態 |
 | --- | --- | --- | --- |
+| 2026-12-03 | 修復全站超連結與 301 轉址：修正 `public/_redirects` 12 條失效目的地、保留並標記 `/threads/frequency/` 為 `@pending-confirm` 待確認、消除 35 條多重跳轉（含 6 條 `_redirects` 內部鏈與 29 條指向 Astro 舊轉址頁的規則）；修正 `public/narrative-engine/index.html` 頁尾與 JSON-LD 麵包屑連結；新增 `tools/check-links.mjs` 全站連結／錨點／301／選配外部網址檢查並整合至 `npm run build`（`npm run build` 與全站 241 頁掃描 0 錯誤，1 筆待確認） | `public/_redirects`, `public/narrative-engine/index.html`, `tools/check-links.mjs`, `package.json`, `AI_CONTEXT.md` | 已上線 |
 | 2026-12-03 | 同步全站起點卡片、主題學習路線與 `llms.txt` 內的 42 處手動標題對齊最新文章標題（`themes.ts` 25 處、`start-here.astro` 13 處、`llms.txt` 4 處；`check-content.mjs` 0 致命錯誤） | `src/lib/themes.ts`, `src/pages/start-here.astro`, `public/llms.txt`, `AI_CONTEXT.md` | 已上線 |
 | 2026-12-03 | 批次更新 42 篇保留文章 frontmatter `title`（同步更新頁面 H1 與 SEO `<title>`，未更動正文、slug、description 與分類），並將 PR #80（`content-restructure-third-choice`）合併至 `main` 上線（`check-content.mjs` 0 致命錯誤） | `src/content/blog/*.md` (42 篇), `AI_CONTEXT.md` | 已上線 (PR #80) |
 | 2026-12-03 | 依《全站 92 篇文章盤點與 Antigravity 執行清單》於分支 `content-restructure-third-choice` 執行全站內容重整（92→70 篇）：18 篇內容整併至 11 篇目標文並新增 36 條 301 轉址（同步修正 20 條既有舊轉址避免 redirect chain、移除 2 條失效舊轉址）、下架 4 篇（`ig-insights-report-guide` 僅吸收通用觀念，其餘 3 篇直接移除索引）；更新四大分類為「工作方法與 AI / 個人品牌與內容經營 / 商業思考與自我經營 / 學習、職涯與個人成長」，並同步更新 `themes.ts`、`topic-curation.ts`、`content-matrix.ts`、`navigation.ts`、`index.astro`、`start-here.astro`、`topics/index.astro`、`llms.txt`、`check-content.mjs` 與全站 70 篇內鏈 | `src/content/blog/*.md` (刪除 22 篇、更新 61 篇), `src/lib/themes.ts`, `src/lib/topic-curation.ts`, `src/lib/content-matrix.ts`, `src/config/navigation.ts`, `src/pages/index.astro`, `src/pages/start-here.astro`, `src/pages/topics/index.astro`, `public/_redirects`, `public/llms.txt`, `tools/check-content.mjs`, `AI_CONTEXT.md` | 已上線 (PR #80) |
@@ -92,4 +95,3 @@
 | 2026-12-02 | 完成全站 92 篇文章盤點報告（`reports/articles-audit.md`）並批次修復盤點異常：補齊／修正 24 篇文章 `category` 與四大主題頁連結（4 處舊 `/topics/` 替換、16 篇文末補主題頁內鏈）、修正 6 篇書籍導讀 `updatedDate < publishedDate` 倒置、同步 `src/lib/themes.ts` 13 處脫鉤標題與 3 處學習成果摘要（`check-content.mjs` 0 致命錯誤） | `reports/articles-audit.md`, `src/content/blog/*.md` (30 篇), `src/lib/themes.ts`, `AI_CONTEXT.md` | 已上線 (`c15d57f`) |
 | 2026-12-02 | 改寫全站殘留未渲染 LaTeX 公式（`mvp-validation-and-break-even-guide.md` 共 3 處）為符合風格 B 的半形純文字與語意 HTML 算式區塊（`tabular-nums`、`border-border`、`bg-surface`），並在 `tools/check-content.mjs` 新增未渲染 LaTeX 公式防呆檢查（偵測 `$$` 與 `\frac`/`\text`/`\mathbf`/`\times`/`\div`/`\sum`/`\sqrt`，自動排除程式碼區塊與行內反引號） | `src/content/blog/mvp-validation-and-break-even-guide.md`, `tools/check-content.mjs`, `AI_CONTEXT.md` | 已上線 |
 | 2026-12-02 | 調整長文閱讀頁文末四大區塊順序為「分享 → 延伸閱讀 → 作者 → 精簡版電子報與電子書」，並統一間距（`mt-8`）與資訊密度：`ShareCard` 收斂為單列細線工具列、`SeriesNav`/`MatrixNavFooter` 維持延伸閱讀主體、`ArticleAuthor` 精簡為頭像＋核心定位＋更多介紹、`ArticleNewsletter` 濃縮為單列低干擾提示條 | `src/layouts/BlogLayout.astro`, `src/components/common/ShareCard.astro`, `src/components/blog/SeriesNav.astro`, `src/components/blog/MatrixNavFooter.astro`, `src/components/blog/ArticleAuthor.astro`, `src/components/blog/ArticleNewsletter.astro`, `AI_CONTEXT.md` | 已上線 |
-| 2026-12-02 | 完成「風格 B 文案規範防呆」與「邊角區塊／功能頁收尾」：在 `DESIGN.md` 新增第 6 節文案語彙與半形編號規範；於 `tools/check-content.mjs` 擴充全形數字（`０`–`９`）自動檢查（涵蓋文章 `title`/`description`/內文標題與 `src/lib/` 設定檔）；統一 `/topics/[topic]/` 步驟前綴為中文「步驟 01」；完成底部 `CTA`、聯絡頁與表單（`>=16px` 防 iOS 放大）、`404` 錯誤頁（`100dvh` 與等寬錯誤碼）風格 B 改造並正式上線 | `DESIGN.md`, `tools/check-content.mjs`, `src/pages/topics/[topic].astro`, `src/components/sections/marketing/CTA.astro`, `src/pages/contact.astro`, `src/components/forms/ContactForm.astro`, `src/layouts/ErrorLayout.astro`, `src/components/error/ErrorPage.astro`, `AI_CONTEXT.md` | 已上線 |
