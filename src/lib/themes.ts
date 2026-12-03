@@ -46,7 +46,7 @@ export const blogThemes: BlogTheme[] = [
     shortName: '工作方法與 AI',
     startGuide: {
       slug: 'ai-work-start-guide',
-      title: '上班族 AI 入門（2027）：如何把 AI 用進日常工作？從一件麻煩事開始',
+      title: '上班族如何使用 AI？日常工作應用與入門教學（2027）',
       summary: '從每天最麻煩的一件事開始問，邊做邊測並沉澱出可重複使用的 AI 工作法。',
     },
     readerQuestion: '如何用工具與方法改善工作，讓自己有更多時間與能力？',
@@ -117,7 +117,7 @@ export const blogThemes: BlogTheme[] = [
     shortName: '個人品牌與內容經營',
     startGuide: {
       slug: 'personal-brand-trust-not-reach',
-      title: '個人品牌怎麼做才有效（2027）？從喜歡分享的事開始，找到真正的受眾',
+      title: '個人品牌怎麼建立？從內容定位、受眾到信任累積（2027）',
       summary: '從願意長期分享的主題起步，選能穩定產出的平台，累積真正信任你的受眾。',
     },
     readerQuestion: '如何讓別人理解自己的價值，累積可持續的內容資產？',
@@ -192,7 +192,7 @@ export const blogThemes: BlogTheme[] = [
     shortName: '商業思考與自我經營',
     startGuide: {
       slug: 'business-thinking-start-guide',
-      title: '商業思考入門：從品牌如何賣東西，學會如何行銷自己',
+      title: '商業思維怎麼學？從品牌如何賣東西理解一門生意',
       summary: '用四個商業問題看懂一門生意如何成立，也用來思考如何經營自己的專業價值。',
     },
     readerQuestion: '如何看懂一門生意，並把能力轉成服務、產品或收入？',
@@ -261,7 +261,7 @@ export const blogThemes: BlogTheme[] = [
     shortName: '學習、職涯與個人成長',
     startGuide: {
       slug: 'learning-thinking-start-guide',
-      title: '讀書總是記不住？從閱讀、思考到輸出，找到適合自己的讀書方法',
+      title: '讀書怎麼記得更牢？從理解、思考到輸出建立閱讀方法',
       summary: '從輸入、整理、輸出到判斷，把讀過的書與經驗轉化成帶得走的能力。',
     },
     readerQuestion: '如何持續學習、累積判斷力，並評估下一步？',
@@ -337,25 +337,25 @@ export const themeLearningPaths: Record<string, ThemeLearningPath[]> = {
         {
           slug: 'ai-work-start-guide',
           stage: '選對題目',
-          title: '上班族 AI 入門（2027）：如何把 AI 用進日常工作？從一件麻煩事開始',
+          title: '上班族如何使用 AI？日常工作應用與入門教學（2027）',
           outcome: '從每天最麻煩的一件事開始提問，透過多輪對話校準 AI 產出。',
         },
         {
           slug: 'ai-work-team-lesson-04',
           stage: '餵入脈絡',
-          title: 'AI 背景說明書怎麼寫？用 AI 訪談建立數位分身，讓 AI 理解你的思考與決策',
+          title: '如何讓 ChatGPT 了解你？用 AI 訪談建立個人背景設定文件',
           outcome: '用 AI 訪談整理出個人背景與決策原則，讓 AI 真正理解你的思考脈絡。',
         },
         {
           slug: 'ai-work-team-lesson-03',
           stage: '建立分工',
-          title: 'AI 角色分工怎麼設？讓 AI 訪問你，建立適合自己的工作角色',
+          title: '如何設定 AI 工作角色？透過訪談建立適合自己的 AI 助手',
           outcome: '讓 AI 透過訪談幫你拆解任務邊界，建立穩定可重複使用的工作角色。',
         },
         {
           slug: 'ai-output-quality-check',
           stage: '交付把關',
-          title: 'AI 產出怎麼檢查？從資料安全、結果確認到交付前的人工判斷',
+          title: 'AI 生成內容如何查證？資料安全、內容檢查與結果驗證',
           outcome: '建立交付前審核標準，安心把 AI 協作成果交給主管或客戶。',
         },
       ],
@@ -382,7 +382,7 @@ export const themeLearningPaths: Record<string, ThemeLearningPath[]> = {
         {
           slug: 'personal-knowledge-system-minimal',
           stage: '知識沉澱',
-          title: '極簡個人知識管理系統：別再讓筆記變成數位垃圾場，用 3 個步驟建立會產出的第二大腦',
+          title: '個人知識管理怎麼做？用 3 個步驟建立能持續使用的知識系統',
           outcome: '建立不靠複雜軟體、能持續產出作品的極簡知識整理流程。',
         },
       ],
@@ -399,19 +399,19 @@ export const themeLearningPaths: Record<string, ThemeLearningPath[]> = {
         {
           slug: 'personal-brand-trust-not-reach',
           stage: '找對起點',
-          title: '個人品牌怎麼做才有效（2027）？從喜歡分享的事開始，找到真正的受眾',
+          title: '個人品牌怎麼建立？從內容定位、受眾到信任累積（2027）',
           outcome: '先從願意長期分享的主題出發，選能穩定產出的平台累積信任。',
         },
         {
           slug: 'self-media-first-month-positioning-or-posting',
           stage: '起步取捨',
-          title: '自媒體第一個月做什麼（2027）？先找到初心，再拆解第一個行動',
+          title: '自媒體新手怎麼開始？第一個月的定位與發文計畫（2027）',
           outcome: '排定前 30 天的行動優先順序，不在起步階段原地空轉。',
         },
         {
           slug: 'threads-not-pro',
           stage: '建立視角',
-          title: 'Threads 新手怎麼開始？先分享自己有興趣的內容，再從讀者反應找到方向',
+          title: 'Threads 新手經營教學：如何開始發文並找到內容方向',
           outcome: '卸下說教包袱，用真實觀察與對話感建立帳號辨識度。',
         },
         {
@@ -432,7 +432,7 @@ export const themeLearningPaths: Record<string, ThemeLearningPath[]> = {
         {
           slug: 'seo-how-seo-works',
           stage: '看懂原理',
-          title: 'SEO 是什麼？用圖書館理解爬取、索引、排序與搜尋結果呈現',
+          title: 'SEO 是什麼？用圖書館理解 Google 爬取、索引與排名',
           outcome: '理解 Google 處理網頁的四個關卡，知道問題出在哪一段。',
         },
         {
@@ -444,7 +444,7 @@ export const themeLearningPaths: Record<string, ThemeLearningPath[]> = {
         {
           slug: 'seo-keywords',
           stage: '挖掘選題',
-          title: '關鍵字怎麼找？從購買前的煩惱挖，不要從工具清單挑',
+          title: 'SEO 關鍵字怎麼找？從搜尋需求與顧客問題挖掘關鍵字',
           outcome: '建立貼近真實需求的長尾關鍵字清單。',
         },
         {
@@ -465,25 +465,25 @@ export const themeLearningPaths: Record<string, ThemeLearningPath[]> = {
         {
           slug: 'digital-marketing-basics',
           stage: '理解決策',
-          title: '數位行銷是什麼？入門先從消費者決策理解需求、通路與訊息',
+          title: '數位行銷是什麼？入門認識消費者、通路與行銷方式',
           outcome: '建立消費者從產生需求到下單的完整決策地圖。',
         },
         {
           slug: 'audience-is-not-a-label',
           stage: '鎖定受眾',
-          title: '目標客群 TA 怎麼找？從現有客戶、競品使用者到實際購買行為',
+          title: '目標客群怎麼找？從現有客戶與競品使用者做 TA 分析',
           outcome: '從既有市場與實際下單訊號找出受眾，並判斷先收斂還是做廣。',
         },
         {
           slug: 'marketing-diagnosis',
           stage: '拆解問題',
-          title: '業績下滑怎麼分析？從流量、轉換率、客單價到回購率找出問題',
+          title: '業績下滑原因怎麼分析？從流量、轉換率、客單價與回購找問題',
           outcome: '依序排查流量、轉換率、客單價與回購率，找到真正變化的那一段。',
         },
         {
           slug: 'marketing-metrics-2026-what-to-track',
           stage: '關鍵數字',
-          title: '行銷指標有哪些（2027）？只追 5 個影響決策的數字',
+          title: '行銷 KPI 有哪些？常見行銷指標與 5 個決策數字（2027）',
           outcome: '掌握損益兩平底線與決策型指標，不被虛榮數字牽著走。',
         },
       ],
@@ -500,25 +500,25 @@ export const themeLearningPaths: Record<string, ThemeLearningPath[]> = {
         {
           slug: 'business-thinking-start-guide',
           stage: '建立全景',
-          title: '商業思考入門：從品牌如何賣東西，學會如何行銷自己',
+          title: '商業思維怎麼學？從品牌如何賣東西理解一門生意',
           outcome: '掌握檢視任何商業模式與自我經營的四個核心問題。',
         },
         {
           slug: 'mvp-validation-and-break-even-guide',
           stage: '驗證需求',
-          title: 'MVP 驗證與損益兩平計算：怎麼測產品需求、付費意願與回本門檻？',
+          title: 'MVP 怎麼驗證？產品需求、付費意願與損益兩平計算',
           outcome: '用低成本訊號測出真實付費意願，並算出打平門檻。',
         },
         {
           slug: 'content-to-product-knowledge-business',
           stage: '開始變現',
-          title: '知識變現怎麼做（2027）？從現有專業開始，找到第一個願意付費的客戶',
+          title: '知識變現怎麼開始？從專業找到第一個付費客戶（2027）',
           outcome: '從身邊真實需求出發，把專業轉化成可交付的服務或產品。',
         },
         {
           slug: 'one-person-company-ai-work-system',
           stage: '系統運作',
-          title: '一人公司怎麼運作？從 AI 協作、工作流程到時間管理（2027）',
+          title: '一人公司怎麼經營？工作流程、AI 協作與時間管理（2027）',
           outcome: '用 AI 協作與時間切塊，建立可長期維持的一人工作節奏。',
         },
       ],
@@ -541,19 +541,19 @@ export const themeLearningPaths: Record<string, ThemeLearningPath[]> = {
         {
           slug: 'deliberate-practice-knowledge-work',
           stage: '刻意練習',
-          title: '工作能力如何持續提升？從實際工作、框架運用到跨領域閱讀',
+          title: '如何提升工作能力？從實際工作、框架與跨領域學習開始',
           outcome: '把實際工作、框架運用與跨領域閱讀串成持續精進的能力迴路。',
         },
         {
           slug: 'judgment-in-ai-era',
           stage: '獨立判斷',
-          title: 'AI 時代如何培養判斷力？多做、多看，累積自己的實務經驗',
+          title: '如何培養判斷力？從實務經驗與持續觀察開始',
           outcome: '在 AI 給出標準答案的時代，守住自己的判斷依據與實務經驗。',
         },
         {
           slug: 'senior-employees-ai-upskilling-strategy-not-replaced',
           stage: '職涯選擇',
-          title: 'AI 會取代我的工作嗎？當 AI 能完成 70% 的工作，員工該怎麼辦？',
+          title: 'AI 會取代我的工作嗎？哪些工作任務容易被 AI 自動化？',
           outcome: '累積能帶到其他公司的解決問題能力，為職涯保留更多主動權。',
         },
       ],
