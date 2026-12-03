@@ -2,7 +2,7 @@
 title: "商業思考入門：從品牌如何賣東西，學會如何行銷自己"
 description: "沒有商學院背景也能學商業思考？從平常會買的生活品牌出發，拆解「業績＝流量 × 轉換 × 客單」如何套用到個人職涯與自我行銷，並附常見問題整理。"
 publishedDate: 2026-12-02T07:00:00+08:00
-updatedDate: 2026-12-03T10:25:00+08:00
+updatedDate: 2026-12-03T10:33:00+08:00
 author: "比利陳 Billy Chen"
 tags:
   - 商業思考
@@ -40,7 +40,7 @@ sources:
   - label: "Think with Google：Marketing & Business Insights"
     url: "https://www.thinkwithgoogle.com/"
 pillar: positioning
-matrixRole: pillar
+matrixRole: howto
 crossPillars:
   - monetization
   - threads
@@ -141,7 +141,7 @@ crossPillars:
 
 ### Q2：商業思考和行銷有什麼關係？
 
-商業思考可以幫助我們理解一門生意提供什麼價值、服務哪些需求，以及如何創造收入；行銷則會進一步思考，如何讓需要的人認識商品、理解商品的價值，最後願意購買。兩者有關聯，但如果目的是學習如何行銷自己，可以先從行銷的基本邏輯開始觀察。
+商業思考可以幫助我們理解一門生意提供什麼價值、服務哪些需求，以及如何創造收入；行銷則會進一步思考，如何讓需要的人認識商品、理解商品的價值，最後願意購買。若目的是學習如何行銷自己，可以先從行銷的基本邏輯開始觀察。
 
 ### Q3：業績＝流量 × 轉換 × 客單，可以用在個人品牌嗎？
 
