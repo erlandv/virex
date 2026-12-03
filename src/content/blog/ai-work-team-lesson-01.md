@@ -1,7 +1,8 @@
 ---
 title: '怎麼開始用 AI 工作？從 ChatGPT 問出第一個問題開始'
 description: '還在煩惱怎麼開始用 AI 工作嗎？我從實務出發，帶你先用 ChatGPT 問出第一個問題、拆解結果不理想的原因，並透過多輪對話逐步調整出可用的工作幫手。'
-pubDate: '2026-10-08'
+publishedDate: '2026-10-08'
+author: '比利陳｜行銷裡的路人甲'
 pillar: 'ai-workflow'
 crossPillars:
   - 'positioning'
