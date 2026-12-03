@@ -103,4 +103,6 @@ crossPillars:
 
 ## 延伸閱讀
 
+- [品牌定位怎麼做？從品類與競品比較，找到顧客記住你的理由](/blog/marketing-positioning/)
+- [數位行銷是什麼？入門先從消費者決策理解需求、通路與訊息](/blog/digital-marketing-basics/)
 - [行銷策略與診斷主題總覽](/topics/marketing-brand/)

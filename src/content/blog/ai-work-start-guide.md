@@ -193,4 +193,5 @@ AI 很擅長產生看起來完整的答案，但文字說得很完整，不代�
 - [AI 產出怎麼檢查？用 4 個標準判斷能不能直接用](/blog/ai-output-quality-check/)
 - [上班族自學怎麼安排？從解決問題開始，比硬排學習時間更重要](/blog/working-professional-self-study-guide/)
 - [用 AI 學習新領域：30 天建立可驗證的能力地圖](/blog/learn-new-field-with-ai-30-days/)
+- [AI 常用名詞白話字典：Prompt、幻覺、上下文視窗與工作流一次看懂](/blog/ai-work-team-resources-glossary/)
 - [AI 工作流程主題總覽](/topics/work-ai/)

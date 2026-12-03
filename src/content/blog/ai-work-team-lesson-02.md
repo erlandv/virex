@@ -178,4 +178,5 @@ Perplexity 的產品定位偏向搜尋與研究，適合拿來處理需要查找
 * [AI 角色分工怎麼設？讓 AI 訪問你，建立適合自己的工作角色](/blog/ai-work-team-lesson-03/)
 * [Claude vs. ChatGPT 寫提案怎麼選？我的實戰分工與使用建議](/blog/claude-vs-chatgpt-proposal/)
 * [Google AI Pro 方案值得買嗎？免費版限制、額度差異與家庭共用解析](/blog/google-ai-pro-vs-free-limits-family-sharing/)
+* [AI 常用名詞白話字典：Prompt、幻覺、上下文視窗與工作流一次看懂](/blog/ai-work-team-resources-glossary/)
 * [瀏覽「工作方法與 AI」完整主題文章](/topics/work-ai/)

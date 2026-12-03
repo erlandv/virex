@@ -47,7 +47,7 @@ export const blogThemes: BlogTheme[] = [
     startGuide: {
       slug: 'ai-work-start-guide',
       title: '上班族 AI 入門（2027）：如何把 AI 用進日常工作？從一件麻煩事開始',
-      summary: '從選任務到檢查產出，先建立一套可以重複使用的做法。',
+      summary: '從每天最麻煩的一件事開始問，邊做邊測並沉澱出可重複使用的 AI 工作法。',
     },
     readerQuestion: '如何運用工具與方法，改善日常工作？',
     description:

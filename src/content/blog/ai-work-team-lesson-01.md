@@ -173,4 +173,5 @@ matrixRole: 'howto'
 * [AI 產出品質怎麼把關？我用來避免「看起來很像、實際不能用」的 5 個檢查步驟](/blog/ai-output-quality-check/)
 * [怎麼用 AI 在 30 天內快速進入陌生領域？我的實戰學習步驟](/blog/learn-new-field-with-ai-30-days/)
 * [打造 AI 工作團隊：下一課往實戰工作流推進](/blog/ai-work-team-lesson-02/)
+* [AI 常用名詞白話字典：Prompt、幻覺、上下文視窗與工作流一次看懂](/blog/ai-work-team-resources-glossary/)
 * [瀏覽「工作方法與 AI」完整主題文章](/topics/work-ai/)

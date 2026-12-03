@@ -88,7 +88,7 @@ export const articleOutcomes: Record<string, string> = {
   'writing-persuasion-logic': '把觀點、證據與反例串成有說服力的論述結構，讓文章更有份量。',
 
   // === 6. AI 工具、NotebookLM 與知識工作 ===
-  'ai-batch-review-analysis': '怎麼把大量評論，整理成可排序的改善清單。',
+  'ai-batch-review-analysis': '用 AI 批次整理上百則客戶評論與留言，歸納高頻痛點並產出可排序的產品改善清單。',
   'ai-copywriting-mistakes': '從賣點提煉、餵真實受眾資料到修正 AI 長文案三大毛病的完整解法。',
   'ai-knowledge-capture-meetings-projects': '用四欄沉澱模板與三步 AI 整理流程，把會議與專案討論留成可查閱的脈絡。',
   'ai-output-quality-check': '交付前四道審核關卡、去 AI 味編輯三動作，以及主管週報實戰流程。',
@@ -104,7 +104,7 @@ export const articleOutcomes: Record<string, string> = {
   'personal-knowledge-system-minimal': '用「收集、理解、輸出」最小可行系統把閱讀與筆記變成可用資產。',
 
   // === 7. 商業思考與經營決策 ===
-  'analyze-company-strategy-public-info': '從收入、顧客、成本、投資、定價五條線索看策略。',
+  'analyze-company-strategy-public-info': '從收入、顧客、成本、投資、定價五條公開線索拆解企業取捨，看懂一家公司的商業策略。',
   'free-zero-price-business-models': '拆解免費策略背後的商業邏輯與邊界，避免免費用戶拖垮成本結構。',
   'how-ai-changes-cost-and-competition': '看懂 AI 如何壓低產製成本、推升信任成本，幫中小企業重新配置資源與優勢。',
   'mvp-validation-and-break-even-guide': '先用 3 個低成本付費訊號驗證需求，再用損益兩平公式算出打平門檻，避免白忙三個月。',
@@ -119,7 +119,7 @@ export const articleOutcomes: Record<string, string> = {
   'deliberate-practice-knowledge-work': '把寫作、分析與提案拆成可重複練習的子技能，用回饋迴路與作品集累積實力。',
   'expert-secrets-book-notes': '拆解《專家機密》的新機會、頓悟橋、銷售漏斗與價值階梯，打通知識變現路徑。',
   'judgment-in-ai-era': '避開 AI 迎合偏誤並核對證據與代價，用 4 行字決策紀錄表鍛鍊獨立判斷力。',
-  'laws-of-communication-book-notes': '把溝通與說服的底層原則轉化為日常提案、彙報與對話技巧。',
+  'laws-of-communication-book-notes': '從《溝通法則》提煉說服與傾聽的底層原則，轉化為職場提案、向上彙報與日常對話技巧。',
   'learn-new-field-with-ai-30-days': '用 30 天節奏搭配 AI 拆解陌生領域，從看懂名詞走到能做出小成果。',
   'middle-manager-transition-to-ai-curator-3-stages': '從個人省時、團隊標準到資訊策展的三個階段，把經驗轉化為判斷與決策槓桿。',
   'senior-employees-ai-upskilling-strategy-not-replaced': '資深工作者面對 AI 變化時，把經驗轉化為問題定義與品質把關優勢。',
@@ -152,7 +152,7 @@ export const topics: Topic[] = [
       'claude-vs-chatgpt-proposal',
       'google-ai-pro-vs-free-limits-family-sharing',
     ],
-    series: { name: '打造 AI 工作團隊', href: '/topics/ai-workflow/' },
+    series: { name: '打造 AI 工作團隊', href: '/topics/work-ai/' },
   },
   {
     slug: 'ai-tool-stack',
@@ -289,7 +289,7 @@ export const topics: Topic[] = [
       'gsc-crawled-not-indexed-fix',
       'website-speed-seo-checks',
     ],
-    series: { name: 'SEO 從零開始（完整 7 章教學）', href: '/topics/marketing/seo-from-zero/' },
+    series: { name: 'SEO 從零開始（完整 7 章教學）', href: '/topics/marketing-brand/' },
   },
   {
     slug: 'seo-content-structure',
@@ -405,7 +405,7 @@ export const topics: Topic[] = [
       'substack-taiwan-newsletter-guide',
       'one-person-company-ai-work-system',
     ],
-    series: { name: '品牌與個人定位', href: '/topics/marketing/brand-positioning/' },
+    series: { name: '品牌與個人定位', href: '/topics/marketing-brand/' },
   },
   {
     slug: 'threads-growth',
@@ -421,7 +421,7 @@ export const topics: Topic[] = [
       'content-channel-trust-growth',
       'laws-of-communication-book-notes',
     ],
-    series: { name: 'Threads 經營教學', href: '/topics/personal-business/threads-growth/' },
+    series: { name: 'Threads 經營教學', href: '/topics/marketing-brand/' },
   },
 ];
 

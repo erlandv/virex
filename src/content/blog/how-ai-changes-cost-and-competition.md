@@ -76,4 +76,6 @@ crossPillars:
 
 ## 延伸閱讀
 
+- [定價策略怎麼做？價值定價三法與三層價格錨點設計](/blog/pricing-strategy-value-based-guide/)
+- [如何分析一家公司？用公開資訊看懂商業策略與企業的選擇](/blog/analyze-company-strategy-public-info/)
 - [商業模式與獲利主題總覽](/topics/business-thinking/)

@@ -9,7 +9,7 @@ tags:
   - 品牌信任
   - 通路策略
   - 個人品牌
-category: "內容行銷與品牌信任"
+category: "行銷與個人品牌"
 draft: false
 schemaType: "Article"
 faq:
