@@ -92,7 +92,7 @@ export const entityConfig = {
       name: 'Substack 電子報',
       handle: 'billy4select.substack.com',
       href: 'https://billy4select.substack.com/',
-      description: '每週一封真人撰寫的電子報，分享閱讀整理、行銷視角與 AI 協作的實戰觀察。',
+      description: '每週一封真人撰寫的電子報，分享工作方法、AI 實測、商業思考與閱讀觀察。',
     },
     {
       id: 'threads',

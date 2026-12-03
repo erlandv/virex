@@ -238,7 +238,7 @@ const buttonAlignClass = align === 'left' ? 'justify-start' : 'justify-center';
             {title.split('\n').map((line, i, arr) => (
               <>
                 <span class="inline-block">{line}</span>
-                {i < arr.length - 1 && <br class="hidden sm:inline" />}
+                {i < arr.length - 1 && <br />}
               </>
             ))}
           </h1>
