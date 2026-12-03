@@ -2,7 +2,7 @@
 title: "上班族自學怎麼安排？從解決問題開始，比硬排學習時間更重要"
 description: "上班族下班或通勤想自學，該怎麼安排才不會學了卻用不上？從解決真實問題出發、邊做邊學、零碎時間輸出與常見自學 QA，整理出可落地的上班族自學做法。"
 publishedDate: 2026-12-02T10:00:00+08:00
-updatedDate: 2026-12-03T09:52:00+08:00
+updatedDate: 2026-12-03T09:55:00+08:00
 author: "比利陳 Billy Chen"
 tags:
   - 學習方法
@@ -30,11 +30,11 @@ sources:
     url: "https://www.scotthyoung.com/blog/ultralearning/"
   - label: "Google Web Search：SEO Starter Guide"
     url: "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
-pillar: learning-thinking
+pillar: positioning
 matrixRole: howto
 crossPillars:
-  - ai-work-team
-  - personal-brand
+  - ai-workflow
+  - threads
 ---
 
 很多上班族想利用下班時間學習，卻常常不知道該從哪裡開始。有人買了線上課程，有人訂閱電子報、追蹤各種教學頻道，也有人每天利用通勤時間看書、聽 Podcast，希望能持續吸收新知識。這些方式都沒有問題，但有時候我們會花很多時間學習，卻不知道學到的東西什麼時候才能派上用場。
