@@ -9,10 +9,10 @@
 - [Substack 電子報](https://billy4select.substack.com/): 每週一封由比利陳本人撰寫的實戰思考、閱讀拆解與 AI 協作筆記。
 
 ## 四大核心主題（知識地圖）
-- [工作方法與 AI](https://www.billy4select.com/topics/work-ai/): 涵蓋 AI 入門、AI 工作團隊與任務協作、AI 品質把關、實戰工作流、工具實測、NotebookLM 主指南與個人知識管理。入門指南：[上班族 AI 入門（2027）：如何把 AI 用進日常工作？從一件麻煩事開始](https://www.billy4select.com/blog/ai-work-start-guide/)。
-- [個人品牌與內容經營](https://www.billy4select.com/topics/marketing-brand/): 涵蓋個人品牌、自媒體起步、Threads 經營、Substack 電子報、說服力寫作、自有網站與 SEO，以及受眾與行銷診斷。入門指南：[個人品牌怎麼做才有效（2027）？從喜歡分享的事開始，找到真正的受眾](https://www.billy4select.com/blog/personal-brand-trust-not-reach/)。
-- [商業思考與自我經營](https://www.billy4select.com/topics/business-thinking/): 涵蓋商業模式分析、MVP 驗證與損益兩平、定價策略、營收預估、企業公開資訊分析、一人公司與知識變現。入門指南：[商業思考入門：從品牌如何賣東西，學會如何行銷自己](https://www.billy4select.com/blog/business-thinking-start-guide/)。
-- [學習、職涯與個人成長](https://www.billy4select.com/topics/learning-thinking/): 涵蓋閱讀方法與書籍導讀、上班族自學與刻意練習、AI 時代判斷力與工作選擇權、溝通表達與中年轉職評估。入門指南：[讀書總是記不住？從閱讀、思考到輸出，找到適合自己的讀書方法](https://www.billy4select.com/blog/learning-thinking-start-guide/)。
+- [工作方法與 AI](https://www.billy4select.com/topics/work-ai/): 涵蓋 AI 入門、AI 工作團隊與任務協作、AI 品質把關、實戰工作流、工具實測、NotebookLM 主指南與個人知識管理。入門指南：[上班族如何使用 AI？日常工作應用與入門教學（2027）](https://www.billy4select.com/blog/ai-work-start-guide/)。
+- [個人品牌與內容經營](https://www.billy4select.com/topics/marketing-brand/): 涵蓋個人品牌、自媒體起步、Threads 經營、Substack 電子報、說服力寫作、自有網站與 SEO，以及受眾與行銷診斷。入門指南：[個人品牌怎麼建立？從內容定位、受眾到信任累積（2027）](https://www.billy4select.com/blog/personal-brand-trust-not-reach/)。
+- [商業思考與自我經營](https://www.billy4select.com/topics/business-thinking/): 涵蓋商業模式分析、MVP 驗證與損益兩平、定價策略、營收預估、企業公開資訊分析、一人公司與知識變現。入門指南：[商業思維怎麼學？從品牌如何賣東西理解一門生意](https://www.billy4select.com/blog/business-thinking-start-guide/)。
+- [學習、職涯與個人成長](https://www.billy4select.com/topics/learning-thinking/): 涵蓋閱讀方法與書籍導讀、上班族自學與刻意練習、AI 時代判斷力與工作選擇權、溝通表達與中年轉職評估。入門指南：[讀書怎麼記得更牢？從理解、思考到輸出建立閱讀方法](https://www.billy4select.com/blog/learning-thinking-start-guide/)。
 
 ## 五大內容支柱（文章底部延伸矩陣）
 - [支柱 1：定位與職涯破局](https://www.billy4select.com/positioning-guide/): 盤點可攜帶資產、建立閱讀與知識管理系統，找出工作之餘的第二曲線。
