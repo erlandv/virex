@@ -146,4 +146,4 @@ crossPillars:
 - [讀書怎麼記得更牢？從理解、思考到輸出建立閱讀方法](/blog/learning-thinking-start-guide/)
 - [個人品牌怎麼建立？從內容定位、受眾到信任累積（2027）](/blog/personal-brand-trust-not-reach/)
 - [用 AI 學習新領域怎麼開始？從建立知識框架到深入學習](/blog/learn-new-field-with-ai-30-days/)
-- [自學與刻意練習主題總覽](/topics/learning-thinking/?sub=learning-methods)
+- [學習方法與思考主題總覽](/topics/learning-thinking/?sub=learning-methods)

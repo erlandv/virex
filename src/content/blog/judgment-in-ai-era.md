@@ -148,6 +148,7 @@ AI 可以快速提供答案與解決方案，但能不能評估這些建議是�
 
 ## 延伸閱讀
 
+- [學習方法與思考主題總覽](/topics/learning-thinking/?sub=learning-methods)
 - [上班族如何使用 AI？日常工作應用與入門教學（2027）](/blog/ai-work-start-guide/)
 - [AI 生成內容如何查證？資料安全、內容檢查與結果驗證](/blog/ai-output-quality-check/)
 - [商業思維怎麼學？從品牌如何賣東西理解一門生意](/blog/business-thinking-start-guide/)

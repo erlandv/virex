@@ -212,23 +212,82 @@ const schema = {
   description="整理 4 條實戰閱讀路徑（15 個精選起點），涵蓋工作方法與 AI、個人品牌與內容經營、商業思考與自我經營，以及學習、職涯與個人成長，幫你快速找到適合當下的第一步。"
   structuredData={[schema]}
 >
-  <Breadcrumbs containerClass="max-w-4xl" items={[{ label: '首頁', href: '/' }, { label: '開始這裡', href: '/start-here/' }]} />
+  <Breadcrumbs containerClass="max-w-4xl" items={[{ label: '首頁', href: '/' }, { label: '這裡開始', href: '/start-here/' }]} />
 
   <section class="page-band">
     <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-      <p class="text-sm font-semibold tracking-[0.15em] text-primary">全站閱讀指南</p>
+      <p class="text-sm font-semibold tracking-[0.15em] text-primary">第一次進站指南</p>
       <h1 class="mt-3 text-3xl font-extrabold leading-tight tracking-[-0.025em] text-text md:text-4xl lg:text-5xl">
-        開始這裡
+        這裡開始
       </h1>
       <p class="mt-3 text-xl font-bold tracking-[-0.02em] text-text/90 md:text-2xl">
-        別從全部文章開始，先選一條路
+        先花 30 秒看懂這個網站，再挑一條適合當下的路線
       </p>
       <p class="mt-5 max-w-[65ch] text-base leading-8 text-text-muted md:text-lg">
-        第一次來，最有效的方式不是從最新文章往下滑，而是挑一條你現在最想解決的問題，依序走完起點文章——大約半小時，你就能看懂這件事的底層邏輯，並知道下一步該做什麼。
+        這裡整理了一位十年行銷人在 AI 應用、內容經營、商業思考與持續學習上的實戰方法與閱讀筆記。第一次來不必從最新文章一篇篇往下滑，可以先看下方網站怎麼逛，再依你現在最想解決的問題開始讀。
       </p>
       <p class="mt-4 font-mono text-xs font-semibold tracking-[0.12em] tabular-nums text-primary sm:text-sm">
-        4 條路徑 · {allItems.length} 個起點 · 每篇 6–10 分鐘
+        4 條情境路徑 · {allItems.length} 個起點 · 每篇 6–10 分鐘
       </p>
+    </div>
+  </section>
+
+  <section class="border-b border-border bg-surface/60 py-10 md:py-12" aria-labelledby="how-to-use-heading">
+    <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+      <p class="text-xs font-bold tracking-[0.15em] text-primary">網站怎麼逛</p>
+      <h2 id="how-to-use-heading" class="mt-2 text-xl font-extrabold tracking-[-0.02em] text-text md:text-2xl">
+        這個網站的四個常用入口，各自適合不同需求
+      </h2>
+      <div class="mt-6 grid gap-3 sm:grid-cols-2">
+        <a
+          href="/topics/"
+          class="group rounded-2xl border border-border bg-background p-4 transition-[color,background-color,border-color,transform] duration-150 hover:border-primary/40 active:scale-[0.99]"
+        >
+          <span class="font-mono text-xs font-semibold tracking-widest tabular-nums text-primary/80">01</span>
+          <h3 class="mt-1 text-base font-bold text-text transition-colors duration-150 group-hover:text-primary">
+            知識地圖 →
+          </h3>
+          <p class="mt-1 text-sm leading-relaxed text-text-muted">
+            想照四大領域與子主題系統閱讀、看完整分類結構與重要文章。
+          </p>
+        </a>
+        <a
+          href="/resources/"
+          class="group rounded-2xl border border-border bg-background p-4 transition-[color,background-color,border-color,transform] duration-150 hover:border-primary/40 active:scale-[0.99]"
+        >
+          <span class="font-mono text-xs font-semibold tracking-widest tabular-nums text-primary/80">02</span>
+          <h3 class="mt-1 text-base font-bold text-text transition-colors duration-150 group-hover:text-primary">
+            免費資源 →
+          </h3>
+          <p class="mt-1 text-sm leading-relaxed text-text-muted">
+            想今天就直接拿走可複製的 AI 提示詞、工作流模板、SEO 工具與檢核表。
+          </p>
+        </a>
+        <a
+          href="/blog/"
+          class="group rounded-2xl border border-border bg-background p-4 transition-[color,background-color,border-color,transform] duration-150 hover:border-primary/40 active:scale-[0.99]"
+        >
+          <span class="font-mono text-xs font-semibold tracking-widest tabular-nums text-primary/80">03</span>
+          <h3 class="mt-1 text-base font-bold text-text transition-colors duration-150 group-hover:text-primary">
+            全部文章 →
+          </h3>
+          <p class="mt-1 text-sm leading-relaxed text-text-muted">
+            已經有想查的關鍵字或主題，直接用全文搜尋與分類篩選查找全部 {allPosts.length} 篇文章。
+          </p>
+        </a>
+        <a
+          href="/about/"
+          class="group rounded-2xl border border-border bg-background p-4 transition-[color,background-color,border-color,transform] duration-150 hover:border-primary/40 active:scale-[0.99]"
+        >
+          <span class="font-mono text-xs font-semibold tracking-widest tabular-nums text-primary/80">04</span>
+          <h3 class="mt-1 text-base font-bold text-text transition-colors duration-150 group-hover:text-primary">
+            關於我 →
+          </h3>
+          <p class="mt-1 text-sm leading-relaxed text-text-muted">
+            想先認識作者十年行銷與產品背景、內容查核原則、五本電子書與外部平台。
+          </p>
+        </a>
+      </div>
     </div>
   </section>
 

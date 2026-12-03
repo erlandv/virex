@@ -243,5 +243,5 @@ crossPillars:
 
 ## 延伸閱讀
 
-- 同教學的書籍閱讀：[《免費！揭開零定價的獲利祕密》](/blog/free-zero-price-business-models/)、[《不只是件白襯衫》](/blog/what-i-didnt-learn-in-business-school/)、[《流量池》](/blog/traffic-pool-book-notes/)
-- [商業與成長書單主題總覽](/topics/learning-thinking/)
+- 想進一步練習把零散輸入整理成清楚論點與工作能力，可以看[讀書怎麼記得更牢？從理解、思考到輸出建立閱讀方法](/blog/learning-thinking-start-guide/)、[如何提升工作能力？從實際工作、框架與跨領域學習開始](/blog/deliberate-practice-knowledge-work/)，以及[如何培養判斷力？從實務經驗與持續觀察開始](/blog/judgment-in-ai-era/)。
+- [書籍導讀與個人成長主題總覽](/topics/learning-thinking/?sub=book-notes)

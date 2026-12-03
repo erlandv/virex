@@ -347,4 +347,4 @@ Perfect Webinar 的思路則不同。它先從受眾的問題與核心觀念切�
 
 - 想先釐清個人品牌怎麼讓人理解、信任、記得你，可以看[個人品牌怎麼建立？從內容定位、受眾到信任累積（2027）](/blog/personal-brand-trust-not-reach/)。
 - 同教學的書籍閱讀：[《故事行銷》](/blog/storytelling-marketing-book-notes/)、[《溝通的黃金法則》](/blog/laws-of-communication-book-notes/)、[《流量池》](/blog/traffic-pool-book-notes/)
-- [商業與成長書單主題總覽](/topics/learning-thinking/)
+- [書籍導讀與個人成長主題總覽](/topics/learning-thinking/?sub=book-notes)

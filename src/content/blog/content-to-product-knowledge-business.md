@@ -163,6 +163,7 @@ matrixRole: 'howto'
 
 ## 延伸閱讀
 
+* [創業與個人事業主題總覽](/topics/business-thinking/?sub=solo-monetization)
 * [個人品牌怎麼建立？從內容定位、受眾到信任累積（2027）](/blog/personal-brand-trust-not-reach/)
 * [Threads 如何經營？發文頻率、留言互動與自然導流](/blog/threads-monetize/)
 * [MVP 怎麼驗證？產品需求、付費意願與損益兩平計算](/blog/mvp-validation-and-break-even-guide/)

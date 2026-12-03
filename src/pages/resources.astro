@@ -4,73 +4,192 @@ import Breadcrumbs from '@/components/Breadcrumbs.astro';
 import { siteConfig } from '@/config';
 import { entityConfig } from '@/config/entity';
 
-const libraries = [
-  {
-    label: '工作流',
-    title: '4 大 AI 實戰工作流',
-    description:
-      '不用懂複雜設定。整合內容產製、市場研究、客戶溝通與會議專案 4 套可直接照跑的實戰工作流與模板——挑一個情境就能跑完一輪。',
-    href: '#ai-workflows',
-    meta: '4 大工作流 · 內容 / 研究 / 溝通 / 會議',
-    action: '查看 4 大工作流',
-  },
-  {
-    label: '指令範本',
-    title: '可複製的 AI 協作指令',
-    description:
-      '13 份實戰指令，幫你把零散的閱讀筆記理順、檢查文章邏輯盲點、或把長資料濃縮成重點。複製後換成你的題目就能用。',
-    href: '/blog/ai-work-team-resources-prompts/',
-    meta: '13 份 · 可直接複製',
-    action: '打開指令範本',
-  },
-  {
-    label: '流程模板',
-    title: '可重複使用的工作流模板',
-    description:
-      '13 份標準化步驟模板。把每週固定要做的資料收集、內容整理與日常工作拆成固定流程，交給 AI 接手，不用每次從頭交代背景。',
-    href: '/blog/ai-work-team-resources-templates/',
-    meta: '13 份 · 個人工作流',
-    action: '打開模板庫',
-  },
-  {
-    label: '知識字典',
-    title: 'AI 名詞與概念查詢',
-    description:
-      '15 個常見概念的白話解釋。讀文章或看工具教學遇到不懂的術語，先來這裡查，不用被技術名詞嚇退。',
-    href: '/blog/ai-work-team-resources-glossary/',
-    meta: '15 個名詞 · 白話解釋',
-    action: '打開知識字典',
-  },
-];
+interface ResourceItem {
+  label: string;
+  title: string;
+  description: string;
+  href: string;
+  meta: string;
+  action: string;
+}
 
-const workflows = [
+interface ResourceGroup {
+  id: string;
+  no: string;
+  title: string;
+  summary: string;
+  items: ResourceItem[];
+  guideLinks: { label: string; href: string }[];
+}
+
+const resourceGroups: ResourceGroup[] = [
   {
-    label: '內容產製',
-    title: 'AI 行銷工作流程：文章、社群貼文與電子報產製模板',
-    description: '涵蓋先定規格、分角協作與分段寫作流程，附文章大綱、生圖需求單、圖表腳本、社群與電子報 6 組模板。',
-    href: '/blog/ai-work-team-workflows-content-creation/',
-    meta: '6 組實戰模板',
+    id: 'ai-prompts',
+    no: '01',
+    title: 'AI 提示詞與指令',
+    summary: '整理日常研究、寫作、資料整理與評論分析可直接複製套用的 Prompt 指令。',
+    items: [
+      {
+        label: '指令範本庫',
+        title: '職場 AI Prompt 指令範本庫',
+        description:
+          '13 份實戰指令，涵蓋研究整理、文章邏輯檢查、摘要提煉、會議與客服情境。複製後換成自己的題目就能用。',
+        href: '/blog/ai-work-team-resources-prompts/',
+        meta: '13 份指令 · 可直接複製',
+        action: '打開指令庫',
+      },
+      {
+        label: '資料提問指令',
+        title: 'NotebookLM 提問指令與知識庫做法',
+        description:
+          '整理長報告與多份文件的提問指令、跨來源比對用法與免費 OCR 排錯步驟，適合研究大量資料時直接照用。',
+        href: '/blog/notebooklm-complete-guide-2026/',
+        meta: '提問指令 + 實測整理',
+        action: '查看指令與用法',
+      },
+      {
+        label: '批次分析指令',
+        title: 'AI 分析客戶評論與留言做法',
+        description:
+          '將上百則商品評論或社群留言整理成結構化痛點清單的提問框架，直接套用來找真正值得改進的方向。',
+        href: '/blog/ai-batch-review-analysis/',
+        meta: '分析框架 · 實戰可用',
+        action: '查看分析指令',
+      },
+    ],
+    guideLinks: [{ label: 'AI 工具應用教學', href: '/topics/work-ai/?sub=ai-tools' }],
   },
   {
-    label: '市場研究',
-    title: 'AI 市場研究怎麼做？用 AI 整理訪談、分析資料與製作簡報',
-    description: '整合研究員、分析師到簡報企劃的協作步驟，附兩大核心 Prompt 與訪談整理、競品掃描等 4 組模板。',
-    href: '/blog/ai-work-team-workflows-market-research/',
-    meta: '4 組實戰模板',
+    id: 'ai-workflows',
+    no: '02',
+    title: 'AI 工作流程與模板',
+    summary: '把重複性的內容產製、市場研究、客戶溝通與會議專案拆成固定步驟與模板，減少每次重寫背景的時間。',
+    items: [
+      {
+        label: '通用模板庫',
+        title: '可重複使用的 AI 工作流模板庫',
+        description:
+          '13 組標準化提示詞與角色設定模板，涵蓋個人背景檔案、任務交接與日常工作流程拆解。',
+        href: '/blog/ai-work-team-resources-templates/',
+        meta: '13 組模板 · 個人工作流',
+        action: '打開模板庫',
+      },
+      {
+        label: '內容產製',
+        title: 'AI 行銷工作流程：文章、社群貼文與電子報模板',
+        description:
+          '先定規格、分角協作與分段寫作流程，附文章大綱、生圖需求單、圖表腳本、社群與電子報 6 組模板。',
+        href: '/blog/ai-work-team-workflows-content-creation/',
+        meta: '6 組實戰模板',
+        action: '打開工作流',
+      },
+      {
+        label: '市場研究',
+        title: 'AI 市場研究工作流程：訪談整理與簡報企劃',
+        description:
+          '整合研究員、分析師到簡報企劃的協作步驟，附核心 Prompt 與訪談整理、競品掃描等 4 組模板。',
+        href: '/blog/ai-work-team-workflows-market-research/',
+        meta: '4 組實戰模板',
+        action: '打開工作流',
+      },
+      {
+        label: '客戶溝通',
+        title: 'AI 客服工作流程：回覆、客訴分類與 FAQ 模板',
+        description:
+          '安全可控的客服協作流程，涵蓋詢問回覆核心 Prompt、跟進郵件、客訴分類與 FAQ 生成 4 組模板。',
+        href: '/blog/ai-work-team-workflows-customer-reply/',
+        meta: '4 組實戰模板',
+        action: '打開工作流',
+      },
+      {
+        label: '會議專案',
+        title: 'AI 會議紀錄與專案管理：議程、週報與 SOP 模板',
+        description:
+          '可重複使用的會議與專案整理流程，附會議紀錄核心 Prompt，以及會前議程、週報與 SOP 撰寫 4 組模板。',
+        href: '/blog/ai-work-team-workflows-meeting-notes/',
+        meta: '4 組實戰模板',
+        action: '打開工作流',
+      },
+    ],
+    guideLinks: [{ label: 'AI 工作流程導入教學', href: '/topics/work-ai/?sub=ai-workflows' }],
   },
   {
-    label: '客戶溝通',
-    title: 'AI 客服工作流程：客戶回覆、客訴分類與 FAQ 提示詞模板',
-    description: '安全可控的客服協作流程，涵蓋詢問回覆核心 Prompt、跟進郵件、客訴分類與 FAQ 生成 4 組模板。',
-    href: '/blog/ai-work-team-workflows-customer-reply/',
-    meta: '4 組實戰模板',
+    id: 'marketing-seo-tools',
+    no: '03',
+    title: '行銷與 SEO 工具',
+    summary: '整理經營網站與內容時可直接上手的免費工具清單、速度排查方式與文章上架前檢查表。',
+    items: [
+      {
+        label: '免費工具清單',
+        title: '免費 SEO 工具組合：GSC、GA4 搭配 AI',
+        description:
+          '列出網站起步最值得先用的免費工具與各自用途，搭配資料判讀順序，不必一開始就買付費軟體。',
+        href: '/blog/free-seo-tools/',
+        meta: '免費工具清單 · 實務對照',
+        action: '查看工具清單',
+      },
+      {
+        label: '速度檢核',
+        title: '網站速度檢查工具與卡點對照（PageSpeed Insights）',
+        description:
+          '直接對照 LCP、INP、CLS 等 Core Web Vitals 指標找出拖慢網站的原因與優先修復順序。',
+        href: '/blog/website-speed-seo-checks/',
+        meta: 'CWV 檢查表 · 網站優化',
+        action: '查看檢查步驟',
+      },
+      {
+        label: '上架檢查表',
+        title: 'SEO 文章 On-Page 六項檢查清單',
+        description:
+          '文章發布前可直接逐項核對標題、首段、H2 結構、圖片與內部連結，減少發完才回頭重修。',
+        href: '/blog/seo-on-page/',
+        meta: '6 項結構檢查 · 發文前必對',
+        action: '打開檢查清單',
+      },
+    ],
+    guideLinks: [
+      { label: 'SEO 與網站經營教學', href: '/topics/marketing-brand/?sub=content-seo' },
+      { label: '行銷與成效分析教學', href: '/topics/marketing-brand/?sub=marketing-diagnosis' },
+    ],
   },
   {
-    label: '會議專案',
-    title: 'AI 會議紀錄與專案管理：議程、進度追蹤、週報與 SOP 模板',
-    description: '可重複使用的會議與專案整理流程，附會議紀錄核心 Prompt，以及會前議程、週報與 SOP 撰寫 4 組模板。',
-    href: '/blog/ai-work-team-workflows-meeting-notes/',
-    meta: '4 組實戰模板',
+    id: 'learning-work-resources',
+    no: '04',
+    title: '學習與工作輔助資源',
+    summary: '工作查名詞、做營收預估與交付前品質把關時，可以隨時打開對照的參考工具與檢核表。',
+    items: [
+      {
+        label: '白話字典',
+        title: 'AI 常見名詞與概念查詢表',
+        description:
+          '15 個常見概念的白話解釋（Prompt、AI 幻覺、上下文視窗、工作流等），讀文章遇到術語隨時來查。',
+        href: '/blog/ai-work-team-resources-glossary/',
+        meta: '15 個名詞 · 白話對照',
+        action: '打開名詞字典',
+      },
+      {
+        label: '試算公式',
+        title: '4 種營收預估公式與可直接套用的試算範例',
+        description:
+          '整理歷史趨勢、漏斗轉換、產能上限與樂觀／保守情境 4 種預估方法與完整試算範例，提案或規劃時可直接套用。',
+        href: '/blog/sales-forecast-4-methods/',
+        meta: '4 種公式 + 試算範例',
+        action: '查看公式與範例',
+      },
+      {
+        label: '交付檢核表',
+        title: 'AI 生成內容查證與交付把關清單',
+        description:
+          '交付給主管或客戶前可直接對照的資料安全、事實查核與結果驗證步驟，降低誤用 AI 錯誤資訊的風險。',
+        href: '/blog/ai-output-quality-check/',
+        meta: '安全與事實查核清單',
+        action: '查看檢核清單',
+      },
+    ],
+    guideLinks: [
+      { label: 'AI 學習與知識管理教學', href: '/topics/work-ai/?sub=pkm' },
+      { label: '營收與經營分析教學', href: '/topics/business-thinking/?sub=market-strategy' },
+    ],
   },
 ];
 
@@ -83,25 +202,23 @@ const collectionSchema = {
   '@type': 'CollectionPage',
   '@id': 'https://www.billy4select.com/resources/#collection',
   name: '免費資源',
-  description: '免費的 Prompt、工作流程模板、實戰工作流與名詞字典，讓讀者可以直接使用。',
+  description: '集中整理可直接使用的 AI 提示詞、工作流程模板、行銷與 SEO 工具，以及學習與工作輔助資源。',
   url: 'https://www.billy4select.com/resources/',
   inLanguage: 'zh-Hant-TW',
-  dateModified: '2026-12-01',
+  dateModified: '2026-12-03',
   author: { '@id': entityConfig.ids.person },
   publisher: { '@id': entityConfig.ids.person },
   isPartOf: { '@id': entityConfig.ids.website },
   mainEntity: {
     '@type': 'ItemList',
     name: '免費資源分類',
-    numberOfItems: libraries.length,
-    itemListElement: libraries.map((item, index) => ({
+    numberOfItems: resourceGroups.length,
+    itemListElement: resourceGroups.map((group, index) => ({
       '@type': 'ListItem',
       position: index + 1,
-      name: item.label,
-      description: item.description,
-      url: item.href.startsWith('#')
-        ? `https://www.billy4select.com/resources/${item.href}`
-        : `https://www.billy4select.com${item.href}`,
+      name: group.title,
+      description: group.summary,
+      url: `https://www.billy4select.com/resources/#${group.id}`,
     })),
   },
 };
@@ -109,7 +226,7 @@ const collectionSchema = {
 
 <MarketingLayout
   title={`免費資源 - ${siteConfig.name}`}
-  description="免費的 Prompt、工作流程模板、實戰工作流與名詞字典。進來之後，直接拿走一個有用的東西。"
+  description="集中整理可直接使用的 AI 提示詞與指令、AI 工作流程與模板、行銷與 SEO 工具，以及學習與工作輔助資源。"
   structuredData={[collectionSchema]}
 >
   <Fragment slot="head">
@@ -130,106 +247,101 @@ const collectionSchema = {
         免費資源
       </h1>
       <p class="mt-5 max-w-[65ch] text-base leading-relaxed text-text-muted md:text-lg">
-        提供免費的 Prompt、工作流程模板、實戰工作流與實用工具，讓你可以直接使用。這一頁不放文章、不介紹系統課程——想讀內容，請到
-        <a href="/topics/" class="font-semibold text-primary hover:underline">「知識地圖」</a>
-        與
-        <a href="/blog/" class="font-semibold text-primary hover:underline">「文章」</a>
-        ；留在這裡的，是拿走一個今天就能用的東西。
+        這裡集中整理站上可以直接使用的工具、模板、提示詞、公式與檢核清單。想系統閱讀觀念與完整長文，請前往
+        <a href="/topics/" class="font-semibold text-primary hover:underline">知識地圖</a>
+        或
+        <a href="/blog/" class="font-semibold text-primary hover:underline">全部文章</a>
+        ；留在這裡的，都是今天就能直接拿來用的實用資源。
       </p>
-      <p class="mt-6 text-sm font-semibold text-text-muted">
-        全部免費 · 可直接複製或執行 · 不用留 email
+      <p class="mt-5 text-sm font-semibold text-text-muted">
+        全部免費 · 可直接複製或對照使用 · 不用留 Email
       </p>
+
+      <nav aria-label="免費資源快速跳轉" class="mt-6 flex flex-wrap gap-2">
+        {resourceGroups.map((group) => (
+          <a
+            href={`#${group.id}`}
+            class="inline-flex max-w-full items-center gap-1.5 rounded-full border border-border bg-background px-3.5 py-1.5 text-xs font-semibold leading-snug text-text transition-[color,background-color,border-color,transform] duration-150 hover:border-primary/40 hover:bg-primary/5 hover:text-primary active:scale-[0.97] sm:text-sm"
+          >
+            <span class="font-mono text-[11px] tabular-nums text-primary/80">{group.no}</span>
+            <span>{group.title}</span>
+          </a>
+        ))}
+      </nav>
     </div>
   </section>
 
-  <section class="bg-background py-12 md:py-16" aria-labelledby="library-title">
-    <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-      <p class="text-xs font-bold uppercase tracking-[0.18em] text-primary">免費資源分類</p>
-      <h2 id="library-title" class="mt-3 text-2xl font-extrabold tracking-[-0.02em] text-text md:text-3xl">
-        四種可以直接拿走的東西。
-      </h2>
-      <p class="mt-4 max-w-[65ch] text-sm leading-relaxed text-text-muted md:text-base">
-        不用照順序看。先對照你現在的狀況，直接挑一個進去：
-      </p>
-      <ul class="mt-5 space-y-2.5 rounded-2xl border border-border bg-surface/60 p-5 text-sm leading-relaxed text-text-muted">
-        <li class="flex flex-wrap items-baseline gap-x-1.5">
-          <strong class="font-semibold text-text">想直接照跑內容、研究、客服或會議的 AI 流程</strong>
-          <span>→ 先從</span>
-          <a href="#ai-workflows" class="font-semibold text-primary hover:underline">01 4 大 AI 實戰工作流</a>
-          <span>開始</span>
-        </li>
-        <li class="flex flex-wrap items-baseline gap-x-1.5">
-          <strong class="font-semibold text-text">草稿寫出來覺得卡卡的，想找幫手順邏輯</strong>
-          <span>→ 直接複製</span>
-          <a href="/blog/ai-work-team-resources-prompts/" class="font-semibold text-primary hover:underline">02 可複製的 AI 協作指令</a>
-        </li>
-        <li class="flex flex-wrap items-baseline gap-x-1.5">
-          <strong class="font-semibold text-text">想把每週固定要做的整理工作變省力</strong>
-          <span>→ 套用</span>
-          <a href="/blog/ai-work-team-resources-templates/" class="font-semibold text-primary hover:underline">03 可重複使用的工作流模板</a>
-        </li>
-      </ul>
-
-      <div class="mt-8 grid gap-4 sm:grid-cols-2">
-        {libraries.map((item, index) => (
-          <a
-            href={item.href}
-            class="editorial-card group flex h-full flex-col rounded-2xl border border-border bg-surface p-6"
-          >
-            <div class="flex items-center justify-between gap-4">
-              <span class="font-mono text-xs font-semibold tracking-widest tabular-nums text-primary/80">
-                {String(index + 1).padStart(2, '0')} · {item.label}
+  <section class="bg-background py-12 md:py-16" aria-label="免費資源分類列表">
+    <div class="mx-auto max-w-4xl space-y-12 px-4 sm:px-6 lg:px-8">
+      {resourceGroups.map((group) => (
+        <section
+          id={group.id}
+          class="scroll-mt-24 border-t border-border pt-10 first:border-t-0 first:pt-0"
+          aria-labelledby={`heading-${group.id}`}
+        >
+          <div class="flex flex-wrap items-baseline justify-between gap-2">
+            <div>
+              <span class="block font-mono text-xs font-semibold tracking-widest tabular-nums text-primary/80" aria-hidden="true">
+                {group.no}
               </span>
+              <h2
+                id={`heading-${group.id}`}
+                class="mt-1 text-2xl font-extrabold tracking-[-0.02em] text-text md:text-3xl"
+              >
+                {group.title}
+              </h2>
             </div>
-            <h3 class="mt-3 text-xl font-extrabold leading-tight tracking-[-0.015em] text-text transition-colors duration-150 group-hover:text-primary">
-              {item.title}
-            </h3>
-            <p class="mt-2.5 flex-1 text-sm leading-relaxed text-text-muted">{item.description}</p>
-            <p class="mt-5 text-xs font-semibold tabular-nums text-text-muted">{item.meta}</p>
-            <span class="mt-3 inline-flex items-center gap-1 text-sm font-bold text-primary">
-              <span>{item.action}</span>
-              <span aria-hidden="true" class="inline-block transition-transform duration-150 group-hover:translate-x-0.5">→</span>
+            <span class="shrink-0 whitespace-nowrap rounded-full border border-border bg-surface px-2.5 py-0.5 text-xs font-medium tabular-nums text-text-muted">
+              {group.items.length} 項資源
             </span>
-          </a>
-        ))}
-      </div>
+          </div>
 
-      <div id="ai-workflows" class="mt-12 scroll-mt-20 border-t border-border pt-10">
-        <p class="text-xs font-bold uppercase tracking-[0.18em] text-primary">實戰工作流入口</p>
-        <h2 class="mt-3 text-2xl font-extrabold tracking-[-0.02em] text-text md:text-3xl">
-          4 大 AI 實戰工作流與模板
-        </h2>
-        <p class="mt-3 max-w-[65ch] text-sm leading-relaxed text-text-muted md:text-base">
-          每套工作流都包含核心 Prompt 與可直接複製的實戰模板，依你現在手邊的任務直接進入：
-        </p>
-        <div class="mt-6 grid gap-4 sm:grid-cols-2">
-          {workflows.map((wf, index) => (
-            <a
-              href={wf.href}
-              class="editorial-card group flex h-full flex-col rounded-2xl border border-border bg-surface p-5"
-            >
-              <span class="font-mono text-xs font-semibold tracking-widest tabular-nums text-primary/80">
-                {String(index + 1).padStart(2, '0')} · {wf.label}
-              </span>
-              <h3 class="mt-2.5 text-base font-extrabold leading-snug tracking-[-0.015em] text-text transition-colors duration-150 group-hover:text-primary">
-                {wf.title}
-              </h3>
-              <p class="mt-2 flex-1 text-sm leading-relaxed text-text-muted">{wf.description}</p>
-              <div class="mt-4 flex items-center justify-between gap-3 text-xs font-semibold">
-                <span class="tabular-nums text-text-muted">{wf.meta}</span>
-                <span class="inline-flex items-center gap-1 font-bold text-primary">
-                  <span>打開工作流</span>
-                  <span aria-hidden="true" class="inline-block transition-transform duration-150 group-hover:translate-x-0.5">→</span>
+          <p class="mt-3 max-w-[65ch] text-sm leading-relaxed text-text-muted md:text-base">
+            {group.summary}
+          </p>
+
+          <div class="mt-6 grid gap-4 sm:grid-cols-2">
+            {group.items.map((item) => (
+              <a
+                href={item.href}
+                class="editorial-card group flex h-full flex-col rounded-2xl border border-border bg-surface p-5"
+              >
+                <span class="font-mono text-xs font-semibold tracking-wider text-primary/80">
+                  {item.label}
                 </span>
-              </div>
-            </a>
-          ))}
-        </div>
-        <p class="mt-5 text-sm text-text-muted">
-          想先看完整 AI 角色分工與系統化導入教學？前往
-          <a href="/topics/work-ai/?sub=ai-workflows" class="font-semibold text-primary hover:underline">「AI 工作團隊與流程模板」主題頁</a>。
-        </p>
-      </div>
+                <h3 class="mt-2 text-base font-extrabold leading-snug tracking-[-0.015em] text-text transition-colors duration-150 group-hover:text-primary sm:text-lg">
+                  {item.title}
+                </h3>
+                <p class="mt-2 flex-1 text-sm leading-relaxed text-text-muted">
+                  {item.description}
+                </p>
+                <div class="mt-4 flex items-center justify-between gap-3 border-t border-border/70 pt-3 text-xs font-semibold">
+                  <span class="tabular-nums text-text-muted">{item.meta}</span>
+                  <span class="inline-flex shrink-0 items-center gap-1 font-bold text-primary">
+                    <span>{item.action}</span>
+                    <span aria-hidden="true" class="inline-block transition-transform duration-150 group-hover:translate-x-0.5">→</span>
+                  </span>
+                </div>
+              </a>
+            ))}
+          </div>
+
+          {group.guideLinks.length > 0 && (
+            <p class="mt-5 text-sm text-text-muted">
+              想搭配完整觀念與實戰步驟閱讀？前往
+              {group.guideLinks.map((guide, guideIdx) => (
+                <>
+                  {guideIdx > 0 && <span>、</span>}
+                  <a href={guide.href} class="font-semibold text-primary hover:underline">
+                    「{guide.label}」
+                  </a>
+                </>
+              ))}
+              。
+            </p>
+          )}
+        </section>
+      ))}
     </div>
   </section>
 
@@ -242,7 +354,7 @@ const collectionSchema = {
             這些工具與指令都不用留 Email 就能直接拿
           </h2>
           <p class="mt-2 text-sm leading-relaxed text-text-muted">
-            如果你想看我平時怎麼把這些模板實際用在閱讀與輸出上，歡迎訂閱每週一封的
+            如果你想看我平時怎麼把這些模板實際用在日常工作與內容整理上，歡迎訂閱每週一封的
             <strong class="font-semibold text-text">比利陳 Substack 電子報</strong>——全程由我真人思考與撰寫，每次有新模板上線也會第一時間放在這裡通知。
           </p>
         </div>
@@ -262,7 +374,7 @@ const collectionSchema = {
       <div class="rounded-2xl border border-border bg-background p-5 text-sm leading-relaxed text-text-muted">
         <p>
           <strong class="font-bold text-text">授權與更新：</strong>
-          這一頁的所有資源免費使用，歡迎用在自己的工作與團隊內，引用請註明來源。請不要整份轉售、包裝成自己的付費產品，或大量複製成內容農場。最後更新：<span class="whitespace-nowrap tabular-nums">2026-12-01</span>。
+          這一頁的所有資源免費使用，歡迎用在自己的工作與團隊內，引用請註明來源。請不要整份轉售、包裝成自己的付費產品，或大量複製成內容農場。最後更新：<span class="whitespace-nowrap tabular-nums">2026-12-03</span>。
         </p>
       </div>
 

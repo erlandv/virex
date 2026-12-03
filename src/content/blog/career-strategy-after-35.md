@@ -189,6 +189,7 @@ AI 正在改變部分工作的完成方式，值得把它納入職涯盤點。�
 ## 延伸閱讀
 
 * [轉職機會成本怎麼評估（2027）？新工作值得去嗎？先比較現況與生活代價](/blog/career-opportunity-cost-decision/)
+* [如何提升工作能力？從實際工作、框架與跨領域學習開始](/blog/deliberate-practice-knowledge-work/)
 * [一人公司怎麼經營？工作流程、AI 協作與時間管理（2027）](/blog/one-person-company-ai-work-system/)
 * [知識變現怎麼開始？從專業找到第一個付費客戶（2027）](/blog/content-to-product-knowledge-business/)
-* [瀏覽「學習、職涯與個人成長」完整主題文章](/topics/learning-thinking/)
+* [工作能力與職涯主題總覽](/topics/learning-thinking/?sub=career-options)

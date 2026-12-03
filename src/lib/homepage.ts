@@ -45,10 +45,10 @@ export const homepageConfig = {
   feedbackCount: 3,
 };
 
-/** 首頁「一些值得思考的事」精選文章 */
+/** 首頁「一些值得思考的事」精選文章（避免與知識地圖入門起點重複） */
 export const homeThinkingPosts = [
   'judgment-in-ai-era',
-  'personal-brand-trust-not-reach',
+  'why-business-exists-nine-questions',
   'career-opportunity-cost-decision',
 ];
 

@@ -143,5 +143,6 @@ SEO 最核心的能力不是寫作，是判斷「搜這個詞的人現在想幹�
 
 ## 延伸閱讀
 
+- [SEO 是什麼？用圖書館理解 Google 爬取、索引與排名](/blog/seo-how-seo-works/)
 - [SEO 文章未被 Google 收錄怎麼辦？GSC 索引問題檢查教學](/blog/gsc-crawled-not-indexed-fix/)
-- [SEO 與內容策略主題總覽](/topics/marketing-brand/?sub=content-seo)
+- [SEO 與網站經營主題總覽](/topics/marketing-brand/?sub=content-seo)

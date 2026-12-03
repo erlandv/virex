@@ -112,6 +112,7 @@ sources:
 
 ## 延伸閱讀
 
+- [AI 學習與知識管理主題總覽](/topics/work-ai/?sub=pkm)
+- [用 AI 學習新領域怎麼開始？從建立知識框架到深入學習](/blog/learn-new-field-with-ai-30-days/)
 - [AI 會議紀錄與專案管理：議程、進度追蹤、週報與 SOP 模板](/blog/ai-work-team-workflows-meeting-notes/)
 - [一人公司怎麼經營？工作流程、AI 協作與時間管理（2027）](/blog/one-person-company-ai-work-system/)
-- [學習、職涯與個人成長主題總覽](/topics/learning-thinking/)

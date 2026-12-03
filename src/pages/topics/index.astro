@@ -1,6 +1,6 @@
 ---
 import { Icon } from 'astro-icon/components';
-import { getPublishedPosts } from '@/lib/blog';
+import { getPublishedPosts, postUrl } from '@/lib/blog';
 import MarketingLayout from '@/layouts/MarketingLayout.astro';
 import Breadcrumbs from '@/components/Breadcrumbs.astro';
 import {
@@ -12,6 +12,7 @@ import {
 import { siteConfig } from '@/config';
 
 const allPosts = await getPublishedPosts();
+const postById = new Map(allPosts.map((post) => [post.id, post]));
 const topicGroups = getThemeCounts(allPosts).map(({ theme, count }) => ({
   theme,
   count,
@@ -20,23 +21,26 @@ const topicGroups = getThemeCounts(allPosts).map(({ theme, count }) => ({
     count: posts.length,
     href: subtopicUrl(theme.slug, subtopic.slug),
   })),
+  featuredPosts: (theme.featuredSlugs ?? [])
+    .map((slug) => postById.get(slug))
+    .filter((post): post is NonNullable<typeof post> => Boolean(post)),
 }));
 const totalSubtopics = topicGroups.reduce((sum, group) => sum + group.subtopics.length, 0);
 
 const otherEntries = [
   {
     title: '全部文章',
-    description: '如果已經有想找的文章，也可以直接瀏覽網站目前收錄的所有內容。',
+    description: '依時間排序或全文搜尋，完整瀏覽與查找站上所有文章。',
     href: '/blog/',
   },
   {
     title: '免費資源',
-    description: '整理可以直接使用、下載或複製的工具、範本與提示詞。',
+    description: '集中整理可以直接使用的 AI 提示詞、模板、行銷與 SEO 工具。',
     href: '/resources/',
   },
   {
-    title: '從這裡開始',
-    description: '如果還不確定想看什麼，可以從閱讀起點找到適合自己的內容。',
+    title: '這裡開始',
+    description: '第一次進站，先快速認識這個網站與 4 種入門閱讀方式。',
     href: '/start-here/',
   },
 ];
@@ -60,7 +64,7 @@ const otherEntries = [
         <p class="text-sm font-semibold tracking-[0.15em] text-primary">全站知識地圖</p>
         <span class="h-3.5 w-px bg-border" aria-hidden="true"></span>
         <p class="text-xs font-medium tabular-nums text-text-muted sm:text-sm">
-          {topicGroups.length} 大領域 · {totalSubtopics} 個子題
+          {topicGroups.length} 大領域 · {totalSubtopics} 個子主題 · 全部 {allPosts.length} 篇
         </p>
       </div>
       <h1 class="mt-3 text-3xl font-extrabold leading-tight tracking-[-0.025em] text-text md:text-4xl lg:text-5xl">
@@ -74,7 +78,7 @@ const otherEntries = [
 
   <section class="bg-background py-12 md:py-16" aria-label="知識主題">
     <div class="mx-auto max-w-4xl space-y-5 px-4 sm:px-6 lg:px-8">
-      {topicGroups.map(({ theme, count, subtopics }, index) => (
+      {topicGroups.map(({ theme, count, subtopics, featuredPosts }, index) => (
         <article
           id={theme.slug}
           class="rounded-2xl border border-border bg-surface p-6 sm:p-7"
@@ -129,26 +133,48 @@ const otherEntries = [
             ))}
           </div>
 
-          {theme.startGuide && (
-            <div class="mt-5 border-t border-border pt-4">
-              <a
-                href={`/blog/${theme.startGuide.slug}/`}
-                class="topic-start-card group flex items-center justify-between gap-4 rounded-xl border border-border/80 bg-background/70 px-4 py-3 transition-[color,background-color,border-color,transform] duration-150 hover:border-primary/45 hover:bg-background active:scale-[0.99]"
-              >
-                <div class="min-w-0">
-                  <span class="block text-xs font-semibold tracking-[0.1em] text-primary">
-                    從這篇開始
-                  </span>
-                  <span class="topic-start-title mt-1 block text-sm font-semibold leading-snug text-text transition-colors duration-150 group-hover:text-primary">
-                    {theme.startGuide.title}
-                  </span>
+          {(theme.startGuide || featuredPosts.length > 0) && (
+            <div class="mt-5 space-y-3 border-t border-border pt-4">
+              {theme.startGuide && (
+                <a
+                  href={`/blog/${theme.startGuide.slug}/`}
+                  class="topic-start-card group flex items-center justify-between gap-4 rounded-xl border border-border/80 bg-background/70 px-4 py-3 transition-[color,background-color,border-color,transform] duration-150 hover:border-primary/45 hover:bg-background active:scale-[0.99]"
+                >
+                  <div class="min-w-0">
+                    <span class="block text-xs font-semibold tracking-[0.1em] text-primary">
+                      從這篇開始
+                    </span>
+                    <span class="topic-start-title mt-1 block text-sm font-semibold leading-snug text-text transition-colors duration-150 group-hover:text-primary">
+                      {theme.startGuide.title}
+                    </span>
+                  </div>
+                  <Icon
+                    name="lucide:arrow-right"
+                    aria-hidden="true"
+                    class="h-4 w-4 shrink-0 text-text-muted transition-[color,transform] duration-150 group-hover:translate-x-0.5 group-hover:text-primary motion-reduce:group-hover:translate-x-0"
+                  />
+                </a>
+              )}
+
+              {featuredPosts.length > 0 && (
+                <div class="grid gap-2.5 sm:grid-cols-2">
+                  {featuredPosts.map((post) => (
+                    <a
+                      href={postUrl(post.id)}
+                      class="group flex items-start justify-between gap-3 rounded-xl border border-border/70 bg-background/40 px-4 py-2.5 text-sm transition-[color,background-color,border-color,transform] duration-150 hover:border-primary/40 hover:bg-background active:scale-[0.99]"
+                    >
+                      <span class="min-w-0 font-medium leading-snug text-text-muted transition-colors duration-150 group-hover:text-primary">
+                        {post.data.title}
+                      </span>
+                      <Icon
+                        name="lucide:arrow-right"
+                        aria-hidden="true"
+                        class="mt-0.5 h-3.5 w-3.5 shrink-0 text-text-muted/70 transition-[color,transform] duration-150 group-hover:translate-x-0.5 group-hover:text-primary motion-reduce:group-hover:translate-x-0"
+                      />
+                    </a>
+                  ))}
                 </div>
-                <Icon
-                  name="lucide:arrow-right"
-                  aria-hidden="true"
-                  class="h-4 w-4 shrink-0 text-text-muted transition-[color,transform] duration-150 group-hover:translate-x-0.5 group-hover:text-primary motion-reduce:group-hover:translate-x-0"
-                />
-              </a>
+              )}
             </div>
           )}
         </article>

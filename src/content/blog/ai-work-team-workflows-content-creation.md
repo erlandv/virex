@@ -140,8 +140,9 @@ crossPillars:
 
 ## 延伸閱讀
 
-- [AI 工作流程與工具主題總覽](/topics/work-ai/)
+- [提示詞與模板主題總覽](/topics/work-ai/?sub=ai-templates)
 - [上班族如何使用 AI？日常工作應用與入門教學（2027）](/blog/ai-work-start-guide/)
+- [AI 工作流程模板下載：13 組可直接複製的提示詞](/blog/ai-work-team-resources-templates/)
 - [AI 寫廣告文案的 3 個常見問題：短文案還行，長文越寫越容易出錯](/blog/ai-copywriting-mistakes/)
 - [AI 生成內容如何查證？資料安全、內容檢查與結果驗證](/blog/ai-output-quality-check/)
 - [有說服力的文章怎麼寫？用故事與證據建立論點](/blog/writing-persuasion-logic/)

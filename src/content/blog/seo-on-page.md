@@ -69,8 +69,9 @@ crossPillars:
 
 ## 延伸閱讀
 
-- [SEO 從零開始：完整 7 章實戰路線總覽](/topics/marketing-brand/)
+- [SEO 與網站經營主題總覽](/topics/marketing-brand/?sub=content-seo)
 - [上一章｜SEO 關鍵字怎麼找？從搜尋需求與顧客問題挖掘關鍵字](/blog/seo-keywords/)
 - [下一章｜SEO 內部連結怎麼做？用主題集群把網站權重集中到核心頁面](/blog/seo-internal-links/)
+- [網站速度怎麼檢查？PageSpeed Insights 與 Core Web Vitals 看卡點](/blog/website-speed-seo-checks/)
 - [SEO 文章未被 Google 收錄怎麼辦？GSC 索引問題檢查教學](/blog/gsc-crawled-not-indexed-fix/)
 - [有說服力的文章怎麼寫？用故事與證據建立論點](/blog/writing-persuasion-logic/)

@@ -166,6 +166,7 @@ AI 與自動化經常被放在一起討論。很多人會展示自動寄信、�
 
 ## 延伸閱讀
 
+* [創業與個人事業主題總覽](/topics/business-thinking/?sub=solo-monetization)
 * [知識變現怎麼開始？從專業找到第一個付費客戶（2027）](/blog/content-to-product-knowledge-business/)
 * [AI 工作流程如何測試與優化？從錯誤案例修正 AI 工作規範](/blog/ai-work-team-lesson-06/)
 * [AI 生成內容如何查證？資料安全、內容檢查與結果驗證](/blog/ai-output-quality-check/)

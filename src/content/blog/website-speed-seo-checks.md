@@ -117,6 +117,6 @@ crossPillars:
 
 ## 延伸閱讀
 
-- [SEO 與自有網站主題總覽](/topics/marketing-brand/?sub=content-seo)
+- [SEO 與網站經營主題總覽](/topics/marketing-brand/?sub=content-seo)
 - [SEO 文章未被 Google 收錄怎麼辦？GSC 索引問題檢查教學](/blog/gsc-crawled-not-indexed-fix/)
 - [SEO 自學怎麼開始？先理解 Google 原理，再從用戶搜尋需求開始](/blog/seo-self-study-guide/)

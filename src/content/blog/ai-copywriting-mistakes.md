@@ -106,7 +106,7 @@ AI 生出草稿後，無論多趕時間，按上架或排程之前固定掃過�
 ## 延伸閱讀
 
 - [行銷 KPI 有哪些？常見行銷指標與 5 個決策數字（2027）](/blog/marketing-metrics-2026-what-to-track/)
-- [工作方法與 AI 工具實測](/topics/work-ai/?sub=ai-tools)
+- [AI 工具應用主題總覽](/topics/work-ai/?sub=ai-tools)
 - [目標客群怎麼找？從現有客戶與競品使用者做 TA 分析](/blog/audience-is-not-a-label/)
 - [AI 生成內容如何查證？資料安全、內容檢查與結果驗證](/blog/ai-output-quality-check/)
 - [AI 分析客戶評論與留言：從上百則評論抓出真正值得改的方向](/blog/ai-batch-review-analysis/)

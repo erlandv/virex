@@ -290,6 +290,6 @@ Direct 是直接流量的來源分類，但不代表每個訪客都是手動輸�
 ## 延伸閱讀
 
 - [行銷 KPI 有哪些？常見行銷指標與 5 個決策數字（2027）](/blog/marketing-metrics-2026-what-to-track/)
+- [數位行銷是什麼？入門認識消費者、通路與行銷方式](/blog/digital-marketing-basics/)
 - [SEO 文章結構怎麼寫？標題、首段、H2、圖片與 On-Page 六項檢查](/blog/seo-on-page/)
-- [商業思維怎麼學？從品牌如何賣東西理解一門生意](/blog/business-thinking-start-guide/)
-- [搜尋與 SEO 主題總覽](/topics/marketing-brand/?sub=content-seo)
+- [行銷與成效分析主題總覽](/topics/marketing-brand/?sub=marketing-diagnosis)

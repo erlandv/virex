@@ -171,4 +171,4 @@ crossPillars:
 - [個人品牌怎麼建立？從內容定位、受眾到信任累積（2027）](/blog/personal-brand-trust-not-reach/)
 - [Substack 台灣怎麼用（2027）？適合誰經營、如何累積讀者與收費限制](/blog/substack-taiwan-newsletter-guide/)
 - [Threads 沒流量怎麼辦？從內容定位、受眾到互動，找出流量低的原因](/blog/threads-no-traffic-diagnosis/)
-- [個人品牌與自媒體主題總覽](/topics/marketing-brand/?sub=personal-brand)
+- [個人品牌與定位主題總覽](/topics/marketing-brand/?sub=personal-brand)

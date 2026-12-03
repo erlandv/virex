@@ -109,4 +109,4 @@ crossPillars:
 - [如何培養判斷力？從實務經驗與持續觀察開始](/blog/judgment-in-ai-era/)
 - [讀書怎麼記得更牢？從理解、思考到輸出建立閱讀方法](/blog/learning-thinking-start-guide/)
 - [上班族自學怎麼安排？從解決問題開始，比硬排學習時間更重要](/blog/working-professional-self-study-guide/)
-- [自學與刻意練習主題總覽](/topics/learning-thinking/?sub=learning-methods)
+- [學習方法與思考主題總覽](/topics/learning-thinking/?sub=learning-methods)

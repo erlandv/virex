@@ -251,5 +251,5 @@ AARRR 是成長駭客領域常見的使用者成長模型，由五個階段組�
 ## 延伸閱讀
 
 - 想看內容怎麼一步步變成產品與收入，可以看[知識變現怎麼開始？從專業找到第一個付費客戶（2027）](/blog/content-to-product-knowledge-business/)。
-- 同教學的書籍閱讀：[《免費！揭開零定價的獲利祕密》重點整理與心得：四種免費商業模式解析](/blog/free-zero-price-business-models/)、[《不只是件白襯衫》重點整理與心得：商學院沒教的策略實戰與行銷判斷](/blog/what-i-didnt-learn-in-business-school/)
-- [商業與成長書單主題總覽](/topics/learning-thinking/)
+- 同類商業書籍導讀：[《免費！揭開零定價的獲利祕密》重點整理與心得：四種免費商業模式解析](/blog/free-zero-price-business-models/)、[《不只是件白襯衫》重點整理與心得：商學院沒教的策略實戰與行銷判斷](/blog/what-i-didnt-learn-in-business-school/)
+- [營收與經營分析主題總覽](/topics/business-thinking/?sub=market-strategy)

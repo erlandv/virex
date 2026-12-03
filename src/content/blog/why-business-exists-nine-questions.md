@@ -119,8 +119,8 @@ crossPillars:
 
 ## 延伸閱讀
 
-- [商業模式與獲利主題總覽](/topics/business-thinking/?sub=business-models)
+- [商業模式主題總覽](/topics/business-thinking/?sub=business-models)
 - [目標客群怎麼找？從現有客戶與競品使用者做 TA 分析](/blog/audience-is-not-a-label/)
 - [如何分析一家公司？用公開資訊看懂企業策略與商業模式](/blog/analyze-company-strategy-public-info/)
 - [AI 如何改變商業模式？成本結構與競爭優勢的變化](/blog/how-ai-changes-cost-and-competition/)
-- [看懂公司與市場主題總覽](/topics/business-thinking/?sub=market-strategy)
+- [營收與經營分析主題總覽](/topics/business-thinking/?sub=market-strategy)

@@ -78,4 +78,4 @@ crossPillars:
 
 - [產品定價策略怎麼訂？成本、競爭與價值定價比較與實戰建議](/blog/pricing-strategy-value-based-guide/)
 - [如何分析一家公司？用公開資訊看懂企業策略與商業模式](/blog/analyze-company-strategy-public-info/)
-- [商業模式與獲利主題總覽](/topics/business-thinking/)
+- [商業模式主題總覽](/topics/business-thinking/?sub=business-models)

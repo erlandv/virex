@@ -172,6 +172,8 @@ crossPillars:
 ## 延伸閱讀
 
 - [商業思考與自我經營主題總覽](/topics/business-thinking/)
-- [個人品牌怎麼建立？從內容定位、受眾到信任累積（2027）](/blog/personal-brand-trust-not-reach/)
+- [商業模式怎麼分析？從需求、價值與成本看一門生意為什麼成立](/blog/why-business-exists-nine-questions/)
+- [AI 如何改變商業模式？成本結構與競爭優勢的變化](/blog/how-ai-changes-cost-and-competition/)
 - [如何分析一家公司？用公開資訊看懂企業策略與商業模式](/blog/analyze-company-strategy-public-info/)
 - [產品定價策略怎麼訂？成本、競爭與價值定價比較與實戰建議](/blog/pricing-strategy-value-based-guide/)
+- [個人品牌怎麼建立？從內容定位、受眾到信任累積（2027）](/blog/personal-brand-trust-not-reach/)
