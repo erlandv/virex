@@ -45,7 +45,7 @@ export const homepageConfig = {
   feedbackCount: 3,
 };
 
-/** 首頁「一些值得思考的事」精選文章（避免與知識地圖入門起點重複） */
+/** 首頁「精選文章」長期精選（不隨新文章自動替換，並避免與知識地圖入門起點重複） */
 export const homeThinkingPosts = [
   'judgment-in-ai-era',
   'why-business-exists-nine-questions',
