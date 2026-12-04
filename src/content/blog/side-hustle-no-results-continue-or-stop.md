@@ -1,10 +1,9 @@
 ---
 title: "副業做了一段時間沒成果，還要繼續嗎？從收入、個人成長與生活目標重新思考"
-description: >-
-  從收入以外的能力成長、讀者回饋與最初的起心動念出發，檢視副業或個人計畫是否偏離原本想要的生活，協助判斷在短期沒成果時該繼續投入還是果斷停損。
+description: "從收入以外的能力成長、讀者回饋與最初的起心動念出發，檢視副業或個人計畫是否偏離原本想要的生活，協助判斷在短期沒成果時該繼續投入還是果斷停損。"
 publishedDate: 2026-12-04T13:00:00+08:00
 updatedDate: 2026-12-04T13:00:00+08:00
-author: 比利陳 Billy Chen
+author: "比利陳｜行銷裡的路人甲"
 tags:
   - 副業評估
   - 自媒體
@@ -15,6 +14,8 @@ featured: false
 boost: false
 draft: false
 schemaType: Article
+pillar: positioning
+matrixRole: diagnosis
 ---
 
 很多人開始經營副業或個人計畫，可能都是希望增加收入，讓自己的生活多一些選擇。
@@ -157,3 +158,4 @@ schemaType: Article
 - [點子值不值得投入？用 MVP 驗證產品需求、付費意願與損益兩平](/blog/mvp-validation-and-break-even-guide/)
 - [Threads 沒流量怎麼辦？](/blog/threads-no-traffic-diagnosis/)
 - [業績下滑原因怎麼分析？](/blog/marketing-diagnosis/)
+- [工作能力與職涯主題總覽](/topics/learning-thinking/?sub=career-options)

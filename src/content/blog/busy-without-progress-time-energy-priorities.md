@@ -1,10 +1,9 @@
 ---
 title: "為什麼每天很忙卻沒進展？普通人的時間與精力取捨原則"
-description: >-
-  拆解每天很忙卻沒進展的來源，從重要性排序、不追求每件事滿分、區分時間與精力，到善用零碎時間與回應臨時需求，建立不依賴複雜工具的取捨原則。
+description: "拆解每天很忙卻沒進展的來源，從重要性排序、不追求每件事滿分、區分時間與精力，到善用零碎時間與回應臨時需求，建立不依賴複雜工具的取捨原則。"
 publishedDate: 2026-12-04T09:00:00+08:00
 updatedDate: 2026-12-04T09:00:00+08:00
-author: 比利陳 Billy Chen
+author: "比利陳｜行銷裡的路人甲"
 tags:
   - 時間管理
   - 精力管理
@@ -15,6 +14,8 @@ featured: false
 boost: false
 draft: false
 schemaType: Article
+pillar: positioning
+matrixRole: diagnosis
 ---
 
 每天都有很多事情要處理，工作上的任務、別人的臨時需求，還有生活中大大小小的事情。忙了一整天，回頭看卻發現，原本想做的事情好像都沒有什麼進展。
@@ -140,3 +141,4 @@ schemaType: Article
 - [上班族自學怎麼安排？從解決問題開始](/blog/working-professional-self-study-guide/)
 - [不離職經營自媒體值得嗎？從分享、收入到工作之外的可能性](/blog/self-media-without-quitting-second-option/)
 - [《與成功有約》重點整理與心得](/blog/seven-habits-book-notes/)
+- [學習方法與思考主題總覽](/topics/learning-thinking/?sub=learning-methods)

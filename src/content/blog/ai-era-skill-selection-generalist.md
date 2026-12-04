@@ -1,10 +1,9 @@
 ---
 title: "AI 時代如何選擇學習技能？從實際需求培養自己的通用型能力"
-description: >-
-  從工作與生活的實際需求出發，判斷 AI 時代哪些技能值得花時間學，用「遇到問題再學」的方式培養通用型能力，不再為了防範未來而盲目焦慮。
+description: "從工作與生活的實際需求出發，判斷 AI 時代哪些技能值得花時間學，用「遇到問題再學」的方式培養通用型能力，不再為了防範未來而盲目焦慮。"
 publishedDate: 2026-12-04T12:00:00+08:00
 updatedDate: 2026-12-04T12:00:00+08:00
-author: 比利陳 Billy Chen
+author: "比利陳｜行銷裡的路人甲"
 tags:
   - 技能學習
   - 通用型能力
@@ -15,6 +14,8 @@ featured: false
 boost: false
 draft: false
 schemaType: Article
+pillar: positioning
+matrixRole: howto
 ---
 
 以前我沒有特別想過，自己還需要學習哪些職場能力。
@@ -175,3 +176,4 @@ AI 讓很多技能的學習門檻降低，也讓過去需要專業人士才能�
 
 - [上班族自學怎麼安排？從解決問題開始](/blog/working-professional-self-study-guide/)
 - [個人知識管理怎麼做？](/blog/personal-knowledge-system-minimal/)
+- [學習方法與思考主題總覽](/topics/learning-thinking/?sub=learning-methods)

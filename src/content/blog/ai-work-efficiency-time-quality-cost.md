@@ -1,10 +1,9 @@
 ---
 title: "AI 真的能提升工作效率嗎？從時間、品質與修改成本算清楚"
-description: >-
-  從準備、溝通、檢查與修改四項隱性成本出發，區分從 0 到 1 與從 1 到 100 的任務差異，提供四個實際觀察問題，幫助上班族判斷導入 AI 後工作效率是否真的提升。
+description: "從準備、溝通、檢查與修改四項隱性成本出發，區分從 0 到 1 與從 1 到 100 的任務差異，提供四個實際觀察問題，幫助上班族判斷導入 AI 後工作效率是否真的提升。"
 publishedDate: 2026-12-04T10:00:00+08:00
 updatedDate: 2026-12-04T10:00:00+08:00
-author: 比利陳 Billy Chen
+author: "比利陳｜行銷裡的路人甲"
 tags:
   - AI工作效率
   - AI工作流程
@@ -15,6 +14,8 @@ featured: false
 boost: false
 draft: false
 schemaType: Article
+pillar: ai-workflow
+matrixRole: diagnosis
 ---
 
 現在很多人使用 AI，第一個想到的好處就是提升工作效率。
@@ -168,3 +169,4 @@ AI 確實可以幫助我們更快完成很多事情，但它能不能真正提�
 - [上班族如何使用 AI？](/blog/ai-work-start-guide/)
 - [AI 生成內容如何查證？](/blog/ai-output-quality-check/)
 - [AI 工作流程如何測試與優化？](/blog/ai-work-team-lesson-06/)
+- [工作方法與 AI 主題總覽](/topics/work-ai/?sub=ai-workflows)

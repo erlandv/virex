@@ -1,10 +1,9 @@
 ---
 title: "不離職經營自媒體值得嗎？從分享、收入到工作之外的可能性"
-description: >-
-  從不離職經營自媒體的實務經驗出發，拆解嘗試變現的時間成本、AI 帶來的門檻與競爭變化，以及收入之外的整理思緒與回饋價值，協助上班族評估工作之外的第二種可能性。
+description: "從不離職經營自媒體的實務經驗出發，拆解嘗試變現的時間成本、AI 帶來的門檻與競爭變化，以及收入之外的整理思緒與回饋價值，協助上班族評估工作之外的第二種可能性。"
 publishedDate: 2026-12-04T11:00:00+08:00
 updatedDate: 2026-12-04T11:00:00+08:00
-author: 比利陳 Billy Chen
+author: "比利陳｜行銷裡的路人甲"
 tags:
   - 自媒體
   - 副業
@@ -15,6 +14,8 @@ featured: false
 boost: false
 draft: false
 schemaType: Article
+pillar: positioning
+matrixRole: diagnosis
 ---
 
 很多人開始思考副業，可能是因為想增加收入，或是不希望自己未來只有一份工作可以依靠。
@@ -162,3 +163,4 @@ AI 讓製作內容變得比較容易，也讓我能夠用相對少的時間繼�
 - [《納瓦爾寶典》重點整理與心得](/blog/almanack-of-naval-ravikant-book-notes/)
 - [個人品牌怎麼建立？](/blog/personal-brand-trust-not-reach/)
 - [知識變現怎麼開始？](/blog/content-to-product-knowledge-business/)
+- [工作能力與職涯主題總覽](/topics/learning-thinking/?sub=career-options)

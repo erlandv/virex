@@ -76,6 +76,7 @@ export const articleOutcomes: Record<string, string> = {
   'ai-batch-review-analysis': '用 AI 批次整理上百則客戶評論與留言，歸納高頻痛點並產出可排序的產品改善清單。',
   'ai-copywriting-mistakes': '從賣點提煉、餵真實受眾資料到修正 AI 長文案三大毛病的完整解法。',
   'ai-output-quality-check': '建立 AI 產出交付前的查證流程，掌握資料安全邊界、成果檢查、重新提問與交叉比對，確認內容能否直接使用。',
+  'ai-work-efficiency-time-quality-cost': '從準備、溝通、檢查與修改四項隱性成本出發，區分從 0 到 1 與從 1 到 100 的任務差異，提供四個實際觀察問題，幫助上班族判斷導入 AI 後工作效率是否真的提升。',
   'claude-vs-chatgpt-proposal': '比較 Claude 與 ChatGPT 在長文梳理、結構拆解與提案草擬上的實際差異。',
   'google-ai-pro-vs-free-limits-family-sharing': '對照免費版與付費方案的額度、模型能力與使用場景，決定該不該升級。',
   'notebooklm-complete-guide-2026': '掌握 NotebookLM 的來源管理、引用查核與研究整理做法，避免變成剪藏倉庫。',
@@ -92,7 +93,9 @@ export const articleOutcomes: Record<string, string> = {
   'why-business-exists-nine-questions': '從需求、價值創造與成本結構拆解商業模式，看懂一門生意為什麼能長期成立。',
 
   // === 8. 閱讀、學習、職涯與書籍導讀 ===
+  'ai-era-skill-selection-generalist': '從工作與生活的實際需求出發，判斷 AI 時代哪些技能值得花時間學，用「遇到問題再學」的方式培養通用型能力，不再為了防範未來而盲目焦慮。',
   'almanack-of-naval-ravikant-book-notes': '提煉《納瓦爾寶典》專屬知識、三種槓桿與產品化自己，思考 AI 時代的個人複利。',
+  'busy-without-progress-time-energy-priorities': '拆解每天很忙卻沒進展的來源，從重要性排序、不追求每件事滿分、區分時間與精力，到善用零碎時間與回應臨時需求，建立不依賴複雜工具的取捨原則。',
   'career-opportunity-cost-decision': '用 6 個評估維度、隱形成本試算與可逆性測試，理性判斷新 Offer 值不值得轉職。',
   'career-strategy-after-35': '35 歲後盤點可攜帶能力與職涯選項，在變動中保留主動權與安全邊際。',
   'deliberate-practice-knowledge-work': '把寫作、分析與提案拆成可重複練習的子技能，用回饋迴路與作品集累積實力。',
@@ -100,8 +103,10 @@ export const articleOutcomes: Record<string, string> = {
   'judgment-in-ai-era': '避開 AI 迎合偏誤並核對證據與代價，用 4 行字決策紀錄表鍛鍊獨立判斷力。',
   'laws-of-communication-book-notes': '從《溝通法則》提煉說服與傾聽的底層原則，轉化為職場提案、向上彙報與日常對話技巧。',
   'learn-new-field-with-ai-30-days': '用 AI 從陌生領域建立知識框架、以真實任務導向學習，並透過追問原理與實作檢核確認理解，不需綁定固定天數進度。',
+  'self-media-without-quitting-second-option': '從不離職經營自媒體的實務經驗出發，拆解嘗試變現的時間成本、AI 帶來的門檻與競爭變化，以及收入之外的整理思緒與回饋價值，協助上班族評估工作之外的第二種可能性。',
   'senior-employees-ai-upskilling-strategy-not-replaced': '資深工作者面對 AI 變化時，把經驗轉化為問題定義與品質把關優勢。',
   'seven-habits-book-notes': '整理《與成功有約》七個習慣、四象限與情感帳戶，放進行銷與自媒體日常決策。',
+  'side-hustle-no-results-continue-or-stop': '從收入以外的能力成長、讀者回饋與最初的起心動念出發，檢視副業或個人計畫是否偏離原本想要的生活，協助判斷在短期沒成果時該繼續投入還是果斷停損。',
   'storytelling-marketing-book-notes': '從《故事行銷》提煉情境、轉折與意義連結，讓訊息更容易被記住。',
   'traffic-pool-book-notes': '從《流量池》理解公域流量與私域留存的差異，建立可反覆觸及的資產。',
   'visible-thinking-book-notes': '拆解《看得見的高效思考》結構化與圖解方法，把腦中想法轉成好懂的視覺表達。',
@@ -126,6 +131,7 @@ export const topics: Topic[] = [
       'ai-work-team-lesson-05',
       'ai-work-team-lesson-06',
       'ai-output-quality-check',
+      'ai-work-efficiency-time-quality-cost',
       'claude-vs-chatgpt-proposal',
       'google-ai-pro-vs-free-limits-family-sharing',
     ],
@@ -296,6 +302,8 @@ export const topics: Topic[] = [
       'career-strategy-after-35',
       'senior-employees-ai-upskilling-strategy-not-replaced',
       'learn-new-field-with-ai-30-days',
+      'ai-era-skill-selection-generalist',
+      'side-hustle-no-results-continue-or-stop',
     ],
   },
   {
@@ -307,6 +315,8 @@ export const topics: Topic[] = [
     articleIds: [
       'personal-knowledge-system-minimal',
       'learn-new-field-with-ai-30-days',
+      'busy-without-progress-time-energy-priorities',
+      'ai-era-skill-selection-generalist',
     ],
   },
   {
@@ -334,6 +344,8 @@ export const topics: Topic[] = [
     articleIds: [
       'personal-brand-trust-not-reach',
       'self-media-first-month-positioning-or-posting',
+      'self-media-without-quitting-second-option',
+      'side-hustle-no-results-continue-or-stop',
       'substack-taiwan-newsletter-guide',
       'content-channel-trust-growth',
       'laws-of-communication-book-notes',
@@ -348,6 +360,7 @@ export const topics: Topic[] = [
     articleIds: [
       'personal-brand-trust-not-reach',
       'self-media-first-month-positioning-or-posting',
+      'self-media-without-quitting-second-option',
       'threads-not-pro',
       'threads-what-to-post',
       'substack-taiwan-newsletter-guide',
