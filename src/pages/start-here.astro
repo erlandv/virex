@@ -1,171 +1,263 @@
 ---
 /**
- * 開始這裡 /start-here/
+ * 這裡開始 /start-here/
  *
- * 新訪客分流頁與全站內部權重中繼站：
- * 依五條核心學習路徑（15 個起點）分流到全站四大主題、核心實戰文章與免費工具。
+ * 將全站 19 篇主要文章整理成六個閱讀階段，
+ * 從日常工作與生活出發，逐步延伸到能力累積、個人經營與工作之外的其他可能性。
  */
 import MarketingLayout from '@/layouts/MarketingLayout.astro';
 import Breadcrumbs from '@/components/Breadcrumbs.astro';
-import ArticleAuthor from '@/components/blog/ArticleAuthor.astro';
-import { siteConfig } from '@/config';
+import { logo, siteConfig } from '@/config';
 import { entityConfig } from '@/config/entity';
-import { getPublishedPosts } from '@/lib/blog';
-import { getThemeCounts } from '@/lib/themes';
 
-const allPosts = await getPublishedPosts();
-const themeCountBySlug = new Map(
-  getThemeCounts(allPosts).map(({ theme, count }) => [theme.slug, count])
-);
-const workAiCount = themeCountBySlug.get('work-ai') ?? 0;
-const marketingBrandCount = themeCountBySlug.get('marketing-brand') ?? 0;
-const businessThinkingCount = themeCountBySlug.get('business-thinking') ?? 0;
-const learningThinkingCount = themeCountBySlug.get('learning-thinking') ?? 0;
-
-interface GuideItem {
-  title: string;
-  note: string;
-  href: string;
-}
-
-interface GuideSection {
+interface StageArticle {
   no: string;
-  heading: string;
-  audience: string;
-  lead: string;
-  items: GuideItem[];
-  footerLabel: string;
-  footerHref: string;
+  title: string;
+  href: string;
+  situation: string;
+  summary: string;
 }
 
-const sections: GuideSection[] = [
+interface ReadingStage {
+  id: string;
+  heading: string;
+  intro: string;
+  articles: StageArticle[];
+}
+
+const stages: ReadingStage[] = [
   {
-    no: '01',
-    heading: '想把 AI 用進日常工作',
-    audience: '給：每天要寫東西、開會、整理資料，想用工具騰出更多時間與能力的人',
-    lead: '不用先背提示詞或比較所有工具。從一件最麻煩的事開始提問，接著建立角色分工與交付把關，把 AI 變成穩定工作夥伴。',
-    items: [
+    id: 'stage-1',
+    heading: '第一階段：先理清眼前哪些事最重要',
+    intro:
+      '工作、生活和別人的需求常常同時出現，不是每件事都需要馬上處理。先看看哪些事情重要、哪些可以調整，才能把時間和精力留給真正想做的事。',
+    articles: [
       {
-        title: '上班族如何使用 AI？日常工作應用與入門教學（2027）',
-        note: '從手邊最耗時的工作開始問出第一題，透過多輪對話校準產出，不浪費時間研究用不到的功能。',
-        href: '/blog/ai-work-start-guide/',
+        no: '01',
+        title: '為什麼每天很忙卻沒進展？普通人的時間與精力取捨原則',
+        href: '/blog/busy-without-progress-time-energy-priorities/',
+        situation:
+          '每天有很多工作和臨時需求要處理，忙了一整天，卻沒時間做自己原本想做的事。',
+        summary:
+          '如何判斷事情的重要性、分配時間與精力、接受不同任務不必都做到 100 分，以及利用零碎時間持續自己的計畫。',
       },
       {
-        title: '如何設定 AI 工作角色？透過訪談建立適合自己的 AI 助手',
-        note: '透過 AI 訪談釐清任務邊界與背景脈絡，避免每次產出品質落差過大。',
-        href: '/blog/ai-work-team-lesson-03/',
-      },
-      {
-        title: 'AI 生成內容如何查證？資料安全、內容檢查與結果驗證',
-        note: '學會「怎麼驗收 AI 的草稿」，才是真正省時間的關鍵，而不是盲目信任。',
-        href: '/blog/ai-output-quality-check/',
-      },
-    ],
-    footerLabel: `工作方法與 AI · 全部 ${workAiCount} 篇`,
-    footerHref: '/topics/work-ai/',
-  },
-  {
-    no: '02',
-    heading: '想經營個人品牌與內容資產',
-    audience: '給：想在工作之餘分享觀點、累積受眾，讓別人理解自己價值的人',
-    lead: '從願意長期分享的主題出發，先穩定輸出與建立對話感，再透過電子報與 SEO 把內容變成可長期累積的資產。',
-    items: [
-      {
-        title: '個人品牌怎麼建立？從內容定位、受眾到信任累積（2027）',
-        note: '不必一開始就硬凹人設或想三年藍圖，從順手的主題起步並用真實反應校準受眾。',
-        href: '/blog/personal-brand-trust-not-reach/',
-      },
-      {
-        title: '自媒體新手怎麼開始？第一個月的定位與發文計畫（2027）',
-        note: '排定前 30 天的行動優先順序，不在起步階段原地空轉。',
-        href: '/blog/self-media-first-month-positioning-or-posting/',
-      },
-      {
-        title: 'Threads 新手經營教學：如何開始發文並找到內容方向',
-        note: '卸下專家包袱，用真實觀察與對話感累積第一批同頻讀者。',
-        href: '/blog/threads-not-pro/',
-      },
-      {
-        title: 'SEO 自學怎麼開始？先理解 Google 原理，再從用戶搜尋需求開始',
-        note: '把值得留下的文章放進自有網站，讓內容在發布之後持續被搜尋到。',
-        href: '/blog/seo-self-study-guide/',
-      },
-    ],
-    footerLabel: `個人品牌與內容經營 · 全部 ${marketingBrandCount} 篇`,
-    footerHref: '/topics/marketing-brand/',
-  },
-  {
-    no: '03',
-    heading: '想看懂生意、嘗試新的收入可能',
-    audience: '給：想理解商業運作，並探索把既有能力轉成服務、產品或一人事業的人',
-    lead: '不用把現在的生活推倒重來。先看懂一門生意如何成立，再用低成本驗證需求與回本門檻，穩健踏出第一步。',
-    items: [
-      {
-        title: '商業思維怎麼學？從品牌如何賣東西理解一門生意',
-        note: '用四個核心商業問題看懂一門生意如何成立，也用來思考如何經營自己。',
-        href: '/blog/business-thinking-start-guide/',
-      },
-      {
-        title: 'MVP 怎麼驗證？產品需求、付費意願與損益兩平計算',
-        note: '投入大量時間之前，先用最小成本測出真實付費意願並算出打平門檻。',
-        href: '/blog/mvp-validation-and-break-even-guide/',
-      },
-      {
-        title: '知識變現怎麼開始？從專業找到第一個付費客戶（2027）',
-        note: '從身邊真實被反覆問到的需求起步，把經驗包裝成能幫別人省時間的服務或產品。',
-        href: '/blog/content-to-product-knowledge-business/',
-      },
-      {
-        title: '一人公司怎麼經營？工作流程、AI 協作與時間管理（2027）',
-        note: '用 AI 協作與時間切塊，建立在有限精力下也能穩定推進的個人工作系統。',
-        href: '/blog/one-person-company-ai-work-system/',
-      },
-    ],
-    footerLabel: `商業思考與自我經營 · 全部 ${businessThinkingCount} 篇`,
-    footerHref: '/topics/business-thinking/',
-  },
-  {
-    no: '04',
-    heading: '想提升學習、判斷力與工作選擇權',
-    audience: '給：想在 AI 時代持續累積可攜帶能力，並冷靜評估職涯下一步的工作者',
-    lead: '把閱讀、實務經驗與獨立判斷串成日常迴路，讓你在現有工作與生活之外，逐步累積長期成長的選擇權。',
-    items: [
-      {
-        title: '上班族自學怎麼安排？從解決問題開始，比硬排學習時間更重要',
-        note: '不靠硬撐意志力，從真實工作與生活問題切入，把學習嵌進日常作息。',
-        href: '/blog/working-professional-self-study-guide/',
-      },
-      {
-        title: '如何提升工作能力？從實際工作、框架與跨領域學習開始',
-        note: '把日常任務、思考框架與跨領域閱讀串成持續累積的成長閉環。',
-        href: '/blog/deliberate-practice-knowledge-work/',
-      },
-      {
-        title: '如何培養判斷力？從實務經驗與持續觀察開始',
-        note: '當 AI 能快速給出標準答案，真正拉開差距的是現場判斷與承擔結果的能力。',
-        href: '/blog/judgment-in-ai-era/',
-      },
-      {
+        no: '02',
         title: 'AI 會取代我的工作嗎？哪些工作任務容易被 AI 自動化？',
-        note: '盤點能帶到其他公司的解決問題能力，為自己保留更多職涯選擇權。',
         href: '/blog/senior-employees-ai-upskilling-strategy-not-replaced/',
+        situation:
+          '發現 AI 已經能完成工作中的部分任務，開始擔心自己的職位或能力會不會被取代。',
+        summary:
+          'AI 完成任務不等於工作真正完成，以及如何運用 AI 改善目前的工作、累積跨公司也能使用的能力。',
+      },
+      {
+        no: '03',
+        title: '如何培養判斷力？從實務經驗與持續觀察開始',
+        href: '/blog/judgment-in-ai-era/',
+        situation:
+          'AI 可以給出看起來完整的答案，但你不確定這些建議是否符合實際情況。',
+        summary:
+          '如何用實務經驗評估資訊、反向詢問 AI、看待數據與研究，以及從錯誤中回溯原因，逐步培養自己的判斷力。',
+      },
+      {
+        no: '04',
+        title: '上班族自學怎麼安排？從解決問題開始，比硬排學習時間更重要',
+        href: '/blog/working-professional-self-study-guide/',
+        situation:
+          '下班或通勤時想學點東西，卻擔心花了時間，最後學到的內容沒有實際用處。',
+        summary:
+          '從真實問題開始學習、邊做邊學，以及如何利用零碎時間整理和輸出所學內容。',
       },
     ],
-    footerLabel: `學習、職涯與個人成長 · 全部 ${learningThinkingCount} 篇`,
-    footerHref: '/topics/learning-thinking/',
+  },
+  {
+    id: 'stage-2',
+    heading: '第二階段：把每天的工作理順、留出喘息空間',
+    intro:
+      '從日常工作出發，看看哪些任務適合交給 AI、哪些需要自己處理，以及怎麼判斷工具到底有沒有幫上忙。',
+    articles: [
+      {
+        no: '05',
+        title: '上班族如何使用 AI？日常工作應用與入門教學（2027）',
+        href: '/blog/ai-work-start-guide/',
+        situation:
+          '想在工作中使用 AI，卻不知道該選哪個工具，也不確定應該從哪件事開始。',
+        summary:
+          '從每天最麻煩的工作開始使用 AI，透過實際操作與測試，逐步整理出能重複使用的方法，同時留意 Token 和資料安全。',
+      },
+      {
+        no: '06',
+        title: '多個 AI 工具如何分工協作？工作交接與跨 AI 任務接力',
+        href: '/blog/ai-work-team-lesson-05/',
+        situation:
+          '使用 AI 時遇到額度或能力瓶頸，想換另一個工具接手，卻不知道怎麼交代前面的工作。',
+        summary:
+          '如何在不同 AI 工具之間交接任務、整理接手提示詞、檢查交接資料，以及面對不同 AI 給出不同方案時如何判斷。',
+      },
+      {
+        no: '07',
+        title: 'AI 生成內容如何查證？資料安全、內容檢查與結果驗證',
+        href: '/blog/ai-output-quality-check/',
+        situation:
+          'AI 已經產出一份看起來完整的內容，但不確定能不能直接交付或使用。',
+        summary:
+          '哪些資料不應提供給 AI、如何檢查產出是否解決問題，以及透過其他 AI、資料來源與原理交叉確認結果。',
+      },
+      {
+        no: '08',
+        title: 'AI 真的能提升工作效率嗎？從時間、品質與修改成本算清楚',
+        href: '/blog/ai-work-efficiency-time-quality-cost/',
+        situation:
+          '導入 AI 之後，感覺工作速度變快了，卻不確定是否真的節省了時間。',
+        summary:
+          '除了產出速度，也要考慮準備、溝通、檢查與修改等隱性成本，並從時間、品質和修改成本判斷效率是否真的提升。',
+      },
+      {
+        no: '09',
+        title: '個人知識管理怎麼做？用 3 個步驟建立能持續使用的知識系統',
+        href: '/blog/personal-knowledge-system-minimal/',
+        situation:
+          '收藏了很多資料、記了不少筆記，卻不容易在需要時找到，也很少真正拿來使用。',
+        summary:
+          '囤積型與輸出型知識管理的差異、可複用的知識卡片，以及如何讓實際問題帶動知識整理和輸出。',
+      },
+    ],
+  },
+  {
+    id: 'stage-3',
+    heading: '第三階段：看看手邊有哪些能力與其他選項',
+    intro:
+      '看看自己已經累積了哪些能力，以及除了目前的工作之外，還有哪些值得了解的選擇。從學習、職涯與商業思考幾個方向出發。',
+    articles: [
+      {
+        no: '10',
+        title: '不離職經營自媒體值得嗎？從分享、收入到工作之外的可能性',
+        href: '/blog/self-media-without-quitting-second-option/',
+        situation:
+          '有正職工作，也想嘗試經營自媒體，但不確定投入時間是否值得，或是否一定要以賺錢為目標。',
+        summary:
+          '經營自媒體的時間成本、AI 帶來的門檻與競爭變化，以及收入之外的整理思緒、分享回饋和其他可能性。',
+      },
+      {
+        no: '11',
+        title: 'AI 時代如何選擇學習技能？從實際需求培養自己的通用型能力',
+        href: '/blog/ai-era-skill-selection-generalist/',
+        situation:
+          '看到很多人推薦新技能或 AI 工具，不確定哪些值得花時間學，也擔心自己跟不上變化。',
+        summary:
+          '從工作和生活遇到的實際需求判斷學習方向，透過遇到問題再學習的方式，逐步培養通用型能力。',
+      },
+      {
+        no: '12',
+        title: '如何提升工作能力？從實際工作、框架與跨領域學習開始',
+        href: '/blog/deliberate-practice-knowledge-work/',
+        situation:
+          '希望工作能力持續進步，卻發現知識工作沒有標準答案，也很難只靠學習單一技能解決問題。',
+        summary:
+          '如何運用思考框架、從完整任務累積經驗、透過跨領域閱讀借鏡，並回到實際工作持續進步。',
+      },
+      {
+        no: '13',
+        title: '轉職機會成本怎麼評估（2027）？新工作值得去嗎？先比較現況與生活代價',
+        href: '/blog/career-opportunity-cost-decision/',
+        situation:
+          '收到新的工作機會，正在考慮薪水、工作內容、通勤時間與生活是否值得改變。',
+        summary:
+          '從目前工作的問題、收入、時間、生活代價、面試觀察與退路等面向，評估轉職的機會成本。',
+      },
+      {
+        no: '14',
+        title: '商業思維怎麼學？從品牌如何賣東西理解一門生意',
+        href: '/blog/business-thinking-start-guide/',
+        situation:
+          '想理解商業如何運作，卻覺得商業知識離自己的日常工作或職涯很遠。',
+        summary:
+          '從熟悉的生活品牌觀察一門生意，理解流量、轉換與客單的關係，再把這些概念轉回個人職涯與自我行銷。',
+      },
+    ],
+  },
+  {
+    id: 'stage-4',
+    heading: '第四階段：透過分享慢慢累積別人的信任',
+    intro:
+      '有了自己的經驗與專業，也可以試著把它們整理出來，分享給其他人。從內容定位、分享方式到不同平台的運用，慢慢找到適合自己的表達方式。',
+    articles: [
+      {
+        no: '15',
+        title: '個人品牌怎麼建立？從內容定位、受眾到信任累積（2027）',
+        href: '/blog/personal-brand-trust-not-reach/',
+        situation:
+          '有一些經驗和想分享的事情，卻還不確定要談什麼、分享給誰，以及應該選擇哪個平台。',
+        summary:
+          '從自己願意長期分享的主題出發，思考受眾、內容方向與平台選擇，再透過數據觀察經營成果。',
+      },
+    ],
+  },
+  {
+    id: 'stage-5',
+    heading: '第五階段：用小成本試水溫，慢慢長出收入',
+    intro:
+      '當你開始有想法，也累積了一些經驗，可以進一步看看這些想法是否有人需要、是否有人願意付費，以及實際經營需要投入多少時間與成本。',
+    articles: [
+      {
+        no: '16',
+        title: '點子值不值得投入？用 MVP 驗證產品需求、付費意願與損益兩平',
+        href: '/blog/mvp-validation-and-break-even-guide/',
+        situation:
+          '有一個想做的產品、副業或服務構想，卻不確定市場是否真的有人需要，也不想一開始就投入太多成本。',
+        summary:
+          '如何從興趣與能力、市場需求、MVP 測試到損益兩平，逐步驗證想法是否值得投入。',
+      },
+      {
+        no: '17',
+        title: '知識變現怎麼開始？從專業找到第一個付費客戶（2027）',
+        href: '/blog/content-to-product-knowledge-business/',
+        situation:
+          '已經累積了一些專業或工作經驗，想知道能不能靠這些能力創造收入，卻不知道該先做課程、電子書還是其他產品。',
+        summary:
+          '先找到需要自己專業的人，透過服務解決問題、取得第一筆收入，再逐步思考產品化。',
+      },
+      {
+        no: '18',
+        title: '一人公司怎麼經營？工作流程、AI 協作與時間管理（2027）',
+        href: '/blog/one-person-company-ai-work-system/',
+        situation:
+          '想一個人經營事業，卻擔心工作項目太多，最後所有事情都得自己處理。',
+        summary:
+          '如何運用 AI 釐清事業方向、測試工作分工、建立穩定流程、安排時間，以及把關對外交付的成果。',
+      },
+    ],
+  },
+  {
+    id: 'stage-6',
+    heading: '第六階段：沒進展或生活有變化時，怎麼調回來',
+    intro:
+      '投入一件事情之後，結果不一定會照原本預期發展。當一段時間沒有進展，或生活狀況出現變化，也可以回頭看看當初為什麼開始，以及現在得到的收穫是否還值得繼續。',
+    articles: [
+      {
+        no: '19',
+        title: '副業做了一段時間沒成果，還要繼續嗎？從收入、個人成長與生活目標重新思考',
+        href: '/blog/side-hustle-no-results-continue-or-stop/',
+        situation:
+          '副業或個人計畫投入了一段時間，收入沒有明顯成果，開始猶豫還要不要繼續。',
+        summary:
+          '除了收入，也從能力成長、讀者回饋、最初的動機與生活目標，重新檢視這件事是否值得繼續投入。',
+      },
+    ],
   },
 ];
 
 const canonical = `${siteConfig.url}/start-here/`;
-const allItems = sections.flatMap((section) => section.items);
+const allArticles = stages.flatMap((stage) => stage.articles);
+const pageDescription =
+  '把網站中 19 篇主要文章整理成六個閱讀階段，從日常工作與生活出發，逐步延伸到能力累積、個人經營，以及工作之外的其他可能性。';
 
 const schema = {
   '@context': 'https://schema.org',
   '@type': 'CollectionPage',
   '@id': `${canonical}#collection`,
-  name: '這裡開始：第一次進站指南與 4 條情境閱讀路徑',
-  description:
-    '整理 4 條實戰閱讀路徑（15 個精選起點），涵蓋工作方法與 AI、個人品牌與內容經營、商業思考與自我經營，以及學習、職涯與個人成長，幫你快速找到適合當下的第一步。',
+  name: '這裡開始，找到值得閱讀的內容',
+  description: pageDescription,
   url: canonical,
   inLanguage: 'zh-Hant-TW',
   author: { '@id': entityConfig.ids.person },
@@ -173,12 +265,12 @@ const schema = {
   isPartOf: { '@id': entityConfig.ids.website },
   mainEntity: {
     '@type': 'ItemList',
-    numberOfItems: allItems.length,
-    itemListElement: allItems.map((item, index) => ({
+    numberOfItems: allArticles.length,
+    itemListElement: allArticles.map((article, index) => ({
       '@type': 'ListItem',
       position: index + 1,
-      name: item.title,
-      url: new URL(item.href, siteConfig.url).href,
+      name: article.title,
+      url: new URL(article.href, siteConfig.url).href,
     })),
   },
 };
@@ -186,125 +278,88 @@ const schema = {
 
 <MarketingLayout
   title={`這裡開始 - ${siteConfig.name}`}
-  description="整理 4 條實戰閱讀路徑（15 個精選起點），涵蓋工作方法與 AI、個人品牌與內容經營、商業思考與自我經營，以及學習、職涯與個人成長，幫你快速找到適合當下的第一步。"
+  description={pageDescription}
   structuredData={[schema]}
 >
-  <Breadcrumbs containerClass="max-w-4xl" items={[{ label: '首頁', href: '/' }, { label: '這裡開始', href: '/start-here/' }]} />
+  <Breadcrumbs
+    containerClass="max-w-4xl"
+    items={[
+      { label: '首頁', href: '/' },
+      { label: '這裡開始', href: '/start-here/' },
+    ]}
+  />
 
+  {/* 1. 首屏標題與介紹 */}
   <section class="page-band">
     <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-      <p class="text-sm font-semibold tracking-[0.15em] text-primary">第一次進站指南</p>
+      <p class="text-sm font-semibold tracking-[0.15em] text-primary">探索更多可能</p>
       <h1 class="mt-3 text-3xl font-extrabold leading-tight tracking-[-0.025em] text-text md:text-4xl lg:text-5xl">
-        這裡開始
+        這裡開始，找到值得閱讀的內容
       </h1>
-      <p class="mt-3 text-xl font-bold tracking-[-0.02em] text-text/90 md:text-2xl">
-        先花 30 秒看懂這個網站，再挑一條適合當下的路線
-      </p>
-      <p class="mt-5 max-w-[65ch] text-base leading-8 text-text-muted md:text-lg">
-        這裡整理了一位十年行銷人在 AI 應用、內容經營、商業思考與持續學習上的實戰方法與閱讀筆記。第一次來不必從最新文章一篇篇往下滑，可以先看下方網站怎麼逛，再依你現在最想解決的問題開始讀。
-      </p>
-      <p class="mt-4 font-mono text-xs font-semibold tracking-[0.12em] tabular-nums text-primary sm:text-sm">
-        4 條情境路徑 · {allItems.length} 個起點 · 每篇 6–10 分鐘
-      </p>
-    </div>
-  </section>
-
-  <section class="border-b border-border bg-surface/60 py-10 md:py-12" aria-labelledby="how-to-use-heading">
-    <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-      <p class="text-xs font-bold tracking-[0.15em] text-primary">網站怎麼逛</p>
-      <h2 id="how-to-use-heading" class="mt-2 text-xl font-extrabold tracking-[-0.02em] text-text md:text-2xl">
-        這個網站的四個常用入口，各自適合不同需求
-      </h2>
-      <div class="mt-6 grid gap-3 sm:grid-cols-2">
-        <a
-          href="/topics/"
-          class="group rounded-2xl border border-border bg-background p-4 transition-[color,background-color,border-color,transform] duration-150 hover:border-primary/40 active:scale-[0.99]"
-        >
-          <span class="font-mono text-xs font-semibold tracking-widest tabular-nums text-primary/80">01</span>
-          <h3 class="mt-1 text-base font-bold text-text transition-colors duration-150 group-hover:text-primary">
-            知識地圖 →
-          </h3>
-          <p class="mt-1 text-sm leading-relaxed text-text-muted">
-            想照四大領域與子主題系統閱讀、看完整分類結構與重要文章。
-          </p>
-        </a>
-        <a
-          href="/resources/"
-          class="group rounded-2xl border border-border bg-background p-4 transition-[color,background-color,border-color,transform] duration-150 hover:border-primary/40 active:scale-[0.99]"
-        >
-          <span class="font-mono text-xs font-semibold tracking-widest tabular-nums text-primary/80">02</span>
-          <h3 class="mt-1 text-base font-bold text-text transition-colors duration-150 group-hover:text-primary">
-            免費資源 →
-          </h3>
-          <p class="mt-1 text-sm leading-relaxed text-text-muted">
-            想今天就直接拿走可複製的 AI 提示詞、工作流模板、SEO 工具與檢核表。
-          </p>
-        </a>
-        <a
-          href="/blog/"
-          class="group rounded-2xl border border-border bg-background p-4 transition-[color,background-color,border-color,transform] duration-150 hover:border-primary/40 active:scale-[0.99]"
-        >
-          <span class="font-mono text-xs font-semibold tracking-widest tabular-nums text-primary/80">03</span>
-          <h3 class="mt-1 text-base font-bold text-text transition-colors duration-150 group-hover:text-primary">
-            全部文章 →
-          </h3>
-          <p class="mt-1 text-sm leading-relaxed text-text-muted">
-            已經有想查的關鍵字或主題，直接用全文搜尋與分類篩選查找全部 {allPosts.length} 篇文章。
-          </p>
-        </a>
-        <a
-          href="/about/"
-          class="group rounded-2xl border border-border bg-background p-4 transition-[color,background-color,border-color,transform] duration-150 hover:border-primary/40 active:scale-[0.99]"
-        >
-          <span class="font-mono text-xs font-semibold tracking-widest tabular-nums text-primary/80">04</span>
-          <h3 class="mt-1 text-base font-bold text-text transition-colors duration-150 group-hover:text-primary">
-            關於我 →
-          </h3>
-          <p class="mt-1 text-sm leading-relaxed text-text-muted">
-            想先認識作者十年行銷與產品背景、內容查核原則、五本電子書與外部平台。
-          </p>
-        </a>
+      <div class="mt-5 max-w-[65ch] space-y-4 text-base leading-8 text-text-muted md:text-lg">
+        <p>這裡分享工作與生活中值得探索的工具、方法、知識與觀點。</p>
+        <p>
+          你可以找到能直接運用的工具與方法，也可以透過不同的經驗和觀察，接觸新的知識，重新思考工作、學習、商業與生活中的各種選擇。
+        </p>
+        <p>
+          我把網站中 19 篇主要文章整理成六個閱讀階段，從日常工作與生活出發，逐步延伸到能力累積、個人經營，以及工作之外的其他可能性。
+        </p>
       </div>
     </div>
   </section>
 
+  {/* 2. 六個階段、19 篇文章 + 3. 電子報訂閱 + 4. 簡短作者介紹 */}
   <section class="bg-background py-12 md:py-16">
     <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
       <div class="space-y-12">
         {
-          sections.map((section) => (
-            <section class="border-t border-border pt-10 first:border-t-0 first:pt-0">
-              <p class="font-mono text-xs font-bold tracking-[0.15em] tabular-nums text-primary">
-                路徑 {section.no}
-              </p>
-              <h2 class="mt-1.5 text-xl font-extrabold tracking-[-0.02em] text-text md:text-2xl">
-                {section.heading}
+          stages.map((stage) => (
+            <section
+              id={stage.id}
+              aria-labelledby={`${stage.id}-heading`}
+              class="border-t border-border pt-10 first:border-t-0 first:pt-0"
+            >
+              <h2
+                id={`${stage.id}-heading`}
+                class="text-xl font-extrabold tracking-[-0.02em] text-text md:text-2xl"
+              >
+                {stage.heading}
               </h2>
-              <p class="mt-2 inline-block rounded-full border border-border bg-surface px-3 py-1 text-xs font-medium text-text-muted sm:text-sm">
-                {section.audience}
-              </p>
               <p class="mt-3 max-w-[65ch] text-sm leading-7 text-text-muted md:text-base">
-                {section.lead}
+                {stage.intro}
               </p>
 
               <div class="mt-6 overflow-hidden rounded-2xl border border-border bg-surface/50">
-                <ul class="list-none divide-y divide-border px-5 pl-5">
-                  {section.items.map((item) => (
+                <ol class="list-none divide-y divide-border px-4 sm:px-6">
+                  {stage.articles.map((article) => (
                     <li class="list-none">
                       <a
-                        href={item.href}
-                        class="group grid grid-cols-[minmax(0,1fr)_auto] items-start gap-x-3 py-3.5 transition-[color,transform] duration-150 active:scale-[0.99]"
+                        href={article.href}
+                        class="group grid grid-cols-[minmax(0,1fr)_auto] items-start gap-x-4 py-5 transition-[color,transform] duration-150 active:scale-[0.99]"
                       >
                         <div class="min-w-0">
-                          <h3 class="text-base font-bold leading-snug text-text transition-colors duration-150 group-hover:text-primary">
-                            {item.title}
+                          <h3 class="flex items-baseline gap-x-2 text-base font-bold leading-snug tracking-[-0.01em] text-text transition-colors duration-150 group-hover:text-primary sm:text-[1.0625rem]">
+                            <span class="shrink-0 font-mono text-sm font-semibold tabular-nums text-primary">
+                              {article.no}
+                            </span>
+                            <span class="shrink-0 text-border" aria-hidden="true">｜</span>
+                            <span class="min-w-0 underline decoration-border underline-offset-4 transition-colors duration-150 group-hover:decoration-primary/60">
+                              {article.title}
+                            </span>
                           </h3>
-                          <p class="mt-1 max-w-[65ch] text-sm leading-6 text-text-muted">
-                            {item.note}
-                          </p>
+                          <div class="mt-3 max-w-[65ch] space-y-2 text-sm leading-7 text-text-muted">
+                            <p>
+                              <span class="font-medium text-text/80">你現在可能是：</span>
+                              {article.situation}
+                            </p>
+                            <p>
+                              <span class="font-medium text-text/80">這篇在談：</span>
+                              {article.summary}
+                            </p>
+                          </div>
                         </div>
                         <span
-                          class="shrink-0 pt-0.5 text-sm font-semibold text-text-muted transition-[color,transform] duration-150 group-hover:translate-x-0.5 group-hover:text-primary"
+                          class="shrink-0 pt-0.5 text-sm font-semibold text-text-muted transition-[color,transform] duration-150 group-hover:translate-x-0.5 group-hover:text-primary motion-reduce:group-hover:translate-x-0"
                           aria-hidden="true"
                         >
                           →
@@ -312,24 +367,15 @@ const schema = {
                       </a>
                     </li>
                   ))}
-                </ul>
-                <div class="border-t border-border bg-background/60 px-5 py-3.5">
-                  <a
-                    href={section.footerHref}
-                    class="group inline-flex items-center gap-1.5 text-xs font-semibold tabular-nums text-text-muted transition-colors duration-150 hover:text-primary sm:text-sm"
-                  >
-                    <span>{section.footerLabel}</span>
-                    <span aria-hidden="true" class="inline-block transition-transform duration-150 group-hover:translate-x-0.5">→</span>
-                  </a>
-                </div>
+                </ol>
               </div>
             </section>
           ))
         }
 
-        {/* 電子報與 Portaly 入口 */}
-        <section class="border-t border-border pt-10">
-          <h2 class="text-xl font-extrabold tracking-[-0.02em] text-text md:text-2xl">
+        {/* 4. 電子報訂閱（保留既有訂閱連結與追蹤設定） */}
+        <section class="border-t border-border pt-10" aria-labelledby="newsletter-heading">
+          <h2 id="newsletter-heading" class="text-xl font-extrabold tracking-[-0.02em] text-text md:text-2xl">
             如果想固定收到新的實測與觀察
           </h2>
           <p class="mt-4 max-w-[65ch] text-sm leading-7 text-text-muted md:text-base">
@@ -359,39 +405,48 @@ const schema = {
             </a>
             查看完整電子書跟社群入口。
           </p>
-
-          <ArticleAuthor />
         </section>
 
-        {/* 收尾導覽 */}
-        <div class="rounded-2xl border border-border bg-surface p-6 md:p-7">
-          <div class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-            <div class="max-w-[65ch]">
-              <h2 class="text-base font-extrabold tracking-[-0.02em] text-text sm:text-lg">
-                想一次看完所有文章標題？
+        {/* 5. 簡短作者介紹 */}
+        <section
+          aria-labelledby="about-author-heading"
+          class="rounded-xl border border-border bg-surface/50 p-5 sm:p-6"
+        >
+          <div class="flex items-start gap-4">
+            <a href="/about/" rel="author" class="shrink-0">
+              <img
+                src={logo}
+                alt={entityConfig.canonicalBrand}
+                class="h-12 w-12 shrink-0 rounded-full border border-border object-cover transition-opacity duration-150 hover:opacity-90"
+                loading="lazy"
+                width="48"
+                height="48"
+              />
+            </a>
+            <div class="min-w-0 flex-1">
+              <h2 id="about-author-heading" class="text-sm font-bold tracking-[-0.02em] text-text sm:text-base">
+                關於作者
               </h2>
-              <p class="mt-1.5 text-sm leading-relaxed text-text-muted">
-                這一頁是幫你節省時間的分流入口，不是完整目錄。若已記得某篇文章標題，或想直接瀏覽全站頁面索引，可前往網站地圖。
+              <div class="mt-2.5 max-w-[65ch] space-y-2 text-sm leading-7 text-text-muted">
+                <p>我是比利陳，長期從事行銷與數位內容相關工作。</p>
+                <p>
+                  這個網站整理我在工作與生活中接觸的工具、學習的方法、閱讀的內容，以及對 AI、行銷、商業、職涯與個人成長的觀察。
+                </p>
+                <p>希望這些分享能成為你探索工作與生活時，可以參考的內容。</p>
+              </div>
+              <p class="mt-3.5">
+                <a
+                  href="/about/"
+                  rel="author"
+                  class="group inline-flex items-center gap-1.5 text-sm font-semibold text-primary transition-colors duration-150 hover:text-primary-dark"
+                >
+                  <span>認識更多關於我</span>
+                  <span aria-hidden="true" class="inline-block transition-transform duration-150 group-hover:translate-x-0.5">→</span>
+                </a>
               </p>
             </div>
-            <div class="flex shrink-0 flex-wrap items-center gap-3 text-sm font-semibold">
-              <a
-                href="/site-map/"
-                class="group inline-flex items-center gap-1.5 rounded-xl border border-border bg-background px-4 py-2 text-text transition-[color,background-color,border-color,transform] duration-150 hover:border-primary/40 hover:text-primary active:scale-[0.97]"
-              >
-                <span>瀏覽網站地圖</span>
-                <span aria-hidden="true" class="inline-block transition-transform duration-150 group-hover:translate-x-0.5">→</span>
-              </a>
-              <a
-                href="/topics/"
-                class="group inline-flex items-center gap-1 text-primary transition-colors duration-150 hover:text-primary-dark"
-              >
-                <span>回到知識地圖</span>
-                <span aria-hidden="true" class="inline-block transition-transform duration-150 group-hover:translate-x-0.5">→</span>
-              </a>
-            </div>
           </div>
-        </div>
+        </section>
       </div>
     </div>
   </section>
@@ -400,3 +455,4 @@ const schema = {
     import '@/scripts/conversion';
   </script>
 </MarketingLayout>
+
