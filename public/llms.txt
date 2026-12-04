@@ -3,28 +3,21 @@
 > 一個十年行銷人的經驗與分享。從現有工作與能力出發，涵蓋工作方法與 AI、個人品牌與內容經營、商業思考與自我經營，以及學習、職涯與個人成長，透過實戰方法、閱讀心得與觀察，讓工作與生活多一些值得探索的可能、逐步增加選擇權。
 
 ## 關於作者
-比利陳｜行銷裡的路人甲（Billy Chen），十多年 PM、品牌、整合行銷與廣告投放實戰經驗，獨立出版五本電子書：《AI時代職場生存法則》、《從零開始自媒體》、《寫給大家的行銷書》、《流量騙局》、《人人都做得到的知識變現》。所有文章與 Substack 電子報皆由本人思考、實測與撰寫，整理四大核心主題與五大內容支柱，協助讀者把實戰方法、閱讀心得與觀察落實到日常工作與生活選擇。
+比利陳｜行銷裡的路人甲（Billy Chen），十多年 PM、品牌、整合行銷與廣告投放實戰經驗，獨立出版五本電子書：《AI時代職場生存法則》、《從零開始自媒體》、《寫給大家的行銷書》、《流量騙局》、《人人都做得到的知識變現》。所有文章與 Substack 電子報皆由本人思考、實測與撰寫，整理四大核心主題與 15 組子主題，協助讀者從現有工作與能力出發，逐步增加生活與工作的選擇權。
 
 - [關於比利陳](https://www.billy4select.com/about/): 完整實戰背景、五本獨立出版電子書、內容查核原則與公開聯絡方式。
 - [Substack 電子報](https://billy4select.substack.com/): 每週一封由比利陳本人撰寫的電子報，分享工作方法、AI 實測、商業思考與閱讀觀察。
 
 ## 四大核心主題（知識地圖）
-- [工作方法與 AI](https://www.billy4select.com/topics/work-ai/): 涵蓋 AI 入門、AI 工作團隊與任務協作、AI 品質把關、實戰工作流、工具實測、NotebookLM 主指南與個人知識管理。入門指南：[上班族如何使用 AI？日常工作應用與入門教學（2027）](https://www.billy4select.com/blog/ai-work-start-guide/)。
-- [個人品牌與內容經營](https://www.billy4select.com/topics/marketing-brand/): 涵蓋個人品牌、自媒體起步、Threads 經營、Substack 電子報、說服力寫作、自有網站與 SEO，以及受眾與行銷診斷。入門指南：[個人品牌怎麼建立？從內容定位、受眾到信任累積（2027）](https://www.billy4select.com/blog/personal-brand-trust-not-reach/)。
-- [商業思考與自我經營](https://www.billy4select.com/topics/business-thinking/): 涵蓋商業模式分析、MVP 驗證與損益兩平、定價策略、營收預估、企業公開資訊分析、一人公司與知識變現。入門指南：[商業思維怎麼學？從品牌如何賣東西理解一門生意](https://www.billy4select.com/blog/business-thinking-start-guide/)。
-- [學習、職涯與個人成長](https://www.billy4select.com/topics/learning-thinking/): 涵蓋閱讀方法與書籍導讀、上班族自學與刻意練習、AI 時代判斷力與工作選擇權、溝通表達與中年轉職評估。入門指南：[讀書怎麼記得更牢？從理解、思考到輸出建立閱讀方法](https://www.billy4select.com/blog/learning-thinking-start-guide/)。
-
-## 五大內容支柱（文章底部延伸矩陣）
-- [支柱 1：定位與職涯破局](https://www.billy4select.com/positioning-guide/): 盤點可攜帶資產、建立閱讀與知識管理系統，找出工作之餘的第二曲線。
-- [支柱 2：AI 工作流與產能](https://www.billy4select.com/topics/work-ai/): 用分工流程、NotebookLM 與交付審核，把碎片時間變成穩定產出。
-- [支柱 3：Threads 與社群驗證](https://www.billy4select.com/topics/marketing-brand/): 低成本透過日常短文與 Substack 電子報驗證觀點，自然累積第一批同頻信任。
-- [支柱 4：SEO 與長青資產](https://www.billy4select.com/topics/marketing-brand/): 從搜尋原理、搜尋意圖、關鍵字研究、結構化寫作到技術排查，把好文章變成長期自然流量。
-- [支柱 5：商業思考與變現](https://www.billy4select.com/topics/business-thinking/): 從需求驗證、商業模式、定價與一人公司到知識變現，看懂一門生意如何成立。
+- [工作方法與 AI](https://www.billy4select.com/topics/work-ai/): 涵蓋 AI 工具應用、AI 工作流程、提示詞與模板、AI 學習與知識管理。入門指南：[上班族如何使用 AI？日常工作應用與入門教學（2027）](https://www.billy4select.com/blog/ai-work-start-guide/)。
+- [個人品牌與內容經營](https://www.billy4select.com/topics/marketing-brand/): 涵蓋 SEO 與網站經營、社群與內容經營、個人品牌與定位、行銷與成效分析。入門指南：[個人品牌怎麼建立？從內容定位、受眾到信任累積（2027）](https://www.billy4select.com/blog/personal-brand-trust-not-reach/)。
+- [商業思考與自我經營](https://www.billy4select.com/topics/business-thinking/): 涵蓋商業模式、產品與定價、創業與個人事業、營收與經營分析。入門指南：[商業思維怎麼學？從品牌如何賣東西理解一門生意](https://www.billy4select.com/blog/business-thinking-start-guide/)。
+- [學習、職涯與個人成長](https://www.billy4select.com/topics/learning-thinking/): 涵蓋學習方法與思考、工作能力與職涯、書籍導讀與個人成長。入門指南：[讀書怎麼記得更牢？從理解、思考到輸出建立閱讀方法](https://www.billy4select.com/blog/learning-thinking-start-guide/)。
 
 ## 導覽、免費資源與付費工具
-- [從這裡開始](https://www.billy4select.com/start-here/): 依 4 種當下狀態整理的精選起步長文。
-- [知識地圖](https://www.billy4select.com/topics/): 整合四大核心主題、起始入門指南與 1-2-3-4 系統學習路線的全站學習地圖。
-- [所有文章](https://www.billy4select.com/blog/): 依四大核心主題篩選與 Pagefind 全文檢索站上所有深度長文。
-- [免費資源](https://www.billy4select.com/resources/): 免費任務卡、AI 協作指令範本、工作流模板與名詞字典（免留 email 直接使用）。
+- [這裡開始](https://www.billy4select.com/start-here/): 第一次進站指南，依 4 條情境閱讀路徑整理 15 個精選起步長文。
+- [知識地圖](https://www.billy4select.com/topics/): 整合四大核心主題、15 組子主題與學習路線的全站知識地圖。
+- [全部文章](https://www.billy4select.com/blog/): 依四大核心主題篩選與 Pagefind 全文檢索站上全部 70 篇文章。
+- [免費資源](https://www.billy4select.com/resources/): 可直接使用的 AI 提示詞與指令、AI 工作流程與模板、行銷與 SEO 工具、學習與工作輔助資源（免留 email 直接使用）。
 - [讀者回饋](https://www.billy4select.com/testimonials/): 電子書讀者與社群夥伴的真實實作回饋。
 - [NARRATIVE ENGINE（付費工具）](https://www.billy4select.com/narrative-engine/): 付費社群視覺與敘事腳本工具。

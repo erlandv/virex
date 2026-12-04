@@ -1,111 +1,71 @@
 ---
 /**
- * MatrixNavFooter - 極簡 3 選 1 網狀延伸導覽元件
+ * MatrixNavFooter - 文章底部主題閱讀導覽（方案 B）
  *
- * 守住「一屏最多 3 個動作」原則，僅顯示 3 張精簡卡片：
- * 1. 往上走 1 步：回到所屬完整指南總覽
- * 2. 往深走 1 步：同主題下 1 篇不同角度的推薦文章
- * 3. 往旁邊跨 1 步：跨主題下 1 篇場景連動的推薦文章
+ * 不再由系統自動推薦單篇文章（避免與文內人工整理的「延伸閱讀」重複或不相關），
+ * 僅提供兩個清楚的結構入口：
+ * 1. 回到目前文章所屬的四大主題分類頁（/topics/<slug>/）
+ * 2. 瀏覽完整知識地圖（/topics/）
  */
-import type { MatrixNavigation } from '@/lib/content-matrix';
+import { topicUrl, type BlogTheme } from '@/lib/themes';
 
 interface Props {
-  matrix?: MatrixNavigation;
+  category?: BlogTheme;
 }
 
-const { matrix } = Astro.props;
-const verticalPick = matrix?.verticalItems[0];
-const horizontalPick = matrix?.horizontalItems[0];
+const { category } = Astro.props;
 ---
 
-{
-  matrix && (
-    <section
-      aria-label="延伸閱讀導覽"
-      class="not-prose mt-8"
-    >
-      <div class="flex flex-wrap items-baseline justify-between gap-2">
-        <p class="text-xs font-bold tracking-[0.14em] text-primary">還沒看夠？下一步可以這樣走</p>
-        <a
-          href="/topics/"
-          class="group inline-flex items-center gap-1 text-xs font-medium text-text-muted transition-colors duration-150 hover:text-primary"
-        >
-          <span>逛完整知識地圖</span>
-          <span aria-hidden="true" class="inline-block transition-transform duration-150 group-hover:translate-x-0.5">→</span>
-        </a>
-      </div>
+<section aria-label="主題閱讀導覽" class="not-prose mt-8">
+  <p class="text-xs font-bold tracking-[0.14em] text-primary">繼續探索這個網站</p>
 
-      <div class="mt-4 grid gap-3 md:grid-cols-3">
-        <!-- 1. 往上走 1 步：完整指南 -->
+  <div class:list={['mt-4 grid gap-3', category ? 'sm:grid-cols-2' : 'grid-cols-1']}>
+    {
+      category && (
         <a
-          href={matrix.pillar.hubHref}
+          href={topicUrl(category.slug)}
           class="group flex flex-col justify-between rounded-xl border border-border bg-surface p-4 transition-[color,background-color,border-color,transform] duration-150 hover:border-primary/40 active:scale-[0.99]"
         >
           <div>
             <div class="flex items-center gap-2">
               <span class="font-mono text-[11px] font-semibold tabular-nums text-primary/80" aria-hidden="true">01</span>
-              <span class="text-[11px] font-bold tracking-wider text-primary">
-                看完整指南
-              </span>
+              <span class="text-[11px] font-bold tracking-wider text-text-muted">同領域文章</span>
             </div>
             <h3 class="mt-1.5 text-sm font-bold leading-snug text-text transition-colors duration-150 group-hover:text-primary">
-              《{matrix.pillar.name}》總覽
+              {category.name}
             </h3>
             <p class="mt-1.5 line-clamp-2 text-xs leading-relaxed text-text-muted">
-              {matrix.pillar.summary}
+              {category.description}
             </p>
           </div>
           <span class="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-primary">
-            進入指南 <span aria-hidden="true" class="inline-block transition-transform duration-150 group-hover:translate-x-0.5">→</span>
+            回到主題分類 <span aria-hidden="true" class="inline-block transition-transform duration-150 group-hover:translate-x-0.5">→</span>
           </span>
         </a>
+      )
+    }
 
-        <!-- 2. 往深走 1 步：同主題 1 篇 -->
-        {verticalPick && (
-          <a
-            href={verticalPick.href}
-            class="group flex flex-col justify-between rounded-xl border border-border bg-surface p-4 transition-[color,background-color,border-color,transform] duration-150 hover:border-primary/40 active:scale-[0.99]"
-          >
-            <div>
-              <div class="flex items-center gap-2">
-                <span class="font-mono text-[11px] font-semibold tabular-nums text-primary/80" aria-hidden="true">02</span>
-                <span class="text-[11px] font-bold tracking-wider text-text-muted">
-                  同主題繼續看 · {verticalPick.roleLabel}
-                </span>
-              </div>
-              <h3 class="mt-1.5 text-sm font-bold leading-snug text-text transition-colors duration-150 group-hover:text-primary">
-                {verticalPick.title}
-              </h3>
-            </div>
-            <span class="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-primary">
-              繼續閱讀 <span aria-hidden="true" class="inline-block transition-transform duration-150 group-hover:translate-x-0.5">→</span>
-            </span>
-          </a>
-        )}
-
-        <!-- 3. 往旁邊跨 1 步：跨主題 1 篇 -->
-        {horizontalPick && (
-          <a
-            href={horizontalPick.href}
-            class="group flex flex-col justify-between rounded-xl border border-border bg-surface p-4 transition-[color,background-color,border-color,transform] duration-150 hover:border-primary/40 active:scale-[0.99]"
-          >
-            <div>
-              <div class="flex items-center gap-2">
-                <span class="font-mono text-[11px] font-semibold tabular-nums text-primary/80" aria-hidden="true">03</span>
-                <span class="text-[11px] font-bold tracking-wider text-text-muted">
-                  下一步接著看 · {horizontalPick.pillarName}
-                </span>
-              </div>
-              <h3 class="mt-1.5 text-sm font-bold leading-snug text-text transition-colors duration-150 group-hover:text-primary">
-                {horizontalPick.title}
-              </h3>
-            </div>
-            <span class="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-primary">
-              延伸閱讀 <span aria-hidden="true" class="inline-block transition-transform duration-150 group-hover:translate-x-0.5">→</span>
-            </span>
-          </a>
-        )}
+    <a
+      href="/topics/"
+      class="group flex flex-col justify-between rounded-xl border border-border bg-surface p-4 transition-[color,background-color,border-color,transform] duration-150 hover:border-primary/40 active:scale-[0.99]"
+    >
+      <div>
+        <div class="flex items-center gap-2">
+          <span class="font-mono text-[11px] font-semibold tabular-nums text-primary/80" aria-hidden="true">
+            {category ? '02' : '01'}
+          </span>
+          <span class="text-[11px] font-bold tracking-wider text-text-muted">全站分類總覽</span>
+        </div>
+        <h3 class="mt-1.5 text-sm font-bold leading-snug text-text transition-colors duration-150 group-hover:text-primary">
+          瀏覽完整知識地圖
+        </h3>
+        <p class="mt-1.5 line-clamp-2 text-xs leading-relaxed text-text-muted">
+          查看四大主題與 15 組子主題，從不同領域探索工作與生活的更多可能。
+        </p>
       </div>
-    </section>
-  )
-}
+      <span class="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-primary">
+        前往知識地圖 <span aria-hidden="true" class="inline-block transition-transform duration-150 group-hover:translate-x-0.5">→</span>
+      </span>
+    </a>
+  </div>
+</section>

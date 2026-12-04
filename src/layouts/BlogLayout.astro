@@ -15,7 +15,6 @@ import { calculateReadingTime, formatDate } from '@/lib/utils';
 import { tagUrl } from '@/lib/blog';
 import { topicUrl, type BlogTheme } from '@/lib/themes';
 import type { ArticleTopicCluster as TopicClusterData } from '@/lib/topic-curation';
-import type { MatrixNavigation } from '@/lib/content-matrix';
 import { siteConfig } from '@/config';
 import { entityConfig } from '@/config/entity';
 
@@ -50,7 +49,6 @@ interface Props {
   postId?: string;
   nextPost?: NextPost;
   topicCluster?: TopicClusterData;
-  matrixNav?: MatrixNavigation;
   testedAt?: string;
   testNotes?: string;
   sources?: ArticleSource[];
@@ -74,7 +72,6 @@ const {
   category,
   postId,
   topicCluster,
-  matrixNav,
   testedAt,
   testNotes,
   sources = [],
@@ -261,23 +258,6 @@ const citations = sources.map((source) => source.url);
         <div class="min-w-0 max-w-3xl lg:max-w-none">
           <span data-pagefind-meta="title" class="sr-only">{displayTitle}</span>
 
-          {
-            category && (category.slug === 'business-model' || category.slug === 'marketing-strategy') && (
-              <aside
-                aria-label="給上班族的閱讀視角"
-                data-pagefind-ignore
-                class="mb-8 rounded-xl bg-surface px-5 py-4 text-sm leading-relaxed text-text-muted"
-              >
-                <p class="text-[11px] font-bold tracking-[0.14em] text-primary">給上班族的閱讀視角</p>
-                <p class="mt-1.5">
-                  {category.slug === 'business-model'
-                    ? '就算你現在沒有創業打算，看懂「一門生意靠什麼賺錢、成本花在哪裡」，依然是職場最稀缺的商業敏銳度。讀這篇時，可以試著套用在自己任職的公司或未來想做的個人專案上，幫你更快看懂決策背後的邏輯。'
-                    : '行銷不只是行銷部門的事——懂得拆解受眾痛點、說清楚價值定位，不管你在公司寫提案，還是在工作之餘經營個人輸出，都能讓你的專業更快被對的人看見。'}
-                </p>
-              </aside>
-            )
-          }
-
           <div class="prose prose-slate max-w-none prose-base md:prose-lg" data-reading-body>
             <slot name="content" />
             <slot />
@@ -295,9 +275,9 @@ const citations = sources.map((source) => source.url);
               url={canonicalUrl}
             />
 
-            {/* 第二層：持續看文章（延伸閱讀主體：系列導覽 + 3 選 1 網狀延伸） */}
+            {/* 第二層：持續看文章（系列導覽 + 所屬主題與知識地圖導覽） */}
             {series && postId && <SeriesNav seriesName={series} currentSlug={postId} />}
-            <MatrixNavFooter matrix={matrixNav} />
+            <MatrixNavFooter category={category} />
 
             {/* 第三層：關於作者（精簡資訊列） */}
             <ArticleAuthor />

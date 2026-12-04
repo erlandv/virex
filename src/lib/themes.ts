@@ -258,7 +258,7 @@ export const blogThemes: BlogTheme[] = [
     startGuide: {
       slug: 'learning-thinking-start-guide',
       title: '讀書怎麼記得更牢？從理解、思考到輸出建立閱讀方法',
-      summary: '從輸入、整理、輸出到判斷，把讀過的書與經驗轉化成帶得走的能力。',
+      summary: '從輸入、整理、輸出到判斷，把讀過的書與經驗轉化成能應用在工作與生活中的能力。',
     },
     featuredSlugs: ['working-professional-self-study-guide', 'career-opportunity-cost-decision'],
     readerQuestion: '如何持續學習、累積判斷力，並評估下一步？',
@@ -514,7 +514,7 @@ export const themeLearningPaths: Record<string, ThemeLearningPath[]> = {
     {
       id: 'learning-to-options',
       label: '學習與工作選擇權',
-      title: '把閱讀與經驗變成帶得走的能力與選擇權',
+      title: '把閱讀與經驗變成持續累積的判斷力與選擇權',
       description:
         '給忙碌上班族的成長閉環：從解決真實問題開始自學、刻意練習、培養獨立判斷力到評估職涯下一步。',
       steps: [

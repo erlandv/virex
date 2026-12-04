@@ -156,29 +156,6 @@ const sections: GuideSection[] = [
   },
 ];
 
-const quickPicks = [
-  {
-    href: '/resources/',
-    title: '免費資源',
-    description: 'Prompt 指令範本、AI 工作說明書模板、白話名詞字典，複製就能直接用。',
-  },
-  {
-    href: '/topics/',
-    title: '知識地圖',
-    description: '按四大核心主題瀏覽全站結構，適合想系統性深挖單一領域的你。',
-  },
-  {
-    href: '/blog/',
-    title: '全部文章',
-    description: '依時間由新到舊排列，想看我最近在研究什麼、寫了什麼新觀察從這裡進。',
-  },
-  {
-    href: '/site-map/',
-    title: '網站地圖',
-    description: '全站文章一覽表，記得標題、想直接找特定某一篇時用這頁。',
-  },
-];
-
 const canonical = `${siteConfig.url}/start-here/`;
 const allItems = sections.flatMap((section) => section.items);
 
@@ -186,7 +163,7 @@ const schema = {
   '@context': 'https://schema.org',
   '@type': 'CollectionPage',
   '@id': `${canonical}#collection`,
-  name: '開始這裡：別從全部文章開始，先選一條路',
+  name: '這裡開始：第一次進站指南與 4 條情境閱讀路徑',
   description:
     '整理 4 條實戰閱讀路徑（15 個精選起點），涵蓋工作方法與 AI、個人品牌與內容經營、商業思考與自我經營，以及學習、職涯與個人成長，幫你快速找到適合當下的第一步。',
   url: canonical,
@@ -208,7 +185,7 @@ const schema = {
 ---
 
 <MarketingLayout
-  title={`開始這裡：別從全部文章開始，先選一條路 - ${siteConfig.name}`}
+  title={`這裡開始 - ${siteConfig.name}`}
   description="整理 4 條實戰閱讀路徑（15 個精選起點），涵蓋工作方法與 AI、個人品牌與內容經營、商業思考與自我經營，以及學習、職涯與個人成長，幫你快速找到適合當下的第一步。"
   structuredData={[schema]}
 >
@@ -386,41 +363,34 @@ const schema = {
           <ArticleAuthor />
         </section>
 
-        {/* 快速入口 */}
+        {/* 收尾導覽 */}
         <div class="rounded-2xl border border-border bg-surface p-6 md:p-7">
-          <h2 class="text-lg font-extrabold tracking-[-0.02em] text-text">
-            不想照順序，只想直接找工具或特定主題？
-          </h2>
-          <ul class="mt-4 grid list-none gap-4 pl-0 sm:grid-cols-2">
-            {
-              quickPicks.map((item) => (
-                <li class="list-none">
-                  <a
-                    class="group block rounded-xl border border-border bg-background/70 p-4 transition-[color,background-color,border-color,transform] duration-150 hover:border-primary/40 hover:bg-background active:scale-[0.99]"
-                    href={item.href}
-                  >
-                    <span class="inline-flex items-center gap-1 text-sm font-bold text-text transition-colors duration-150 group-hover:text-primary">
-                      <span>{item.title}</span>
-                      <span aria-hidden="true" class="inline-block transition-transform duration-150 group-hover:translate-x-0.5">→</span>
-                    </span>
-                    <p class="mt-1 text-xs leading-6 text-text-muted sm:text-sm">
-                      {item.description}
-                    </p>
-                  </a>
-                </li>
-              ))
-            }
-          </ul>
-          <p class="mt-5 max-w-[65ch] border-t border-border pt-4 text-xs leading-6 text-text-muted sm:text-sm">
-            這一頁是幫你省時間的「分流入口」，不是完整目錄。如果你想先認識我為什麼寫這些、我的背景與經歷，歡迎先看
-            <a
-              href="/about/"
-              class="font-semibold text-primary underline decoration-primary/35 underline-offset-4 transition-colors duration-150 hover:text-primary-dark"
-            >
-              關於我
-            </a>
-            。
-          </p>
+          <div class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+            <div class="max-w-[65ch]">
+              <h2 class="text-base font-extrabold tracking-[-0.02em] text-text sm:text-lg">
+                想一次看完所有文章標題？
+              </h2>
+              <p class="mt-1.5 text-sm leading-relaxed text-text-muted">
+                這一頁是幫你節省時間的分流入口，不是完整目錄。若已記得某篇文章標題，或想直接瀏覽全站頁面索引，可前往網站地圖。
+              </p>
+            </div>
+            <div class="flex shrink-0 flex-wrap items-center gap-3 text-sm font-semibold">
+              <a
+                href="/site-map/"
+                class="group inline-flex items-center gap-1.5 rounded-xl border border-border bg-background px-4 py-2 text-text transition-[color,background-color,border-color,transform] duration-150 hover:border-primary/40 hover:text-primary active:scale-[0.97]"
+              >
+                <span>瀏覽網站地圖</span>
+                <span aria-hidden="true" class="inline-block transition-transform duration-150 group-hover:translate-x-0.5">→</span>
+              </a>
+              <a
+                href="/topics/"
+                class="group inline-flex items-center gap-1 text-primary transition-colors duration-150 hover:text-primary-dark"
+              >
+                <span>回到知識地圖</span>
+                <span aria-hidden="true" class="inline-block transition-transform duration-150 group-hover:translate-x-0.5">→</span>
+              </a>
+            </div>
+          </div>
         </div>
       </div>
     </div>

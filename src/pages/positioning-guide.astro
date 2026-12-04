@@ -21,8 +21,8 @@ const faqs = [
     a: '建議先花一週做基礎能力盤點，定出一個「假設性方向」就開始輸出。定位不是在書桌前想出來的，而是透過發佈內容觀察讀者回應與提問，在 30 到 60 天內動態校準出來的。',
   },
   {
-    q: '35 歲以後才開始累積個人知識管理或第二曲線會太晚嗎？',
-    a: '反而更有優勢。相較於剛畢業的新人，35 歲以上的上班族擁有真實的產業脈絡、跨部門溝通經驗與商業判斷力，只要善用 AI 彌補時間與執行落差，建立信任的速度通常比年輕創作者更快。',
+    q: '工作多年以後才開始累積個人知識管理或探索其他可能，會太晚嗎？',
+    a: '反而更有優勢。累積了一定工作經驗的人，通常擁有真實的產業脈絡、跨部門溝通經驗與商業判斷力，只要善用 AI 彌補時間與執行落差，整理觀點與建立信任的速度往往更快。',
   },
 ];
 
@@ -32,9 +32,9 @@ const collectionSchema = {
   '@context': 'https://schema.org',
   '@type': 'CollectionPage',
   '@id': `${canonical}#collection`,
-  name: '定位與職涯破局支柱指南',
+  name: '個人定位與能力盤點指南',
   description:
-    '上班族個人定位、可攜帶資產盤點、個人知識管理（PKM）與商業書單導讀完整指南，不辭職也能在工作之餘累積長期選擇權。',
+    '個人定位、能力盤點、個人知識管理（PKM）與書籍導讀整理，從現有工作與能力出發，逐步增加工作與生活的選擇權。',
   url: canonical,
   inLanguage: 'zh-Hant-TW',
   author: { '@id': entityConfig.ids.person },
@@ -67,8 +67,8 @@ const faqSchema = {
 ---
 
 <MarketingLayout
-  title={`定位與職涯破局指南：個人定位、能力盤點與第二曲線 - ${siteConfig.name}`}
-  description="30–45 歲上班族個人定位與能力盤點指南：不辭職創業，透過 T 型能力盤點、個人知識管理（PKM）與經典商業書單拆解，在工作之餘建立可攜帶資產與選擇權。"
+  title={`個人定位與能力盤點指南 - ${siteConfig.name}`}
+  description="從現有工作與能力出發，透過能力盤點、個人知識管理（PKM）與書籍導讀，逐步增加工作與生活的選擇權。"
   structuredData={[collectionSchema, faqSchema]}
 >
   <Breadcrumbs
@@ -76,35 +76,35 @@ const faqSchema = {
     items={[
       { label: '首頁', href: '/' },
       { label: '知識地圖', href: '/topics/' },
-      { label: '定位與職涯破局' },
+      { label: '個人定位與能力盤點' },
     ]}
   />
 
   <section class="page-band">
     <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-      <p class="text-sm font-semibold tracking-[0.15em] text-primary">完整指南 · 定位與職涯破局</p>
+      <p class="text-sm font-semibold tracking-[0.15em] text-primary">主題整理 · 個人定位與能力盤點</p>
       <h1 class="mt-3 text-3xl font-extrabold leading-tight tracking-[-0.025em] text-text md:text-4xl lg:text-5xl">
-        上班族個人定位與能力盤點指南：不辭職也能長出可攜帶的第二曲線
+        個人定位與能力盤點指南：從現有工作出發，看見更多可能
       </h1>
 
       <!-- 首屏核心摘要框 -->
       <div class="mt-6 rounded-2xl border border-border bg-background/80 p-5 md:p-6">
-        <p class="text-xs font-bold tracking-[0.14em] text-primary">先說結論：這套指南在解決什麼</p>
+        <p class="text-xs font-bold tracking-[0.14em] text-primary">先說結論：這頁整理在解決什麼</p>
         <p class="mt-2 max-w-[65ch] text-sm leading-relaxed text-text md:text-base">
-          個人定位不是憑空想一個響亮的頭銜，而是從你過去累積的職場經驗中，找出「別人覺得痛苦、但你已經解決過」的具體問題。透過系統化的 T 型能力盤點、個人知識管理（PKM）與鎖定受眾的痛點時刻，30 到 45 歲的上班族不需要離職創業，就能在工作之餘找出具備差異化的個人資產起點。
+          個人定位不是憑空想一個響亮的頭銜，而是從你過去累積的工作與生活經驗中，找出「別人覺得困擾、但你已經解決過」的具體問題。透過系統化的能力盤點、個人知識管理（PKM）與持續整理觀點，不必急著推倒重來，就能在既有專業之外逐步累積更多選擇權。
         </p>
       </div>
 
       <p class="mt-5 text-sm tabular-nums text-text-muted">
-        收錄 {positioningPosts.length} 篇深度實戰與書單拆解 · 涵蓋職涯轉型、能力盤點、PKM 與閱讀思考
+        收錄 {positioningPosts.length} 篇實戰整理與書籍導讀 · 涵蓋職涯思考、能力盤點、PKM 與閱讀方法
       </p>
     </div>
   </section>
 
   <PillarMatrixSection
     pillar="positioning"
-    heading="定位與職涯破局精選文章總整理"
-    intro="先從痛點診斷看清職涯與能力的真實籌碼，再用實戰操作建立個人知識與定位系統。"
+    heading="個人定位與能力盤點精選文章總整理"
+    intro="先從現況盤點看清自己的能力與條件，再用實戰方法建立個人知識與定位系統。"
     crossPillars={['threads', 'ai-workflow', 'monetization']}
   />
 
@@ -114,10 +114,10 @@ const faqSchema = {
       <div class="rounded-2xl border border-border bg-surface p-6 md:p-8">
         <p class="text-xs font-bold tracking-[0.15em] text-primary">每週一封 · 真人撰寫電子報</p>
         <h2 class="mt-2 text-xl font-extrabold tracking-[-0.02em] text-text md:text-2xl">
-          把十年職場經驗整理成帶得走的思考框架
+          把值得探索與思考的事情，每週寄給你
         </h2>
         <p class="mt-2 max-w-[65ch] text-sm leading-relaxed text-text-muted md:text-base">
-          訂閱 Substack 電子報，每週收到比利陳親自撰寫的閱讀拆解、職涯觀察與 AI 協作實測筆記，陪你在工作之餘穩定累積選擇權。
+          訂閱 Substack 電子報，每週收到比利陳親自撰寫的閱讀拆解、工作觀察與 AI 協作實測筆記，讓工作與生活多一些值得探索的可能。
         </p>
         <a
           href="https://billy4select.substack.com/"
