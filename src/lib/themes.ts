@@ -53,7 +53,7 @@ export const blogThemes: BlogTheme[] = [
       title: '上班族如何使用 AI？日常工作應用與入門教學（2027）',
       summary: '從每天最麻煩的一件事開始問，邊做邊測並沉澱出可重複使用的 AI 工作法。',
     },
-    featuredSlugs: ['ai-output-quality-check', 'notebooklm-complete-guide-2026'],
+    featuredSlugs: ['ai-output-quality-check', 'ai-work-team-lesson-06'],
     readerQuestion: '如何用工具與方法改善工作，讓自己有更多時間與能力？',
     description:
       '從 AI 工具實測、工作流程分工、提示詞模板到個人知識管理，探索如何用工具與方法改善日常工作，讓自己有更多時間與餘裕。',
@@ -260,7 +260,7 @@ export const blogThemes: BlogTheme[] = [
       title: '讀書怎麼記得更牢？從理解、思考到輸出建立閱讀方法',
       summary: '從輸入、整理、輸出到判斷，把讀過的書與經驗轉化成能應用在工作與生活中的能力。',
     },
-    featuredSlugs: ['working-professional-self-study-guide', 'career-opportunity-cost-decision'],
+    featuredSlugs: ['judgment-in-ai-era', 'career-opportunity-cost-decision'],
     readerQuestion: '如何持續學習、累積判斷力，並評估下一步？',
     description:
       '從閱讀方法、自學與判斷力、職涯選擇評估到經典書籍導讀，在現有工作之外持續累積可攜帶能力，穩健評估下一步。',
