@@ -166,14 +166,38 @@ export const entityConfig = {
   ] satisfies PublishedBook[],
 } as const;
 
-const monetizationSlugs = new Set([
-  'turn-expertise-into-market-value',
+const knowledgeBookSlugs = new Set([
   'content-to-product-knowledge-business',
   'one-person-company-ai-work-system',
+  'mvp-validation-and-break-even-guide',
+  'pricing-strategy-value-based-guide',
   'expert-secrets-book-notes',
+  'almanack-of-naval-ravikant-book-notes',
 ]);
 
-/** 依文章分類、Slug 與標籤自動挑選最對題的電子書 */
+const trafficBookSlugs = new Set([
+  'ga4-bounce-rate-key-events-guide',
+  'marketing-metrics-2026-what-to-track',
+  'traffic-pool-book-notes',
+  'threads-no-traffic-diagnosis',
+  'gsc-crawled-not-indexed-fix',
+  'website-speed-seo-checks',
+]);
+
+const selfMediaBookSlugs = new Set([
+  'personal-brand-trust-not-reach',
+  'self-media-first-month-positioning-or-posting',
+  'threads-not-pro',
+  'threads-what-to-post',
+  'threads-monetize',
+  'substack-taiwan-newsletter-guide',
+  'writing-persuasion-logic',
+  'laws-of-communication-book-notes',
+  'storytelling-marketing-book-notes',
+  'visible-thinking-book-notes',
+]);
+
+/** 依文章分類（現行四大主題）、Slug 與標籤挑選最貼合主題的獨立出版電子書 */
 export function getRecommendedBook(
   categorySlug?: string,
   postId?: string,
@@ -182,33 +206,38 @@ export function getRecommendedBook(
   const byId = (id: PublishedBook['id']) =>
     entityConfig.books.find((book) => book.id === id) ?? entityConfig.books[0];
 
-  if (
-    (postId && monetizationSlugs.has(postId)) ||
-    tags.some((t) => /知識變現|一人公司|個人事業/.test(t))
-  ) {
+  if (postId && knowledgeBookSlugs.has(postId)) {
     return byId('knowledge');
   }
 
+  if (postId && trafficBookSlugs.has(postId)) {
+    return byId('traffic');
+  }
+
+  if (postId && selfMediaBookSlugs.has(postId)) {
+    return byId('self-media');
+  }
+
+  if (tags.some((t) => /知識變現|一人公司|個人事業/.test(t))) {
+    return byId('knowledge');
+  }
+
+  if (tags.some((t) => /流量診斷|流量池|ROAS|跳出率|歸因/.test(t))) {
+    return byId('traffic');
+  }
+
   switch (categorySlug) {
-    case 'self-media':
-      return byId('self-media');
-    case 'ai-workflow':
-    case 'notebooklm':
-    case 'career':
+    case 'work-ai':
+    case 'learning-thinking':
       return byId('ai-workplace');
-    case 'advertising':
-      return byId('traffic');
-    case 'marketing-strategy':
-    case 'business-model':
-    case 'seo-content':
-      return byId('marketing');
-    case 'book-guides':
-      if (postId === 'traffic-pool-book-notes') return byId('traffic');
-      if (postId === 'laws-of-communication-book-notes' || postId === 'storytelling-marketing-book-notes') {
+    case 'marketing-brand':
+      if (tags.some((t) => /自媒體|Threads|Substack|電子報經營|個人品牌/.test(t))) {
         return byId('self-media');
       }
       return byId('marketing');
+    case 'business-thinking':
+      return byId('marketing');
     default:
-      return byId('self-media');
+      return byId('ai-workplace');
   }
 }
