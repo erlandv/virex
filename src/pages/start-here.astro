@@ -292,7 +292,8 @@ const schema = {
   {/* 1. 首屏標題與介紹 */}
   <section class="page-band">
     <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-      <h1 class="text-3xl font-extrabold leading-tight tracking-[-0.025em] text-text md:text-4xl lg:text-5xl">
+      <p class="text-sm font-semibold tracking-[0.15em] text-primary">探索更多可能</p>
+      <h1 class="mt-3 text-3xl font-extrabold leading-tight tracking-[-0.025em] text-text md:text-4xl lg:text-5xl">
         這裡開始，找到值得閱讀的內容
       </h1>
       <div class="mt-5 max-w-[65ch] space-y-4 text-base leading-8 text-text-muted md:text-lg">
@@ -331,31 +332,39 @@ const schema = {
               <div class="mt-6 overflow-hidden rounded-2xl border border-border bg-surface/50">
                 <ol class="list-none divide-y divide-border px-4 sm:px-6">
                   {stage.articles.map((article) => (
-                    <li class="list-none py-5">
-                      <h3 class="text-base font-bold leading-snug tracking-[-0.01em] text-text sm:text-[1.0625rem]">
-                        <a
-                          href={article.href}
-                          class="group inline-flex items-baseline gap-x-2 text-text transition-[color,transform] duration-150 hover:text-primary active:scale-[0.99]"
+                    <li class="list-none">
+                      <a
+                        href={article.href}
+                        class="group grid grid-cols-[minmax(0,1fr)_auto] items-start gap-x-4 py-5 transition-[color,transform] duration-150 active:scale-[0.99]"
+                      >
+                        <div class="min-w-0">
+                          <h3 class="flex items-baseline gap-x-2 text-base font-bold leading-snug tracking-[-0.01em] text-text transition-colors duration-150 group-hover:text-primary sm:text-[1.0625rem]">
+                            <span class="shrink-0 font-mono text-sm font-semibold tabular-nums text-primary">
+                              {article.no}
+                            </span>
+                            <span class="shrink-0 text-border" aria-hidden="true">｜</span>
+                            <span class="min-w-0 underline decoration-border underline-offset-4 transition-colors duration-150 group-hover:decoration-primary/60">
+                              {article.title}
+                            </span>
+                          </h3>
+                          <div class="mt-3 max-w-[65ch] space-y-2 text-sm leading-7 text-text-muted">
+                            <p>
+                              <span class="font-medium text-text/80">你現在可能是：</span>
+                              {article.situation}
+                            </p>
+                            <p>
+                              <span class="font-medium text-text/80">這篇在談：</span>
+                              {article.summary}
+                            </p>
+                          </div>
+                        </div>
+                        <span
+                          class="shrink-0 pt-0.5 text-sm font-semibold text-text-muted transition-[color,transform] duration-150 group-hover:translate-x-0.5 group-hover:text-primary motion-reduce:group-hover:translate-x-0"
+                          aria-hidden="true"
                         >
-                          <span class="shrink-0 font-mono text-sm font-semibold tabular-nums text-primary">
-                            {article.no}
-                          </span>
-                          <span class="shrink-0 text-border" aria-hidden="true">｜</span>
-                          <span class="min-w-0 underline decoration-border underline-offset-4 transition-colors duration-150 group-hover:decoration-primary/60">
-                            {article.title}
-                          </span>
-                        </a>
-                      </h3>
-                      <div class="mt-3 max-w-[65ch] space-y-2 text-sm leading-7 text-text-muted">
-                        <p>
-                          <span class="font-medium text-text/80">你現在可能是：</span>
-                          {article.situation}
-                        </p>
-                        <p>
-                          <span class="font-medium text-text/80">這篇在談：</span>
-                          {article.summary}
-                        </p>
-                      </div>
+                          →
+                        </span>
+                      </a>
                     </li>
                   ))}
                 </ol>
