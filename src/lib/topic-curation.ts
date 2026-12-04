@@ -39,7 +39,7 @@ export const articleOutcomes: Record<string, string> = {
   'ai-work-team-workflows-meeting-notes': '從會前議程、會後決策紀錄、專案進度追蹤到週報與 SOP 的全週期模板。',
   'ai-work-team-resources-prompts': '可直接複製調整的日常研究、寫作、會議與整理提示詞範本庫。',
   'ai-work-team-resources-glossary': '用日常工作情境白話看懂 Prompt、幻覺、上下文視窗、Agent 等 15 個常用 AI 名詞。',
-  'ai-work-team-resources-templates': '取得 13 份可直接複製的背景說明書、七欄位交接摘要與交付品質檢查空白模板。',
+  'ai-work-team-resources-templates': '提供 12 組建立與管理 AI 工作方式的流程提示詞，涵蓋角色分工、跨工具交接、品質檢查、穩定性測試與成果紀錄。',
 
   // === 3. SEO 與數據分析（10 篇） ===
   'seo-how-seo-works': '看懂搜尋引擎爬取、索引、排序與呈現四階段，分清技術問題與內容問題。',
@@ -47,7 +47,7 @@ export const articleOutcomes: Record<string, string> = {
   'seo-keywords': '從受眾問題與長尾情境出發建立關鍵字清單，而不是只盯著工具搜尋量數字。',
   'seo-on-page': '掌握標題前 30 字、首段承諾、H2 架構與內外鏈配置，讓文章結構清楚好讀。',
   'seo-internal-links': '用主題集群與自然內鏈把單篇文章串成互相拉抬權重的內容網絡。',
-  'seo-self-study-guide': '依 5 階段順序與 30 天四週行動表，從零系統性自學 SEO 並盯住每週 3 個關鍵指標。',
+  'seo-self-study-guide': '依序理解搜尋引擎運作、判斷搜尋意圖與找關鍵字，完成第一次 SEO 實作並用 Google Search Console 觀察成效。',
   'gsc-crawled-not-indexed-fix': '排查「已探索未建立索引」與「已檢索未建立索引」常見原因並排出修復順序。',
   'website-speed-seo-checks': '用行動版體驗、載入效能與基礎技術檢核排除拖累搜尋表現的瓶頸。',
   'free-seo-tools': '用 Search Console、GA4 與免費工具建立日常搜尋與流量檢核習慣。',
@@ -56,15 +56,15 @@ export const articleOutcomes: Record<string, string> = {
   // === 4. Threads 與社群經營（5 篇） ===
   'threads-not-pro': '卸下「一定要像專家才敢發」的包袱，用真實觀察與對話感開始在 Threads 輸出。',
   'threads-what-to-post': '建立日常觀察、經驗拆解與提問互動的選題庫，不再每天對著空白框發呆。',
-  'threads-no-traffic-diagnosis': '用症狀對照表判斷 Threads 卡在哪個階段，再用 5 個原因與兩週排查法逐項修正。',
+  'threads-no-traffic-diagnosis': '從分享主題方向、追蹤動機、日常互動對象與參與討論等面向逐項檢視，釐清自己要的是流量還是社交圈，找出沒流量的真正原因。',
   'threads-monetize': '在建立足夠信任與真實需求後，把內容互動順理成章接上電子報、諮詢或產品。',
 
   // === 5. 行銷策略、定位與廣告投放 ===
-  'audience-is-not-a-label': '從情境、任務、障礙、替代方案到五個低成本市場需求實測驗證。',
+  'audience-is-not-a-label': '跳脫空泛的人口標籤，從既有客戶、購買行為，以及競品的價格、規格、通路、促銷與評價五個面向，找出真正會買單的目標客群。',
   'content-channel-trust-growth': '把單篇內容、社群互動與長期通路串起來，讓信任隨時間複利。',
   'content-to-product-knowledge-business': '從真實被反覆問到的問題出發，把經驗整理成可交付的知識產品或服務。',
   'digital-marketing-basics': '從消費者發現需求、比較選項到下單的決策路徑，理解數位行銷的通路與資源分配。',
-  'marketing-diagnosis': '把業績下滑拆解成四段乘法並搭配 90 天三階段修復節奏，找出真正掉的那一段。',
+  'marketing-diagnosis': '從流量、轉換率、客單價與回購率四個核心營運指標拆解問題，快速定位業績下滑的環節並決定排查順序。',
   'marketing-metrics-2026-what-to-track': '挑出真正能指導決策的指標，避免在虛榮數字與複雜報表裡迷失。',
   'marketing-positioning': '從品類與替代方案切入，找到讓顧客一眼記住的品牌與個人定位。',
   'personal-brand-trust-not-reach': '在工作之餘靠一致觀點與真實經驗累積信任，比盲目追求單篇觸及更長久。',
@@ -75,7 +75,7 @@ export const articleOutcomes: Record<string, string> = {
   // === 6. AI 工具、NotebookLM 與知識工作 ===
   'ai-batch-review-analysis': '用 AI 批次整理上百則客戶評論與留言，歸納高頻痛點並產出可排序的產品改善清單。',
   'ai-copywriting-mistakes': '從賣點提煉、餵真實受眾資料到修正 AI 長文案三大毛病的完整解法。',
-  'ai-output-quality-check': '交付前四道審核關卡、去 AI 味編輯三動作，以及主管週報實戰流程。',
+  'ai-output-quality-check': '建立 AI 產出交付前的查證流程，掌握資料安全邊界、成果檢查、重新提問與交叉比對，確認內容能否直接使用。',
   'claude-vs-chatgpt-proposal': '比較 Claude 與 ChatGPT 在長文梳理、結構拆解與提案草擬上的實際差異。',
   'google-ai-pro-vs-free-limits-family-sharing': '對照免費版與付費方案的額度、模型能力與使用場景，決定該不該升級。',
   'notebooklm-complete-guide-2026': '掌握 NotebookLM 的來源管理、引用查核與研究整理做法，避免變成剪藏倉庫。',
@@ -99,7 +99,7 @@ export const articleOutcomes: Record<string, string> = {
   'expert-secrets-book-notes': '拆解《專家機密》的新機會、頓悟橋、銷售漏斗與價值階梯，打通知識變現路徑。',
   'judgment-in-ai-era': '避開 AI 迎合偏誤並核對證據與代價，用 4 行字決策紀錄表鍛鍊獨立判斷力。',
   'laws-of-communication-book-notes': '從《溝通法則》提煉說服與傾聽的底層原則，轉化為職場提案、向上彙報與日常對話技巧。',
-  'learn-new-field-with-ai-30-days': '用 30 天節奏搭配 AI 拆解陌生領域，從看懂名詞走到能做出小成果。',
+  'learn-new-field-with-ai-30-days': '用 AI 從陌生領域建立知識框架、以真實任務導向學習，並透過追問原理與實作檢核確認理解，不需綁定固定天數進度。',
   'senior-employees-ai-upskilling-strategy-not-replaced': '資深工作者面對 AI 變化時，把經驗轉化為問題定義與品質把關優勢。',
   'seven-habits-book-notes': '整理《與成功有約》七個習慣、四象限與情感帳戶，放進行銷與自媒體日常決策。',
   'storytelling-marketing-book-notes': '從《故事行銷》提煉情境、轉折與意義連結，讓訊息更容易被記住。',
