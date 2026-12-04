@@ -11,11 +11,12 @@
 >    - 只有當修改影響以下事項時，才需要同步更新 `AI_CONTEXT.md`：網站定位與作者角色、網站架構與主要入口、文章數量／分類及內容現況、技術架構與開發規則、待辦事項及決策狀態、重要專案里程碑。
 >    - 一般文章內容、圖片、文案、連結或局部修正，不需要因此更新 `AI_CONTEXT.md`。
 
-- **最後更新**：2026-12-03（基準已上線 commit：`aa16961`，PR #86 已上線；本次完成知識地圖優化：頁首層級、代表文章調整與完整教學／系列專題入口）
+- **最後更新**：2026-12-03（基準已上線 commit：`a32a8e7`，PR #87 已合併上線；本次完成知識地圖優化：頁首層級、代表文章調整與完整教學／系列專題入口）
 - **專案倉庫**：`billy4select/virex1`
 - **正式網站**：`https://www.billy4select.com`
 - **品牌與主要作者**：比利陳｜行銷裡的路人甲（定義於 `src/config/site.ts`、`src/config/entity.ts`）
 - **技術棧**：Astro 5 + Tailwind CSS v4 + Cloudflare Pages（Wrangler）+ Pagefind 全文檢索 + Satori OG 圖產生器
+- **文章編輯與 SEO 權威規範**：根目錄 `AGENTS.md` 第 4 節（全站唯一文章編輯與 SEO 優化原則；修訂任何文章前必讀，嚴禁以 AI 一般 SEO 寫作習慣覆寫作者原意）
 - **設計規範書**：根目錄 `DESIGN.md`（風格 B：俐落工具書／現代知識庫＋Emil Kowalski 設計工程原則；前端修改前必讀）
 
 ---
@@ -70,6 +71,11 @@ SEO 仍然是重要的流量入口。每個主題都需要清楚的搜尋意圖�
 - **關於我（`/about/`）**：讓讀者認識比利的背景、經驗、著作與持續探索的方向。
 - **這裡開始（`/start-here/`）**：協助第一次進站的讀者理解網站怎麼逛並開始閱讀。
 
+### 文章編輯與 SEO 優化原則（權威規範引用）
+
+- **唯一權威來源**：所有文章（`src/content/blog/*.md`）的編輯、修訂與 SEO 優化一律以根目錄 **[`AGENTS.md`](./AGENTS.md) 第 4 節**為唯一權威規範，本檔不另行重複維護細則。
+- **核心底線**：修改文章前必先理解原文並區分文章類型（搜尋需求型／觀察與思考型／知識整理型），採局部修改優先、不得編造未提供之經驗或數據、不得為了迎合固定模板或 AI 的一般 SEO 寫作習慣而覆寫作者原意。
+
 ### 跨領域邊界與品牌規範
 
 - **主題深度與連結邊界**：保留四大分類的多領域探索，**不要為了 SEO 看起來更集中而縮減成單一領域**；但也**不要因為有共同理念就把所有文章勉強串在一起或強制互相連結**。
@@ -81,7 +87,7 @@ SEO 仍然是重要的流量入口。每個主題都需要清楚的搜尋意圖�
 
 ## 3. 正式網站架構與內容現況（第二階段已上線）
 
-> 第一階段「首頁定位與全站敘述統一」（PR #83）與第二階段「網站架構與內容入口優化」（PR #84）均已合併至 `main` 並正式上線。
+> 第一階段「首頁定位與全站敘述統一」（PR #83）、第二階段「網站架構與內容入口優化」（PR #84）、第三階段「`AI_CONTEXT.md` 核心定位整合」（PR #85）與第四階段「電子書推薦、文章底部導覽與舊定位殘留清理」（PR #86）均已合併至 `main` 並正式上線。
 
 ### 內容現況快照
 
@@ -94,7 +100,7 @@ SEO 仍然是重要的流量入口。每個主題都需要清楚的搜尋意圖�
 
 依第二階段上線後的正式程式碼與 `src/config/navigation.ts`：
 
-1. **首頁（`/`，`src/pages/index.astro`）**：說明作者（十年行銷人的經驗與分享）、網站方向與主要內容（四大分類卡片、精選思考文章、最新文章、讀者回饋與作者簡介，並直連 `/about/`；已移除與知識地圖重複的入門卡片）。
+1. **首頁（`/`，`src/pages/index.astro`）**：主視覺為「十年行銷人的經驗與分享／找到讓工作與生活變得更好的方法。」搭配簡潔副標；下方依序呈現四大知識主題卡片、長期精選文章 3 篇（「精選文章／值得花時間讀的幾篇文章」）、最新文章 6 篇（自動排除精選 3 篇）、讀者回饋無縫輪播，以及對齊四大主題定位的「關於比利陳」與統一產製說明的 Substack 電子報入口。
 2. **這裡開始（`/start-here/`，`src/pages/start-here.astro`）**：協助第一次來訪的讀者用 30 秒看懂網站怎麼逛，並提供 **4 條情境閱讀路徑（15 個精選起點）**與底部快捷入口。
 3. **知識地圖（`/topics/`，`src/pages/topics/index.astro`）**：呈現全站 4 大領域、15 組子主題（含各組篇數與直連連結）、代表文章（`startGuide` + `featuredSlugs`），以及具備完整連貫內容的教學／系列專題入口（`打造 AI 工作團隊`、`SEO 從零開始`）。
 4. **全部文章（`/blog/`，`src/pages/blog/index.astro`）**：瀏覽與全文搜尋完整 70 篇文章，支援 Pagefind 檢索、四大分類篩選與分頁。
@@ -237,18 +243,19 @@ SEO 仍然是重要的流量入口。每個主題都需要清楚的搜尋意圖�
 - **結構與連結體檢（PR #82 已上線）**：完成 P3-0/P3-1/P3-5 自動化防呆與結構修復、第一輪 6 組重疊文（22 篇檢查、11 篇修訂）、全站 `author` 統一為「比利陳｜行銷裡的路人甲」、修復 12 條失效轉址與 35 條多重跳轉、新增 `tools/check-links.mjs` 並整合進 `npm run build`。
 - **第一階段：首頁定位與全站敘述統一（PR #83 已上線）**：重寫首頁第一屏為三段獨立結構，並統一全站定位敘述、移除舊版全站定位口號。
 - **第二階段：網站架構與內容入口優化（PR #84 已上線）**：完成六大入口功能區隔、四大分類頁 15 組不重疊子主題分組、`resources.astro` 四大免費資源重整、導覽列與 Footer 清理（移出 `NARRATIVE ENGINE`、補入 RSS 與著作／平台路徑）與 44 篇文章延伸閱讀內鏈整理（零入站孤島歸零）。
+- **第三、四階段：文件定位整合與舊殘留清理（PR #85、PR #86 已上線）**：完成 `AI_CONTEXT.md` 核心定位整合，並修正電子書推薦對應、文章底部導覽、系列導覽與舊定位文字殘留。
 
 ### 最近修改紀錄（保留最近 10 筆）
 
 | 日期 | 任務摘要 | 改動檔案 | 狀態 |
 | --- | --- | --- | --- |
-| 2026-12-03 | 知識地圖優化：調整頁首眉標（「探索本站內容」）、副標與動態統計資訊；重新評估並替換「工作方法與 AI」（改為 `ai-work-team-lesson-06`）與「學習、職涯與個人成長」（改為 `judgment-in-ai-era`）代表文章；新增「打造 AI 工作團隊」完整教學與「SEO 從零開始」系列專題入口 | `src/pages/topics/index.astro`, `src/lib/themes.ts`, `AI_CONTEXT.md` | 待審核（尚未上線） |
-| 2026-12-03 | 第三階段：`AI_CONTEXT.md` 核心定位整合與專案文件整理（整合網站核心定位、作者角色、閱讀體驗與 SEO 分工；完整記錄第二階段已上線的六大入口與四大分類 15 組不重疊子主題；精簡已完成的 P0–P2 歷史紀錄並重新評估分類剩餘待辦；完整保留技術架構、檢查分級與受保護檔案規則） | `AI_CONTEXT.md` | 已上線 (PR #85) |
+| 2026-12-03 | 知識地圖優化：調整頁首眉標（「探索本站內容」）、副標與動態統計資訊；重新評估並替換「工作方法與 AI」（改為 `ai-work-team-lesson-06`）與「學習、職涯與個人成長」（改為 `judgment-in-ai-era`）代表文章；新增「打造 AI 工作團隊」完整教學與「SEO 從零開始」系列專題入口 | `src/pages/topics/index.astro`, `src/lib/themes.ts`, `AI_CONTEXT.md` | 已提交 PR (#88) |
+| 2026-12-03 | 全站整合任務：於 `AGENTS.md` 第 4 節建立全站唯一「文章編輯與 SEO 優化原則」權威規範並消解與 `AI_CONTEXT.md` 衝突；同步完成首頁主視覺、精選文章區塊、關於比利陳與電子報產製描述統一優化 | `AGENTS.md`, `AI_CONTEXT.md`, `src/pages/index.astro`, `src/components/home/ThinkingSection.astro`, `src/components/home/AboutSection.astro`, `src/lib/homepage.ts` | 已上線 (PR #87) |
+| 2026-12-03 | 第四階段第二步：修正電子書推薦、文章底部導覽、系列導覽與舊定位文字殘留 | `public/llms.txt`, `src/components/blog/BlogSearch.astro`, `src/components/blog/MatrixNavFooter.astro`, `src/config/entity.ts`, `src/layouts/BlogLayout.astro`, `src/lib/content-matrix.ts`, `src/lib/themes.ts`, `src/pages/blog/[...slug].astro`, `src/pages/positioning-guide.astro`, `src/pages/start-here.astro` | 已上線 (PR #86) |
+| 2026-12-03 | 第三階段：`AI_CONTEXT.md` 核心定位整合與專案文件整理（整合網站核心定位、作者角色、閱讀體驗與 SEO 分工；記錄六大入口與 15 組子主題並重新評估待辦） | `AI_CONTEXT.md` | 已上線 (PR #85) |
 | 2026-12-03 | 第二階段網站架構與內容入口優化：區隔六大主要入口、於 `themes.ts` 與 `topics/[topic].astro` 建立四大分類頁內 15 組不重疊子主題分組（70/70 歸類、相容舊 `?sub=`）、重整 `resources.astro` 四大免費資源區塊、清理導覽列與 Footer（移出 `NARRATIVE ENGINE`、補入 RSS 與著作／平台路徑）、整理 44 篇文章延伸閱讀內鏈（零入站孤島歸零） | `src/lib/themes.ts`, `src/lib/homepage.ts`, `src/components/home/TopicGrid.astro`, `src/components/home/AboutSection.astro`, `src/pages/start-here.astro`, `src/pages/topics/index.astro`, `src/pages/topics/[topic].astro`, `src/pages/blog/index.astro`, `src/pages/resources.astro`, `src/pages/about.astro`, `src/config/navigation.ts`, `src/components/layout/Header.astro`, `src/components/layout/Footer.astro`, `src/content/blog/*.md` (44 篇), `AI_CONTEXT.md` | 已上線 (PR #84) |
 | 2026-12-03 | 第一階段首頁定位與全站敘述統一：首頁第一屏改為三段獨立結構，同步更新關於我、FAQ、知識地圖、這裡開始、頁尾、`site.ts`、`entity.ts` 與 `llms.txt` 全站定位敘述，移除舊版全站定位口號並維持既有四大分類與品牌統一 | `src/pages/index.astro`, `src/components/sections/marketing/Hero.astro`, `src/pages/about.astro`, `src/pages/faq.astro`, `src/pages/topics/index.astro`, `src/pages/start-here.astro`, `src/components/layout/Footer.astro`, `src/config/site.ts`, `src/config/entity.ts`, `public/llms.txt`, `AI_CONTEXT.md` | 已上線 (PR #83) |
 | 2026-12-03 | 全站網站修正：盤點 70 篇文章延伸閱讀並修正 68 篇、移除 `robots.txt.ts` 不存在的子站 sitemap、修正 `site-map.astro` 統計、`resources.astro` 新增 `#ai-workflows` 區塊、統一全站品牌名稱與 `Header.astro`／`SEO.astro` 邏輯 | `src/content/blog/*.md` (68 篇), `src/pages/robots.txt.ts`, `src/pages/site-map.astro`, `src/pages/resources.astro`, `src/config/site.ts`, `src/components/common/SEO.astro`, `src/components/layout/Header.astro`, `AI_CONTEXT.md` | 已上線 (PR #82) |
 | 2026-12-03 | 修復全站超連結與 301 轉址：修正 `public/_redirects` 12 條失效目的地、標記 `/threads/frequency/` 為 `@pending-confirm`、消除 35 條多重跳轉、修正 `public/narrative-engine/index.html` 連結、新增 `tools/check-links.mjs` 並整合至 `npm run build` | `public/_redirects`, `public/narrative-engine/index.html`, `tools/check-links.mjs`, `package.json`, `AI_CONTEXT.md` | 已上線 (PR #82) |
 | 2026-12-03 | 同步全站起點卡片、主題學習路線與 `llms.txt` 內 42 處手動標題對齊最新文章標題（`themes.ts` 25 處、`start-here.astro` 13 處、`llms.txt` 4 處） | `src/lib/themes.ts`, `src/pages/start-here.astro`, `public/llms.txt`, `AI_CONTEXT.md` | 已上線 (PR #81) |
 | 2026-12-03 | 批次更新 42 篇保留文章 frontmatter `title`（同步更新 H1 與 SEO `<title>`，未更動正文與 slug）並合併 PR #80 上線 | `src/content/blog/*.md` (42 篇), `AI_CONTEXT.md` | 已上線 (PR #80) |
-| 2026-12-03 | 全站內容重整（92 → 70 篇）：整併 18 篇至 11 篇目標文並建立 36 條 301 轉址（修正 20 條既有轉址）、下架 4 篇、更新四大分類名稱並同步全站設定與 70 篇內鏈 | `src/content/blog/*.md` (刪 22 篇、更 61 篇), `src/lib/themes.ts`, `src/lib/topic-curation.ts`, `src/lib/content-matrix.ts`, `src/config/navigation.ts`, `src/pages/index.astro`, `src/pages/start-here.astro`, `src/pages/topics/index.astro`, `public/_redirects`, `public/llms.txt`, `tools/check-content.mjs`, `AI_CONTEXT.md` | 已上線 (PR #80) |
-| 2026-12-03 | 第一輪六組重疊文章定位檢查與修訂（共檢查 22 篇，覆蓋 11 篇修訂稿並統一其中 8 篇 `author`） | `src/content/blog/*.md` (11 篇), `AI_CONTEXT.md` | 已上線 |
