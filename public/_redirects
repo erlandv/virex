@@ -52,8 +52,7 @@
 /2025/06/Threads-business-account.html /blog/threads-monetize/ 301
 /2025/06/Threads-new.html /topics/marketing-brand/ 301
 /2025/06/Threads3-popular.html /blog/threads-not-pro/ 301
-# @pending-confirm 待確認目的地：/threads/frequency/ 目標頁不存在，暫保留原規則待確認
-/2025/06/Threads-algorithm.html /threads/frequency/ 301
+/2025/06/Threads-algorithm.html /blog/threads-no-traffic-diagnosis/ 301
 /2025/06/Threads-have-no-traffic.html /blog/threads-no-traffic-diagnosis/ 301
 /2023/04/marketing-tools.html /blog/ai-work-team-lesson-02/ 301
 /2023/03/self-study-booklist-formarketing.html /topics/learning-thinking/ 301
@@ -264,3 +263,15 @@
 /blog/notebooklm-vs-notion-ai-knowledge-base /blog/notebooklm-complete-guide-2026/ 301
 /blog/notebooklm-workplace-research/ /blog/notebooklm-complete-guide-2026/ 301
 /blog/notebooklm-workplace-research /blog/notebooklm-complete-guide-2026/ 301
+
+# 2026-12 GSC historical erroneous path cleanup (/blog/src/content/blog/*)
+/blog/src/content/blog/consumer-demand-to-business-opportunity/ /blog/business-thinking-start-guide/ 301
+/blog/src/content/blog/consumer-demand-to-business-opportunity /blog/business-thinking-start-guide/ 301
+/blog/src/content/blog/personal-knowledge-system-minimal/ /blog/personal-knowledge-system-minimal/ 301
+/blog/src/content/blog/personal-knowledge-system-minimal /blog/personal-knowledge-system-minimal/ 301
+/blog/src/content/blog/feature-to-copywriting-selling-point/ /blog/writing-persuasion-logic/ 301
+/blog/src/content/blog/feature-to-copywriting-selling-point /blog/writing-persuasion-logic/ 301
+/blog/src/content/blog/brand-positioning-category-competition/ /blog/marketing-positioning/ 301
+/blog/src/content/blog/brand-positioning-category-competition /blog/marketing-positioning/ 301
+/blog/src/content/blog/deliberate-practice-knowledge-work/ /blog/deliberate-practice-knowledge-work/ 301
+/blog/src/content/blog/deliberate-practice-knowledge-work /blog/deliberate-practice-knowledge-work/ 301
